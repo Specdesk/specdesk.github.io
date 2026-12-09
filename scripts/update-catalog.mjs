@@ -5,8 +5,80 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const DEVICES_JSON = path.join(ROOT, 'devices.json');
+const PENDING_JSON = path.join(ROOT, 'pending.json');
 const MOCK_JS = path.join(ROOT, 'mockData.js');
 const CAT_ORDER = { phone: 0, tablet: 1, laptop: 2 };
+
+export const BRAND_SOURCES = {
+  apple: {
+    brand: 'Apple',
+    domains: ['apple.com'],
+    urls: [
+      'https://www.apple.com/in/iphone/',
+      'https://www.apple.com/in/iphone/compare/',
+      'https://www.apple.com/in/ipad/',
+      'https://www.apple.com/in/mac/'
+    ]
+  },
+  samsung: {
+    brand: 'Samsung',
+    domains: ['samsung.com'],
+    urls: [
+      'https://www.samsung.com/in/smartphones/',
+      'https://www.samsung.com/in/tablets/',
+      'https://www.samsung.com/in/computers/'
+    ]
+  },
+  oneplus: {
+    brand: 'OnePlus',
+    domains: ['oneplus.in', 'oneplus.com'],
+    urls: [
+      'https://www.oneplus.in/phone',
+      'https://www.oneplus.in/tablet'
+    ]
+  },
+  xiaomi: {
+    brand: 'Xiaomi',
+    domains: ['mi.com'],
+    urls: [
+      'https://www.mi.com/in/phone',
+      'https://www.mi.com/in/tablet'
+    ]
+  },
+  realme: {
+    brand: 'Realme',
+    domains: ['realme.com'],
+    urls: ['https://www.realme.com/in/realme-phones']
+  },
+  vivo: {
+    brand: 'Vivo',
+    domains: ['vivo.com'],
+    urls: ['https://www.vivo.com/in/products']
+  },
+  oppo: {
+    brand: 'Oppo',
+    domains: ['oppo.com'],
+    urls: ['https://www.oppo.com/in/smartphones/']
+  },
+  google: {
+    brand: 'Google',
+    domains: ['store.google.com', 'blog.google'],
+    urls: [
+      'https://store.google.com/in/category/phones',
+      'https://store.google.com/in/category/tablets'
+    ]
+  },
+  nothing: {
+    brand: 'Nothing',
+    domains: ['nothing.tech'],
+    urls: ['https://in.nothing.tech/']
+  },
+  motorola: {
+    brand: 'Motorola',
+    domains: ['motorola.in', 'motorola.com'],
+    urls: ['https://www.motorola.in/smartphones']
+  }
+};
 
 export function sortDevices(list) {
   return [...list].sort((a, b) => {
@@ -57,36 +129,48 @@ function isHex(s) {
   return typeof s === 'string' && /^#[0-9a-fA-F]{6}$/.test(s);
 }
 
-function validateAndNormalize(raw) {
+function numInRange(val, min, max) {
+  if (val === null || val === undefined || val === '') return null;
+  const n = Number(val);
+  if (!Number.isFinite(n) || n < min || n > max) return undefined;
+  return n;
+}
+
+function isOfficialSourceUrl(urlStr, allowedDomains = []) {
+  if (typeof urlStr !== 'string' || !urlStr.startsWith('https://')) return false;
+  try {
+    const host = new URL(urlStr).hostname.toLowerCase();
+    if (host.includes('wikipedia.org') || host.includes('wikimedia.org') || host.includes('gsmarena.com') || host.includes('91mobiles.com') || host.includes('smartprix.com')) {
+      return false;
+    }
+    if (!allowedDomains.length) return true;
+    return allowedDomains.some(d => host === d || host.endsWith('.' + d));
+  } catch {
+    return false;
+  }
+}
+
+export function validateAndNormalize(raw, allowedDomains = []) {
   if (!raw || typeof raw !== 'object') return null;
   const category = String(raw.category || '').toLowerCase();
   if (!['phone', 'tablet', 'laptop'].includes(category)) return null;
 
   const brand = String(raw.brand || '').trim();
   const name = String(raw.name || '').trim();
-  const releaseYear = Number(raw.releaseYear);
-  if (!brand || !name || !Number.isInteger(releaseYear) || releaseYear < 2015 || releaseYear > 2035) {
-    return null;
-  }
+  const releaseYear = numInRange(raw.releaseYear, 2015, 2032);
+  if (!brand || !name || !Number.isInteger(releaseYear)) return null;
+
+  if (!isOfficialSourceUrl(raw.sourceUrl, allowedDomains)) return null;
 
   const dm = raw.dimensions || {};
-  const heightMm = Number(dm.heightMm);
-  const widthMm = Number(dm.widthMm);
-  const thicknessMm = Number(dm.thicknessMm);
-  const weightGrams = Number(dm.weightGrams);
-  if (![heightMm, widthMm, thicknessMm, weightGrams].every(n => Number.isFinite(n) && n > 0)) {
-    return null;
-  }
+  const heightMm = numInRange(dm.heightMm, 60, 450);
+  const widthMm = numInRange(dm.widthMm, 35, 450);
+  const thicknessMm = numInRange(dm.thicknessMm, 2.5, 45);
+  const weightGrams = numInRange(dm.weightGrams, 60, 4500);
+  if ([heightMm, widthMm, thicknessMm, weightGrams].some(v => v === undefined)) return null;
 
-  let priceInr = raw.priceInr != null && Number.isFinite(Number(raw.priceInr)) && Number(raw.priceInr) > 0
-    ? Number(raw.priceInr)
-    : null;
-  const priceUsd = raw.priceUsd != null && Number.isFinite(Number(raw.priceUsd)) && Number(raw.priceUsd) > 0
-    ? Number(raw.priceUsd)
-    : null;
-  if (priceInr == null && priceUsd != null) {
-    priceInr = Math.round((priceUsd * 85) / 100) * 100;
-  }
+  const priceInr = numInRange(raw.priceInr, 2000, 1500000);
+  if (priceInr === undefined) return null;
 
   const vis = raw.visuals || {};
   const grad = Array.isArray(vis.screenWallpaperGradient) && vis.screenWallpaperGradient.length >= 2 &&
@@ -101,8 +185,28 @@ function validateAndNormalize(raw) {
   const ex = sp.connectivityAndExtras || {};
   const bld = sp.build || {};
 
+  const sizeInches = numInRange(dsp.sizeInches, 3.5, 20);
+  const refreshHz = numInRange(dsp.refreshHz, 30, 240);
+  const peakNits = numInRange(dsp.peakNits, 100, 10000);
+  const ramGb = numInRange(pf.ramGb, 1, 256);
+  const storageGb = numInRange(pf.storageGb, 16, 8192);
+  const benchmarkScore = numInRange(pf.benchmarkScore, 1000, 20000000);
+  const wiredWatts = numInRange(bat.wiredWatts, 0, 300);
+  const wirelessWatts = numInRange(bat.wirelessWatts, 0, 150);
+
+  if ([sizeInches, refreshHz, peakNits, ramGb, storageGb, benchmarkScore, wiredWatts, wirelessWatts].some(v => v === undefined)) {
+    return null;
+  }
+
   const id = slugify(raw.id || `${brand}-${name}`);
   if (!id) return null;
+
+  const lensesRaw = vis.lenses;
+  const lenses = category === 'laptop'
+    ? 0
+    : [1, 2, 3].includes(Number(lensesRaw))
+      ? Number(lensesRaw)
+      : (Number(lensesRaw) > 3 ? 3 : null);
 
   return {
     id,
@@ -110,43 +214,80 @@ function validateAndNormalize(raw) {
     brand,
     name,
     releaseYear,
+    priceInr,
     dimensions: { heightMm, widthMm, thicknessMm, weightGrams },
     visuals: {
       frameColor: isHex(vis.frameColor) ? vis.frameColor : '#8e939c',
       backColor: isHex(vis.backColor) ? vis.backColor : '#2b2e38',
       screenWallpaperGradient: grad,
-      lenses: Number.isInteger(vis.lenses) ? vis.lenses : (category === 'laptop' ? 0 : category === 'tablet' ? 1 : 2)
+      lenses
     },
     specs: {
       display: {
-        sizeInches: Number(dsp.sizeInches) || null,
-        type: String(dsp.type || 'OLED'),
-        resolution: String(dsp.resolution || ''),
-        refreshHz: Number(dsp.refreshHz) || 60,
-        peakNits: Number(dsp.peakNits) || null
+        sizeInches,
+        type: dsp.type ? String(dsp.type) : null,
+        resolution: dsp.resolution ? String(dsp.resolution) : null,
+        refreshHz,
+        peakNits
       },
       performance: {
-        chipset: String(pf.chipset || ''),
-        ramGb: Number(pf.ramGb) || null,
-        storageGb: Number(pf.storageGb) || null,
-        benchmarkScore: pf.benchmarkScore != null ? Number(pf.benchmarkScore) : null
+        chipset: pf.chipset ? String(pf.chipset) : null,
+        ramGb,
+        storageGb,
+        benchmarkScore
       },
       battery: {
-        capacity: bat.capacity != null ? String(bat.capacity) : 'Not published',
-        wiredWatts: bat.wiredWatts != null ? Number(bat.wiredWatts) : null,
-        wirelessWatts: bat.wirelessWatts != null ? Number(bat.wirelessWatts) : 0
+        capacity: bat.capacity ? String(bat.capacity) : null,
+        wiredWatts,
+        wirelessWatts
       },
       connectivityAndExtras: {
-        primaryFeature: String(ex.primaryFeature || ''),
-        portsOrSensors: String(ex.portsOrSensors || '')
+        primaryFeature: ex.primaryFeature ? String(ex.primaryFeature) : null,
+        portsOrSensors: ex.portsOrSensors ? String(ex.portsOrSensors) : null
       },
       build: {
-        frameMaterial: String(bld.frameMaterial || 'Aluminum'),
-        ip: String(bld.ip || 'None')
+        frameMaterial: bld.frameMaterial ? String(bld.frameMaterial) : null,
+        ip: bld.ip ? String(bld.ip) : null
       }
     },
-    priceInr
+    sourceUrl: raw.sourceUrl,
+    updatedAt: new Date().toISOString()
   };
+}
+
+function stripHtmlToText(html) {
+  return String(html || '')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<svg[\s\S]*?<\/svg>/gi, ' ')
+    .replace(/<noscript[\s\S]*?<\/noscript>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/g, ' ')
+    .replace(/&amp;/g, '&')
+    .replace(/\s+/g, ' ')
+    .trim();
+}
+
+async function fetchOfficialPages(urls) {
+  const pages = [];
+  for (const url of urls) {
+    try {
+      const res = await fetch(url, {
+        headers: {
+          'User-Agent': 'Mozilla/5.0 (compatible; SpecDeskBot/1.0)',
+          Accept: 'text/html,application/xhtml+xml'
+        },
+        signal: AbortSignal.timeout(15000)
+      });
+      if (!res.ok) continue;
+      const html = await res.text();
+      const text = stripHtmlToText(html).slice(0, 24000);
+      if (text.length > 200) pages.push({ url, text });
+    } catch (e) {
+      console.warn(`Could not fetch ${url}: ${e.message}`);
+    }
+  }
+  return pages;
 }
 
 function extractJsonArray(text) {
@@ -170,48 +311,63 @@ function parseCount(raw) {
   return Number.isFinite(n) && n > 0 ? Math.floor(n) : Infinity;
 }
 
-async function callGeminiDiscovery(existing, { query, category, batchLimit }) {
+async function callGeminiForBrand(brandCfg, existingForBrand, { query, category, batchLimit }) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is missing. Add GEMINI_API_KEY in GitHub Repo Settings -> Secrets and variables -> Actions.');
   }
 
-  const existingSummary = existing.map(d => `- ${d.category} | ${d.brand} ${d.name} (${d.id})`).join('\n');
+  const officialPages = await fetchOfficialPages(brandCfg.urls);
+  const siteFilters = brandCfg.domains.map(d => `site:${d}`).join(' OR ');
+  const existingSummary = existingForBrand.length
+    ? existingForBrand.map(d => `- ${d.id} | ${d.category} | ${d.name} | ₹${d.priceInr ?? 'null'}`).join('\n')
+    : '(none yet)';
   const today = new Date().toISOString().slice(0, 10);
-  const scope = query
-    ? `Find exact verified specifications for all models matching: "${query}".`
-    : `Find ${batchLimit === Infinity ? 'all notable newly launched (around ' + today + ') and missing popular' : 'up to ' + batchLimit + ' newly launched (around ' + today + ') or missing popular'} devices NOT already in the list below across major brands (Apple, Samsung, Google, OnePlus, Xiaomi, Vivo, Nothing, Motorola, Dell, Lenovo, ASUS, HP, Acer, Microsoft)${category !== 'auto' ? ` in category "${category}"` : ''}.`;
+
+  const pageContext = officialPages.length
+    ? officialPages.map(p => `SOURCE URL: ${p.url}\nPAGE TEXT:\n${p.text}`).join('\n\n---\n\n')
+    : `(Direct fetch returned empty/JS-only HTML; search ONLY official manufacturer domains: ${siteFilters})`;
+
+  const taskDesc = query
+    ? `Extract verified specs and current India INR price for "${query}" from ${brandCfg.brand}'s official pages (${siteFilters}).`
+    : `Check ${brandCfg.brand}'s official India pages (${siteFilters}) for:\n1) Any newly launched or missing ${category === 'auto' ? 'phones, tablets, or laptops' : category + 's'} NOT in the existing list.\n2) Current official India base-storage INR price updates for any existing ${brandCfg.brand} devices listed below if their price changed.`;
 
   const prompt = [
-    `Today is ${today}. You are updating the Spec Desk hardware catalog.`,
-    scope,
+    `Today is ${today}. You are updating the Spec Desk hardware database for brand: ${brandCfg.brand}.`,
+    taskDesc,
     '',
-    'Existing devices (DO NOT duplicate any of these):',
+    'CRITICAL RULES:',
+    `- Use ONLY official ${brandCfg.brand} manufacturer pages (${siteFilters}). NEVER use Wikipedia, GSMArena, 91mobiles, Smartprix, or third-party rumor blogs.`,
+    '- Return ONLY a valid JSON array (no markdown outside JSON, no prose)' + (batchLimit === Infinity ? '' : ` of up to ${batchLimit} objects`) + '.',
+    '- NEVER invent or guess a value. Return null for ANY field not explicitly found on the official manufacturer page.',
+    '- Attach the exact official `sourceUrl` (`https://...`) for every record.',
+    '- Generate `visuals` (`frameColor` hex, `backColor` hex, `screenWallpaperGradient` [c1, c2] hexes, and `lenses`: 1|2|3 for phones/tablets or 0 for laptops) from the official color names and camera setup.',
+    '',
+    `Existing ${brandCfg.brand} devices in catalog:`,
     existingSummary,
     '',
-    `Return ONLY a valid JSON array (no prose, no markdown outside JSON)${batchLimit === Infinity ? '' : ` of up to ${batchLimit} objects`} matching this exact schema:`,
+    'Exact JSON schema for each item:',
     '[{',
     '  "id": "kebab-case-id",',
     '  "category": "phone" | "tablet" | "laptop",',
-    '  "brand": "Samsung",',
+    `  "brand": "${brandCfg.brand}",`,
     '  "name": "Model Name",',
     '  "releaseYear": 2025,',
-    '  "priceInr": 79999,',
-    '  "dimensions": { "heightMm": 162.8, "widthMm": 77.6, "thicknessMm": 8.2, "weightGrams": 218 },',
-    '  "visuals": { "frameColor": "#8f939c", "backColor": "#6b7280", "screenWallpaperGradient": ["#2563eb", "#06b6d4"], "lenses": 3 },',
+    '  "priceInr": 79900,',
+    '  "dimensions": { "heightMm": 149.6, "widthMm": 71.5, "thicknessMm": 7.95, "weightGrams": 177 },',
+    '  "visuals": { "frameColor": "#b8c3d1", "backColor": "#9db4d6", "screenWallpaperGradient": ["#4facfe", "#00f2fe"], "lenses": 2 },',
     '  "specs": {',
-    '    "display": { "sizeInches": 6.9, "type": "Dynamic AMOLED 2X", "resolution": "3120x1440", "refreshHz": 120, "peakNits": 2600 },',
-    '    "performance": { "chipset": "Snapdragon 8 Elite", "ramGb": 12, "storageGb": 256, "benchmarkScore": null },',
-    '    "battery": { "capacity": "5000 mAh", "wiredWatts": 45, "wirelessWatts": 15 },',
-    '    "connectivityAndExtras": { "primaryFeature": "Key camera/webcam feature", "portsOrSensors": "USB-C, Wi-Fi 7, sensors" },',
-    '    "build": { "frameMaterial": "Titanium", "ip": "IP68" }',
-    '  }',
+    '    "display": { "sizeInches": 6.3, "type": "Super Retina XDR OLED", "resolution": "2622x1206", "refreshHz": 120, "peakNits": 3000 },',
+    '    "performance": { "chipset": "A19", "ramGb": null, "storageGb": 256, "benchmarkScore": null },',
+    '    "battery": { "capacity": null, "wiredWatts": null, "wirelessWatts": 25 },',
+    '    "connectivityAndExtras": { "primaryFeature": "48MP Fusion Main + Ultra Wide", "portsOrSensors": "USB-C, Wi-Fi 7" },',
+    '    "build": { "frameMaterial": "Aluminum", "ip": "IP68" }',
+    '  },',
+    '  "sourceUrl": "https://www.apple.com/in/iphone-17/specs/"',
     '}]',
     '',
-    'Rules:',
-    '- For laptops, dimensions.heightMm is the closed lid depth (front-to-back in mm), lenses is 0, and ip is "None" unless IP-rated.',
-    '- Use null for priceInr only if launch pricing is not announced yet.',
-    '- Use verified official specs from search results. Never invent measurements.'
+    'OFFICIAL PAGE CONTENT:',
+    pageContext
   ].join('\n');
 
   const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
@@ -223,66 +379,21 @@ async function callGeminiDiscovery(existing, { query, category, batchLimit }) {
     body: JSON.stringify({
       contents: [{ role: 'user', parts: [{ text: prompt }] }],
       tools: [{ google_search: {} }],
-      generationConfig: { temperature: 0.2, maxOutputTokens: 8192 }
+      generationConfig: { temperature: 0.1, maxOutputTokens: 8192 }
     })
   });
 
   if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`Gemini API failed (${res.status}): ${errText}`);
+    throw new Error(`Gemini API failed (${res.status}): ${await res.text()}`);
   }
 
   const data = await res.json();
-  const text = (data.candidates?.[0]?.content?.parts || [])
-    .map(p => p.text || '')
-    .join('\n');
-
+  const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n');
   const rawItems = extractJsonArray(text);
-  return rawItems.map(validateAndNormalize).filter(Boolean);
+  return rawItems.map(item => validateAndNormalize(item, brandCfg.domains)).filter(Boolean);
 }
 
-async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
-  const known = [...existing];
-  const existingIds = new Set(known.map(d => d.id));
-  const existingNames = new Set(known.map(d => `${d.brand} ${d.name}`.toLowerCase()));
-  const collected = [];
-
-  const collectUnique = items => {
-    let addedHere = 0;
-    for (const item of items) {
-      const nameKey = `${item.brand} ${item.name}`.toLowerCase();
-      if (existingIds.has(item.id) || existingNames.has(nameKey)) continue;
-      existingIds.add(item.id);
-      existingNames.add(nameKey);
-      known.push(item);
-      collected.push(item);
-      addedHere++;
-      if (collected.length >= count) break;
-    }
-    return addedHere;
-  };
-
-  if (query) {
-    const items = await callGeminiDiscovery(known, { query, category, batchLimit: count });
-    collectUnique(items);
-    return collected;
-  }
-
-  // Sweep across categories cleanly when auto + large/unlimited count so JSON stays well-formed
-  const categories = category === 'auto' ? ['phone', 'tablet', 'laptop'] : [category];
-  const maxPasses = count === Infinity ? categories.length : Math.min(Math.ceil(count / 8) + categories.length, 10);
-
-  for (let pass = 0; pass < maxPasses && collected.length < count; pass++) {
-    const cat = categories[pass % categories.length];
-    const remaining = count === Infinity ? 15 : Math.min(count - collected.length, 15);
-    const items = await callGeminiDiscovery(known, { query: '', category: cat, batchLimit: remaining });
-    const addedHere = collectUnique(items);
-    if (addedHere === 0 && pass >= categories.length - 1) break;
-  }
-
-  return collected;
-}
-
+/* ============ FIRESTORE REST HELPERS ============ */
 function base64Url(input) {
   return Buffer.from(input).toString('base64url');
 }
@@ -333,68 +444,239 @@ function toFsValue(val) {
   return { stringValue: String(val) };
 }
 
-async function syncToFirestore(devices) {
-  const saRaw = process.env.FIREBASE_SERVICE_ACCOUNT;
-  if (!saRaw) {
-    console.log('FIREBASE_SERVICE_ACCOUNT not set; skipping Firestore push.');
-    return 0;
+function fromFsValue(v) {
+  if (!v || typeof v !== 'object') return null;
+  if ('nullValue' in v) return null;
+  if ('booleanValue' in v) return v.booleanValue;
+  if ('integerValue' in v) return Number(v.integerValue);
+  if ('doubleValue' in v) return Number(v.doubleValue);
+  if ('stringValue' in v) return v.stringValue;
+  if ('timestampValue' in v) return v.timestampValue;
+  if ('arrayValue' in v) return (v.arrayValue.values || []).map(fromFsValue);
+  if ('mapValue' in v) {
+    const out = {};
+    for (const [k, val] of Object.entries(v.mapValue.fields || {})) {
+      out[k] = fromFsValue(val);
+    }
+    return out;
   }
-  if (!devices.length) return 0;
+  return null;
+}
 
+async function createFirestoreClient() {
+  const saRaw = process.env.FIREBASE_SERVICE_ACCOUNT;
+  if (!saRaw) return null;
   const sa = JSON.parse(saRaw);
   const projectId = sa.project_id;
   const token = await getGoogleAccessToken(sa);
-  let synced = 0;
+  const base = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(projectId)}/databases/(default)/documents`;
 
-  for (const item of devices) {
-    const { id, ...payload } = item;
-    const url = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(projectId)}/databases/(default)/documents/devices/${encodeURIComponent(id)}`;
+  async function list(col) {
+    const out = [];
+    let pageToken = '';
+    do {
+      const qs = new URLSearchParams({ pageSize: '300' });
+      if (pageToken) qs.set('pageToken', pageToken);
+      const res = await fetch(`${base}/${col}?${qs}`, {
+        headers: { Authorization: `Bearer ${token}` }
+      });
+      if (res.status === 404) return [];
+      if (!res.ok) throw new Error(`Firestore list ${col} failed (${res.status}): ${await res.text()}`);
+      const json = await res.json();
+      for (const doc of json.documents || []) {
+        const id = doc.name.split('/').pop();
+        out.push({ id, ...fromFsValue({ mapValue: { fields: doc.fields || {} } }) });
+      }
+      pageToken = json.nextPageToken || '';
+    } while (pageToken);
+    return out;
+  }
+
+  async function upsert(colPath, id, payload) {
+    const url = `${base}/${colPath}/${encodeURIComponent(id)}`;
     const res = await fetch(url, {
       method: 'PATCH',
-      headers: {
-        Authorization: `Bearer ${token}`,
-        'Content-Type': 'application/json'
-      },
+      headers: { Authorization: `Bearer ${token}`, 'Content-Type': 'application/json' },
       body: JSON.stringify({ fields: toFsValue(payload).mapValue.fields })
     });
-    if (!res.ok) {
-      throw new Error(`Firestore upsert failed for ${id} (${res.status}): ${await res.text()}`);
-    }
-    synced++;
+    if (!res.ok) throw new Error(`Firestore upsert ${colPath}/${id} failed (${res.status}): ${await res.text()}`);
   }
-  console.log(`Synced ${synced} device(s) to Firestore project ${projectId}.`);
-  return synced;
+
+  async function del(colPath, id) {
+    const url = `${base}/${colPath}/${encodeURIComponent(id)}`;
+    const res = await fetch(url, { method: 'DELETE', headers: { Authorization: `Bearer ${token}` } });
+    if (!res.ok && res.status !== 404) {
+      throw new Error(`Firestore delete ${colPath}/${id} failed (${res.status}): ${await res.text()}`);
+    }
+  }
+
+  return { projectId, list, upsert, del };
+}
+
+async function approvePending(fsClient) {
+  const approveIdsRaw = (process.env.APPROVE_IDS || 'all').trim();
+  const approveAll = !approveIdsRaw || approveIdsRaw.toLowerCase() === 'all';
+  const idSet = new Set(approveIdsRaw.split(',').map(s => s.trim()).filter(Boolean));
+
+  const currentDevices = JSON.parse(fsClient ? '[]' : fs.readFileSync(DEVICES_JSON, 'utf8'));
+  const localDevices = JSON.parse(fs.readFileSync(DEVICES_JSON, 'utf8'));
+  const localPending = fs.existsSync(PENDING_JSON) ? JSON.parse(fs.readFileSync(PENDING_JSON, 'utf8')) : [];
+
+  const remoteDevices = fsClient ? await fsClient.list('devices') : currentDevices;
+  const remotePending = fsClient ? await fsClient.list('pending') : localPending;
+
+  const pendingPool = fsClient && remotePending.length ? remotePending : localPending;
+  const toApprove = pendingPool.filter(p => approveAll || idSet.has(p.id));
+  if (!toApprove.length) {
+    console.log('No pending devices matched for approval.');
+    return;
+  }
+
+  const byId = new Map(localDevices.map(d => [d.id, d]));
+  for (const d of remoteDevices) byId.set(d.id, d);
+
+  const approvedIds = new Set();
+  for (const item of toApprove) {
+    const { id, status, createdAt, ...rest } = item;
+    const clean = { id, ...rest, updatedAt: new Date().toISOString() };
+    if (fsClient) {
+      await fsClient.upsert('devices', id, rest);
+      await fsClient.del('pending', id);
+    }
+    byId.set(id, clean);
+    approvedIds.add(id);
+  }
+
+  const merged = sortDevices([...byId.values()]);
+  const remainingPending = pendingPool.filter(p => !approvedIds.has(p.id));
+  fs.writeFileSync(DEVICES_JSON, JSON.stringify(merged, null, 2) + '\n', 'utf8');
+  fs.writeFileSync(PENDING_JSON, JSON.stringify(sortDevices(remainingPending), null, 2) + '\n', 'utf8');
+  writeMockJs(merged);
+  console.log(`Approved ${approvedIds.size} device(s): ${[...approvedIds].join(', ')}`);
 }
 
 async function main() {
   const args = new Set(process.argv.slice(2));
-  const current = JSON.parse(fs.readFileSync(DEVICES_JSON, 'utf8'));
+  const localDevices = JSON.parse(fs.readFileSync(DEVICES_JSON, 'utf8'));
+  const localPending = fs.existsSync(PENDING_JSON) ? JSON.parse(fs.readFileSync(PENDING_JSON, 'utf8')) : [];
 
   if (args.has('--rebuild-only')) {
-    const sorted = sortDevices(current);
+    const sorted = sortDevices(localDevices);
     fs.writeFileSync(DEVICES_JSON, JSON.stringify(sorted, null, 2) + '\n', 'utf8');
     writeMockJs(sorted);
     console.log(`Rebuilt devices.json and mockData.js (${sorted.length} devices).`);
     return;
   }
 
+  const fsClient = await createFirestoreClient();
+
+  if (args.has('--approve')) {
+    await approvePending(fsClient);
+    return;
+  }
+
+  if (args.has('--seed-devices')) {
+    if (!fsClient) throw new Error('FIREBASE_SERVICE_ACCOUNT is required for --seed-devices.');
+    for (const item of localDevices) {
+      const { id, ...payload } = item;
+      await fsClient.upsert('devices', id, payload);
+    }
+    console.log(`Seeded ${localDevices.length} devices to Firestore project ${fsClient.projectId}.`);
+    return;
+  }
+
+  const brandArg = (process.env.TARGET_BRAND || 'apple').trim().toLowerCase();
+  const brandKeys = brandArg === 'all' ? Object.keys(BRAND_SOURCES) : [brandArg].filter(k => BRAND_SOURCES[k]);
+  if (!brandKeys.length) {
+    throw new Error(`Unknown TARGET_BRAND "${brandArg}". Valid: ${Object.keys(BRAND_SOURCES).join(', ')}, all`);
+  }
+
   const query = (process.env.DEVICE_QUERY || '').trim();
   const category = (process.env.TARGET_CATEGORY || 'auto').toLowerCase();
   const count = parseCount(process.env.DEVICE_COUNT);
-  const syncAll = process.env.SYNC_ALL_TO_FIRESTORE === 'true';
 
-  const added = await fetchNewDevicesFromGemini(current, { query, category, count });
+  const remoteDevices = fsClient ? await fsClient.list('devices') : [];
+  const remotePending = fsClient ? await fsClient.list('pending') : [];
 
-  const merged = sortDevices([...current, ...added]);
-  if (added.length) {
-    fs.writeFileSync(DEVICES_JSON, JSON.stringify(merged, null, 2) + '\n', 'utf8');
-    writeMockJs(merged);
-    console.log(`Added ${added.length} new device(s):`, added.map(d => `${d.category}/${d.brand}/${d.name}`).join(', '));
-  } else {
-    console.log('No new unique devices added.');
+  const deviceMap = new Map(localDevices.map(d => [d.id, d]));
+  for (const d of remoteDevices) deviceMap.set(d.id, d);
+
+  const pendingMap = new Map(localPending.map(d => [d.id, d]));
+  for (const p of remotePending) pendingMap.set(p.id, p);
+
+  let priceUpdates = 0;
+  let newPendingCount = 0;
+
+  for (const key of brandKeys) {
+    const brandCfg = BRAND_SOURCES[key];
+    const existingForBrand = [...deviceMap.values()].filter(
+      d => (d.brand || '').toLowerCase() === brandCfg.brand.toLowerCase()
+    );
+
+    const discovered = await callGeminiForBrand(brandCfg, existingForBrand, {
+      query,
+      category,
+      batchLimit: count === Infinity ? 15 : count
+    });
+
+    for (const item of discovered) {
+      const existing = deviceMap.get(item.id);
+      if (existing) {
+        // Direct price update + priceHistory subcollection
+        if (item.priceInr != null && existing.priceInr !== item.priceInr) {
+          const prev = existing.priceInr ?? null;
+          const updated = {
+            ...existing,
+            priceInr: item.priceInr,
+            sourceUrl: item.sourceUrl,
+            updatedAt: item.updatedAt
+          };
+          deviceMap.set(item.id, updated);
+          if (fsClient) {
+            const { id, ...payload } = updated;
+            await fsClient.upsert('devices', id, payload);
+            const histId = item.updatedAt.replace(/[:.]/g, '-');
+            await fsClient.upsert(`devices/${encodeURIComponent(id)}/priceHistory`, histId, {
+              priceInr: item.priceInr,
+              previousPriceInr: prev,
+              sourceUrl: item.sourceUrl,
+              recordedAt: item.updatedAt
+            });
+          }
+          priceUpdates++;
+          console.log(`Price updated for ${item.id}: ₹${prev} -> ₹${item.priceInr}`);
+        }
+        continue;
+      }
+
+      if (!pendingMap.has(item.id)) {
+        const pendingRecord = {
+          ...item,
+          status: 'pending',
+          createdAt: item.updatedAt
+        };
+        pendingMap.set(item.id, pendingRecord);
+        if (fsClient) {
+          const { id, ...payload } = pendingRecord;
+          await fsClient.upsert('pending', id, payload);
+        }
+        newPendingCount++;
+        console.log(`Queued in pending: ${item.brand} ${item.name} (${item.id})`);
+      }
+    }
   }
 
-  await syncToFirestore(syncAll ? merged : added);
+  if (priceUpdates > 0) {
+    const mergedDevices = sortDevices([...deviceMap.values()]);
+    fs.writeFileSync(DEVICES_JSON, JSON.stringify(mergedDevices, null, 2) + '\n', 'utf8');
+    writeMockJs(mergedDevices);
+  }
+  if (newPendingCount > 0) {
+    const mergedPending = sortDevices([...pendingMap.values()]);
+    fs.writeFileSync(PENDING_JSON, JSON.stringify(mergedPending, null, 2) + '\n', 'utf8');
+  }
+
+  console.log(`Done. New pending devices: ${newPendingCount}, Price updates applied: ${priceUpdates}.`);
 }
 
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);

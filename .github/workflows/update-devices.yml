@@ -2,12 +2,29 @@ name: Daily Device Catalog Sync
 
 on:
   schedule:
-    # 03:30 UTC = 9:00 AM IST (Asia/Kolkata)
+    # 03:30 UTC = 9:00 AM IST (Asia/Kolkata), once daily
     - cron: '30 3 * * *'
   workflow_dispatch:
     inputs:
+      brand:
+        description: 'Brand to check from official manufacturer site'
+        required: false
+        default: 'apple'
+        type: choice
+        options:
+          - apple
+          - samsung
+          - oneplus
+          - xiaomi
+          - realme
+          - vivo
+          - oppo
+          - google
+          - nothing
+          - motorola
+          - all
       device_query:
-        description: 'Optional specific device to add (leave blank for latest launches / missing models)'
+        description: 'Optional specific model name to look up on official site'
         required: false
         default: ''
         type: string
@@ -22,18 +39,14 @@ on:
           - tablet
           - laptop
       count:
-        description: "How many devices to add (number, or 'all' for unlimited)"
+        description: "Max new devices per call ('all' for unlimited)"
         required: false
         default: 'all'
         type: string
-      sync_all_to_firestore:
-        description: 'Push full catalog to Firestore too'
-        required: false
-        default: false
-        type: boolean
 
 permissions:
   contents: write
+  issues: write
 
 jobs:
   sync:
@@ -47,27 +60,47 @@ jobs:
         with:
           node-version: '22'
 
-      - name: Discover and add devices
+      - name: Check official brand sites and update pending/prices
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          TARGET_BRAND: ${{ inputs.brand || 'apple' }}
           DEVICE_QUERY: ${{ inputs.device_query }}
           TARGET_CATEGORY: ${{ inputs.category || 'auto' }}
           DEVICE_COUNT: ${{ inputs.count || 'all' }}
-          SYNC_ALL_TO_FIRESTORE: ${{ inputs.sync_all_to_firestore == true }}
         run: |
           node scripts/update-catalog.mjs
           node --check mockData.js
 
-      - name: Commit updated catalog
+      - name: Commit updated catalog or pending queue
         run: |
           git config user.name "spec-desk-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add devices.json mockData.js
+          git add devices.json pending.json mockData.js
           if git diff --cached --quiet; then
-            echo "No catalog changes to commit."
+            echo "No catalog or pending changes to commit."
           else
-            git commit -m "chore(catalog): sync devices via AI automation"
+            git commit -m "chore(catalog): daily official brand sync"
             git pull --rebase origin "${{ github.ref_name }}"
             git push
           fi
+
+      - name: Open GitHub issue on failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
+            const date = new Date().toISOString().slice(0, 10);
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `Daily Device Sync failed (${date})`,
+              body: [
+                `The scheduled/manual **Daily Device Catalog Sync** run failed.`,
+                `- **Run:** ${runUrl}`,
+                `- **Brand:** \`${process.env.TARGET_BRAND || 'apple'}\``,
+                '',
+                `Check that \`GEMINI_API_KEY\` and \`FIREBASE_SERVICE_ACCOUNT\` secrets are set and review the step logs.`
+              ].join('\n')
+            });

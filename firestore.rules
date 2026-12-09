@@ -1,12 +1,22 @@
 rules_version = '2';
 service cloud.firestore {
   match /databases/{database}/documents {
-    // Public read access for the device catalog
+    // Public read on devices catalog; writes only via automation service account (Admin / REST OAuth)
     match /devices/{deviceId} {
       allow read: if true;
-      // Allow any signed-in user to seed/update devices during setup.
-      // Once seeded, change this to `if false;` (or restrict to your admin UID/email).
-      allow write: if request.auth != null;
+      allow write: if false;
+
+      // Daily price change log written by the automation service account
+      match /priceHistory/{entryId} {
+        allow read: if true;
+        allow write: if false;
+      }
+    }
+
+    // Newly discovered devices awaiting review/approval (read by signed-in admin, written by service account)
+    match /pending/{deviceId} {
+      allow read: if request.auth != null;
+      allow write: if false;
     }
 
     // Per-user settings and saved comparison selection

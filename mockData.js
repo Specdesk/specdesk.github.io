@@ -63,7 +63,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 164900
+    "priceInr": 164900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-18-pro-max",
@@ -114,7 +116,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 179900
+    "priceInr": 179900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-17",
@@ -165,7 +169,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 82900
+    "priceInr": 82900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-17-pro",
@@ -216,7 +222,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 134900
+    "priceInr": 134900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-16",
@@ -267,7 +275,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 79900
+    "priceInr": 79900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-16-pro",
@@ -318,7 +328,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 119900
+    "priceInr": 119900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-15",
@@ -369,7 +381,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 79900
+    "priceInr": 79900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-15-pro",
@@ -420,7 +434,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 134900
+    "priceInr": 134900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-14",
@@ -471,7 +487,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 79900
+    "priceInr": 79900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-14-pro",
@@ -522,7 +540,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 129900
+    "priceInr": 129900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-13",
@@ -573,7 +593,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 79900
+    "priceInr": 79900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-13-pro",
@@ -624,7 +646,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 119900
+    "priceInr": 119900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "galaxy-s25-ultra",
@@ -675,7 +699,9 @@ export const MOCK = [
         "ip": "IP68"
       }
     },
-    "priceInr": 129999
+    "priceInr": 129999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "ipad-air-11-m4",
@@ -726,7 +752,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 64900
+    "priceInr": 64900,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "ipad-air-13-m4",
@@ -777,7 +805,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 84900
+    "priceInr": 84900,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "ipad-pro-11-m5",
@@ -828,7 +858,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 99900
+    "priceInr": 99900,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "ipad-pro-13-m5",
@@ -879,7 +911,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 129900
+    "priceInr": 129900,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "macbook-air-13-m5",
@@ -930,7 +964,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 119900
+    "priceInr": 119900,
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "macbook-air-15-m5",
@@ -981,7 +1017,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 144900
+    "priceInr": 144900,
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "macbook-pro-14-m6",
@@ -1032,7 +1070,9 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 239900
+    "priceInr": 239900,
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "asus-zenbook-s14-ux5406",
@@ -1083,6 +1123,8 @@ export const MOCK = [
         "ip": "None"
       }
     },
-    "priceInr": 142990
+    "priceInr": 142990,
+    "sourceUrl": "https://www.asus.com/in/laptops/for-home/zenbook/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   }
 ];
