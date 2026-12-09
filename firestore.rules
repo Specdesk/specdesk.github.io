@@ -1,0 +1,17 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Public read access for the device catalog
+    match /devices/{deviceId} {
+      allow read: if true;
+      // Allow any signed-in user to seed/update devices during setup.
+      // Once seeded, change this to `if false;` (or restrict to your admin UID/email).
+      allow write: if request.auth != null;
+    }
+
+    // Per-user settings and saved comparison selection
+    match /users/{userId} {
+      allow read, write: if request.auth != null && request.auth.uid == userId;
+    }
+  }
+}

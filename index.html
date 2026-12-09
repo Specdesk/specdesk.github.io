@@ -1,0 +1,598 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spec Desk – compare phones, tablets and laptops in 3D</title>
+<script>try{var t=JSON.parse(localStorage.getItem('sd_cfg')).theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+<script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+<style>
+:root{--bg:#090A0F;--glass:rgba(255,255,255,.045);--line:rgba(255,255,255,.08);--tx:#e8eaf2;--mu:#8b90a3;--cy:#22d3ee;--in:#6366f1;--ok:#34d399}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;
+ background-image:radial-gradient(60% 40% at 15% 0%,rgba(99,102,241,.18),transparent),radial-gradient(50% 35% at 90% 5%,rgba(34,211,238,.12),transparent);background-repeat:no-repeat}
+h1,h2,b,summary{font-family:Sora,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
+header{padding:40px 0 20px}
+h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em;font-weight:700}
+header p{margin:0;color:var(--mu);max-width:56ch}
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
+button,input{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.picker{padding:16px;display:grid;gap:14px}
+.slots{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.slot{min-height:52px;border-radius:12px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;color:var(--mu);font-size:14px}
+.slot.on{border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.06);color:var(--tx)}
+.slot b{font-size:14px;font-weight:600}
+.slot small{display:block;color:var(--mu)}
+.x{background:none;border:1px solid var(--line);border-radius:8px;width:28px;height:28px;color:var(--mu);flex:none}
+.x:hover{color:var(--tx);border-color:var(--cy)}
+.bar1{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.bar1 input[type=search]{flex:1 1 220px;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
+.pills{display:flex;gap:6px}
+.pill{background:none;border:1px solid var(--line);border-radius:99px;padding:7px 14px;color:var(--mu)}
+.pill[aria-pressed=true]{background:linear-gradient(135deg,var(--in),var(--cy));border-color:transparent;color:#04060b;font-weight:500}
+.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;max-height:240px;overflow:auto}
+.rgroup{grid-column:1/-1;font:600 11px Sora,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mu);padding:4px 2px 2px;display:flex;justify-content:space-between;align-items:center}
+.rgroup:not(:first-child){margin-top:4px;border-top:1px solid var(--line);padding-top:8px}
+.res{text-align:left;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center}
+.res:hover{border-color:rgba(34,211,238,.5)}
+.res[aria-pressed=true]{border-color:var(--cy);background:rgba(34,211,238,.08)}
+.sw{width:30px;height:30px;border-radius:8px;flex:none;border:1px solid var(--line)}
+.res span{display:block;font-size:12px;color:var(--mu)}
+.res b{font-size:13px;font-weight:600}
+.stage{position:relative;height:min(68vh,620px);min-height:380px;margin-top:18px;overflow:hidden;
+ background:radial-gradient(80% 60% at 50% 105%,rgba(99,102,241,.32),transparent 70%),radial-gradient(40% 30% at 50% 0%,rgba(34,211,238,.1),transparent),#0b0d14}
+#gl{width:100%;height:100%;display:block;touch-action:none}
+#stagemsg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mu);text-align:center;padding:20px;pointer-events:none}
+.presets{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:99px;max-width:calc(100% - 20px);overflow:auto}
+.presets button{background:none;border:0;border-radius:99px;padding:8px 14px;color:var(--mu);white-space:nowrap}
+.presets button[aria-pressed=true]{background:rgba(34,211,238,.16);color:var(--tx)}
+.hint{position:absolute;top:12px;left:16px;font-size:12px;color:var(--mu)}
+#matrix{margin-top:22px;--cols:minmax(110px,170px) repeat(3,minmax(0,1fr))}
+.mhead{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:var(--cols);gap:12px;padding:12px 16px;background:rgba(9,10,15,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:16px 16px 0 0}
+.mdev{display:grid;gap:2px;justify-items:start;min-width:0}
+.mdev i{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);margin-bottom:4px}
+.mdev b{font-size:13px;font-weight:600;overflow-wrap:anywhere}
+.mdev span{color:var(--cy);font-weight:500}
+.mdev button{margin-top:4px;background:none;border:1px solid var(--line);border-radius:8px;padding:3px 10px;font-size:12px;color:var(--mu)}
+.mdev button:hover{color:var(--tx);border-color:var(--cy)}
+.tgl{display:flex;gap:8px;align-items:flex-start;color:var(--mu);font-size:14px}
+.tgl input{accent-color:var(--cy);margin-top:4px}
+details{border:1px solid var(--line);border-top:0;background:var(--glass)}
+details:last-child{border-radius:0 0 16px 16px}
+summary{cursor:pointer;padding:14px 16px;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between}
+summary::after{content:"+";color:var(--mu)}
+details[open] summary::after{content:"–"}
+.row{display:grid;grid-template-columns:var(--cols);gap:12px;padding:10px 16px;border-top:1px solid var(--line);align-items:start}
+.rl{color:var(--mu);font-size:14px}
+.cell{min-width:0;overflow-wrap:anywhere;font-size:14px}
+.cell.win>span{color:#fff;font-weight:500}
+.cell em{font-style:normal;font-size:11px;margin-left:8px;padding:2px 8px;border-radius:99px;background:rgba(52,211,153,.14);color:var(--ok);box-shadow:0 0 14px rgba(52,211,153,.35)}
+.bar{height:4px;border-radius:4px;background:rgba(255,255,255,.07);margin-top:6px;overflow:hidden}
+.bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--in),var(--cy));transition:width .35s}
+.win .bar i{box-shadow:0 0 10px var(--cy)}
+.empty{padding:40px 16px;text-align:center;color:var(--mu)}
+footer{margin-top:28px;color:var(--mu);font-size:13px}
+@media(max-width:720px){#matrix{overflow-x:auto}.mhead,.row,details{min-width:640px}.slots{grid-template-columns:1fr}}
+
+/* ===== themes, top bar, dialogs ===== */
+:root{--g1:rgba(99,102,241,.18);--g2:rgba(34,211,238,.12);--g3:rgba(99,102,241,.32);--stage:#0b0d14;--head:rgba(9,10,15,.82);--field:rgba(0,0,0,.3);--card:rgba(255,255,255,.03);--track:rgba(255,255,255,.07);--onacc:#04060b}
+[data-theme=paper]{--bg:#f3f4f8;--glass:rgba(255,255,255,.72);--line:rgba(20,24,40,.12);--tx:#12141c;--mu:#586078;--cy:#0e7490;--in:#4f46e5;--ok:#047857;--g1:rgba(79,70,229,.12);--g2:rgba(14,116,144,.1);--g3:rgba(79,70,229,.16);--stage:#e9ebf3;--head:rgba(243,244,248,.88);--field:rgba(255,255,255,.9);--card:rgba(20,24,40,.03);--track:rgba(20,24,40,.09);--onacc:#fff;color-scheme:light}
+[data-theme=aurora]{--bg:#04110f;--line:rgba(167,243,208,.1);--tx:#e6f5ef;--mu:#86a89b;--cy:#34d399;--in:#22d3ee;--ok:#a3e635;--g1:rgba(34,211,238,.16);--g2:rgba(52,211,153,.14);--g3:rgba(34,211,238,.28);--stage:#061a16;--head:rgba(4,17,15,.85);--onacc:#04110f}
+[data-theme=ember]{--bg:#120a08;--line:rgba(255,200,170,.1);--tx:#f7ece6;--mu:#a8918a;--cy:#fb923c;--in:#f43f5e;--ok:#4ade80;--g1:rgba(244,63,94,.16);--g2:rgba(251,146,60,.14);--g3:rgba(244,63,94,.28);--stage:#1a0e0b;--head:rgba(18,10,8,.85);--onacc:#1a0e0b}
+body{background-image:radial-gradient(60% 40% at 15% 0%,var(--g1),transparent),radial-gradient(50% 35% at 90% 5%,var(--g2),transparent)}
+.slot.on{border-color:color-mix(in srgb,var(--cy) 40%,transparent);background:color-mix(in srgb,var(--cy) 8%,transparent)}
+.bar1 input[type=search]{background:var(--field)}
+.pill[aria-pressed=true]{color:var(--onacc)}
+.res{background:var(--card)}
+.res:hover{border-color:color-mix(in srgb,var(--cy) 55%,transparent)}
+.res[aria-pressed=true]{border-color:var(--cy);background:color-mix(in srgb,var(--cy) 10%,transparent)}
+.stage{background:radial-gradient(80% 60% at 50% 105%,var(--g3),transparent 70%),radial-gradient(40% 30% at 50% 0%,var(--g2),transparent),var(--stage)}
+.presets button[aria-pressed=true]{background:color-mix(in srgb,var(--cy) 20%,transparent)}
+.mhead{background:var(--head)}
+.cell em{background:color-mix(in srgb,var(--ok) 16%,transparent);box-shadow:0 0 14px color-mix(in srgb,var(--ok) 35%,transparent)}
+.cell.win>span{color:var(--tx)}
+.bar{background:var(--track)}
+.top{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding:10px 12px 10px 18px}
+.brand{font:700 20px Sora,system-ui,sans-serif;letter-spacing:-.01em;color:var(--tx);text-decoration:none}
+.acts{display:flex;gap:8px}
+.btn{background:none;border:1px solid var(--line);border-radius:10px;padding:8px 14px}
+.btn:hover{border-color:var(--cy)}
+.primary{background:linear-gradient(135deg,var(--in),var(--cy));color:var(--onacc);border:0;font-weight:500}
+header{padding:28px 0 20px}
+header h1{font-size:clamp(24px,4vw,38px)}
+dialog{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(420px,92vw)}
+dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
+.dh{display:flex;justify-content:space-between;align-items:center;margin:0 0 14px}
+#loginBody,#setBody{display:grid;gap:12px}
+.fld{background:var(--field);border:1px solid var(--line);border-radius:10px;padding:10px 14px;width:100%}
+.themes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.theme{display:flex;gap:10px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;text-align:left}
+.theme[aria-pressed=true]{border-color:var(--cy)}
+.theme i{width:22px;height:22px;border-radius:7px;flex:none}
+.lbl,.note{margin:0;color:var(--mu);font-size:13px}
+#authMsg{color:#f87171;font-size:13px;min-height:1em;margin:0}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav class="top glass" aria-label="Site">
+ <a class="brand" href="#">Spec Desk</a>
+ <div class="acts">
+  <button class="btn" id="loginBtn" data-act="login">Log in</button>
+  <button class="btn" data-act="settings">Settings</button>
+ </div>
+</nav>
+<header>
+ <h1>Compare gadgets side by side, at true scale</h1>
+ <p>Put up to three phones, tablets or laptops on one stage at their real size. Drag to turn them, scroll to zoom.</p>
+</header>
+
+<section class="glass picker" aria-label="Choose devices">
+ <div class="slots" id="slots"></div>
+ <div class="bar1">
+  <input type="search" id="q" placeholder="Search brand or model" aria-label="Search devices">
+  <div class="pills" id="pills">
+   <button class="pill" data-cat="all" aria-pressed="true">All</button>
+   <button class="pill" data-cat="phone" aria-pressed="false">Phones</button>
+   <button class="pill" data-cat="tablet" aria-pressed="false">Tablets</button>
+   <button class="pill" data-cat="laptop" aria-pressed="false">Laptops</button>
+  </div>
+ </div>
+ <div class="results" id="results"></div>
+</section>
+
+
+<section id="matrix" aria-label="Spec comparison"></section>
+<section class="glass stage" aria-label="3D comparison stage">
+ <canvas id="gl"></canvas>
+ <div id="stagemsg">Loading 3D stage…</div>
+ <div class="hint">Drag to rotate · scroll to zoom</div>
+ <div class="presets glass" id="presets">
+  <button data-v="front" aria-pressed="true">Front display</button>
+  <button data-v="side" aria-pressed="false">Side profile</button>
+  <button data-v="back" aria-pressed="false">Back camera</button>
+  <button data-v="top" aria-pressed="false">Top-down scale</button>
+ </div>
+</section>
+<footer>Specs come from manufacturer spec pages and Indian launch listings, with prices in ₹ for the base storage. Third-party teardown figures are used where battery mAh is unpublished. Synced with Firebase Firestore when connected.</footer>
+</div>
+
+<dialog id="loginDlg" aria-label="Log in">
+ <form method="dialog" class="dh"><b>Account</b><button class="x" aria-label="Close">×</button></form>
+ <div id="loginBody"></div>
+</dialog>
+<dialog id="setDlg" aria-label="Settings">
+ <form method="dialog" class="dh"><b>Settings</b><button class="x" aria-label="Close">×</button></form>
+ <div id="setBody"></div>
+</dialog>
+
+<script type="module">
+import { FIREBASE_CONFIG } from './firebase-config.js';
+import { MOCK, sortDevices } from './mockData.js';
+
+/* ============ DATA LAYER ============ */
+const FB_BASE='https://www.gstatic.com/firebasejs/10.12.2/';
+let fbApp=null,db=null,FS=null,dataSource='mock',dataNote='';
+
+async function getFirebaseApp(){
+ if(!FIREBASE_CONFIG)return null;
+ if(fbApp)return fbApp;
+ const {initializeApp,getApps,getApp}=await import(FB_BASE+'firebase-app.js');
+ fbApp=getApps().length?getApp():initializeApp(FIREBASE_CONFIG);
+ return fbApp;
+}
+
+async function getDb(){
+ if(!FIREBASE_CONFIG)return null;
+ if(db)return db;
+ const app=await getFirebaseApp();
+ FS=await import(FB_BASE+'firebase-firestore.js');
+ db=FS.getFirestore(app);
+ return db;
+}
+
+function normalizeDevice(raw){
+ const v=raw.visuals||{};
+ const sp=raw.specs||{};
+ return{
+  ...raw,
+  visuals:{
+   frameColor:v.frameColor||'#88909c',
+   backColor:v.backColor||'#2b2e38',
+   screenWallpaperGradient:Array.isArray(v.screenWallpaperGradient)&&v.screenWallpaperGradient.length>=2?v.screenWallpaperGradient:['#4facfe','#00f2fe'],
+   lenses:v.lenses??(raw.category==='laptop'?0:raw.category==='tablet'?1:2)
+  },
+  specs:{
+   display:sp.display||{},
+   performance:sp.performance||{},
+   battery:sp.battery||{},
+   connectivityAndExtras:sp.connectivityAndExtras||{},
+   build:sp.build||{}
+  }
+ };
+}
+
+async function loadDevices(){
+ if(!FIREBASE_CONFIG){dataSource='mock';dataNote='Add your config in firebase-config.js to connect.';return sortDevices(MOCK)}
+ try{
+  const firestore=await getDb();
+  const snap=await FS.getDocs(FS.collection(firestore,'devices'));
+  const list=snap.docs.map(d=>normalizeDevice({id:d.id,...d.data()}));
+  if(list.length){
+   const byId=new Map(MOCK.map(d=>[d.id,d]));
+   for(const d of list)byId.set(d.id,d);
+   const merged=sortDevices([...byId.values()]);
+   const extra=merged.length-list.length;
+   dataSource='firestore';
+   dataNote=`Loaded ${list.length} devices from Firestore`+(extra>0?` (+${extra} local pending sync in seed.html).`:'.');
+   return merged;
+  }
+  dataSource='empty';dataNote='Firestore `devices` collection is empty — showing mock data. Open seed.html to populate it.';
+  return sortDevices(MOCK);
+ }catch(e){
+  console.warn('Firestore unavailable, using mock data',e);
+  dataSource='error';dataNote=`Firestore error (${e.code||e.message||'unavailable'}) — showing mock data.`;
+  return sortDevices(MOCK);
+ }
+}
+
+/* ============ UI STATE ============ */
+const $=s=>document.querySelector(s);
+const store={get(k,d){try{const v=localStorage.getItem('sd_'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('sd_'+k,JSON.stringify(v))}catch{}}};
+const DEF={theme:'obsidian',diff:false,remember:true,spin:false};
+let cfg={...DEF,...store.get('cfg',{})};
+const saveCfg=()=>store.set('cfg',cfg);
+const THEMES=[{id:'obsidian',name:'Obsidian',a:'#6366f1',b:'#22d3ee'},{id:'paper',name:'Paper (light)',a:'#4f46e5',b:'#0e7490'},{id:'aurora',name:'Aurora',a:'#22d3ee',b:'#34d399'},{id:'ember',name:'Ember',a:'#f43f5e',b:'#fb923c'}];
+const applyCfg=()=>{document.documentElement.dataset.theme=cfg.theme};
+applyCfg();
+
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let DEVICES=[],sel=[],cat='all',query='',diffOnly=false;const closed=new Set();
+const grad=d=>`linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
+const nm=d=>`${d.brand} ${d.name}`;
+const price=d=>d.priceInr!=null?'₹'+Number(d.priceInr).toLocaleString('en-IN'):'$'+Number(d.priceUsd).toLocaleString();
+const catLabel={phone:'Phone',tablet:'Tablet',laptop:'Laptop'};
+
+/* ============ SPEC MATRIX ============ */
+const U=(v,u)=>v==null?'—':v.toLocaleString()+(u||'');
+const SECTIONS=[
+ {t:'Display',rows:[
+  {l:'Size',n:d=>d.specs.display.sizeInches,u:' in',b:1},
+  {l:'Panel',s:d=>d.specs.display.type},
+  {l:'Resolution',s:d=>d.specs.display.resolution,n:d=>String(d.specs.display.resolution).split('x').reduce((a,c)=>a*c,1),b:1},
+  {l:'Refresh rate',n:d=>d.specs.display.refreshHz,u:' Hz',b:1},
+  {l:'Peak brightness',n:d=>d.specs.display.peakNits,u:' nits',b:1}]},
+ {t:'Performance',rows:[
+  {l:'Chipset',s:d=>d.specs.performance.chipset},
+  {l:'RAM',n:d=>d.specs.performance.ramGb,u:' GB',b:1},
+  {l:'Storage',n:d=>d.specs.performance.storageGb,u:' GB',b:1},
+  {l:'Benchmark score',n:d=>d.specs.performance.benchmarkScore,b:1,c:1}]},
+ {t:'Dimensions & build',rows:[
+  {l:'Height (laptop: depth)',n:d=>d.dimensions.heightMm,u:' mm'},
+  {l:'Width',n:d=>d.dimensions.widthMm,u:' mm'},
+  {l:'Thickness',n:d=>d.dimensions.thicknessMm,u:' mm',b:-1},
+  {l:'Weight',n:d=>d.dimensions.weightGrams,u:' g',b:-1},
+  {l:'Frame material',s:d=>d.specs.build?.frameMaterial},
+  {l:'Water & dust rating',s:d=>d.specs.build?.ip}]},
+ {t:'Battery & charging',rows:[
+  {l:'Capacity',s:d=>d.specs.battery.capacity,n:d=>parseFloat(String(d.specs.battery.capacity).replace(/,/g,'')),b:1,k:d=>String(d.specs.battery.capacity).replace(/[\d.,\s]/g,'')},
+  {l:'Wired charging',n:d=>d.specs.battery.wiredWatts,u:' W',b:1},
+  {l:'Wireless charging',n:d=>d.specs.battery.wirelessWatts,u:' W',b:1,z:1}]},
+ {t:d=>d.every(x=>x.category==='laptop')?'Ports & webcam':d.every(x=>x.category!=='laptop')?'Cameras':'Cameras & ports',rows:[
+  {l:'Standout feature',s:d=>d.specs.connectivityAndExtras.primaryFeature},
+  {l:'Ports & sensors',s:d=>d.specs.connectivityAndExtras.portsOrSensors}]}
+];
+function cellText(r,d){
+ if(r.s){const v=r.s(d);return v==null||v===''?'—':String(v)}
+ const n=r.n(d);return r.z&&!n?'—':U(n,r.u);
+}
+function renderMatrix(){
+ const el=$('#matrix');
+ if(!sel.length){el.innerHTML='<div class="glass empty">Pick up to three devices above to compare their specs.</div>';return}
+ el.style.setProperty('--cols',`minmax(110px,170px) repeat(${sel.length},minmax(0,1fr))`);
+ let h=`<div class="mhead"><label class="tgl"><input type="checkbox" id="diff" ${diffOnly?'checked':''}>Show differences only</label>`+
+  sel.map(d=>`<div class="mdev"><i style="background:${grad(d)}"></i><b>${esc(nm(d))}</b><span>${price(d)}</span><button data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">Remove</button></div>`).join('')+'</div>';
+ for(const S of SECTIONS){
+  const title=typeof S.t==='function'?S.t(sel):S.t;
+  let rows='';
+  for(const r of S.rows){
+   const txt=sel.map(d=>cellText(r,d));
+   if(diffOnly&&sel.length>1&&new Set(txt).size===1)continue;
+   const ns=r.n?sel.map(d=>r.n(d)):[];
+   const ok=r.b&&sel.length>1&&ns.every(v=>v!=null&&!isNaN(v))&&(!r.k||new Set(sel.map(r.k)).size===1)&&(!r.c||new Set(sel.map(d=>d.category)).size===1);
+   const best=ok?(r.b>0?Math.max(...ns):Math.min(...ns)):null;
+   const tie=ok&&ns.every(v=>v===ns[0]);
+   rows+=`<div class="row"><div class="rl">${r.l}</div>`+sel.map((d,i)=>{
+    const win=ok&&!tie&&ns[i]===best&&best!==0;
+    const w=ok&&ns[i]>0?Math.round((r.b>0?ns[i]/best:best/ns[i])*100):0;
+    return `<div class="cell ${win?'win':''}"><span>${esc(txt[i])}</span>${win?'<em>Best</em>':''}${ok?`<div class="bar"><i style="width:${w}%"></i></div>`:''}</div>`;
+   }).join('')+'</div>';
+  }
+  if(rows)h+=`<details data-s="${esc(title)}" ${closed.has(title)?'':'open'}><summary>${esc(title)}</summary>${rows}</details>`;
+ }
+ if(!h.includes('<details'))h+='<div class="glass empty">These devices have identical specs in every row.</div>';
+ el.innerHTML=h;
+}
+
+/* ============ SELECTOR ============ */
+function renderSlots(){
+ $('#slots').innerHTML=[0,1,2].map(i=>{const d=sel[i];
+  return d?`<div class="slot on"><div><b>${esc(nm(d))}</b><small>${catLabel[d.category]} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
+  :`<div class="slot">Slot ${i+1}: pick a device below</div>`}).join('');
+}
+function renderResults(){
+ const q=query.trim().toLowerCase();
+ const list=DEVICES.filter(d=>(cat==='all'||d.category===cat)&&(!q||nm(d).toLowerCase().includes(q)));
+ if(!list.length){$('#results').innerHTML='<div class="empty">No devices match. Try another name or category.</div>';return}
+ const groups=new Map();
+ for(const d of list){
+  const key=`${d.category}::${d.brand}`;
+  if(!groups.has(key))groups.set(key,{cat:d.category,brand:d.brand,items:[]});
+  groups.get(key).items.push(d);
+ }
+ const catPlural={phone:'Phones',tablet:'Tablets',laptop:'Laptops'};
+ $('#results').innerHTML=[...groups.values()].map(g=>
+  `<div class="rgroup"><span>${esc(catPlural[g.cat]||g.cat)} · ${esc(g.brand)}</span><span>${g.items.length}</span></div>`+
+  g.items.map(d=>`<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s=>s.id===d.id)}"><i class="sw" style="background:${grad(d)}"></i><div><b>${esc(d.name)}</b><span>${esc(d.releaseYear||'')} · ${price(d)}</span></div></button>`).join('')
+ ).join('');
+}
+function update(){store.set('sel',cfg.remember?sel.map(d=>d.id):null);saveUserCloud();renderSlots();renderResults();renderMatrix();stage&&stage.setDevices(sel);const m=$('#stagemsg');if(m&&stage)m.textContent=sel.length?'':'Add a device to put it on the stage.'}
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-add]'),r=e.target.closest('[data-rm]'),p=e.target.closest('[data-cat]'),v=e.target.closest('[data-v]');
+ if(a){const d=DEVICES.find(x=>x.id===a.dataset.add);const i=sel.findIndex(x=>x.id===d.id);
+  if(i>=0)sel.splice(i,1);else{if(sel.length>=3)sel.pop();sel.push(d)}update()}
+ else if(r){sel=sel.filter(x=>x.id!==r.dataset.rm);update()}
+ else if(p){cat=p.dataset.cat;document.querySelectorAll('.pill').forEach(b=>b.setAttribute('aria-pressed',b===p));renderResults()}
+ else if(v){document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',b===v));stage&&stage.preset(v.dataset.v)}
+});
+$('#q').addEventListener('input',e=>{query=e.target.value;renderResults()});
+document.addEventListener('change',e=>{if(e.target.id==='diff'){diffOnly=e.target.checked;renderMatrix()}});
+document.addEventListener('toggle',e=>{const s=e.target.dataset?.s;if(s){e.target.open?closed.delete(s):closed.add(s)}},true);
+
+/* ============ SETTINGS & LOGIN ============ */
+let user=FIREBASE_CONFIG?null:store.get('user',null),auth=null,A=null;
+function renderAuth(){$('#loginBtn').textContent=user?(user.name||'Account').split(/[ @]/)[0]:'Log in'}
+async function saveUserCloud(){
+ if(!user||!user.uid||!FIREBASE_CONFIG)return;
+ try{
+  const firestore=await getDb();
+  await FS.setDoc(FS.doc(firestore,'users',user.uid),{
+   cfg,
+   sel:cfg.remember?sel.map(d=>d.id):[],
+   updatedAt:new Date().toISOString()
+  },{merge:true});
+ }catch(e){/* users collection rules optional */}
+}
+async function loadUserCloud(uid){
+ if(!uid||!FIREBASE_CONFIG)return;
+ try{
+  const firestore=await getDb();
+  const snap=await FS.getDoc(FS.doc(firestore,'users',uid));
+  if(!snap.exists())return;
+  const data=snap.data();
+  if(data.cfg){
+   cfg={...DEF,...data.cfg};saveCfg();applyCfg();
+   diffOnly=cfg.diff;stage&&stage.auto(cfg.spin);
+  }
+  if(cfg.remember&&Array.isArray(data.sel)){
+   const picked=data.sel.map(id=>DEVICES.find(d=>d.id===id)).filter(Boolean).slice(0,3);
+   if(picked.length)sel=picked;
+  }
+  update();
+ }catch(e){/* users collection rules optional */}
+}
+function renderSettings(){
+ const srcLabel={mock:'Mock data',firestore:'Firestore (live)',empty:'Mock data (Firestore empty)',error:'Mock data (Firestore fallback)'}[dataSource]||'Mock data';
+ $('#setBody').innerHTML=`<p class="lbl">Theme</p><div class="themes">${THEMES.map(t=>`<button class="theme" data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme===t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${t.name}</button>`).join('')}</div>
+ <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff?'checked':''}>Show differences only by default</label>
+ <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember?'checked':''}>Remember the devices I picked</label>
+ <label class="tgl"><input type="checkbox" data-cfg="spin" ${cfg.spin?'checked':''}>Slowly rotate the 3D stage</label>
+ <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote?' — '+esc(dataNote):''}${FIREBASE_CONFIG?' <a href="seed.html" style="color:var(--cy)">Manage / seed Firestore</a>':''}</p>
+ <button class="btn" data-act="reset">Reset settings</button>`;
+}
+function renderLogin(){
+ const b=$('#loginBody');
+ if(user){b.innerHTML=`<p>Signed in as <b>${esc(user.name)}</b>${user.demo?'<span class="note"> (local profile)</span>':''}</p><button class="btn" data-act="logout">Log out</button>`;return}
+ if(auth){b.innerHTML=`<button class="btn primary" data-act="google">Continue with Google</button><p class="note">or use email</p>
+  <input class="fld" id="em" type="email" placeholder="Email" autocomplete="email" aria-label="Email"><input class="fld" id="pw" type="password" placeholder="Password (6+ characters)" autocomplete="current-password" aria-label="Password">
+  <div class="acts"><button class="btn primary" data-act="email-login">Log in</button><button class="btn" data-act="email-signup">Create account</button></div><p id="authMsg" role="alert"></p>`;return}
+ b.innerHTML=`<p class="note">Firebase isn't connected yet, so this makes a profile that is saved only in this browser. There is no password. Add your config in <code>firebase-config.js</code> to turn on real accounts.</p>
+  <input class="fld" id="demoName" placeholder="Your name" aria-label="Your name"><button class="btn primary" data-act="demo">Continue</button><p id="authMsg" role="alert"></p>`;
+}
+const authErr=e=>({
+ 'auth/invalid-credential':'Wrong email or password.',
+ 'auth/user-not-found':'No account found with that email.',
+ 'auth/wrong-password':'Wrong password.',
+ 'auth/email-already-in-use':'That email already has an account. Try logging in.',
+ 'auth/weak-password':'Password must be at least 6 characters.',
+ 'auth/popup-closed-by-user':'The sign-in window was closed.',
+ 'auth/popup-blocked':'Pop-up was blocked by the browser. Allow pop-ups for this site.',
+ 'auth/invalid-email':'That email address looks wrong.',
+ 'auth/operation-not-allowed':'Enable this sign-in provider in Firebase Console -> Authentication -> Sign-in method.',
+ 'auth/unauthorized-domain':'Add this domain (e.g. localhost) under Firebase Console -> Authentication -> Settings -> Authorized domains.',
+ 'auth/network-request-failed':'Network error while contacting Firebase.'
+}[e.code]||'Could not sign in. Check that Authentication is enabled in your Firebase project.');
+async function authAction(a){
+ const say=t=>{const m=$('#authMsg');if(m)m.textContent=t};
+ try{
+  if(a==='demo'){const n=$('#demoName').value.trim();if(!n)return say('Enter a name to continue.');user={name:n,demo:true};store.set('user',user)}
+  else if(a==='logout'){if(auth)await A.signOut(auth);user=null;store.set('user',null)}
+  else if(a==='google'){const cred=await A.signInWithPopup(auth,new A.GoogleAuthProvider());if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email}}
+  else{const em=$('#em').value.trim(),pw=$('#pw').value;if(!em||pw.length<6)return say('Enter your email and a password of at least 6 characters.');
+   const cred=await(a==='email-login'?A.signInWithEmailAndPassword(auth,em,pw):A.createUserWithEmailAndPassword(auth,em,pw));
+   if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email}}
+  renderAuth();$('#loginDlg').close();
+ }catch(err){say(authErr(err))}
+}
+async function initAuth(){
+ renderAuth();if(!FIREBASE_CONFIG)return;
+ try{
+  const app=await getFirebaseApp();
+  A=await import(FB_BASE+'firebase-auth.js');
+  auth=A.getAuth(app);
+  A.onAuthStateChanged(auth,u=>{
+   user=u?{uid:u.uid,name:u.displayName||u.email}:null;
+   renderAuth();
+   if(u)loadUserCloud(u.uid);
+  });
+ }catch(e){console.warn('Firebase Auth unavailable',e)}
+}
+document.addEventListener('click',e=>{
+ const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act;
+ if(a==='login'){renderLogin();$('#loginDlg').showModal()}
+ else if(a==='settings'){renderSettings();$('#setDlg').showModal()}
+ else if(a==='theme'){cfg.theme=t.dataset.v;saveCfg();saveUserCloud();applyCfg();renderSettings()}
+ else if(a==='reset'){cfg={...DEF};saveCfg();saveUserCloud();applyCfg();diffOnly=cfg.diff;stage&&stage.auto(false);renderSettings();update()}
+ else authAction(a);
+});
+document.addEventListener('change',e=>{
+ const k=e.target.dataset&&e.target.dataset.cfg;if(!k)return;
+ cfg[k]=e.target.checked;saveCfg();saveUserCloud();
+ if(k==='diff'){diffOnly=cfg.diff;renderMatrix()}
+ if(k==='spin')stage&&stage.auto(cfg.spin);
+ if(k==='remember')update();
+});
+
+/* ============ 3D STAGE (lazy-loaded) ============ */
+let stage=null;
+function makeStage(THREE,{OrbitControls,RoundedBoxGeometry,RoomEnvironment}){
+ const S=0.01,host=$('.stage'),cv=$('#gl');
+ const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+ renderer.setPixelRatio(Math.min(devicePixelRatio,2));
+ renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+ renderer.toneMapping=THREE.ACESFilmicToneMapping;
+ const scene=new THREE.Scene();
+ const pm=new THREE.PMREMGenerator(renderer);
+ scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
+ const cam=new THREE.PerspectiveCamera(32,1,0.1,100);
+ const ctl=new OrbitControls(cam,cv);ctl.enableDamping=true;ctl.minDistance=1;ctl.maxDistance=14;ctl.maxPolarAngle=Math.PI*0.52;
+ const key=new THREE.DirectionalLight(0xffffff,2.4);key.position.set(3,7,5);key.castShadow=true;
+ key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:20});key.shadow.radius=6;
+ const rim=new THREE.DirectionalLight(0x22d3ee,1.4);rim.position.set(-5,3,-4);
+ scene.add(key,rim,new THREE.AmbientLight(0x6677aa,0.35));
+ const floor=new THREE.Mesh(new THREE.CircleGeometry(30,64),new THREE.ShadowMaterial({opacity:.5}));
+ floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
+ let items=[],mode='front',goal=null,group=null;
+
+ const lerp=(a,b,k)=>a+(b-a)*k;
+ function disposeGroup(g){g.traverse(o=>{if(o.geometry)o.geometry.dispose();const ms=o.material?[].concat(o.material):[];
+  ms.forEach(m=>{['map','emissiveMap'].forEach(k=>m[k]&&m[k].dispose());m.dispose()})});scene.remove(g)}
+ function screenTex(d,w,h,lap){
+  const k=1024/Math.max(w,h),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
+  const x=c.getContext('2d'),W=c.width,H=c.height,m=Math.min(W,H),r=m*(lap?.03:.09),b=m*(lap?.03:.035);
+  x.fillStyle='#000';x.beginPath();x.roundRect(0,0,W,H,r);x.fill();
+  const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,d.visuals.screenWallpaperGradient[0]);g.addColorStop(1,d.visuals.screenWallpaperGradient[1]);
+  x.fillStyle=g;x.beginPath();x.roundRect(b,b,W-2*b,H-2*b,Math.max(r-b,4));x.fill();
+  x.fillStyle='rgba(0,0,0,.3)';x.fill();
+  x.fillStyle='rgba(255,255,255,.92)';x.textAlign='center';x.font=`600 ${m*.075}px Sora, sans-serif`;
+  x.fillText(d.name,W/2,H*.5);x.font=`400 ${m*.04}px "IBM Plex Sans", sans-serif`;x.fillStyle='rgba(255,255,255,.7)';x.fillText(d.brand,W/2,H*.5+m*.07);
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;
+ }
+ const screenMat=t=>new THREE.MeshPhysicalMaterial({map:t,emissiveMap:t,emissive:0xffffff,emissiveIntensity:.85,roughness:.1,clearcoat:1,transparent:true,color:0x222222});
+ function slab(w,h,t,cr,mat){
+  const bs=t*.12,W=w-2*bs,H=h-2*bs,R=Math.max(cr-bs,.01),sh=new THREE.Shape(),P=Math.PI;
+  sh.moveTo(-W/2+R,-H/2);sh.lineTo(W/2-R,-H/2);sh.absarc(W/2-R,-H/2+R,R,-P/2,0);sh.lineTo(W/2,H/2-R);
+  sh.absarc(W/2-R,H/2-R,R,0,P/2);sh.lineTo(-W/2+R,H/2);sh.absarc(-W/2+R,H/2-R,R,P/2,P);
+  sh.lineTo(-W/2,-H/2+R);sh.absarc(-W/2+R,-H/2+R,R,P,1.5*P);
+  const dp=t-2*bs,g=new THREE.ExtrudeGeometry(sh,{depth:dp,bevelEnabled:true,bevelThickness:bs,bevelSize:bs,bevelSegments:4,curveSegments:18});
+  g.translate(0,0,-dp/2);return new THREE.Mesh(g,mat);
+ }
+ function buildSlate(d){
+  const w=d.dimensions.widthMm*S,h=d.dimensions.heightMm*S,t=d.dimensions.thicknessMm*S,tab=d.category==='tablet';
+  const frame=new THREE.MeshPhysicalMaterial({color:d.visuals.frameColor,metalness:.92,roughness:.28});
+  const back=new THREE.MeshPhysicalMaterial({color:d.visuals.backColor,metalness:.3,roughness:.35,clearcoat:.6});
+  const root=new THREE.Group();root.add(slab(w,h,t,Math.min(w,h)*.09,frame));
+  const bp=new THREE.Mesh(new THREE.PlaneGeometry(w-.012,h-.012),back);bp.rotation.y=Math.PI;bp.position.z=-t/2-.0004;root.add(bp);
+  const sc=new THREE.Mesh(new THREE.PlaneGeometry(w-.002,h-.002),screenMat(screenTex(d,w/S,h/S,false)));sc.position.z=t/2+.0006;root.add(sc);
+  const bump=.03,iw=w*(tab?.17:.46),ih=tab?iw*1.25:iw,ix=w/2-iw/2-w*.06,iy=h/2-ih/2-h*.04;
+  const isl=new THREE.Mesh(new RoundedBoxGeometry(iw,ih,bump,3,bump*.4),frame);isl.position.set(ix,iy,-t/2-bump/2+.001);root.add(isl);
+  const lensM=new THREE.MeshPhysicalMaterial({color:0x05060a,metalness:.8,roughness:.08,clearcoat:1});
+  const two=!tab&&d.visuals.lenses===2;const spots=tab?(d.visuals.lenses===1?[[0,0]]:[[0,ih*.22],[0,-ih*.22]]):two?[[-iw*.22,iw*.22],[iw*.22,-iw*.22]]:[[-iw*.22,iw*.22],[iw*.22,iw*.22],[-iw*.22,-iw*.22]];
+  for(const[a,b]of spots){const l=new THREE.Mesh(new THREE.CylinderGeometry(iw*(tab?.3:.18),iw*(tab?.3:.18),.012,28),lensM);
+   l.rotation.x=Math.PI/2;l.position.set(ix+a,iy+b,-t/2-bump-.004);root.add(l)}
+  return {root,w,dep:t,h,vh:h,lap:false,t};
+ }
+ function buildLaptop(d){
+  const w=d.dimensions.widthMm*S,dp=d.dimensions.heightMm*S,t=d.dimensions.thicknessMm*S,tb=t*.55,tl=t*.45;
+  const frame=new THREE.MeshPhysicalMaterial({color:d.visuals.frameColor,metalness:.92,roughness:.3});
+  const root=new THREE.Group();
+  const base=new THREE.Mesh(new RoundedBoxGeometry(w,tb,dp,3,Math.min(tb*.4,.02)),frame);base.position.y=tb/2;root.add(base);
+  const kc=document.createElement('canvas');kc.width=700;kc.height=280;const kx=kc.getContext('2d');kx.fillStyle='#0a0b10';kx.fillRect(0,0,700,280);
+  kx.fillStyle='#1d2029';for(let r=0;r<5;r++)for(let c=0;c<14;c++){kx.beginPath();kx.roundRect(12+c*48.5,12+r*35,43,30,5);kx.fill()}
+  const kt=new THREE.CanvasTexture(kc);kt.colorSpace=THREE.SRGBColorSpace;
+  const kb=new THREE.Mesh(new THREE.PlaneGeometry(w*.9,w*.9*.4),new THREE.MeshStandardMaterial({map:kt,roughness:.6}));
+  kb.rotation.x=-Math.PI/2;kb.position.set(0,tb+.0008,-dp*.12);root.add(kb);
+  const tp=new THREE.Mesh(new THREE.PlaneGeometry(w*.3,dp*.22),new THREE.MeshStandardMaterial({color:0x2a2d38,roughness:.3,metalness:.5}));
+  tp.rotation.x=-Math.PI/2;tp.position.set(0,tb+.0008,dp*.33);root.add(tp);
+  const lid=new THREE.Group();lid.position.set(0,tb,-dp/2);lid.rotation.x=-100*Math.PI/180;
+  const shell=new THREE.Mesh(new RoundedBoxGeometry(w,tl,dp,3,Math.min(tl*.4,.015)),frame);shell.position.set(0,tl/2,dp/2);lid.add(shell);
+  const sc=new THREE.Mesh(new THREE.PlaneGeometry(w-.004,dp-.004),screenMat(screenTex(d,w/S,dp/S,true)));
+  sc.rotation.x=Math.PI/2;sc.position.set(0,-.0008,dp/2);lid.add(sc);root.add(lid);
+  return {root,w,dep:dp,h:0,vh:tb+dp*.985,lap:true,t};
+ }
+ function setDevices(devs){
+  if(group){disposeGroup(group);group=null}items=[];
+  if(!devs.length)return;
+  group=new THREE.Group();
+  for(const d of devs){const it=d.category==='laptop'?buildLaptop(d):buildSlate(d);
+   it.root.rotation.order='YXZ';it.root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
+   it.cur={x:0,ry:0,f:0};it.goal={x:0,ry:0,f:0};group.add(it.root);items.push(it)}
+  scene.add(group);layout(true);
+ }
+ function layout(snap){
+  if(!items.length)return;
+  const gap=.55,ext=items.map(i=>mode==='side'?i.dep:i.w),tot=ext.reduce((a,b)=>a+b,0)+gap*(items.length-1);
+  let x=-tot/2;
+  items.forEach((it,i)=>{it.goal.x=x+ext[i]/2;x+=ext[i]+gap;
+   it.goal.ry=mode==='side'?-Math.PI/2:mode==='back'?Math.PI:0;
+   it.goal.f=(mode==='top'&&!it.lap)?1:0;if(snap)Object.assign(it.cur,it.goal)});
+  const maxH=Math.max(...items.map(i=>i.vh)),vExt=mode==='top'?Math.max(...items.map(i=>i.lap?i.dep:i.h)):maxH;
+  const vf=cam.fov*Math.PI/180,dist=Math.max(tot/cam.aspect,vExt)/(2*Math.tan(vf/2))*1.3+.6;
+  goal=mode==='top'?{pos:new THREE.Vector3(0,dist+.5,.001),tg:new THREE.Vector3(0,0,0)}
+   :{pos:new THREE.Vector3(0,maxH*.55+.25,dist+.5),tg:new THREE.Vector3(0,maxH*.45,0)};
+  if(snap){cam.position.copy(goal.pos);ctl.target.copy(goal.tg);goal=null}
+ }
+ ctl.addEventListener('start',()=>{goal=null});
+ function resize(){const r=host.getBoundingClientRect();renderer.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix();layout(false)}
+ new ResizeObserver(resize).observe(host);resize();
+ let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(host);
+ renderer.setAnimationLoop(()=>{
+  if(!vis||document.hidden)return;
+  for(const it of items){const c=it.cur,g=it.goal;c.x=lerp(c.x,g.x,.1);c.ry=lerp(c.ry,g.ry,.1);c.f=lerp(c.f,g.f,.1);
+   it.root.position.set(c.x,it.lap?0:lerp(it.h/2,it.t/2,c.f),0);it.root.rotation.set(-Math.PI/2*c.f,c.ry,0)}
+  if(goal){cam.position.lerp(goal.pos,.1);ctl.target.lerp(goal.tg,.1);if(cam.position.distanceTo(goal.pos)<.01)goal=null}
+  ctl.update();renderer.render(scene,cam);
+ });
+ return {setDevices,preset(v){mode=v;layout(false)},auto(on){ctl.autoRotate=on;ctl.autoRotateSpeed=1.2}};
+}
+async function boot3d(){
+ const msg=$('#stagemsg');
+ try{
+  const [THREE,o,r,e]=await Promise.all([import('three'),import('three/addons/controls/OrbitControls.js'),
+   import('three/addons/geometries/RoundedBoxGeometry.js'),import('three/addons/environments/RoomEnvironment.js')]);
+  stage=makeStage(THREE,{OrbitControls:o.OrbitControls,RoundedBoxGeometry:r.RoundedBoxGeometry,RoomEnvironment:e.RoomEnvironment});
+  stage.auto(cfg.spin);stage.setDevices(sel);msg.textContent=sel.length?'':'Add a device to put it on the stage.';
+ }catch(err){console.error(err);msg.textContent='The 3D stage needs WebGL and an internet connection to load. The spec table below still works.'}
+}
+
+/* ============ BOOT ============ */
+DEVICES=await loadDevices();
+const savedIds=cfg.remember?store.get('sel',null):null;
+const saved=Array.isArray(savedIds)?savedIds.map(id=>DEVICES.find(d=>d.id===id)).filter(Boolean).slice(0,3):[];
+sel=saved.length?saved:[DEVICES.find(d=>d.category==='phone'),DEVICES.find(d=>d.category==='tablet'),DEVICES.find(d=>d.category==='laptop')].filter(Boolean);
+diffOnly=cfg.diff;
+update();
+initAuth();
+setTimeout(boot3d,0);
+</script>
+</body>
+</html>
