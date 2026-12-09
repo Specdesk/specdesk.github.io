@@ -22,16 +22,10 @@ on:
           - tablet
           - laptop
       count:
-        description: 'How many devices to add (1-5)'
+        description: "How many devices to add (number, or 'all' for unlimited)"
         required: false
-        default: '2'
-        type: choice
-        options:
-          - '1'
-          - '2'
-          - '3'
-          - '4'
-          - '5'
+        default: 'all'
+        type: string
       sync_all_to_firestore:
         description: 'Push full catalog to Firestore too'
         required: false
@@ -59,7 +53,7 @@ jobs:
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           DEVICE_QUERY: ${{ inputs.device_query }}
           TARGET_CATEGORY: ${{ inputs.category || 'auto' }}
-          DEVICE_COUNT: ${{ inputs.count || '2' }}
+          DEVICE_COUNT: ${{ inputs.count || 'all' }}
           SYNC_ALL_TO_FIRESTORE: ${{ inputs.sync_all_to_firestore == true }}
         run: |
           node scripts/update-catalog.mjs

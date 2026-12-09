@@ -78,12 +78,15 @@ function validateAndNormalize(raw) {
     return null;
   }
 
-  let priceInr = raw.priceInr != null ? Number(raw.priceInr) : null;
-  const priceUsd = raw.priceUsd != null ? Number(raw.priceUsd) : null;
-  if ((priceInr == null || !Number.isFinite(priceInr)) && Number.isFinite(priceUsd) && priceUsd > 0) {
+  let priceInr = raw.priceInr != null && Number.isFinite(Number(raw.priceInr)) && Number(raw.priceInr) > 0
+    ? Number(raw.priceInr)
+    : null;
+  const priceUsd = raw.priceUsd != null && Number.isFinite(Number(raw.priceUsd)) && Number(raw.priceUsd) > 0
+    ? Number(raw.priceUsd)
+    : null;
+  if (priceInr == null && priceUsd != null) {
     priceInr = Math.round((priceUsd * 85) / 100) * 100;
   }
-  if (priceInr == null || !Number.isFinite(priceInr) || priceInr <= 0) return null;
 
   const vis = raw.visuals || {};
   const grad = Array.isArray(vis.screenWallpaperGradient) && vis.screenWallpaperGradient.length >= 2 &&
@@ -160,7 +163,14 @@ function extractJsonArray(text) {
   return JSON.parse(cleaned.slice(start, end + 1));
 }
 
-async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
+function parseCount(raw) {
+  const s = String(raw ?? 'all').trim().toLowerCase();
+  if (!s || s === 'all' || s === 'unlimited' || s === '0') return Infinity;
+  const n = Number(s);
+  return Number.isFinite(n) && n > 0 ? Math.floor(n) : Infinity;
+}
+
+async function callGeminiDiscovery(existing, { query, category, batchLimit }) {
   const apiKey = process.env.GEMINI_API_KEY;
   if (!apiKey) {
     throw new Error('GEMINI_API_KEY is missing. Add GEMINI_API_KEY in GitHub Repo Settings -> Secrets and variables -> Actions.');
@@ -169,8 +179,8 @@ async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
   const existingSummary = existing.map(d => `- ${d.category} | ${d.brand} ${d.name} (${d.id})`).join('\n');
   const today = new Date().toISOString().slice(0, 10);
   const scope = query
-    ? `Find exact verified specifications for this specific device (or closest matching models): "${query}".`
-    : `Find ${count} newly launched (around ${today}) or popular flagship devices NOT already in the list below, prioritizing diversity across brands (Samsung, Google, OnePlus, Xiaomi, Dell, Lenovo, ASUS, HP, Apple) and categories${category !== 'auto' ? ` (focus on category: "${category}")` : ''}.`;
+    ? `Find exact verified specifications for all models matching: "${query}".`
+    : `Find ${batchLimit === Infinity ? 'all notable newly launched (around ' + today + ') and missing popular' : 'up to ' + batchLimit + ' newly launched (around ' + today + ') or missing popular'} devices NOT already in the list below across major brands (Apple, Samsung, Google, OnePlus, Xiaomi, Vivo, Nothing, Motorola, Dell, Lenovo, ASUS, HP, Acer, Microsoft)${category !== 'auto' ? ` in category "${category}"` : ''}.`;
 
   const prompt = [
     `Today is ${today}. You are updating the Spec Desk hardware catalog.`,
@@ -179,7 +189,7 @@ async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
     'Existing devices (DO NOT duplicate any of these):',
     existingSummary,
     '',
-    'Return ONLY a valid JSON array (no prose, no markdown outside JSON) containing 1 to ' + count + ' objects matching this exact schema:',
+    `Return ONLY a valid JSON array (no prose, no markdown outside JSON)${batchLimit === Infinity ? '' : ` of up to ${batchLimit} objects`} matching this exact schema:`,
     '[{',
     '  "id": "kebab-case-id",',
     '  "category": "phone" | "tablet" | "laptop",',
@@ -200,6 +210,7 @@ async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
     '',
     'Rules:',
     '- For laptops, dimensions.heightMm is the closed lid depth (front-to-back in mm), lenses is 0, and ip is "None" unless IP-rated.',
+    '- Use null for priceInr only if launch pricing is not announced yet.',
     '- Use verified official specs from search results. Never invent measurements.'
   ].join('\n');
 
@@ -212,7 +223,7 @@ async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
     body: JSON.stringify({
       contents: [{ role: 'user', parts: [{ text: prompt }] }],
       tools: [{ google_search: {} }],
-      generationConfig: { temperature: 0.2 }
+      generationConfig: { temperature: 0.2, maxOutputTokens: 8192 }
     })
   });
 
@@ -228,6 +239,48 @@ async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
 
   const rawItems = extractJsonArray(text);
   return rawItems.map(validateAndNormalize).filter(Boolean);
+}
+
+async function fetchNewDevicesFromGemini(existing, { query, category, count }) {
+  const known = [...existing];
+  const existingIds = new Set(known.map(d => d.id));
+  const existingNames = new Set(known.map(d => `${d.brand} ${d.name}`.toLowerCase()));
+  const collected = [];
+
+  const collectUnique = items => {
+    let addedHere = 0;
+    for (const item of items) {
+      const nameKey = `${item.brand} ${item.name}`.toLowerCase();
+      if (existingIds.has(item.id) || existingNames.has(nameKey)) continue;
+      existingIds.add(item.id);
+      existingNames.add(nameKey);
+      known.push(item);
+      collected.push(item);
+      addedHere++;
+      if (collected.length >= count) break;
+    }
+    return addedHere;
+  };
+
+  if (query) {
+    const items = await callGeminiDiscovery(known, { query, category, batchLimit: count });
+    collectUnique(items);
+    return collected;
+  }
+
+  // Sweep across categories cleanly when auto + large/unlimited count so JSON stays well-formed
+  const categories = category === 'auto' ? ['phone', 'tablet', 'laptop'] : [category];
+  const maxPasses = count === Infinity ? categories.length : Math.min(Math.ceil(count / 8) + categories.length, 10);
+
+  for (let pass = 0; pass < maxPasses && collected.length < count; pass++) {
+    const cat = categories[pass % categories.length];
+    const remaining = count === Infinity ? 15 : Math.min(count - collected.length, 15);
+    const items = await callGeminiDiscovery(known, { query: '', category: cat, batchLimit: remaining });
+    const addedHere = collectUnique(items);
+    if (addedHere === 0 && pass >= categories.length - 1) break;
+  }
+
+  return collected;
 }
 
 function base64Url(input) {
@@ -327,21 +380,10 @@ async function main() {
 
   const query = (process.env.DEVICE_QUERY || '').trim();
   const category = (process.env.TARGET_CATEGORY || 'auto').toLowerCase();
-  const count = Math.min(Math.max(Number(process.env.DEVICE_COUNT || 2), 1), 5);
+  const count = parseCount(process.env.DEVICE_COUNT);
   const syncAll = process.env.SYNC_ALL_TO_FIRESTORE === 'true';
 
-  const candidates = await fetchNewDevicesFromGemini(current, { query, category, count });
-  const existingIds = new Set(current.map(d => d.id));
-  const existingNames = new Set(current.map(d => `${d.brand} ${d.name}`.toLowerCase()));
-
-  const added = [];
-  for (const item of candidates) {
-    const nameKey = `${item.brand} ${item.name}`.toLowerCase();
-    if (existingIds.has(item.id) || existingNames.has(nameKey)) continue;
-    existingIds.add(item.id);
-    existingNames.add(nameKey);
-    added.push(item);
-  }
+  const added = await fetchNewDevicesFromGemini(current, { query, category, count });
 
   const merged = sortDevices([...current, ...added]);
   if (added.length) {

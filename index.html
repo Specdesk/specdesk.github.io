@@ -259,7 +259,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let DEVICES=[],sel=[],cat='all',query='',diffOnly=false;const closed=new Set();
 const grad=d=>`linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
 const nm=d=>`${d.brand} ${d.name}`;
-const price=d=>d.priceInr!=null?'₹'+Number(d.priceInr).toLocaleString('en-IN'):'$'+Number(d.priceUsd).toLocaleString();
+const price=d=>d.priceInr!=null?'₹'+Number(d.priceInr).toLocaleString('en-IN'):d.priceUsd!=null?'$'+Number(d.priceUsd).toLocaleString():'Price TBA';
 const catLabel={phone:'Phone',tablet:'Tablet',laptop:'Laptop'};
 
 /* ============ SPEC MATRIX ============ */
