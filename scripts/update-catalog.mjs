@@ -270,7 +270,9 @@ function stripHtmlToText(html) {
 
 async function fetchOfficialPages(urls) {
   const pages = [];
+  let totalChars = 0;
   for (const url of urls) {
+    if (totalChars >= 24000) break;
     try {
       const res = await fetch(url, {
         headers: {
@@ -279,29 +281,70 @@ async function fetchOfficialPages(urls) {
         },
         signal: AbortSignal.timeout(15000)
       });
-      if (!res.ok) continue;
+      if (!res.ok) {
+        console.warn(`Official fetch HTTP ${res.status} for ${url}`);
+        continue;
+      }
       const html = await res.text();
-      const text = stripHtmlToText(html).slice(0, 24000);
-      if (text.length > 200) pages.push({ url, text });
+      const text = stripHtmlToText(html).slice(0, 7000);
+      if (text.length > 200) {
+        pages.push({ url, text });
+        totalChars += text.length;
+      }
     } catch (e) {
       console.warn(`Could not fetch ${url}: ${e.message}`);
     }
   }
+  console.log(`Fetched ${pages.length}/${urls.length} official pages (${totalChars} chars).`);
   return pages;
 }
 
-function extractJsonArray(text) {
-  const cleaned = String(text || '').trim()
-    .replace(/^```json\s*/i, '')
-    .replace(/^```\s*/i, '')
-    .replace(/```\s*$/i, '')
-    .trim();
-  const start = cleaned.indexOf('[');
-  const end = cleaned.lastIndexOf(']');
-  if (start === -1 || end === -1 || end <= start) {
-    throw new Error('Model response did not contain a JSON array.');
+export function extractJsonArray(text) {
+  const raw = String(text || '').trim();
+  if (!raw) return [];
+
+  // 1. Try fenced ```json ... ``` blocks first
+  const fences = [...raw.matchAll(/```(?:json)?\s*([\s\S]*?)```/gi)].map(m => m[1].trim());
+  for (const block of fences) {
+    if (block.startsWith('[')) {
+      try {
+        const parsed = JSON.parse(block);
+        if (Array.isArray(parsed)) return parsed;
+      } catch {}
+    }
   }
-  return JSON.parse(cleaned.slice(start, end + 1));
+
+  // 2. Scan balanced [...] JSON arrays while ignoring grounding citations like [1]
+  let best = null;
+  for (let i = 0; i < raw.length; i++) {
+    if (raw[i] !== '[') continue;
+    let depth = 0, inStr = false, esc = false;
+    for (let j = i; j < raw.length; j++) {
+      const ch = raw[j];
+      if (esc) { esc = false; continue; }
+      if (ch === '\\' && inStr) { esc = true; continue; }
+      if (ch === '"') { inStr = !inStr; continue; }
+      if (inStr) continue;
+      if (ch === '[') depth++;
+      else if (ch === ']') {
+        depth--;
+        if (depth === 0) {
+          const candidate = raw.slice(i, j + 1);
+          try {
+            const parsed = JSON.parse(candidate);
+            if (Array.isArray(parsed) && (!best || parsed.length >= best.length)) {
+              best = parsed;
+            }
+          } catch {}
+          break;
+        }
+      }
+    }
+  }
+  if (best) return best;
+
+  console.warn('Model response had no JSON array; treating as 0 items. Preview:', raw.slice(0, 300));
+  return [];
 }
 
 function parseCount(raw) {
@@ -372,16 +415,23 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
 
   const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+  console.log(`Calling Gemini (${model}) for ${brandCfg.brand}...`);
 
-  const res = await fetch(url, {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({
-      contents: [{ role: 'user', parts: [{ text: prompt }] }],
-      tools: [{ google_search: {} }],
-      generationConfig: { temperature: 0.1, maxOutputTokens: 8192 }
-    })
-  });
+  let res = null;
+  for (let attempt = 1; attempt <= 2; attempt++) {
+    res = await fetch(url, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        contents: [{ role: 'user', parts: [{ text: prompt }] }],
+        tools: [{ google_search: {} }],
+        generationConfig: { temperature: 0.1, maxOutputTokens: 8192 }
+      })
+    });
+    if (res.ok || (res.status !== 429 && res.status !== 503) || attempt === 2) break;
+    console.warn(`Gemini HTTP ${res.status}; retrying in 5s...`);
+    await new Promise(r => setTimeout(r, 5000));
+  }
 
   if (!res.ok) {
     throw new Error(`Gemini API failed (${res.status}): ${await res.text()}`);
@@ -390,7 +440,9 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
   const data = await res.json();
   const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n');
   const rawItems = extractJsonArray(text);
-  return rawItems.map(item => validateAndNormalize(item, brandCfg.domains)).filter(Boolean);
+  const validItems = rawItems.map(item => validateAndNormalize(item, brandCfg.domains)).filter(Boolean);
+  console.log(`Gemini returned ${rawItems.length} raw item(s), ${validItems.length} passed strict validation.`);
+  return validItems;
 }
 
 /* ============ FIRESTORE REST HELPERS ============ */
@@ -464,9 +516,20 @@ function fromFsValue(v) {
 }
 
 async function createFirestoreClient() {
-  const saRaw = process.env.FIREBASE_SERVICE_ACCOUNT;
-  if (!saRaw) return null;
-  const sa = JSON.parse(saRaw);
+  const saRaw = (process.env.FIREBASE_SERVICE_ACCOUNT || '').trim();
+  if (!saRaw) {
+    console.log('FIREBASE_SERVICE_ACCOUNT not set; running local JSON mode only.');
+    return null;
+  }
+  let sa;
+  try {
+    sa = JSON.parse(saRaw);
+  } catch (e) {
+    throw new Error(`FIREBASE_SERVICE_ACCOUNT is not valid JSON: ${e.message}`);
+  }
+  if (!sa.project_id || !sa.client_email || !sa.private_key) {
+    throw new Error('FIREBASE_SERVICE_ACCOUNT is missing project_id, client_email, or private_key.');
+  }
   const projectId = sa.project_id;
   const token = await getGoogleAccessToken(sa);
   const base = `https://firestore.googleapis.com/v1/projects/${encodeURIComponent(projectId)}/databases/(default)/documents`;

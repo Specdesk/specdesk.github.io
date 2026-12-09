@@ -69,7 +69,8 @@ jobs:
           TARGET_CATEGORY: ${{ inputs.category || 'auto' }}
           DEVICE_COUNT: ${{ inputs.count || 'all' }}
         run: |
-          node scripts/update-catalog.mjs
+          set -o pipefail
+          node scripts/update-catalog.mjs 2>&1 | tee sync.log
           node --check mockData.js
 
       - name: Commit updated catalog or pending queue
@@ -90,8 +91,13 @@ jobs:
         uses: actions/github-script@v7
         with:
           script: |
+            const fs = require('node:fs');
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
             const date = new Date().toISOString().slice(0, 10);
+            let tail = '';
+            try {
+              tail = fs.readFileSync('sync.log', 'utf8').split('\n').slice(-35).join('\n');
+            } catch {}
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
@@ -101,6 +107,6 @@ jobs:
                 `- **Run:** ${runUrl}`,
                 `- **Brand:** \`${process.env.TARGET_BRAND || 'apple'}\``,
                 '',
-                `Check that \`GEMINI_API_KEY\` and \`FIREBASE_SERVICE_ACCOUNT\` secrets are set and review the step logs.`
+                tail ? '```\n' + tail + '\n```' : 'Check the workflow step logs for details.'
               ].join('\n')
             });
