@@ -413,35 +413,48 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
     pageContext
   ].join('\n');
 
-  const model = process.env.GEMINI_MODEL || 'gemini-2.5-flash';
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(model)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-  console.log(`Calling Gemini (${model}) for ${brandCfg.brand}...`);
+  const primaryModel = (process.env.GEMINI_MODEL || '').trim() || 'gemini-4-hydrogen';
+  const fallbackModel = (process.env.GEMINI_FALLBACK_MODEL || '').trim() || 'gemini-3.5-flash-lite';
+  const generationConfig = { maxOutputTokens: 8192 };
+  const thinkingLevel = (process.env.GEMINI_THINKING_LEVEL || '').trim();
+  if (thinkingLevel) {
+    generationConfig.thinkingConfig = { thinkingLevel };
+  }
 
-  let res = null;
-  for (let attempt = 1; attempt <= 2; attempt++) {
-    res = await fetch(url, {
+  async function requestModel(modelName) {
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(apiKey)}`;
+    console.log(`Calling Gemini (${modelName}) for ${brandCfg.brand}...`);
+    const res = await fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         contents: [{ role: 'user', parts: [{ text: prompt }] }],
         tools: [{ google_search: {} }],
-        generationConfig: { temperature: 0.1, maxOutputTokens: 8192 }
+        generationConfig
       })
     });
-    if (res.ok || (res.status !== 429 && res.status !== 503) || attempt === 2) break;
-    console.warn(`Gemini HTTP ${res.status}; retrying in 5s...`);
-    await new Promise(r => setTimeout(r, 5000));
+    return res;
+  }
+
+  let usedModel = primaryModel;
+  let res = await requestModel(primaryModel);
+  if (res.status === 404 || res.status === 429) {
+    const primaryErr = await res.text();
+    console.warn(`Gemini model "${primaryModel}" returned HTTP ${res.status}; retrying once with fallback "${fallbackModel}"... (${primaryErr.slice(0, 200)})`);
+    usedModel = fallbackModel;
+    res = await requestModel(fallbackModel);
   }
 
   if (!res.ok) {
-    throw new Error(`Gemini API failed (${res.status}): ${await res.text()}`);
+    const errText = await res.text();
+    throw new Error(`Gemini API failed using model "${usedModel}" (${res.status}): ${errText}`);
   }
 
   const data = await res.json();
   const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n');
   const rawItems = extractJsonArray(text);
   const validItems = rawItems.map(item => validateAndNormalize(item, brandCfg.domains)).filter(Boolean);
-  console.log(`Gemini returned ${rawItems.length} raw item(s), ${validItems.length} passed strict validation.`);
+  console.log(`Model "${usedModel}" produced ${validItems.length} valid item(s) for ${brandCfg.brand} (${rawItems.length} raw).`);
   return validItems;
 }
 
@@ -631,7 +644,8 @@ async function main() {
     return;
   }
 
-  const fsClient = await createFirestoreClient();
+  const dryRun = args.has('--dry-run');
+  const fsClient = dryRun ? null : await createFirestoreClient();
 
   if (args.has('--approve')) {
     await approvePending(fsClient);
@@ -669,6 +683,7 @@ async function main() {
 
   let priceUpdates = 0;
   let newPendingCount = 0;
+  const discoveredPreview = [];
 
   for (const key of brandKeys) {
     const brandCfg = BRAND_SOURCES[key];
@@ -681,6 +696,9 @@ async function main() {
       category,
       batchLimit: count === Infinity ? 15 : count
     });
+    if (dryRun && discovered.length && !discoveredPreview.length) {
+      discoveredPreview.push(discovered[0]);
+    }
 
     for (const item of discovered) {
       const existing = deviceMap.get(item.id);
@@ -727,6 +745,14 @@ async function main() {
         console.log(`Queued in pending: ${item.brand} ${item.name} (${item.id})`);
       }
     }
+  }
+
+  if (dryRun) {
+    console.log('Dry run: skipping Firestore and file writes.');
+    if (discoveredPreview.length) {
+      console.log('First record returned:\n' + JSON.stringify(discoveredPreview[0], null, 2));
+    }
+    return;
   }
 
   if (priceUpdates > 0) {
