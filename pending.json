@@ -1,1 +1,167 @@
-[]
+[
+  {
+    "id": "iphone-duo",
+    "category": "phone",
+    "brand": "Apple",
+    "name": "iPhone Duo",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#f2f3f5",
+      "backColor": "#1c2536",
+      "screenWallpaperGradient": [
+        "#1c2536",
+        "#4b6584"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": null,
+        "type": null,
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Smart Take, 4K 120 fps Dolby Vision",
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/iphone/",
+    "updatedAt": "2026-12-12T18:47:49.284Z",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:47:49.284Z"
+  },
+  {
+    "id": "ipad-mini",
+    "category": "tablet",
+    "brand": "Apple",
+    "name": "iPad mini",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#1e2430",
+      "backColor": "#283040",
+      "screenWallpaperGradient": [
+        "#283040",
+        "#e5dfd3"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": null,
+        "type": null,
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": null,
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/ipad/",
+    "updatedAt": "2026-12-12T18:47:49.284Z",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:47:49.284Z"
+  },
+  {
+    "id": "macbook-pro-16",
+    "category": "laptop",
+    "brand": "Apple",
+    "name": "MacBook Pro 16-inch",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#1f2022",
+      "backColor": "#2b2c2e",
+      "screenWallpaperGradient": [
+        "#1f2022",
+        "#4a4d52"
+      ],
+      "lenses": 0
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 16,
+        "type": "PROLED XDR Display",
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "PROLED XDR Display",
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-12T18:47:49.284Z",
+    "status": "pending",
+    "createdAt": "2026-12-12T18:47:49.284Z"
+  }
+]
