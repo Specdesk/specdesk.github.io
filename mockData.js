@@ -863,6 +863,2126 @@ export const MOCK = [
     "releaseYear": 2026
   },
   {
+    "id": "galaxy-a07-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A07 5G",
+    "releaseYear": 2026,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8.2,
+      "weightGrams": 199
+    },
+    "visuals": {
+      "frameColor": "#4a4f59",
+      "backColor": "#4a4f59",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 120,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076bzkbins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a08-lte",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A08 LTE",
+    "releaseYear": 2026,
+    "priceInr": 18499,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#041e42",
+      "backColor": "#041e42",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99+",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a27-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A27 5G",
+    "releaseYear": 2026,
+    "priceInr": 28999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 78.2,
+      "thicknessMm": 7.8,
+      "weightGrams": 200
+    },
+    "visuals": {
+      "frameColor": "#3e4043",
+      "backColor": "#3e4043",
+      "screenWallpaperGradient": [
+        "#f093fb",
+        "#f5576c"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 6 Gen 3",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 120Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a37-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A37 5G",
+    "releaseYear": 2026,
+    "priceInr": 48999,
+    "dimensions": {
+      "heightMm": 162.9,
+      "widthMm": 78.2,
+      "thicknessMm": 7.4,
+      "weightGrams": 196
+    },
+    "visuals": {
+      "frameColor": "#525257",
+      "backColor": "#525257",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 1480",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 5MP triple camera, Awesome Intelligence",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Plastic",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a57-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A57 5G",
+    "releaseYear": 2026,
+    "priceInr": 63999,
+    "dimensions": {
+      "heightMm": 161.5,
+      "widthMm": 76.8,
+      "thicknessMm": 6.9,
+      "weightGrams": 179
+    },
+    "visuals": {
+      "frameColor": "#c8d8eb",
+      "backColor": "#c8d8eb",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 1680",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 5MP triple camera, 6.9mm slim, Awesome Intelligence",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6E, Bluetooth v6.0, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Metal",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-f08-lte",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F08 LTE",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#041e42",
+      "backColor": "#041e42",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99+",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f70-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F70 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.5,
+      "weightGrams": 192
+    },
+    "visuals": {
+      "frameColor": "#8b96c9",
+      "backColor": "#8b96c9",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 1330",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Exynos 1330",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-vivid-violet-128gb-sm-e176elvains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f70-pro-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F70 Pro 5G",
+    "releaseYear": 2026,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 78.2,
+      "thicknessMm": 8.1,
+      "weightGrams": 206
+    },
+    "visuals": {
+      "frameColor": "#000000",
+      "backColor": "#000000",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 6 Gen 3",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-pro-5g-alpha-black-128gb-sm-e476bzkbins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f70e-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F70e 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8.2,
+      "weightGrams": 199
+    },
+    "visuals": {
+      "frameColor": "#749d8c",
+      "backColor": "#749d8c",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 120,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m08-lte",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M08 LTE",
+    "releaseYear": 2026,
+    "priceInr": 16999,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#cbd3ea",
+      "backColor": "#cbd3ea",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99+",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m17e-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M17e 5G",
+    "releaseYear": 2026,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8.2,
+      "weightGrams": 199
+    },
+    "visuals": {
+      "frameColor": "#72b0bd",
+      "backColor": "#72b0bd",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m47-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M47 5G",
+    "releaseYear": 2026,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 78.2,
+      "thicknessMm": 8.1,
+      "weightGrams": 206
+    },
+    "visuals": {
+      "frameColor": "#1f9eaf",
+      "backColor": "#1f9eaf",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 6 Gen 3",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m47-5g-blaze-blue-128gb-sm-m476blbbins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-s26",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S26",
+    "releaseYear": 2026,
+    "priceInr": 87999,
+    "dimensions": {
+      "heightMm": 149.6,
+      "widthMm": 71.7,
+      "thicknessMm": 7.2,
+      "weightGrams": 167
+    },
+    "visuals": {
+      "frameColor": "#6a5acd",
+      "backColor": "#6a5acd",
+      "screenWallpaperGradient": [
+        "#8e2de2",
+        "#4a00e0"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Exynos 2600",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Ambient Island, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-s26-fe",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S26 FE",
+    "releaseYear": 2026,
+    "priceInr": 79999,
+    "dimensions": {
+      "heightMm": 161.6,
+      "widthMm": 76.9,
+      "thicknessMm": 7.4,
+      "weightGrams": 193
+    },
+    "visuals": {
+      "frameColor": "#bdcfce",
+      "backColor": "#bdcfce",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Exynos 2500",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4900 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": 15
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminum alloy",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blgcins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-s26-ultra",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S26 Ultra",
+    "releaseYear": 2026,
+    "priceInr": 139999,
+    "dimensions": {
+      "heightMm": 163.6,
+      "widthMm": 78.1,
+      "thicknessMm": 7.9,
+      "weightGrams": 214
+    },
+    "visuals": {
+      "frameColor": "#686884",
+      "backColor": "#686884",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.9,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 60,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP quad camera + 50MP periscope, S Pen, Privacy Display",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, UWB, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-s26-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S26+",
+    "releaseYear": 2026,
+    "priceInr": 119999,
+    "dimensions": {
+      "heightMm": 158.4,
+      "widthMm": 75.8,
+      "thicknessMm": 7.3,
+      "weightGrams": 190
+    },
+    "visuals": {
+      "frameColor": "#6a5acd",
+      "backColor": "#6a5acd",
+      "screenWallpaperGradient": [
+        "#8e2de2",
+        "#4a00e0"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Exynos 2600",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4900 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Ambient Island, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-flip8",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip8",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.9,
+      "widthMm": 75.4,
+      "thicknessMm": 6.1,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#efc2e1",
+      "backColor": "#efc2e1",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.9,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2520x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Exynos 2600 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "6.9-inch foldable AMOLED + FlexWindow, 50MP dual camera, 180g",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP48"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip8/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-fold8",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold8",
+    "releaseYear": 2026,
+    "priceInr": 179999,
+    "dimensions": {
+      "heightMm": 123.9,
+      "widthMm": 161.4,
+      "thicknessMm": 4.5,
+      "weightGrams": 201
+    },
+    "visuals": {
+      "frameColor": "#bcb7ca",
+      "backColor": "#bcb7ca",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 7.6,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1848x2448",
+        "refreshHz": 120,
+        "peakNits": 3000
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4800 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "7.6-inch 4:3 foldable AMOLED, 201g lightweight, Flex Titanium",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP48"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold8/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-fold8-ultra",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold8 Ultra",
+    "releaseYear": 2026,
+    "priceInr": 199999,
+    "dimensions": {
+      "heightMm": 158.4,
+      "widthMm": 143.2,
+      "thicknessMm": 4.1,
+      "weightGrams": 215
+    },
+    "visuals": {
+      "frameColor": "#4f4f5c",
+      "backColor": "#4f4f5c",
+      "screenWallpaperGradient": [
+        "#8e2de2",
+        "#4a00e0"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 8,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2504x2256",
+        "refreshHz": 120,
+        "peakNits": 3000
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "8.0-inch foldable AMOLED, 200MP triple camera, 4.1mm slim",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, UWB, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP48"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold8-ultra/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a06-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A06 5G",
+    "releaseYear": 2025,
+    "priceInr": 10499,
+    "dimensions": {
+      "heightMm": 167.3,
+      "widthMm": 77.3,
+      "thicknessMm": 8,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#cad9d3",
+      "backColor": "#cad9d3",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 12 5G bands",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-5g-light-green-64gb-sm-a066blgdins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a07",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A07",
+    "releaseYear": 2025,
+    "priceInr": 13499,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 7.6,
+      "weightGrams": 184
+    },
+    "visuals": {
+      "frameColor": "#4a4f59",
+      "backColor": "#4a4f59",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim design, 6 OS upgrades",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a17-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A17 5G",
+    "releaseYear": 2025,
+    "priceInr": 29999,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.5,
+      "weightGrams": 192
+    },
+    "visuals": {
+      "frameColor": "#404145",
+      "backColor": "#404145",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, Gorilla Glass Victus, Gemini Live",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzklins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a26-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A26 5G",
+    "releaseYear": 2025,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 164,
+      "widthMm": 77.5,
+      "thicknessMm": 7.7,
+      "weightGrams": 200
+    },
+    "visuals": {
+      "frameColor": "#bce5df",
+      "backColor": "#bce5df",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 1380",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, 120Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a26-5g-mint-128gb-sm-a266blgmins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a36-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A36 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.9,
+      "widthMm": 78.2,
+      "thicknessMm": 7.4,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#c6cce7",
+      "backColor": "#c6cce7",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Snapdragon 6 Gen 3",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 5MP triple camera, Awesome Intelligence",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a36-5g-awesome-lavender-128gb-sm-a366elvjins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-a56-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A56 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.2,
+      "widthMm": 77.5,
+      "thicknessMm": 7.4,
+      "weightGrams": 198
+    },
+    "visuals": {
+      "frameColor": "#53565a",
+      "backColor": "#53565a",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Exynos 1580",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 5MP triple camera, Awesome Intelligence",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Metal",
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566ezkzins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-f06-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F06 5G",
+    "releaseYear": 2025,
+    "priceInr": 9499,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#7ab7dc",
+      "backColor": "#7ab7dc",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, Dimensity 6300 5G",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f06-bahama-blue-64gb-sm-e066bzbdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f07",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F07",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 7.6,
+      "weightGrams": 184
+    },
+    "visuals": {
+      "frameColor": "#304e53",
+      "backColor": "#304e53",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim, Helio G99",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f07-green-64gb-sm-e075fzgdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f16-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F16 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.9,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#006ebc",
+      "backColor": "#006ebc",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f16-5g-blue-128gb-sm-e166pzbdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f17-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F17 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.5,
+      "weightGrams": 192
+    },
+    "visuals": {
+      "frameColor": "#404145",
+      "backColor": "#404145",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": 1100
+      },
+      "performance": {
+        "chipset": "Exynos 1330",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f17-5g-black-128gb-sm-e176bzkains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f36-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F36 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.7,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#d85f67",
+      "backColor": "#d85f67",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, Circle to Search, 120Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f36-5g-coral-red-128gb-sm-e366bzrbins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f56-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F56 5G",
+    "releaseYear": 2025,
+    "priceInr": 25999,
+    "dimensions": {
+      "heightMm": 162,
+      "widthMm": 77.3,
+      "thicknessMm": 7.2,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#1c6c78",
+      "backColor": "#1c6c78",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, 7.2mm slim, glass back",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f56-5g-green-128gb-sm-e566bzgains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m06-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M06 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 8,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#3d3f49",
+      "backColor": "#3d3f49",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, Dimensity 6300 5G",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-blazing-black-64gb-sm-m066bzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m07",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M07",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 7.6,
+      "weightGrams": 184
+    },
+    "visuals": {
+      "frameColor": "#211e16",
+      "backColor": "#211e16",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G99",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim, Helio G99",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m16-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M16 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.9,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#484754",
+      "backColor": "#484754",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m16-5g-black-128gb-sm-m166pzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m17-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M17 5G",
+    "releaseYear": 2025,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.5,
+      "weightGrams": 192
+    },
+    "visuals": {
+      "frameColor": "#c9c9c8",
+      "backColor": "#c9c9c8",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 1330",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17-5g-moonlight-silver-128gb-sm-m176bzsains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m36-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M36 5G",
+    "releaseYear": 2025,
+    "priceInr": 16499,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.7,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#749d8c",
+      "backColor": "#749d8c",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, Circle to Search, Gemini Live",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m36-5g-serene-green-128gb-sm-m366blgbins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m56-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M56 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162,
+      "widthMm": 77.3,
+      "thicknessMm": 7.2,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#cad9d3",
+      "backColor": "#cad9d3",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 7.2mm slim, Gorilla Glass Victus+",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-light-green-128gb-sm-m566blgains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-s25",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S25",
+    "releaseYear": 2025,
+    "priceInr": 80999,
+    "dimensions": {
+      "heightMm": 146.9,
+      "widthMm": 70.5,
+      "thicknessMm": 7.2,
+      "weightGrams": 162
+    },
+    "visuals": {
+      "frameColor": "#1f305e",
+      "backColor": "#1f305e",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.2,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s25-edge",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S25 Edge",
+    "releaseYear": 2025,
+    "priceInr": 109999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 75.6,
+      "thicknessMm": 5.8,
+      "weightGrams": 163
+    },
+    "visuals": {
+      "frameColor": "#c3c7cc",
+      "backColor": "#c3c7cc",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3900 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP + 12MP dual camera, 5.8mm slim titanium design",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Titanium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25-edge/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-s25-fe",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S25 FE",
+    "releaseYear": 2025,
+    "priceInr": 59999,
+    "dimensions": {
+      "heightMm": 161.3,
+      "widthMm": 76.6,
+      "thicknessMm": 7.4,
+      "weightGrams": 190
+    },
+    "visuals": {
+      "frameColor": "#202226",
+      "backColor": "#202226",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 2400",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4900 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": 15
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s25-fe-jetblack-128gb-sm-s731bzkbins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
     "id": "galaxy-s25-ultra",
     "name": "Galaxy S25 Ultra",
     "dimensions": {
@@ -914,6 +3034,1543 @@ export const MOCK = [
     },
     "releaseYear": 2025,
     "sourceUrl": "https://www.samsung.com/in/smartphones/"
+  },
+  {
+    "id": "galaxy-s25-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S25+",
+    "releaseYear": 2025,
+    "priceInr": 99999,
+    "dimensions": {
+      "heightMm": 158.4,
+      "widthMm": 75.8,
+      "thicknessMm": 7.3,
+      "weightGrams": 190
+    },
+    "visuals": {
+      "frameColor": "#a8c1d8",
+      "backColor": "#a8c1d8",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4900 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-flip7",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip7",
+    "releaseYear": 2025,
+    "priceInr": 109999,
+    "dimensions": {
+      "heightMm": 166.7,
+      "widthMm": 75.2,
+      "thicknessMm": 6.5,
+      "weightGrams": 188
+    },
+    "visuals": {
+      "frameColor": "#3c5b8a",
+      "backColor": "#3c5b8a",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.9,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2520x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "6.9-inch foldable AMOLED + 4.1-inch FlexWindow, 50MP dual camera",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-flip7-fe",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip7 FE",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.1,
+      "widthMm": 71.9,
+      "thicknessMm": 6.9,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#212721",
+      "backColor": "#212721",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2640x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7-fe/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-fold7",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold7",
+    "releaseYear": 2025,
+    "priceInr": 174999,
+    "dimensions": {
+      "heightMm": 158.4,
+      "widthMm": 143.2,
+      "thicknessMm": 4.2,
+      "weightGrams": 215
+    },
+    "visuals": {
+      "frameColor": "#3c5b8a",
+      "backColor": "#3c5b8a",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 8,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2184x1968",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4400 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "8.0-inch foldable AMOLED, 200MP triple camera, 4.2mm slim fold",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold7/specs/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a06",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A06",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 167.3,
+      "widthMm": 77.3,
+      "thicknessMm": 8,
+      "weightGrams": 189
+    },
+    "visuals": {
+      "frameColor": "#d5e0ea",
+      "backColor": "#d5e0ea",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 5000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-light-blue-64gb-sm-a065flbdins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a16-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A16 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 77.9,
+      "thicknessMm": 7.9,
+      "weightGrams": 192
+    },
+    "visuals": {
+      "frameColor": "#444e5a",
+      "backColor": "#444e5a",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6 OS upgrades",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166pzkbins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a35-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A35 5G",
+    "releaseYear": 2024,
+    "priceInr": 27999,
+    "dimensions": {
+      "heightMm": 161.7,
+      "widthMm": 78,
+      "thicknessMm": 8.2,
+      "weightGrams": 209
+    },
+    "visuals": {
+      "frameColor": "#3e424b",
+      "backColor": "#3e424b",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.6,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Exynos 1380",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 120Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Metal",
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356ezkjins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a55-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A55 5G",
+    "releaseYear": 2024,
+    "priceInr": 36999,
+    "dimensions": {
+      "heightMm": 161.1,
+      "widthMm": 77.4,
+      "thicknessMm": 8.2,
+      "weightGrams": 213
+    },
+    "visuals": {
+      "frameColor": "#3e424b",
+      "backColor": "#3e424b",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.6,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Exynos 1480",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 32MP front, Knox Vault",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a55-5g-awesome-navy-128gb-sm-a556ezkzins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-f05",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F05",
+    "releaseYear": 2024,
+    "priceInr": 7999,
+    "dimensions": {
+      "heightMm": 168.8,
+      "widthMm": 78.2,
+      "thicknessMm": 8.8,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#3a5081",
+      "backColor": "#3a5081",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G85",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, leather pattern finish",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f05-blue-64gb-sm-e055fdbdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f15-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F15 5G",
+    "releaseYear": 2024,
+    "priceInr": 11999,
+    "dimensions": {
+      "heightMm": 160.1,
+      "widthMm": 76.8,
+      "thicknessMm": 9.3,
+      "weightGrams": 217
+    },
+    "visuals": {
+      "frameColor": "#211e16",
+      "backColor": "#211e16",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.5,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6100+",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f15-5g-black-128gb-sm-e156bzkdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-f55-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F55 5G",
+    "releaseYear": 2024,
+    "priceInr": 26999,
+    "dimensions": {
+      "heightMm": 163.9,
+      "widthMm": 76.5,
+      "thicknessMm": 7.8,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#000000",
+      "backColor": "#000000",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2400",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 7 Gen 1",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 50MP front, Vegan Leather design",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f55-raisin-black-128gb-sm-e556bzkains/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m05",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M05",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 168.8,
+      "widthMm": 78.2,
+      "thicknessMm": 8.8,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#a5dfd3",
+      "backColor": "#a5dfd3",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G85",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 2MP dual camera, 5000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m05-light-blue-64gb-sm-m055flgdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-m15-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M15 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 160.1,
+      "widthMm": 76.8,
+      "thicknessMm": 9.3,
+      "weightGrams": 217
+    },
+    "visuals": {
+      "frameColor": "#3a414a",
+      "backColor": "#3a414a",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.5,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6100+",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m15-5g-dark-blue-128gb-sm-m156bdbhinu/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-m35-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M35 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 78.6,
+      "thicknessMm": 9.1,
+      "weightGrams": 222
+    },
+    "visuals": {
+      "frameColor": "#9db9c3",
+      "backColor": "#9db9c3",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.6,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Exynos 1380",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, 6000mAh battery, Vapor Chamber",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m35-5g-light-blue-128gb-sm-m356blbbins/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-m55-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M55 5G",
+    "releaseYear": 2024,
+    "priceInr": 26999,
+    "dimensions": {
+      "heightMm": 163.9,
+      "widthMm": 76.5,
+      "thicknessMm": 7.8,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#14192f",
+      "backColor": "#14192f",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2400",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Snapdragon 7 Gen 1",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55-5g-black-128gb-sm-m556bzkains/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-m55s-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy M55s 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 163.9,
+      "widthMm": 76.5,
+      "thicknessMm": 7.8,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#303233",
+      "backColor": "#303233",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "resolution": "1080x2400",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Snapdragon 7 Gen 1",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55s-black-128gb-sm-m558bzkains/",
+    "updatedAt": "2026-12-12T16:04:26.661Z"
+  },
+  {
+    "id": "galaxy-s24",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S24",
+    "releaseYear": 2024,
+    "priceInr": 79999,
+    "dimensions": {
+      "heightMm": 147,
+      "widthMm": 70.6,
+      "thicknessMm": 7.6,
+      "weightGrams": 167
+    },
+    "visuals": {
+      "frameColor": "#4e476e",
+      "backColor": "#4e476e",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.2,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s24-fe",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S24 FE",
+    "releaseYear": 2024,
+    "priceInr": 59999,
+    "dimensions": {
+      "heightMm": 162,
+      "widthMm": 77.3,
+      "thicknessMm": 8,
+      "weightGrams": 213
+    },
+    "visuals": {
+      "frameColor": "#759bc4",
+      "backColor": "#759bc4",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 2400e",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4700 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-fe/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s24-ultra",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S24 Ultra",
+    "releaseYear": 2024,
+    "priceInr": 129999,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 79,
+      "thicknessMm": 8.6,
+      "weightGrams": 232
+    },
+    "visuals": {
+      "frameColor": "#8b8882",
+      "backColor": "#8b8882",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP quad camera + 5x optical zoom, S Pen, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Titanium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-ultra/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s24-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S24+",
+    "releaseYear": 2024,
+    "priceInr": 99999,
+    "dimensions": {
+      "heightMm": 158.5,
+      "widthMm": 75.9,
+      "thicknessMm": 7.7,
+      "weightGrams": 196
+    },
+    "visuals": {
+      "frameColor": "#f1d77b",
+      "backColor": "#f1d77b",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4900 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-z-flip6",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Flip6",
+    "releaseYear": 2024,
+    "priceInr": 109999,
+    "dimensions": {
+      "heightMm": 165.1,
+      "widthMm": 71.9,
+      "thicknessMm": 6.9,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#6c92b8",
+      "backColor": "#6c92b8",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2640x1080",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP48"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip6/buy/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-z-fold6",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Z Fold6",
+    "releaseYear": 2024,
+    "priceInr": 164999,
+    "dimensions": {
+      "heightMm": 153.5,
+      "widthMm": 132.6,
+      "thicknessMm": 5.6,
+      "weightGrams": 239
+    },
+    "visuals": {
+      "frameColor": "#2f3b52",
+      "backColor": "#2f3b52",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 7.6,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2160x1856",
+        "refreshHz": 120,
+        "peakNits": 2600
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4400 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "7.6-inch foldable AMOLED, 50MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP48"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold6/buy/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-a15-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A15 5G",
+    "releaseYear": 2023,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 160.1,
+      "widthMm": 76.8,
+      "thicknessMm": 8.4,
+      "weightGrams": 200
+    },
+    "visuals": {
+      "frameColor": "#3f4251",
+      "backColor": "#3f4251",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.5,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6100+",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a15-5g-blue-black-128gb-sm-a156ezknins/",
+    "updatedAt": "2026-12-12T16:04:26.660Z"
+  },
+  {
+    "id": "galaxy-s23",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S23",
+    "releaseYear": 2023,
+    "priceInr": 74999,
+    "dimensions": {
+      "heightMm": 146.3,
+      "widthMm": 70.9,
+      "thicknessMm": 7.6,
+      "weightGrams": 168
+    },
+    "visuals": {
+      "frameColor": "#2a2b2e",
+      "backColor": "#2a2b2e",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.1,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3900 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, 3x optical zoom",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s23-fe",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S23 FE",
+    "releaseYear": 2023,
+    "priceInr": 49999,
+    "dimensions": {
+      "heightMm": 158,
+      "widthMm": 76.5,
+      "thicknessMm": 8.2,
+      "weightGrams": 209
+    },
+    "visuals": {
+      "frameColor": "#a8d5c2",
+      "backColor": "#a8d5c2",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, 3x optical zoom",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-fe/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s23-ultra",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S23 Ultra",
+    "releaseYear": 2023,
+    "priceInr": 124999,
+    "dimensions": {
+      "heightMm": 163.4,
+      "widthMm": 78.1,
+      "thicknessMm": 8.9,
+      "weightGrams": 233
+    },
+    "visuals": {
+      "frameColor": "#5c665d",
+      "backColor": "#5c665d",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3088x1440",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP quad camera + 10x optical zoom, S Pen",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-ultra/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-s23-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S23+",
+    "releaseYear": 2023,
+    "priceInr": 94999,
+    "dimensions": {
+      "heightMm": 157.8,
+      "widthMm": 76.2,
+      "thicknessMm": 7.6,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#e7e4dc",
+      "backColor": "#e7e4dc",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.6,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4700 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, 3x optical zoom",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
+  },
+  {
+    "id": "galaxy-f13",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy F13",
+    "releaseYear": 2022,
+    "priceInr": 11999,
+    "dimensions": {
+      "heightMm": 165.4,
+      "widthMm": 76.9,
+      "thicknessMm": 9.3,
+      "weightGrams": 207
+    },
+    "visuals": {
+      "frameColor": "#7ab7dc",
+      "backColor": "#7ab7dc",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.6,
+        "type": "PLS LCD",
+        "resolution": "1080x2408",
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 850",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.0, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f13-4gb-ram-awesomeblue-64gb-sm-e135flbdins/",
+    "updatedAt": "2026-12-12T16:04:26.662Z"
+  },
+  {
+    "id": "galaxy-s21-fe-5g",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S21 FE 5G",
+    "releaseYear": 2022,
+    "priceInr": 49999,
+    "dimensions": {
+      "heightMm": 155.7,
+      "widthMm": 74.5,
+      "thicknessMm": 7.9,
+      "weightGrams": 177
+    },
+    "visuals": {
+      "frameColor": "#8b9384",
+      "backColor": "#8b9384",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "refreshHz": 120,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 2100",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": 15
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP + 12MP + 8MP triple camera, 3x optical zoom, 32MP front",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s21-5g/specs/",
+    "updatedAt": "2026-12-12T16:04:26.659Z"
   },
   {
     "id": "ipad-air-11-m4",
