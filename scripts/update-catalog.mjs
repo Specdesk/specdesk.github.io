@@ -39,7 +39,7 @@ export const BRAND_SOURCES = {
   },
   xiaomi: {
     brand: 'Xiaomi',
-    domains: ['mi.com'],
+    domains: ['mi.com', 'xiaomi.com'],
     urls: [
       'https://www.mi.com/in/phone',
       'https://www.mi.com/in/tablet'
@@ -62,7 +62,7 @@ export const BRAND_SOURCES = {
   },
   google: {
     brand: 'Google',
-    domains: ['store.google.com', 'blog.google'],
+    domains: ['store.google.com', 'blog.google', 'support.google.com'],
     urls: [
       'https://store.google.com/in/category/phones',
       'https://store.google.com/in/category/tablets'
@@ -150,27 +150,40 @@ function isOfficialSourceUrl(urlStr, allowedDomains = []) {
   }
 }
 
-export function validateAndNormalize(raw, allowedDomains = []) {
-  if (!raw || typeof raw !== 'object') return null;
+function parsePriceInr(val) {
+  if (val === null || val === undefined || val === '') return null;
+  if (typeof val === 'string') {
+    const cleaned = val.replace(/[₹,\s]/g, '').replace(/\.00$/, '');
+    if (/^\d+$/.test(cleaned)) return numInRange(Number(cleaned), 2000, 1500000);
+  }
+  return numInRange(val, 2000, 1500000);
+}
+
+export function validateAndNormalize(raw, allowedDomains = [], onReject = null) {
+  const reject = reason => {
+    if (onReject) onReject(reason, raw);
+    return null;
+  };
+  if (!raw || typeof raw !== 'object') return reject('not an object');
   const category = String(raw.category || '').toLowerCase();
-  if (!['phone', 'tablet', 'laptop'].includes(category)) return null;
+  if (!['phone', 'tablet', 'laptop'].includes(category)) return reject(`invalid category "${raw.category}"`);
 
   const brand = String(raw.brand || '').trim();
   const name = String(raw.name || '').trim();
   const releaseYear = numInRange(raw.releaseYear, 2015, 2032);
-  if (!brand || !name || !Number.isInteger(releaseYear)) return null;
+  if (!brand || !name || !Number.isInteger(releaseYear)) return reject(`missing brand/name/releaseYear`);
 
-  if (!isOfficialSourceUrl(raw.sourceUrl, allowedDomains)) return null;
+  if (!isOfficialSourceUrl(raw.sourceUrl, allowedDomains)) return reject(`disallowed sourceUrl "${raw.sourceUrl}"`);
 
   const dm = raw.dimensions || {};
   const heightMm = numInRange(dm.heightMm, 60, 450);
   const widthMm = numInRange(dm.widthMm, 35, 450);
   const thicknessMm = numInRange(dm.thicknessMm, 2.5, 45);
   const weightGrams = numInRange(dm.weightGrams, 60, 4500);
-  if ([heightMm, widthMm, thicknessMm, weightGrams].some(v => v === undefined)) return null;
+  if ([heightMm, widthMm, thicknessMm, weightGrams].some(v => v === undefined)) return reject('dimensions out of range');
 
-  const priceInr = numInRange(raw.priceInr, 2000, 1500000);
-  if (priceInr === undefined) return null;
+  const priceInr = parsePriceInr(raw.priceInr);
+  if (priceInr === undefined) return reject(`invalid priceInr "${raw.priceInr}"`);
 
   const vis = raw.visuals || {};
   const grad = Array.isArray(vis.screenWallpaperGradient) && vis.screenWallpaperGradient.length >= 2 &&
@@ -195,11 +208,11 @@ export function validateAndNormalize(raw, allowedDomains = []) {
   const wirelessWatts = numInRange(bat.wirelessWatts, 0, 150);
 
   if ([sizeInches, refreshHz, peakNits, ramGb, storageGb, benchmarkScore, wiredWatts, wirelessWatts].some(v => v === undefined)) {
-    return null;
+    return reject('specs out of range');
   }
 
   const id = slugify(raw.id || `${brand}-${name}`);
-  if (!id) return null;
+  if (!id) return reject('empty id');
 
   const lensesRaw = vis.lenses;
   const lenses = category === 'laptop'
@@ -268,15 +281,41 @@ function stripHtmlToText(html) {
     .trim();
 }
 
-async function fetchOfficialPages(urls) {
+function extractMatchingLinks(html, baseUrl, allowedDomains, query) {
+  const tokens = String(query || '').toLowerCase().split(/\s+/).filter(t => t.length >= 2);
+  if (!tokens.length) return [];
+  const matches = [];
+  const seen = new Set();
+  for (const m of String(html || '').matchAll(/href=["']([^"'#]+)["']/gi)) {
+    try {
+      const abs = new URL(m[1], baseUrl).toString();
+      if (seen.has(abs) || !isOfficialSourceUrl(abs, allowedDomains)) continue;
+      const lower = abs.toLowerCase();
+      if (tokens.every(t => lower.includes(t))) {
+        seen.add(abs);
+        matches.push(abs);
+        if (matches.length >= 2) break;
+      }
+    } catch {}
+  }
+  return matches;
+}
+
+async function fetchOfficialPages(urls, allowedDomains = [], query = '') {
   const pages = [];
+  const visited = new Set();
+  const queue = [...urls];
   let totalChars = 0;
-  for (const url of urls) {
-    if (totalChars >= 24000) break;
+
+  while (queue.length && totalChars < 24000) {
+    const url = queue.shift();
+    if (!url || visited.has(url)) continue;
+    visited.add(url);
     try {
       const res = await fetch(url, {
         headers: {
-          'User-Agent': 'Mozilla/5.0 (compatible; SpecDeskBot/1.0)',
+          'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36',
+          'Accept-Language': 'en-IN,en;q=0.9',
           Accept: 'text/html,application/xhtml+xml'
         },
         signal: AbortSignal.timeout(15000)
@@ -286,16 +325,22 @@ async function fetchOfficialPages(urls) {
         continue;
       }
       const html = await res.text();
-      const text = stripHtmlToText(html).slice(0, 7000);
+      const remaining = 24000 - totalChars;
+      const text = stripHtmlToText(html).slice(0, Math.min(7000, remaining));
       if (text.length > 200) {
         pages.push({ url, text });
         totalChars += text.length;
+      }
+      if (query && pages.length < 6) {
+        for (const link of extractMatchingLinks(html, url, allowedDomains, query)) {
+          if (!visited.has(link)) queue.push(link);
+        }
       }
     } catch (e) {
       console.warn(`Could not fetch ${url}: ${e.message}`);
     }
   }
-  console.log(`Fetched ${pages.length}/${urls.length} official pages (${totalChars} chars).`);
+  console.log(`Fetched ${pages.length}/${visited.size} official pages (${totalChars} chars).`);
   return pages;
 }
 
@@ -360,7 +405,14 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
     throw new Error('GEMINI_API_KEY is missing. Add GEMINI_API_KEY in GitHub Repo Settings -> Secrets and variables -> Actions.');
   }
 
-  const officialPages = await fetchOfficialPages(brandCfg.urls);
+  const officialPages = await fetchOfficialPages(brandCfg.urls, brandCfg.domains, query);
+  const useSearchGrounding = ['1', 'true', 'yes'].includes(
+    (process.env.GEMINI_USE_SEARCH_GROUNDING || '').trim().toLowerCase()
+  );
+  if (!useSearchGrounding && !officialPages.length) {
+    console.warn(`Skipping Gemini call for ${brandCfg.brand}: direct fetch returned 0 pages and GEMINI_USE_SEARCH_GROUNDING is disabled (Free Tier does not support google_search grounding).`);
+    return [];
+  }
   const siteFilters = brandCfg.domains.map(d => `site:${d}`).join(' OR ');
   const existingSummary = existingForBrand.length
     ? existingForBrand.map(d => `- ${d.id} | ${d.category} | ${d.name} | ₹${d.priceInr ?? 'null'}`).join('\n')
@@ -416,44 +468,91 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
   const primaryModel = (process.env.GEMINI_MODEL || '').trim() || 'gemini-4-hydrogen';
   const fallbackModel = (process.env.GEMINI_FALLBACK_MODEL || '').trim() || 'gemini-3.5-flash-lite';
   const generationConfig = { maxOutputTokens: 8192 };
-  const thinkingLevel = (process.env.GEMINI_THINKING_LEVEL || '').trim();
-  if (thinkingLevel) {
+  const thinkingLevel = (process.env.GEMINI_THINKING_LEVEL ?? 'low').trim().toLowerCase();
+  if (thinkingLevel && thinkingLevel !== 'none' && thinkingLevel !== 'off') {
     generationConfig.thinkingConfig = { thinkingLevel };
   }
 
-  async function requestModel(modelName) {
+  async function requestModel(modelName, withSearch) {
     const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent?key=${encodeURIComponent(apiKey)}`;
-    console.log(`Calling Gemini (${modelName}) for ${brandCfg.brand}...`);
-    const res = await fetch(url, {
+    console.log(`Calling Gemini (${modelName}${withSearch ? ' + google_search' : ''}) for ${brandCfg.brand}...`);
+    const payload = {
+      contents: [{ role: 'user', parts: [{ text: prompt }] }],
+      generationConfig
+    };
+    if (withSearch) {
+      payload.tools = [{ google_search: {} }];
+    }
+    return fetch(url, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({
-        contents: [{ role: 'user', parts: [{ text: prompt }] }],
-        tools: [{ google_search: {} }],
-        generationConfig
-      })
+      body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(60000)
     });
-    return res;
   }
 
+  const modelsToTry = [...new Set([primaryModel, fallbackModel].filter(Boolean))];
   let usedModel = primaryModel;
-  let res = await requestModel(primaryModel);
-  if (res.status === 404 || res.status === 429) {
-    const primaryErr = await res.text();
-    console.warn(`Gemini model "${primaryModel}" returned HTTP ${res.status}; retrying once with fallback "${fallbackModel}"... (${primaryErr.slice(0, 200)})`);
-    usedModel = fallbackModel;
-    res = await requestModel(fallbackModel);
+  let res = null;
+  let lastErrText = '';
+
+  outer:
+  for (const modelName of modelsToTry) {
+    const searchModes = useSearchGrounding
+      ? (officialPages.length ? [true, false] : [true])
+      : [false];
+
+    for (const withSearch of searchModes) {
+      for (let attempt = 1; attempt <= 2; attempt++) {
+        usedModel = modelName;
+        try {
+          res = await requestModel(modelName, withSearch);
+        } catch (err) {
+          res = null;
+          lastErrText = err?.message || String(err);
+          console.warn(`Gemini "${modelName}"${withSearch ? ' (+search)' : ''} request error: ${lastErrText}`);
+          if (attempt === 1) {
+            await new Promise(r => setTimeout(r, 5000));
+            continue;
+          }
+          break;
+        }
+        if (res.ok) break outer;
+
+        lastErrText = await res.text();
+        console.warn(`Gemini "${modelName}"${withSearch ? ' (+search)' : ''} HTTP ${res.status}: ${lastErrText.slice(0, 220)}`);
+
+        // If Search Grounding caused a quota/tier error and we already have direct official pages, drop search immediately.
+        if (withSearch && (res.status === 429 || res.status === 403 || res.status === 400) && searchModes.includes(false)) {
+          console.warn('Retrying without google_search grounding (Free Tier does not include Search Grounding)...');
+          break;
+        }
+        if ((res.status === 429 || res.status === 500 || res.status === 503) && attempt === 1) {
+          console.warn(`Waiting 5s before retrying "${modelName}"...`);
+          await new Promise(r => setTimeout(r, 5000));
+          continue;
+        }
+        break;
+      }
+    }
   }
 
-  if (!res.ok) {
-    const errText = await res.text();
-    throw new Error(`Gemini API failed using model "${usedModel}" (${res.status}): ${errText}`);
+  if (!res || !res.ok) {
+    throw new Error(`Gemini API failed using model "${usedModel}" (${res?.status ?? 'unknown'}): ${lastErrText}`);
   }
 
   const data = await res.json();
-  const text = (data.candidates?.[0]?.content?.parts || []).map(p => p.text || '').join('\n');
+  const parts = data.candidates?.[0]?.content?.parts || [];
+  const answerParts = parts.filter(p => !p.thought);
+  const text = (answerParts.length ? answerParts : parts).map(p => p.text || '').join('\n');
   const rawItems = extractJsonArray(text);
-  const validItems = rawItems.map(item => validateAndNormalize(item, brandCfg.domains)).filter(Boolean);
+  const rejections = [];
+  const validItems = rawItems
+    .map(item => validateAndNormalize(item, brandCfg.domains, (reason, bad) => rejections.push(`${bad?.name || bad?.id || '?'}: ${reason}`)))
+    .filter(Boolean);
+  if (rejections.length) {
+    console.warn(`Rejected ${rejections.length} item(s): ${rejections.slice(0, 5).join(' | ')}`);
+  }
   console.log(`Model "${usedModel}" produced ${validItems.length} valid item(s) for ${brandCfg.brand} (${rawItems.length} raw).`);
   return validItems;
 }
@@ -685,7 +784,9 @@ async function main() {
   let newPendingCount = 0;
   const discoveredPreview = [];
 
-  for (const key of brandKeys) {
+  for (let idx = 0; idx < brandKeys.length; idx++) {
+    const key = brandKeys[idx];
+    if (idx > 0) await new Promise(r => setTimeout(r, 2000));
     const brandCfg = BRAND_SOURCES[key];
     const existingForBrand = [...deviceMap.values()].filter(
       d => (d.brand || '').toLowerCase() === brandCfg.brand.toLowerCase()
