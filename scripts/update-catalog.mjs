@@ -406,11 +406,9 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
   }
 
   const officialPages = await fetchOfficialPages(brandCfg.urls, brandCfg.domains, query);
-  const useSearchGrounding = ['1', 'true', 'yes'].includes(
-    (process.env.GEMINI_USE_SEARCH_GROUNDING || '').trim().toLowerCase()
-  );
+  const useSearchGrounding = (process.env.GEMINI_USE_SEARCH ?? 'true').trim().toLowerCase() !== 'false';
   if (!useSearchGrounding && !officialPages.length) {
-    console.warn(`Skipping Gemini call for ${brandCfg.brand}: direct fetch returned 0 pages and GEMINI_USE_SEARCH_GROUNDING is disabled (Free Tier does not support google_search grounding).`);
+    console.warn(`Skipping Gemini call for ${brandCfg.brand}: direct fetch returned 0 pages and GEMINI_USE_SEARCH is false.`);
     return [];
   }
   const siteFilters = brandCfg.domains.map(d => `site:${d}`).join(' OR ');
@@ -436,6 +434,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
     '- Return ONLY a valid JSON array (no markdown outside JSON, no prose)' + (batchLimit === Infinity ? '' : ` of up to ${batchLimit} objects`) + '.',
     '- NEVER invent or guess a value. Return null for ANY field not explicitly found on the official manufacturer page.',
     '- Attach the exact official `sourceUrl` (`https://...`) for every record.',
+    '- If a device already exists in the list, reuse its exact id.',
     '- Generate `visuals` (`frameColor` hex, `backColor` hex, `screenWallpaperGradient` [c1, c2] hexes, and `lenses`: 1|2|3 for phones/tablets or 0 for laptops) from the official color names and camera setup.',
     '',
     `Existing ${brandCfg.brand} devices in catalog:`,
@@ -467,7 +466,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
 
   const primaryModel = (process.env.GEMINI_MODEL || '').trim() || 'gemini-4-hydrogen';
   const fallbackModel = (process.env.GEMINI_FALLBACK_MODEL || '').trim() || 'gemini-3.5-flash-lite';
-  const generationConfig = { maxOutputTokens: 8192 };
+  const generationConfig = { maxOutputTokens: 32768 };
   const thinkingLevel = (process.env.GEMINI_THINKING_LEVEL ?? 'low').trim().toLowerCase();
   if (thinkingLevel && thinkingLevel !== 'none' && thinkingLevel !== 'off') {
     generationConfig.thinkingConfig = { thinkingLevel };
@@ -495,6 +494,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
   let usedModel = primaryModel;
   let res = null;
   let lastErrText = '';
+  const statusByModel = new Map();
 
   outer:
   for (const modelName of modelsToTry) {
@@ -509,6 +509,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
           res = await requestModel(modelName, withSearch);
         } catch (err) {
           res = null;
+          statusByModel.set(modelName, 'error');
           lastErrText = err?.message || String(err);
           console.warn(`Gemini "${modelName}"${withSearch ? ' (+search)' : ''} request error: ${lastErrText}`);
           if (attempt === 1) {
@@ -517,6 +518,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
           }
           break;
         }
+        statusByModel.set(modelName, res.status);
         if (res.ok) break outer;
 
         lastErrText = await res.text();
@@ -538,6 +540,11 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
   }
 
   if (!res || !res.ok) {
+    if (modelsToTry.length && modelsToTry.every(m => statusByModel.get(m) === 429)) {
+      const quotaErr = new Error('Gemini quota exhausted for both models; try again after the quota resets or use a new API key');
+      quotaErr.noStack = true;
+      throw quotaErr;
+    }
     throw new Error(`Gemini API failed using model "${usedModel}" (${res?.status ?? 'unknown'}): ${lastErrText}`);
   }
 
@@ -872,7 +879,11 @@ async function main() {
 const isDirectRun = process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url);
 if (isDirectRun) {
   main().catch(err => {
-    console.error(err);
+    if (err?.noStack) {
+      console.error(err.message);
+    } else {
+      console.error(err);
+    }
     process.exit(1);
   });
 }

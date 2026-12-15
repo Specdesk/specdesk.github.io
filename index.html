@@ -241,27 +241,42 @@ function normalizeDevice(raw){
 }
 
 async function loadDevices(){
- if(!FIREBASE_CONFIG){dataSource='mock';dataNote='Add your config in firebase-config.js to connect.';return sortDevices(MOCK)}
  try{
-  const firestore=await getDb();
-  const snap=await FS.getDocs(FS.collection(firestore,'devices'));
-  const list=snap.docs.map(d=>normalizeDevice({id:d.id,...d.data()}));
-  if(list.length){
-   const byId=new Map(MOCK.map(d=>[d.id,d]));
-   for(const d of list)byId.set(d.id,d);
-   const merged=sortDevices([...byId.values()]);
-   const extra=merged.length-list.length;
-   dataSource='firestore';
-   dataNote=`Loaded ${list.length} devices from Firestore`+(extra>0?` (+${extra} local pending sync in seed.html).`:'.');
-   return merged;
+  const res=await fetch('./devices.json',{cache:'no-store'});
+  if(res.ok){
+   const raw=await res.json();
+   if(Array.isArray(raw)&&raw.length){
+    dataSource='json';
+    dataNote=`Loaded ${raw.length} devices from devices.json.`;
+    return sortDevices(raw.map(normalizeDevice));
+   }
+   console.warn('devices.json empty, trying Firestore');
+  }else{
+   console.warn(`devices.json unavailable (HTTP ${res.status}), trying Firestore`);
   }
-  dataSource='empty';dataNote='Firestore `devices` collection is empty — showing mock data. Open seed.html to populate it.';
-  return sortDevices(MOCK);
  }catch(e){
-  console.warn('Firestore unavailable, using mock data',e);
-  dataSource='error';dataNote=`Firestore error (${e.code||e.message||'unavailable'}) — showing mock data.`;
-  return sortDevices(MOCK);
+  console.warn('devices.json unavailable, trying Firestore',e);
  }
+ if(FIREBASE_CONFIG){
+  try{
+   const firestore=await getDb();
+   const snap=await FS.getDocs(FS.collection(firestore,'devices'));
+   const list=snap.docs.map(d=>normalizeDevice({id:d.id,...d.data()}));
+   if(list.length){
+    dataSource='firestore';
+    dataNote=`Loaded ${list.length} devices from Firestore.`;
+    return sortDevices(list);
+   }
+   console.warn('Firestore devices collection empty, using built-in mock list');
+  }catch(e){
+   console.warn('Firestore unavailable, using built-in mock list',e);
+  }
+ }else{
+  console.warn('Firebase config missing, using built-in mock list');
+ }
+ dataSource='mock';
+ dataNote=`Loaded ${MOCK.length} devices from built-in mock list.`;
+ return sortDevices(MOCK.map(normalizeDevice));
 }
 
 /* ============ UI STATE ============ */
@@ -278,16 +293,17 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 let DEVICES=[],sel=[],cat='all',query='',diffOnly=false;const closed=new Set();
 const grad=d=>`linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
 const nm=d=>`${d.brand} ${d.name}`;
-const price=d=>d.priceInr!=null?'₹'+Number(d.priceInr).toLocaleString('en-IN'):d.priceUsd!=null?'$'+Number(d.priceUsd).toLocaleString():'Price TBA';
+const fmtPrice=v=>{if(v==null||v==='')return 'Price not listed';const n=Number(v);return Number.isFinite(n)&&n>0?'₹'+n.toLocaleString('en-IN'):'Price not listed'};
+const price=d=>fmtPrice(d?.priceInr);
 const catLabel={phone:'Phone',tablet:'Tablet',laptop:'Laptop'};
 
 /* ============ SPEC MATRIX ============ */
-const U=(v,u)=>v==null?'—':v.toLocaleString()+(u||'');
+const U=(v,u)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString()+(u||'');
 const SECTIONS=[
  {t:'Display',rows:[
   {l:'Size',n:d=>d.specs.display.sizeInches,u:' in',b:1},
   {l:'Panel',s:d=>d.specs.display.type},
-  {l:'Resolution',s:d=>d.specs.display.resolution,n:d=>String(d.specs.display.resolution).split('x').reduce((a,c)=>a*c,1),b:1},
+  {l:'Resolution',s:d=>d.specs.display.resolution,n:d=>d.specs.display.resolution?String(d.specs.display.resolution).split('x').reduce((a,c)=>a*Number(c),1):null,b:1},
   {l:'Refresh rate',n:d=>d.specs.display.refreshHz,u:' Hz',b:1},
   {l:'Peak brightness',n:d=>d.specs.display.peakNits,u:' nits',b:1}]},
  {t:'Performance',rows:[
@@ -303,7 +319,7 @@ const SECTIONS=[
   {l:'Frame material',s:d=>d.specs.build?.frameMaterial},
   {l:'Water & dust rating',s:d=>d.specs.build?.ip}]},
  {t:'Battery & charging',rows:[
-  {l:'Capacity',s:d=>d.specs.battery.capacity,n:d=>parseFloat(String(d.specs.battery.capacity).replace(/,/g,'')),b:1,k:d=>String(d.specs.battery.capacity).replace(/[\d.,\s]/g,'')},
+  {l:'Capacity',s:d=>d.specs.battery.capacity,n:d=>d.specs.battery.capacity?parseFloat(String(d.specs.battery.capacity).replace(/,/g,'')):null,b:1,k:d=>String(d.specs.battery.capacity).replace(/[\d.,\s]/g,'')},
   {l:'Wired charging',n:d=>d.specs.battery.wiredWatts,u:' W',b:1},
   {l:'Wireless charging',n:d=>d.specs.battery.wirelessWatts,u:' W',b:1,z:1}]},
  {t:d=>d.every(x=>x.category==='laptop')?'Ports & webcam':d.every(x=>x.category!=='laptop')?'Cameras':'Cameras & ports',rows:[
@@ -326,16 +342,18 @@ function renderMatrix(){
   for(const r of S.rows){
    const txt=sel.map(d=>cellText(r,d));
    if(diffOnly&&sel.length>1&&new Set(txt).size===1)continue;
-   const ns=r.n?sel.map(d=>r.n(d)):[];
-   const ok=r.b&&sel.length>1&&ns.every(v=>v!=null&&!isNaN(v))&&(!r.k||new Set(sel.map(r.k)).size===1)&&(!r.c||new Set(sel.map(d=>d.category)).size===1);
-   const best=ok?(r.b>0?Math.max(...ns):Math.min(...ns)):null;
-   const worst=ok?(r.b>0?Math.min(...ns):Math.max(...ns)):null;
-   const tie=ok&&ns.every(v=>v===ns[0]);
+   const ns=r.n?sel.map(d=>{const v=r.n(d);return v==null||v===''||!Number.isFinite(Number(v))?null:Number(v)}):[];
+   const valid=ns.map((v,i)=>({v,i})).filter(x=>x.v!=null&&(!r.z||x.v>0));
+   const ok=Boolean(r.b&&valid.length>1&&(!r.k||new Set(valid.map(x=>r.k(sel[x.i]))).size===1)&&(!r.c||new Set(valid.map(x=>sel[x.i].category)).size===1));
+   const best=ok?(r.b>0?Math.max(...valid.map(x=>x.v)):Math.min(...valid.map(x=>x.v))):null;
+   const worst=ok?(r.b>0?Math.min(...valid.map(x=>x.v)):Math.max(...valid.map(x=>x.v))):null;
+   const tie=ok&&valid.every(x=>x.v===valid[0].v);
    rows+=`<div class="row"><div class="rl">${r.l}</div>`+sel.map((d,i)=>{
-    const win=ok&&!tie&&ns[i]===best&&best!==0;
-    const lose=ok&&!tie&&ns[i]===worst&&ns[i]!==best;
-    const w=ok&&ns[i]>0?Math.round((r.b>0?ns[i]/best:best/ns[i])*100):0;
-    return `<div class="cell ${win?'win':lose?'lose':''}"><span>${esc(txt[i])}</span>${ok?`<div class="bar"><i style="width:${w}%"></i></div>`:''}</div>`;
+    const hasVal=ns[i]!=null&&(!r.z||ns[i]>0);
+    const win=ok&&hasVal&&!tie&&ns[i]===best&&best!==0;
+    const lose=ok&&hasVal&&!tie&&ns[i]===worst&&ns[i]!==best;
+    const w=ok&&hasVal&&ns[i]>0&&best>0?Math.round((r.b>0?ns[i]/best:best/ns[i])*100):0;
+    return `<div class="cell ${win?'win':lose?'lose':''}"><span>${esc(txt[i])}</span>${ok&&hasVal?`<div class="bar"><i style="width:${w}%"></i></div>`:''}</div>`;
    }).join('')+'</div>';
   }
   if(rows)h+=`<details data-s="${esc(title)}" ${closed.has(title)?'':'open'}><summary>${esc(title)}</summary>${rows}</details>`;
@@ -357,9 +375,9 @@ const RANK_CATS=[
   meta:d=>`${d.releaseYear||''} · ${d.specs.performance.ramGb||'—'}GB · ${d.specs.build?.ip||'—'}`},
  {title:'Multitasking',score:d=>(d.specs.performance.ramGb||0)*18+(d.specs.display.sizeInches||6)*18+(d.specs.display.refreshHz||60)*0.6+(d.specs.performance.storageGb||0)/16+(d.specs.performance.benchmarkScore||0)/30000,
   meta:d=>`${d.specs.performance.ramGb||'—'}GB RAM · ${d.specs.display.sizeInches||'—'}"`},
- {title:'Value for money',score:d=>{if(!d.priceInr||d.priceInr<=0)return -1;
+ {title:'Value for money',score:d=>{const p=Number(d.priceInr);if(d.priceInr==null||!Number.isFinite(p)||p<=0)return -1;
   const specPts=(d.specs.display.refreshHz||60)*1.2+(d.specs.performance.ramGb||4)*10+(d.specs.performance.storageGb||64)/8+mah(d)/60+(d.visuals.lenses||1)*15+((d.releaseYear||2020)-2020)*10;
-  return specPts/(d.priceInr/10000)},
+  return specPts/(p/10000)},
   meta:d=>`${d.specs.performance.ramGb||'—'}GB/${d.specs.performance.storageGb||'—'}GB · ${d.specs.display.refreshHz||60}Hz`}
 ];
 function renderRankings(){
@@ -443,7 +461,7 @@ async function loadUserCloud(uid){
  }catch(e){/* users collection rules optional */}
 }
 function renderSettings(){
- const srcLabel={mock:'Mock data',firestore:'Firestore (live)',empty:'Mock data (Firestore empty)',error:'Mock data (Firestore fallback)'}[dataSource]||'Mock data';
+ const srcLabel={json:'devices.json (synced)',firestore:'Firestore (live)',mock:'Built-in mock list'}[dataSource]||'Built-in mock list';
  $('#setBody').innerHTML=`<p class="lbl">Theme</p><div class="themes">${THEMES.map(t=>`<button class="theme" data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme===t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${t.name}</button>`).join('')}</div>
  <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff?'checked':''}>Show differences only by default</label>
  <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember?'checked':''}>Remember the devices I picked</label>
@@ -460,25 +478,34 @@ function renderLogin(){
  b.innerHTML=`<p class="note">Firebase isn't connected yet, so this makes a profile that is saved only in this browser. There is no password. Add your config in <code>firebase-config.js</code> to turn on real accounts.</p>
   <input class="fld" id="demoName" placeholder="Your name" aria-label="Your name"><button class="btn primary" data-act="demo">Continue</button><p id="authMsg" role="alert"></p>`;
 }
-const authErr=e=>({
- 'auth/invalid-credential':'Wrong email or password.',
- 'auth/user-not-found':'No account found with that email.',
- 'auth/wrong-password':'Wrong password.',
- 'auth/email-already-in-use':'That email already has an account. Try logging in.',
- 'auth/weak-password':'Password must be at least 6 characters.',
- 'auth/popup-closed-by-user':'The sign-in window was closed.',
- 'auth/popup-blocked':'Pop-up was blocked by the browser. Allow pop-ups for this site.',
- 'auth/invalid-email':'That email address looks wrong.',
- 'auth/operation-not-allowed':'Enable this sign-in provider in Firebase Console -> Authentication -> Sign-in method.',
- 'auth/unauthorized-domain':'Add this domain (e.g. localhost) under Firebase Console -> Authentication -> Settings -> Authorized domains.',
- 'auth/network-request-failed':'Network error while contacting Firebase.'
-}[e.code]||'Could not sign in. Check that Authentication is enabled in your Firebase project.');
+const popupErr=e=>{
+ const c=e?.code||'';
+ if(c==='auth/popup-closed-by-user')return '';
+ if(c==='auth/popup-blocked')return 'Allow popups for this site and try again.';
+ if(c==='auth/unauthorized-domain')return "This website's address is not on Firebase's Authorized domains list.";
+ return c?`Login failed (${c})`:'Login failed';
+};
+const authErr=e=>{
+ const c=e?.code||'';
+ if(c==='auth/popup-closed-by-user')return '';
+ return ({
+  'auth/invalid-credential':'Wrong email or password.',
+  'auth/user-not-found':'No account found with that email.',
+  'auth/wrong-password':'Wrong password.',
+  'auth/email-already-in-use':'That email already has an account. Try logging in.',
+  'auth/weak-password':'Password must be at least 6 characters.',
+  'auth/popup-blocked':'Allow popups for this site and try again.',
+  'auth/invalid-email':'That email address looks wrong.',
+  'auth/operation-not-allowed':'Enable this sign-in provider in Firebase Console -> Authentication -> Sign-in method.',
+  'auth/unauthorized-domain':"This website's address is not on Firebase's Authorized domains list.",
+  'auth/network-request-failed':'Network error while contacting Firebase.'
+ }[c]||(c?`Login failed (${c})`:'Login failed'));
+};
 async function authAction(a){
  const say=t=>{const m=$('#authMsg');if(m)m.textContent=t};
  try{
   if(a==='demo'){const n=$('#demoName').value.trim();if(!n)return say('Enter a name to continue.');user={name:n,demo:true};store.set('user',user)}
   else if(a==='logout'){if(auth)await A.signOut(auth);user=null;store.set('user',null)}
-  else if(a==='google'){const cred=await A.signInWithPopup(auth,new A.GoogleAuthProvider());if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email}}
   else{const em=$('#em').value.trim(),pw=$('#pw').value;if(!em||pw.length<6)return say('Enter your email and a password of at least 6 characters.');
    const cred=await(a==='email-login'?A.signInWithEmailAndPassword(auth,em,pw):A.createUserWithEmailAndPassword(auth,em,pw));
    if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email}}
@@ -504,6 +531,14 @@ document.addEventListener('click',e=>{
  else if(a==='settings'){renderSettings();$('#setDlg').showModal()}
  else if(a==='theme'){cfg.theme=t.dataset.v;saveCfg();saveUserCloud();applyCfg();renderSettings()}
  else if(a==='reset'){cfg={...DEF};saveCfg();saveUserCloud();applyCfg();diffOnly=cfg.diff;stage&&stage.auto(false);renderSettings();update()}
+ else if(a==='google'){
+  const say=m=>{const el=$('#authMsg');if(el)el.textContent=m};
+  say('');
+  A.signInWithPopup(auth,new A.GoogleAuthProvider()).then(cred=>{
+   if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email};
+   renderAuth();$('#loginDlg').close();
+  }).catch(err=>say(popupErr(err)));
+ }
  else authAction(a);
 });
 document.addEventListener('change',e=>{

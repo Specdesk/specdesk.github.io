@@ -863,6 +863,4140 @@ export const MOCK = [
     "releaseYear": 2026
   },
   {
+    "id": "oppo-a6-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 216
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-a6-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6 Pro 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 216
+    },
+    "visuals": {
+      "frameColor": "#705849",
+      "backColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-a6c",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6c",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.5,
+      "widthMm": 78.2,
+      "thicknessMm": 9,
+      "weightGrams": 215
+    },
+    "visuals": {
+      "frameColor": "#705849",
+      "backColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 900
+      },
+      "performance": {
+        "chipset": "UNISOC T7250",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP camera, 5MP front, 15W charging, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6c/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-a6s-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6s 5G",
+    "releaseYear": 2026,
+    "priceInr": 18999,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 212
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "backColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 5MP front, 45W SUPERVOOC, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6s-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-f33-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F33 5G",
+    "releaseYear": 2026,
+    "priceInr": 31999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 75,
+      "thicknessMm": 8,
+      "weightGrams": 189
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "AMOLED",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6360 MAX",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-f33-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F33 Pro 5G",
+    "releaseYear": 2026,
+    "priceInr": 37999,
+    "dimensions": {
+      "heightMm": 158.4,
+      "widthMm": 75.2,
+      "thicknessMm": 8.3,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#5b6472",
+      "backColor": "#5b6472",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "AMOLED",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6360 MAX",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-f35-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F35 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 159.1,
+      "widthMm": 75.8,
+      "thicknessMm": 8.8,
+      "weightGrams": 205
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "AMOLED flexible screen",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6360 MAX",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f35-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-f35-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F35 Pro 5G",
+    "releaseYear": 2026,
+    "priceInr": 45999,
+    "dimensions": {
+      "heightMm": 162.6,
+      "widthMm": 77.6,
+      "thicknessMm": 8.4,
+      "weightGrams": 210
+    },
+    "visuals": {
+      "frameColor": "#705849",
+      "backColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "AMOLED flexible screen",
+        "resolution": "2772x1272",
+        "refreshHz": 144,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7360 MAX",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f35-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-find-x10",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X10",
+    "releaseYear": 2026,
+    "priceInr": 139999,
+    "dimensions": {
+      "heightMm": 156.5,
+      "widthMm": 74.3,
+      "thicknessMm": 8.4,
+      "weightGrams": 216
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED flexible screen",
+        "resolution": "2768x1272",
+        "refreshHz": 144,
+        "peakNits": 2000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9600M",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10/specs/",
+    "updatedAt": "2026-12-12T17:01:40.083Z"
+  },
+  {
+    "id": "oppo-find-x10-pro-max",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X10 Pro Max",
+    "releaseYear": 2026,
+    "priceInr": 199999,
+    "dimensions": {
+      "heightMm": 161.3,
+      "widthMm": 76.6,
+      "thicknessMm": 8.4,
+      "weightGrams": 233
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "AMOLED flexible screen",
+        "resolution": "2772x1272",
+        "refreshHz": 144,
+        "peakNits": 2000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9600 Pro",
+        "ramGb": 12,
+        "storageGb": 512,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/",
+    "updatedAt": "2026-12-12T17:01:40.083Z"
+  },
+  {
+    "id": "oppo-find-x9-ultra",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X9 Ultra",
+    "releaseYear": 2026,
+    "priceInr": 169999,
+    "dimensions": {
+      "heightMm": 163.2,
+      "widthMm": 77,
+      "thicknessMm": 8.7,
+      "weightGrams": 235
+    },
+    "visuals": {
+      "frameColor": "#d97b48",
+      "backColor": "#d97b48",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.82,
+        "type": "AMOLED",
+        "resolution": "3168x1440",
+        "refreshHz": 144,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite Gen 5 Mobile Platform",
+        "ramGb": 12,
+        "storageGb": 512,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7050 mAh",
+        "wiredWatts": 100,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP camera, 50MP front, 100W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-ultra/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-find-x9s",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X9s",
+    "releaseYear": 2026,
+    "priceInr": 79999,
+    "dimensions": {
+      "heightMm": 157,
+      "widthMm": 73.9,
+      "thicknessMm": 8,
+      "weightGrams": 202
+    },
+    "visuals": {
+      "frameColor": "#5b6472",
+      "backColor": "#5b6472",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9500s",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7025 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.1, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9s/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-k14-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K14 5G",
+    "releaseYear": 2026,
+    "priceInr": 17999,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 216
+    },
+    "visuals": {
+      "frameColor": "#7aa6d6",
+      "backColor": "#7aa6d6",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-k14-lite",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K14 Lite",
+    "releaseYear": 2026,
+    "priceInr": 16999,
+    "dimensions": {
+      "heightMm": 166.5,
+      "widthMm": 78.2,
+      "thicknessMm": 9,
+      "weightGrams": 215
+    },
+    "visuals": {
+      "frameColor": "#705849",
+      "backColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 900
+      },
+      "performance": {
+        "chipset": "UNISOC T7250",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP camera, 5MP front, 15W charging, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-lite/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-k14-plus-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K14 Plus 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.6,
+      "widthMm": 77.6,
+      "thicknessMm": 8.4,
+      "weightGrams": 207
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "AMOLED flexible screen",
+        "resolution": "2772x1272",
+        "refreshHz": 144,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7360 MAX",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 45W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-k14x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K14x 5G",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 212
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "backColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 5MP front, 45W SUPERVOOC, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-reno15-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno15 5G",
+    "releaseYear": 2026,
+    "priceInr": 45999,
+    "dimensions": {
+      "heightMm": 158,
+      "widthMm": 74.8,
+      "thicknessMm": 7.8,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "Corning® Gorilla® GG7i Glass+AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-reno15-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno15 Pro 5G",
+    "releaseYear": 2026,
+    "priceInr": 67999,
+    "dimensions": {
+      "heightMm": 161.3,
+      "widthMm": 76.5,
+      "thicknessMm": 7.7,
+      "weightGrams": 205
+    },
+    "visuals": {
+      "frameColor": "#d6b67b",
+      "backColor": "#d6b67b",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "Corning® Gorilla® Glass+AMOLED",
+        "resolution": "2772x1272",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-reno15-pro-mini-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno15 Pro Mini 5G",
+    "releaseYear": 2026,
+    "priceInr": 59999,
+    "dimensions": {
+      "heightMm": 151.2,
+      "widthMm": 72.4,
+      "thicknessMm": 8,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.32,
+        "type": "Corning® Gorilla® Glass 7i+AMOLED",
+        "resolution": "2640x1216",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6200 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro-mini/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-reno15c-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno15c 5G",
+    "releaseYear": 2026,
+    "priceInr": 34999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 74.9,
+      "thicknessMm": 8.1,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "Corning® Gorilla® Glass+AMOLED",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 6 Gen 1 Mobile Platform",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15c/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z"
+  },
+  {
+    "id": "oppo-reno16-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno16 5G",
+    "releaseYear": 2026,
+    "priceInr": 65999,
+    "dimensions": {
+      "heightMm": 151.2,
+      "widthMm": 72.4,
+      "thicknessMm": 8.2,
+      "weightGrams": 193
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "backColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.32,
+        "type": "Crystal Guard+AMOLED",
+        "resolution": "2640x1216",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6700 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-reno16c-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno16c 5G",
+    "releaseYear": 2026,
+    "priceInr": 52999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 74.9,
+      "thicknessMm": 8.6,
+      "weightGrams": 197
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "backColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "Crystal Guard+AMOLED",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16-c/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z"
+  },
+  {
+    "id": "oppo-a5-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A5 5G",
+    "releaseYear": 2025,
+    "priceInr": 15499,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#6a9e8b",
+      "backColor": "#6a9e8b",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP65",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP65"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.073Z"
+  },
+  {
+    "id": "oppo-a5-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A5 Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": 17999,
+    "dimensions": {
+      "heightMm": 164.8,
+      "widthMm": 75.5,
+      "thicknessMm": 7.8,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#7aa6d6",
+      "backColor": "#7aa6d6",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5800 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.073Z"
+  },
+  {
+    "id": "oppo-a5x",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A5x",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76.2,
+      "thicknessMm": 8,
+      "weightGrams": 193
+    },
+    "visuals": {
+      "frameColor": "#2c4670",
+      "backColor": "#2c4670",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 90,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Snapdragon 6s 4G Gen 1 Mobile Platform",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP camera, 5MP front, 45W SUPERVOOC, IP65",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.0, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP65"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-a5x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A5x 5G",
+    "releaseYear": 2025,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76.2,
+      "thicknessMm": 8,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP camera, 5MP front, 45W SUPERVOOC, IP65",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP65"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.074Z"
+  },
+  {
+    "id": "oppo-a6x",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6x",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 210
+    },
+    "visuals": {
+      "frameColor": "#6a9e8b",
+      "backColor": "#6a9e8b",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon685 Mobile Platform",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP dual camera, 5MP front, IP64",
+        "portsOrSensors": "Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-a6x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A6x 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 166.6,
+      "widthMm": 78.5,
+      "thicknessMm": 8.6,
+      "weightGrams": 212
+    },
+    "visuals": {
+      "frameColor": "#6a9e8b",
+      "backColor": "#6a9e8b",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "refreshHz": 120,
+        "peakNits": 1125
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP camera, 5MP front, 45W SUPERVOOC, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-f29-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F29 5G",
+    "releaseYear": 2025,
+    "priceInr": 23999,
+    "dimensions": {
+      "heightMm": 161.6,
+      "widthMm": 74.5,
+      "thicknessMm": 7.7,
+      "weightGrams": 185
+    },
+    "visuals": {
+      "frameColor": "#7aa6d6",
+      "backColor": "#7aa6d6",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 6 Gen 1",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 45W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-f29-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F29 Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": 27999,
+    "dimensions": {
+      "heightMm": 161.5,
+      "widthMm": 74.9,
+      "thicknessMm": 7.6,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-f31-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F31 5G",
+    "releaseYear": 2025,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 75,
+      "thicknessMm": 8,
+      "weightGrams": 185
+    },
+    "visuals": {
+      "frameColor": "#2c4670",
+      "backColor": "#2c4670",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "AGC DT-Star D+",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-f31-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F31 Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": 26999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 75,
+      "thicknessMm": 8,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.57,
+        "type": "AMOLED",
+        "resolution": "2372x1080",
+        "refreshHz": 120,
+        "peakNits": 1400
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-f31-pro-plus-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F31 Pro+ 5G",
+    "releaseYear": 2025,
+    "priceInr": 32999,
+    "dimensions": {
+      "heightMm": 163.1,
+      "widthMm": 77.6,
+      "thicknessMm": 7.7,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "AMOLED (BOE Q10)",
+        "resolution": "2800x1280",
+        "refreshHz": 120,
+        "peakNits": 1600
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 7 Gen 3 CPU @2.63GHz",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-plus-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-find-x9",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X9",
+    "releaseYear": 2025,
+    "priceInr": 74999,
+    "dimensions": {
+      "heightMm": 157,
+      "widthMm": 73.9,
+      "thicknessMm": 8,
+      "weightGrams": 203
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9500",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7025 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-find-x9-pro",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X9 Pro",
+    "releaseYear": 2025,
+    "priceInr": 109999,
+    "dimensions": {
+      "heightMm": 161.3,
+      "widthMm": 76.5,
+      "thicknessMm": 8.3,
+      "weightGrams": 224
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "AMOLED",
+        "resolution": "2772x1272",
+        "refreshHz": 120,
+        "peakNits": 1800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9500",
+        "ramGb": 16,
+        "storageGb": 512,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-k13-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K13 5G",
+    "releaseYear": 2025,
+    "priceInr": 17999,
+    "dimensions": {
+      "heightMm": 163.2,
+      "widthMm": 76.1,
+      "thicknessMm": 8.5,
+      "weightGrams": 208
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "Rigid AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 6 Gen 4",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP65",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP65"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-k13-turbo-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K13 Turbo 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.8,
+      "widthMm": 77.2,
+      "thicknessMm": 8.3,
+      "weightGrams": 207
+    },
+    "visuals": {
+      "frameColor": "#5b6472",
+      "backColor": "#5b6472",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "DT-Star D+, AMOLED (BOE B23)",
+        "resolution": "2800x1280",
+        "refreshHz": 120,
+        "peakNits": 1600
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP66"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-k13-turbo-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K13 Turbo Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 162.8,
+      "widthMm": 77.2,
+      "thicknessMm": 8.3,
+      "weightGrams": 208
+    },
+    "visuals": {
+      "frameColor": "#5b6472",
+      "backColor": "#5b6472",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "DT-Star D+, AMOLED (BOE B23)",
+        "resolution": "2800x1280",
+        "refreshHz": 120,
+        "peakNits": 1600
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 8s Gen 4 Mobile Platform",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP66"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z"
+  },
+  {
+    "id": "oppo-k13x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K13x 5G",
+    "releaseYear": 2025,
+    "priceInr": 11999,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP65",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP65"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno13-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno13 5G",
+    "releaseYear": 2025,
+    "priceInr": 37999,
+    "dimensions": {
+      "heightMm": 157.9,
+      "widthMm": 74.7,
+      "thicknessMm": 7.2,
+      "weightGrams": 181
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8350",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5600 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno13-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno13 Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": 49999,
+    "dimensions": {
+      "heightMm": 162.7,
+      "widthMm": 76.6,
+      "thicknessMm": 7.6,
+      "weightGrams": 195
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.83,
+        "type": "AMOLED",
+        "resolution": "2800x1272",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8350",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5800 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno14-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno14 5G",
+    "releaseYear": 2025,
+    "priceInr": 37999,
+    "dimensions": {
+      "heightMm": 157.9,
+      "widthMm": 74.7,
+      "thicknessMm": 7.4,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8350",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno14-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno14 Pro 5G",
+    "releaseYear": 2025,
+    "priceInr": 49999,
+    "dimensions": {
+      "heightMm": 163.3,
+      "widthMm": 76.9,
+      "thicknessMm": 7.5,
+      "weightGrams": 201
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.83,
+        "type": "AMOLED",
+        "resolution": "2800x1272",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "6200 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-a3-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A3 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76,
+      "thicknessMm": 7.7,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#2c4670",
+      "backColor": "#2c4670",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5100 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP camera, 5MP front, 45W SUPERVOOC, IP54",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.072Z"
+  },
+  {
+    "id": "oppo-a3-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A3 Pro 5G",
+    "releaseYear": 2024,
+    "priceInr": 17999,
+    "dimensions": {
+      "heightMm": 165.8,
+      "widthMm": 76.1,
+      "thicknessMm": 7.7,
+      "weightGrams": 186
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5100 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.072Z"
+  },
+  {
+    "id": "oppo-a3x",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A3x",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.8,
+      "widthMm": 76.1,
+      "thicknessMm": 7.7,
+      "weightGrams": 186
+    },
+    "visuals": {
+      "frameColor": "#a82c38",
+      "backColor": "#a82c38",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 90,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 6s 4G Gen1",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5100 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "8MP camera, 5MP front, IP54",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x/specs/",
+    "updatedAt": "2026-12-12T17:01:40.073Z"
+  },
+  {
+    "id": "oppo-a3x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A3x 5G",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76,
+      "thicknessMm": 7.7,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5100 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "8MP camera, 5MP front, 45W SUPERVOOC, IP54",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.072Z"
+  },
+  {
+    "id": "oppo-f27-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F27 5G",
+    "releaseYear": 2024,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 163.1,
+      "widthMm": 75.8,
+      "thicknessMm": 7.8,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#6a9e8b",
+      "backColor": "#6a9e8b",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "Flat OLED",
+        "resolution": "2400x1080",
+        "refreshHz": 120,
+        "peakNits": 2100
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 32MP front, 45W SUPERVOOC, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-f27-pro-plus-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F27 Pro+ 5G",
+    "releaseYear": 2024,
+    "priceInr": 27999,
+    "dimensions": {
+      "heightMm": 162.7,
+      "widthMm": 74.3,
+      "thicknessMm": 7.9,
+      "weightGrams": 177
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D Curved AMOLED Screen",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 950
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7050",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 67,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP dual camera, 8MP front, 67W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-pro-plus-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-find-x8",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X8",
+    "releaseYear": 2024,
+    "priceInr": 69999,
+    "dimensions": {
+      "heightMm": 157.4,
+      "widthMm": 74.3,
+      "thicknessMm": 7.9,
+      "weightGrams": 193
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256",
+        "refreshHz": 120,
+        "peakNits": 4500
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9400",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5630 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 6, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-find-x8-pro",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find X8 Pro",
+    "releaseYear": 2024,
+    "priceInr": 99999,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 76.7,
+      "thicknessMm": 8.2,
+      "weightGrams": 215
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.78,
+        "type": "AMOLED",
+        "resolution": "2780x1264",
+        "refreshHz": 120,
+        "peakNits": 4500
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9400",
+        "ramGb": 16,
+        "storageGb": 512,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5910 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": 50
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP camera, 32MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "Wi-Fi 7, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.077Z"
+  },
+  {
+    "id": "oppo-k12x-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K12x 5G",
+    "releaseYear": 2024,
+    "priceInr": 12999,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76,
+      "thicknessMm": 7.7,
+      "weightGrams": 186
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "backColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "LCD",
+        "resolution": "1604x720",
+        "refreshHz": 120,
+        "peakNits": 1000
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5100 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP dual camera, 8MP front, 45W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k12x-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno11-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno11 5G",
+    "releaseYear": 2024,
+    "priceInr": 29999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 74.3,
+      "thicknessMm": 7.9,
+      "weightGrams": 182
+    },
+    "visuals": {
+      "frameColor": "#6a9e8b",
+      "backColor": "#6a9e8b",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D flexible AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7050",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 67,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 67W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno11/specs/",
+    "updatedAt": "2026-12-12T17:01:40.083Z"
+  },
+  {
+    "id": "oppo-reno11-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno11 Pro 5G",
+    "releaseYear": 2024,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 74.1,
+      "thicknessMm": 7.6,
+      "weightGrams": 181
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "AMOLED curved screen",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 950
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8200",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4600 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno11-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.083Z"
+  },
+  {
+    "id": "oppo-reno12-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno12 5G",
+    "releaseYear": 2024,
+    "priceInr": 32999,
+    "dimensions": {
+      "heightMm": 161.4,
+      "widthMm": 74.1,
+      "thicknessMm": 7.6,
+      "weightGrams": 177
+    },
+    "visuals": {
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D Flexible AMOLED with two curved edges of equal height",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 600
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno12/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno12-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno12 Pro 5G",
+    "releaseYear": 2024,
+    "priceInr": 36999,
+    "dimensions": {
+      "heightMm": 161.4,
+      "widthMm": 74.8,
+      "thicknessMm": 7.4,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#705849",
+      "backColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Flexible AMOLED with four curved sides of equal height",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 600
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno12-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-a18",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A18",
+    "releaseYear": 2023,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 163.7,
+      "widthMm": 75,
+      "thicknessMm": 8.16,
+      "weightGrams": 188
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.56,
+        "type": "LCD",
+        "resolution": "1612x720",
+        "refreshHz": 60,
+        "peakNits": 720
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G85",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "8MP dual camera, 5MP front, IP5X",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP5X"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a18/specs/",
+    "updatedAt": "2026-12-12T17:01:40.069Z"
+  },
+  {
+    "id": "oppo-a78",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A78",
+    "releaseYear": 2023,
+    "priceInr": 17499,
+    "dimensions": {
+      "heightMm": 160,
+      "widthMm": 73.2,
+      "thicknessMm": 7.93,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.43,
+        "type": "AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": 430
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 67,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 67W SUPERVOOC, IP54",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a78/specs/",
+    "updatedAt": "2026-12-12T17:01:40.075Z"
+  },
+  {
+    "id": "oppo-a79-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A79 5G",
+    "releaseYear": 2023,
+    "priceInr": 19999,
+    "dimensions": {
+      "heightMm": 165.6,
+      "widthMm": 76,
+      "thicknessMm": 7.99,
+      "weightGrams": 193
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.72,
+        "type": "LCD (LTPS)",
+        "resolution": "2400x1080",
+        "refreshHz": 60,
+        "peakNits": 680
+      },
+      "performance": {
+        "chipset": "MT6833",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 33W SUPERVOOC, IPX4",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IPX4"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a79-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.075Z"
+  },
+  {
+    "id": "oppo-find-n2-flip",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find N2 Flip",
+    "releaseYear": 2023,
+    "priceInr": 89999,
+    "dimensions": {
+      "heightMm": 166.2,
+      "widthMm": 75.2,
+      "thicknessMm": 7.45,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "AMOLED",
+        "resolution": "2520x1080",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "Dimensity 9000+",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": 44,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 32MP front, 44W SUPERVOOC",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n2-flip/specs/",
+    "updatedAt": "2026-12-12T17:01:40.077Z"
+  },
+  {
+    "id": "oppo-find-n3-flip",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Find N3 Flip",
+    "releaseYear": 2023,
+    "priceInr": 94999,
+    "dimensions": {
+      "heightMm": 166.4,
+      "widthMm": 75.8,
+      "thicknessMm": 7.8,
+      "weightGrams": 198
+    },
+    "visuals": {
+      "frameColor": "#d6b67b",
+      "backColor": "#d6b67b",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "AMOLED",
+        "resolution": "2520x1080",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 9200",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": 44,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 44W SUPERVOOC",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n3-flip/specs/",
+    "updatedAt": "2026-12-12T17:01:40.077Z"
+  },
+  {
+    "id": "oppo-reno10-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno10 5G",
+    "releaseYear": 2023,
+    "priceInr": 32999,
+    "dimensions": {
+      "heightMm": 162.4,
+      "widthMm": 74.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 185
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7050",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 67,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP triple camera, 32MP front, 67W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno10-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno10 Pro 5G",
+    "releaseYear": 2023,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 74.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 185
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 778G (SDM778G)",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4600 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno10-pro-plus-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno10 Pro+ 5G",
+    "releaseYear": 2023,
+    "priceInr": 54999,
+    "dimensions": {
+      "heightMm": 162.9,
+      "widthMm": 74,
+      "thicknessMm": 8.28,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.74,
+        "type": "3D AMOLED",
+        "resolution": "2772x1240",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "Snapdragon 8+ Gen 1 Mobile Platform",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4700 mAh",
+        "wiredWatts": 100,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 100W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10-pro-plus/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno8-t-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno8 T 5G",
+    "releaseYear": 2023,
+    "priceInr": 29999,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 74.3,
+      "thicknessMm": 7.7,
+      "weightGrams": 171
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "3D flexible OLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 695 (SDM 695)",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4800 mAh",
+        "wiredWatts": 67,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "108MP triple camera, 32MP front, 67W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-t-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-a16e",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A16e",
+    "releaseYear": 2022,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164,
+      "widthMm": 75.4,
+      "thicknessMm": 7.85,
+      "weightGrams": 175
+    },
+    "visuals": {
+      "frameColor": "#eceff4",
+      "backColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.52,
+        "type": ": LCD",
+        "resolution": "1600x720",
+        "refreshHz": 60,
+        "peakNits": 480
+      },
+      "performance": {
+        "chipset": "P22",
+        "ramGb": 3,
+        "storageGb": 32,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4230 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP camera, 5MP front, IPX4",
+        "portsOrSensors": "Wi-Fi 2, Bluetooth v5.0, 3.5mm jack"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IPX4"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a16e/specs/",
+    "updatedAt": "2026-12-12T17:01:40.069Z"
+  },
+  {
+    "id": "oppo-a57",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A57",
+    "releaseYear": 2022,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 163.74,
+      "widthMm": 75.03,
+      "thicknessMm": 7.99,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.56,
+        "type": "LCD (a-Si)",
+        "resolution": "1612x720",
+        "refreshHz": 60,
+        "peakNits": 600
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G35",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP dual camera, 8MP front, 33W SUPERVOOC, IP5X",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP5X"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a57/specs/",
+    "updatedAt": "2026-12-12T17:01:40.073Z"
+  },
+  {
+    "id": "oppo-a76",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A76",
+    "releaseYear": 2022,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 75.7,
+      "thicknessMm": 8.4,
+      "weightGrams": 189
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.56,
+        "type": "LCD (A-Si)",
+        "resolution": "1612x720",
+        "refreshHz": 90,
+        "peakNits": 480
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP dual camera, 8MP front, 33W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a76/specs/",
+    "updatedAt": "2026-12-12T17:01:40.075Z"
+  },
+  {
+    "id": "oppo-a77s",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A77s",
+    "releaseYear": 2022,
+    "priceInr": 17999,
+    "dimensions": {
+      "heightMm": 163.74,
+      "widthMm": 75.03,
+      "thicknessMm": 7.99,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "frameColor": "#d97b48",
+      "backColor": "#d97b48",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.56,
+        "type": "LCD (a-Si)",
+        "resolution": "1612x720",
+        "refreshHz": 90,
+        "peakNits": 600
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 8MP front, 33W SUPERVOOC, IP5X",
+        "portsOrSensors": "USB-C, Bluetooth v5.0, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Fiberglass leather",
+        "ip": "IP5X"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a77s/specs/",
+    "updatedAt": "2026-12-12T17:01:40.075Z"
+  },
+  {
+    "id": "oppo-a96",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "A96",
+    "releaseYear": 2022,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 75.7,
+      "thicknessMm": 8.5,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "LCD (LTPS)",
+        "resolution": "2412x1080",
+        "refreshHz": 90,
+        "peakNits": 480
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 16MP front, 33W SUPERVOOC, IP5X",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP5X"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a96/specs/",
+    "updatedAt": "2026-12-12T17:01:40.075Z"
+  },
+  {
+    "id": "oppo-f21-pro",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F21 Pro",
+    "releaseYear": 2022,
+    "priceInr": 22999,
+    "dimensions": {
+      "heightMm": 159.9,
+      "widthMm": 73.2,
+      "thicknessMm": 7.5,
+      "weightGrams": 175
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.43,
+        "type": "AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": 430
+      },
+      "performance": {
+        "chipset": "Snapdragon 680",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP triple camera, 32MP front, 33W SUPERVOOC, IPX4",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Fiberglass leather",
+        "ip": "IPX4"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-f21-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "F21 Pro 5G",
+    "releaseYear": 2022,
+    "priceInr": 26999,
+    "dimensions": {
+      "heightMm": 159.9,
+      "widthMm": 73.2,
+      "thicknessMm": 7.5,
+      "weightGrams": 173
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.43,
+        "type": "AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 60,
+        "peakNits": 430
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 695 (SDM695)",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP triple camera, 16MP front, 33W SUPERVOOC, IPX4",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, 3.5mm jack, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IPX4"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z"
+  },
+  {
+    "id": "oppo-k10",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K10",
+    "releaseYear": 2022,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 164.4,
+      "widthMm": 75.7,
+      "thicknessMm": 8.4,
+      "weightGrams": 189
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.59,
+        "type": "LCD (LTPS)",
+        "resolution": "2412x1080",
+        "refreshHz": 90,
+        "peakNits": 480
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 16MP front, 33W SUPERVOOC, IP5X",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP5X"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-k10-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "K10 5G",
+    "releaseYear": 2022,
+    "priceInr": 17499,
+    "dimensions": {
+      "heightMm": 163.8,
+      "widthMm": 75.1,
+      "thicknessMm": 7.99,
+      "weightGrams": 190
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.56,
+        "type": "LCD(A-Si)",
+        "resolution": "1612x720",
+        "refreshHz": 90,
+        "peakNits": 480
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 810",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": 33,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP dual camera, 8MP front, 33W SUPERVOOC, IPX4",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IPX4"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno7-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno7 5G",
+    "releaseYear": 2022,
+    "priceInr": 28999,
+    "dimensions": {
+      "heightMm": 160.6,
+      "widthMm": 73.2,
+      "thicknessMm": 7.8,
+      "weightGrams": 173
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Rigid LTPS AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": 430
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 900",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 65,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP front, 65W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno7-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno7-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno7 Pro 5G",
+    "releaseYear": 2022,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 158.2,
+      "widthMm": 73.2,
+      "thicknessMm": 7.5,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.54,
+        "type": "Soft AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": 500
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 1200-MAX",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 65,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 65W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, NFC, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno7-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno8-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno8 5G",
+    "releaseYear": 2022,
+    "priceInr": 29999,
+    "dimensions": {
+      "heightMm": 160,
+      "widthMm": 73.4,
+      "thicknessMm": 7.67,
+      "weightGrams": 179
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": 800
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 1300",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
+    "id": "oppo-reno8-pro-5g",
+    "category": "phone",
+    "brand": "Oppo",
+    "name": "Reno8 Pro 5G",
+    "releaseYear": 2022,
+    "priceInr": 45999,
+    "dimensions": {
+      "heightMm": 161.2,
+      "widthMm": 74.2,
+      "thicknessMm": 7.34,
+      "weightGrams": 183
+    },
+    "visuals": {
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Flexible AMOLED",
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "peakNits": 950
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8100-MAX",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-pro-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.079Z"
+  },
+  {
     "id": "galaxy-a07-5g",
     "category": "phone",
     "brand": "Samsung",

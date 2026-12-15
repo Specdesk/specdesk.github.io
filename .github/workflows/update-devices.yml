@@ -66,7 +66,7 @@ jobs:
           GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-4-hydrogen' }}
           GEMINI_FALLBACK_MODEL: ${{ vars.GEMINI_FALLBACK_MODEL || 'gemini-3.5-flash-lite' }}
           GEMINI_THINKING_LEVEL: ${{ vars.GEMINI_THINKING_LEVEL || 'low' }}
-          GEMINI_USE_SEARCH_GROUNDING: ${{ vars.GEMINI_USE_SEARCH_GROUNDING || 'false' }}
+          GEMINI_USE_SEARCH: ${{ vars.GEMINI_USE_SEARCH || 'true' }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
           TARGET_BRAND: ${{ inputs.brand || 'apple' }}
           DEVICE_QUERY: ${{ inputs.device_query }}
@@ -98,18 +98,23 @@ jobs:
             const fs = require('node:fs');
             const runUrl = `${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`;
             const date = new Date().toISOString().slice(0, 10);
+            const quotaMsg = 'Gemini quota exhausted for both models; try again after the quota resets or use a new API key';
+            let logText = '';
             let tail = '';
             try {
-              tail = fs.readFileSync('sync.log', 'utf8').split('\n').slice(-35).join('\n');
+              logText = fs.readFileSync('sync.log', 'utf8');
+              tail = logText.split('\n').slice(-35).join('\n');
             } catch {}
+            const isQuotaExhausted = logText.includes(quotaMsg);
             await github.rest.issues.create({
               owner: context.repo.owner,
               repo: context.repo.repo,
-              title: `Daily Device Sync failed (${date})`,
+              title: isQuotaExhausted ? `Daily Device Sync failed: quota exhausted (${date})` : `Daily Device Sync failed (${date})`,
               body: [
                 `The scheduled/manual **Daily Device Catalog Sync** run failed.`,
                 `- **Run:** ${runUrl}`,
                 `- **Brand:** \`${process.env.TARGET_BRAND || 'apple'}\``,
+                ...(isQuotaExhausted ? [`- **Error:** ${quotaMsg}`] : []),
                 '',
                 tail ? '```\n' + tail + '\n```' : 'Check the workflow step logs for details.'
               ].join('\n')
