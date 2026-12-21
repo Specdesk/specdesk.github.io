@@ -1,6 +1,9 @@
 name: Seed Firestore Catalog
 
 on:
+  push:
+    branches: ['main']
+    paths: ['devices.json']
   workflow_dispatch:
 
 permissions:

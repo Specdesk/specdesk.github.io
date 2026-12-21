@@ -1,686 +1,2307 @@
 <!doctype html>
 <html lang="en">
+
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Spec Desk – compare phones, tablets and laptops in 3D</title>
-<script>try{var t=JSON.parse(localStorage.getItem('sd_cfg')).theme;if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
-<script type="importmap">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spec Desk – compare smartphones in 3D</title>
+  <script>try { var t = JSON.parse(localStorage.getItem('sd_cfg')).theme; if (t) document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Sora:wght@500;600;700&display=swap"
+    rel="stylesheet">
+  <script type="importmap">
 {"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
 </script>
-<style>
-:root{--bg:#090A0F;--glass:rgba(255,255,255,.045);--line:rgba(255,255,255,.08);--tx:#e8eaf2;--mu:#8b90a3;--cy:#22d3ee;--in:#6366f1;--ok:#34d399;--bad:#f87171}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 "IBM Plex Sans",system-ui,sans-serif;
- background-image:radial-gradient(60% 40% at 15% 0%,rgba(99,102,241,.18),transparent),radial-gradient(50% 35% at 90% 5%,rgba(34,211,238,.12),transparent);background-repeat:no-repeat}
-h1,h2,b,summary{font-family:Sora,system-ui,sans-serif}
-.wrap{max-width:1180px;margin:0 auto;padding:0 20px 80px}
-header{padding:40px 0 20px}
-h1{font-size:clamp(28px,5vw,46px);line-height:1.05;margin:0 0 8px;letter-spacing:-.02em;font-weight:700}
-header p{margin:0;color:var(--mu);max-width:56ch}
-.glass{background:var(--glass);border:1px solid var(--line);border-radius:16px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px)}
-button,input{font:inherit;color:inherit}
-button{cursor:pointer}
-:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
-.picker{padding:16px;display:grid;gap:14px}
-.slots{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
-.slot{min-height:52px;border-radius:12px;border:1px dashed var(--line);display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 12px;color:var(--mu);font-size:14px}
-.slot.on{border:1px solid rgba(34,211,238,.35);background:rgba(34,211,238,.06);color:var(--tx)}
-.slot b{font-size:14px;font-weight:600}
-.slot small{display:block;color:var(--mu)}
-.x{background:none;border:1px solid var(--line);border-radius:8px;width:28px;height:28px;color:var(--mu);flex:none}
-.x:hover{color:var(--tx);border-color:var(--cy)}
-.bar1{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.bar1 input[type=search]{flex:1 1 220px;background:rgba(0,0,0,.3);border:1px solid var(--line);border-radius:10px;padding:10px 14px}
-.pills{display:flex;gap:6px}
-.pill{background:none;border:1px solid var(--line);border-radius:99px;padding:7px 14px;color:var(--mu)}
-.pill[aria-pressed=true]{background:linear-gradient(135deg,var(--in),var(--cy));border-color:transparent;color:#04060b;font-weight:500}
-.results{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:8px;max-height:240px;overflow:auto}
-.rgroup{grid-column:1/-1;font:600 11px Sora,system-ui,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--mu);padding:4px 2px 2px;display:flex;justify-content:space-between;align-items:center}
-.rgroup:not(:first-child){margin-top:4px;border-top:1px solid var(--line);padding-top:8px}
-.res{text-align:left;background:rgba(255,255,255,.03);border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;gap:10px;align-items:center}
-.res:hover{border-color:rgba(34,211,238,.5)}
-.res[aria-pressed=true]{border-color:var(--cy);background:rgba(34,211,238,.08)}
-.sw{width:30px;height:30px;border-radius:8px;flex:none;border:1px solid var(--line)}
-.res span{display:block;font-size:12px;color:var(--mu)}
-.res b{font-size:13px;font-weight:600}
-.stage{position:relative;height:min(68vh,620px);min-height:380px;margin-top:18px;overflow:hidden;
- background:radial-gradient(80% 60% at 50% 105%,rgba(99,102,241,.32),transparent 70%),radial-gradient(40% 30% at 50% 0%,rgba(34,211,238,.1),transparent),#0b0d14}
-#gl{width:100%;height:100%;display:block;touch-action:none}
-#stagemsg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mu);text-align:center;padding:20px;pointer-events:none}
-.presets{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:6px;padding:6px;border-radius:99px;max-width:calc(100% - 20px);overflow:auto}
-.presets button{background:none;border:0;border-radius:99px;padding:8px 14px;color:var(--mu);white-space:nowrap}
-.presets button[aria-pressed=true]{background:rgba(34,211,238,.16);color:var(--tx)}
-.hint{position:absolute;top:12px;left:16px;font-size:12px;color:var(--mu)}
-#matrix{margin-top:22px;--cols:minmax(110px,170px) repeat(4,minmax(0,1fr))}
-.mhead{position:sticky;top:0;z-index:5;display:grid;grid-template-columns:var(--cols);gap:12px;padding:12px 16px;background:rgba(9,10,15,.82);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid var(--line);border-radius:16px 16px 0 0}
-.mdev{display:grid;gap:2px;justify-items:start;min-width:0}
-.mdev i{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);margin-bottom:4px}
-.mdev b{font-size:13px;font-weight:600;overflow-wrap:anywhere}
-.mdev span{color:var(--cy);font-weight:500}
-.mdev button{margin-top:4px;background:none;border:1px solid var(--line);border-radius:8px;padding:3px 10px;font-size:12px;color:var(--mu)}
-.mdev button:hover{color:var(--tx);border-color:var(--cy)}
-.tgl{display:flex;gap:8px;align-items:flex-start;color:var(--mu);font-size:14px}
-.tgl input{accent-color:var(--cy);margin-top:4px}
-details{border:1px solid var(--line);border-top:0;background:var(--glass)}
-details:last-child{border-radius:0 0 16px 16px}
-summary{cursor:pointer;padding:14px 16px;font-weight:600;font-size:15px;list-style:none;display:flex;justify-content:space-between}
-summary::after{content:"+";color:var(--mu)}
-details[open] summary::after{content:"–"}
-.row{display:grid;grid-template-columns:var(--cols);gap:12px;padding:10px 16px;border-top:1px solid var(--line);align-items:start}
-.rl{color:var(--mu);font-size:14px}
-.cell{min-width:0;overflow-wrap:anywhere;font-size:14px}
-.cell.win>span{color:var(--ok);font-weight:500}
-.cell.lose>span{color:var(--bad)}
-.bar{height:4px;border-radius:4px;background:rgba(255,255,255,.07);margin-top:6px;overflow:hidden}
-.bar i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,var(--in),var(--cy));transition:width .35s}
-.rankings{margin-top:28px;display:grid;gap:14px}
-.rankings-hd{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:8px}
-.rankings-hd h2{margin:0;font-size:20px}
-.rankings-hd p{margin:0;color:var(--mu);font-size:13px}
-.rank-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
-.rank-card{padding:14px;display:grid;gap:8px;align-content:start}
-.rank-card h3{margin:0;font:600 15px Sora,system-ui,sans-serif}
-.rank-list{display:grid;gap:6px}
-.rank-item{width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:8px 10px;display:grid;grid-template-columns:auto 1fr auto;gap:8px;align-items:center}
-.rank-item:hover{border-color:color-mix(in srgb,var(--cy) 55%,transparent)}
-.rank-item[aria-pressed=true]{border-color:var(--cy);background:color-mix(in srgb,var(--cy) 10%,transparent)}
-.rank-num{font:600 12px Sora,system-ui,sans-serif;color:var(--cy);min-width:18px}
-.rank-item b{display:block;font-size:13px;font-weight:600}
-.rank-item small{display:block;font-size:12px;color:var(--mu)}
-.rank-price{font-size:12px;color:var(--mu);white-space:nowrap}
-.empty{padding:40px 16px;text-align:center;color:var(--mu)}
-footer{margin-top:28px;color:var(--mu);font-size:13px}
-@media(max-width:960px){.slots{grid-template-columns:repeat(2,1fr)}.rank-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:720px){#matrix{overflow-x:auto}.mhead,.row,details{min-width:760px}.rank-grid{grid-template-columns:1fr}}
-@media(max-width:540px){.slots{grid-template-columns:1fr}}
+  <style>
+    :root {
+      --bg: #090A0F;
+      --glass: rgba(255, 255, 255, .045);
+      --line: rgba(255, 255, 255, .08);
+      --tx: #e8eaf2;
+      --mu: #8b90a3;
+      --cy: #22d3ee;
+      --in: #6366f1;
+      --ok: #34d399;
+      --bad: #f87171
+    }
 
-/* ===== themes, top bar, dialogs ===== */
-:root{--g1:rgba(99,102,241,.18);--g2:rgba(34,211,238,.12);--g3:rgba(99,102,241,.32);--stage:#0b0d14;--head:rgba(9,10,15,.82);--field:rgba(0,0,0,.3);--card:rgba(255,255,255,.03);--track:rgba(255,255,255,.07);--onacc:#04060b}
-[data-theme=paper]{--bg:#f3f4f8;--glass:rgba(255,255,255,.72);--line:rgba(20,24,40,.12);--tx:#12141c;--mu:#586078;--cy:#0e7490;--in:#4f46e5;--ok:#047857;--bad:#dc2626;--g1:rgba(79,70,229,.12);--g2:rgba(14,116,144,.1);--g3:rgba(79,70,229,.16);--stage:#e9ebf3;--head:rgba(243,244,248,.88);--field:rgba(255,255,255,.9);--card:rgba(20,24,40,.03);--track:rgba(20,24,40,.09);--onacc:#fff;color-scheme:light}
-[data-theme=aurora]{--bg:#04110f;--line:rgba(167,243,208,.1);--tx:#e6f5ef;--mu:#86a89b;--cy:#34d399;--in:#22d3ee;--ok:#a3e635;--g1:rgba(34,211,238,.16);--g2:rgba(52,211,153,.14);--g3:rgba(34,211,238,.28);--stage:#061a16;--head:rgba(4,17,15,.85);--onacc:#04110f}
-[data-theme=ember]{--bg:#120a08;--line:rgba(255,200,170,.1);--tx:#f7ece6;--mu:#a8918a;--cy:#fb923c;--in:#f43f5e;--ok:#4ade80;--g1:rgba(244,63,94,.16);--g2:rgba(251,146,60,.14);--g3:rgba(244,63,94,.28);--stage:#1a0e0b;--head:rgba(18,10,8,.85);--onacc:#1a0e0b}
-body{background-image:radial-gradient(60% 40% at 15% 0%,var(--g1),transparent),radial-gradient(50% 35% at 90% 5%,var(--g2),transparent)}
-.slot.on{border-color:color-mix(in srgb,var(--cy) 40%,transparent);background:color-mix(in srgb,var(--cy) 8%,transparent)}
-.bar1 input[type=search]{background:var(--field)}
-.pill[aria-pressed=true]{color:var(--onacc)}
-.res{background:var(--card)}
-.res:hover{border-color:color-mix(in srgb,var(--cy) 55%,transparent)}
-.res[aria-pressed=true]{border-color:var(--cy);background:color-mix(in srgb,var(--cy) 10%,transparent)}
-.stage{background:radial-gradient(80% 60% at 50% 105%,var(--g3),transparent 70%),radial-gradient(40% 30% at 50% 0%,var(--g2),transparent),var(--stage)}
-.presets button[aria-pressed=true]{background:color-mix(in srgb,var(--cy) 20%,transparent)}
-.mhead{background:var(--head)}
-.cell.win>span{color:var(--ok)}
-.cell.lose>span{color:var(--bad)}
-.bar{background:var(--track)}
-.top{display:flex;justify-content:space-between;align-items:center;margin-top:16px;padding:10px 12px 10px 18px}
-.brand{font:700 20px Sora,system-ui,sans-serif;letter-spacing:-.01em;color:var(--tx);text-decoration:none}
-.acts{display:flex;gap:8px}
-.btn{background:none;border:1px solid var(--line);border-radius:10px;padding:8px 14px}
-.btn:hover{border-color:var(--cy)}
-.primary{background:linear-gradient(135deg,var(--in),var(--cy));color:var(--onacc);border:0;font-weight:500}
-header{padding:28px 0 20px}
-header h1{font-size:clamp(24px,4vw,38px)}
-dialog{background:var(--bg);color:var(--tx);border:1px solid var(--line);border-radius:16px;padding:22px;width:min(420px,92vw)}
-dialog::backdrop{background:rgba(0,0,0,.6);backdrop-filter:blur(4px)}
-.dh{display:flex;justify-content:space-between;align-items:center;margin:0 0 14px}
-#loginBody,#setBody{display:grid;gap:12px}
-.fld{background:var(--field);border:1px solid var(--line);border-radius:10px;padding:10px 14px;width:100%}
-.themes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.theme{display:flex;gap:10px;align-items:center;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:10px 12px;text-align:left}
-.theme[aria-pressed=true]{border-color:var(--cy)}
-.theme i{width:22px;height:22px;border-radius:7px;flex:none}
-.lbl,.note{margin:0;color:var(--mu);font-size:13px}
-#authMsg{color:#f87171;font-size:13px;min-height:1em;margin:0}
-</style>
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--tx);
+      font: clamp(14px, .25vw + 13px, 16px)/1.5 "IBM Plex Sans", system-ui, sans-serif;
+      background-image: radial-gradient(60% 40% at 15% 0%, rgba(99, 102, 241, .18), transparent), radial-gradient(50% 35% at 90% 5%, rgba(34, 211, 238, .12), transparent);
+      background-repeat: no-repeat
+    }
+
+    h1,
+    h2,
+    b,
+    summary {
+      font-family: Sora, system-ui, sans-serif
+    }
+
+    .wrap {
+      max-width: min(1320px, 96vw);
+      margin: 0 auto;
+      padding: 0 clamp(12px, 3vw, 24px) clamp(48px, 8vw, 80px)
+    }
+
+    header {
+      padding: clamp(18px, 3vw, 28px) 0 clamp(14px, 2vw, 20px)
+    }
+
+    h1 {
+      font-size: clamp(24px, 4vw, 38px);
+      line-height: 1.08;
+      margin: 0 0 8px;
+      letter-spacing: -.02em;
+      font-weight: 700
+    }
+
+    header p {
+      margin: 0;
+      color: var(--mu);
+      max-width: 56ch
+    }
+
+    .glass {
+      background: var(--glass);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px)
+    }
+
+    button,
+    input {
+      font: inherit;
+      color: inherit
+    }
+
+    button {
+      cursor: pointer
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--cy);
+      outline-offset: 2px
+    }
+
+    .picker {
+      padding: clamp(12px, 2vw, 18px);
+      display: grid;
+      gap: clamp(10px, 1.5vw, 14px)
+    }
+
+    .slots {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: clamp(8px, 1.2vw, 10px)
+    }
+
+    .slot {
+      min-height: 52px;
+      border-radius: 12px;
+      border: 1px dashed var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 8px 12px;
+      color: var(--mu);
+      font-size: 14px
+    }
+
+    .slot.on {
+      border: 1px solid rgba(34, 211, 238, .35);
+      background: rgba(34, 211, 238, .06);
+      color: var(--tx)
+    }
+
+    .slot b {
+      font-size: 14px;
+      font-weight: 600
+    }
+
+    .slot small {
+      display: block;
+      color: var(--mu)
+    }
+
+    .x {
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      width: 28px;
+      height: 28px;
+      color: var(--mu);
+      flex: none
+    }
+
+    .x:hover {
+      color: var(--tx);
+      border-color: var(--cy)
+    }
+
+    .bar1 {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      align-items: center
+    }
+
+    .bar1 input[type=search] {
+      flex: 1 1 200px;
+      min-width: 0;
+      background: rgba(0, 0, 0, .3);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 14px
+    }
+
+    .pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      max-height: 84px;
+      overflow: auto;
+      scrollbar-width: thin
+    }
+
+    .pill {
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 99px;
+      padding: clamp(6px, 1vw, 8px) clamp(11px, 2vw, 14px);
+      font-size: clamp(13px, 1.5vw, 14px);
+      color: var(--mu)
+    }
+
+    .pill[aria-pressed=true] {
+      background: linear-gradient(135deg, var(--in), var(--cy));
+      border-color: transparent;
+      color: #04060b;
+      font-weight: 500
+    }
+
+    .results {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(min(210px, 100%), 1fr));
+      gap: 8px;
+      max-height: min(40vh, 260px);
+      overflow: auto
+    }
+
+    .results:empty {
+      display: none
+    }
+
+    .rgroup {
+      grid-column: 1/-1;
+      font: 600 11px Sora, system-ui, sans-serif;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      color: var(--mu);
+      padding: 4px 2px 2px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center
+    }
+
+    .rgroup:not(:first-child) {
+      margin-top: 4px;
+      border-top: 1px solid var(--line);
+      padding-top: 8px
+    }
+
+    .res {
+      text-align: left;
+      background: rgba(255, 255, 255, .03);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 10px 12px;
+      display: flex;
+      gap: 10px;
+      align-items: center
+    }
+
+    .res:hover {
+      border-color: rgba(34, 211, 238, .5)
+    }
+
+    .res[aria-pressed=true] {
+      border-color: var(--cy);
+      background: rgba(34, 211, 238, .08)
+    }
+
+    .sw {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex: none;
+      border: 1px solid var(--line);
+      width: 34px;
+      height: 34px;
+      border-radius: 8px
+    }
+
+    .dev-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      background: #fff;
+      padding: 2px
+    }
+
+    .res span {
+      display: block;
+      font-size: 12px;
+      color: var(--mu)
+    }
+
+    .res b {
+      font-size: 13px;
+      font-weight: 600
+    }
+
+    .stage {
+      position: relative;
+      height: clamp(280px, 62vh, 640px);
+      min-height: 260px;
+      margin-top: 28px;
+      overflow: hidden;
+      background: radial-gradient(80% 60% at 50% 105%, rgba(99, 102, 241, .32), transparent 70%), radial-gradient(40% 30% at 50% 0%, rgba(34, 211, 238, .1), transparent), #0b0d14
+    }
+
+    #gl {
+      width: 100%;
+      height: 100%;
+      display: block;
+      touch-action: none
+    }
+
+    #stagemsg {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      color: var(--mu);
+      text-align: center;
+      padding: 20px;
+      pointer-events: none
+    }
+
+    .presets {
+      position: absolute;
+      left: 50%;
+      bottom: clamp(10px, 2vw, 14px);
+      transform: translateX(-50%);
+      display: flex;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 99px;
+      max-width: calc(100% - 16px);
+      overflow: auto;
+      scrollbar-width: none
+    }
+
+    .presets::-webkit-scrollbar {
+      display: none
+    }
+
+    .presets button {
+      background: none;
+      border: 0;
+      border-radius: 99px;
+      padding: clamp(6px, 1.2vw, 8px) clamp(9px, 2vw, 14px);
+      font-size: clamp(12px, 2.5vw, 14px);
+      color: var(--mu);
+      white-space: nowrap
+    }
+
+    .presets button[aria-pressed=true] {
+      background: rgba(34, 211, 238, .16);
+      color: var(--tx)
+    }
+
+    .hint {
+      position: absolute;
+      top: 10px;
+      left: 14px;
+      font-size: clamp(11px, 2vw, 12px);
+      color: var(--mu)
+    }
+
+    #matrix {
+      margin-top: 22px;
+      --cols: minmax(clamp(96px, 22vw, 170px), 170px) repeat(var(--n, 1), minmax(0, 1fr))
+    }
+
+    .mhead {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: grid;
+      grid-template-columns: var(--cols);
+      gap: clamp(8px, 1.5vw, 12px);
+      padding: clamp(10px, 1.5vw, 12px) clamp(12px, 2vw, 16px);
+      background: rgba(9, 10, 15, .82);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--line);
+      border-radius: 16px 16px 0 0
+    }
+
+    .mdev {
+      display: grid;
+      gap: 2px;
+      justify-items: start;
+      min-width: 0
+    }
+
+    .mdev i {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 38px;
+      height: 38px;
+      border-radius: 9px;
+      border: 1px solid var(--line);
+      margin-bottom: 4px
+    }
+
+    .mdev b {
+      font-size: 13px;
+      font-weight: 600;
+      overflow-wrap: anywhere
+    }
+
+    .mdev span {
+      color: var(--cy);
+      font-weight: 500
+    }
+
+    .mdev button {
+      margin-top: 4px;
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 3px 10px;
+      font-size: 12px;
+      color: var(--mu)
+    }
+
+    .mdev button:hover {
+      color: var(--tx);
+      border-color: var(--cy)
+    }
+
+    .tgl {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      color: var(--mu);
+      font-size: 14px
+    }
+
+    .tgl input {
+      accent-color: var(--cy);
+      margin-top: 4px
+    }
+
+    details {
+      border: 1px solid var(--line);
+      border-top: 0;
+      background: var(--glass)
+    }
+
+    details:last-child {
+      border-radius: 0 0 16px 16px
+    }
+
+    summary {
+      cursor: pointer;
+      padding: 14px 16px;
+      font-weight: 600;
+      font-size: 15px;
+      list-style: none;
+      display: flex;
+      justify-content: space-between
+    }
+
+    summary::after {
+      content: "+";
+      color: var(--mu)
+    }
+
+    details[open] summary::after {
+      content: "–"
+    }
+
+    .row {
+      display: grid;
+      grid-template-columns: var(--cols);
+      gap: clamp(8px, 1.5vw, 12px);
+      padding: 10px clamp(12px, 2vw, 16px);
+      border-top: 1px solid var(--line);
+      align-items: start
+    }
+
+    .rl {
+      color: var(--mu);
+      font-size: clamp(12px, 1.5vw, 14px)
+    }
+
+    .cell {
+      min-width: 0;
+      overflow-wrap: anywhere;
+      font-size: clamp(12px, 1.5vw, 14px)
+    }
+
+    .cell.win>span {
+      color: var(--ok);
+      font-weight: 500
+    }
+
+    .cell.lose>span {
+      color: var(--bad)
+    }
+
+    .bar {
+      height: 4px;
+      border-radius: 4px;
+      background: rgba(255, 255, 255, .07);
+      margin-top: 6px;
+      overflow: hidden
+    }
+
+    .bar i {
+      display: block;
+      height: 100%;
+      border-radius: 4px;
+      background: linear-gradient(90deg, var(--in), var(--cy));
+      transition: width .35s
+    }
+
+    .empty {
+      padding: 40px 16px;
+      text-align: center;
+      color: var(--mu)
+    }
+
+    footer {
+      margin-top: 28px;
+      color: var(--mu);
+      font-size: 13px
+    }
+
+    @media(max-width:960px) {
+      .slots {
+        grid-template-columns: repeat(2, 1fr)
+      }
+    }
+
+    @media(max-width:720px) {
+      #matrix[data-scroll="1"] {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch
+      }
+
+      #matrix[data-scroll="1"] .mhead,
+      #matrix[data-scroll="1"] .row,
+      #matrix[data-scroll="1"] details {
+        min-width: calc(108px + var(--n, 1) * 145px)
+      }
+
+      .mdev i {
+        width: 32px;
+        height: 32px
+      }
+    }
+
+    @media(max-width:540px) {
+      .slots {
+        grid-template-columns: 1fr
+      }
+
+      .top {
+        padding: 10px 12px;
+        gap: 8px;
+        flex-wrap: wrap
+      }
+
+      .stage {
+        height: clamp(260px, 50vh, 420px)
+      }
+    }
+
+    /* ===== themes, top bar, dialogs ===== */
+    :root {
+      --g1: rgba(99, 102, 241, .18);
+      --g2: rgba(34, 211, 238, .12);
+      --g3: rgba(99, 102, 241, .32);
+      --stage: #0b0d14;
+      --head: rgba(9, 10, 15, .82);
+      --field: rgba(0, 0, 0, .3);
+      --card: rgba(255, 255, 255, .03);
+      --track: rgba(255, 255, 255, .07);
+      --onacc: #04060b
+    }
+
+    [data-theme=paper] {
+      --bg: #f3f4f8;
+      --glass: rgba(255, 255, 255, .72);
+      --line: rgba(20, 24, 40, .12);
+      --tx: #12141c;
+      --mu: #586078;
+      --cy: #0e7490;
+      --in: #4f46e5;
+      --ok: #047857;
+      --bad: #dc2626;
+      --g1: rgba(79, 70, 229, .12);
+      --g2: rgba(14, 116, 144, .1);
+      --g3: rgba(79, 70, 229, .16);
+      --stage: #e9ebf3;
+      --head: rgba(243, 244, 248, .88);
+      --field: rgba(255, 255, 255, .9);
+      --card: rgba(20, 24, 40, .03);
+      --track: rgba(20, 24, 40, .09);
+      --onacc: #fff;
+      color-scheme: light
+    }
+
+    [data-theme=aurora] {
+      --bg: #04110f;
+      --line: rgba(167, 243, 208, .1);
+      --tx: #e6f5ef;
+      --mu: #86a89b;
+      --cy: #34d399;
+      --in: #22d3ee;
+      --ok: #a3e635;
+      --g1: rgba(34, 211, 238, .16);
+      --g2: rgba(52, 211, 153, .14);
+      --g3: rgba(34, 211, 238, .28);
+      --stage: #061a16;
+      --head: rgba(4, 17, 15, .85);
+      --onacc: #04110f
+    }
+
+    [data-theme=ember] {
+      --bg: #120a08;
+      --line: rgba(255, 200, 170, .1);
+      --tx: #f7ece6;
+      --mu: #a8918a;
+      --cy: #fb923c;
+      --in: #f43f5e;
+      --ok: #4ade80;
+      --g1: rgba(244, 63, 94, .16);
+      --g2: rgba(251, 146, 60, .14);
+      --g3: rgba(244, 63, 94, .28);
+      --stage: #1a0e0b;
+      --head: rgba(18, 10, 8, .85);
+      --onacc: #1a0e0b
+    }
+
+    [data-theme=cyber] {
+      --bg: #0a0514;
+      --line: rgba(236, 72, 153, .18);
+      --tx: #f5ecff;
+      --mu: #a792c2;
+      --cy: #22d3ee;
+      --in: #ec4899;
+      --ok: #34d399;
+      --g1: rgba(236, 72, 153, .2);
+      --g2: rgba(34, 211, 238, .18);
+      --g3: rgba(236, 72, 153, .32);
+      --stage: #0f0720;
+      --head: rgba(10, 5, 20, .88);
+      --onacc: #0a0514
+    }
+
+    [data-theme=gold] {
+      --bg: #0e0b06;
+      --line: rgba(251, 191, 36, .16);
+      --tx: #faf3e0;
+      --mu: #b5a47d;
+      --cy: #fbbf24;
+      --in: #d97706;
+      --ok: #4ade80;
+      --g1: rgba(251, 191, 36, .16);
+      --g2: rgba(217, 119, 6, .14);
+      --g3: rgba(251, 191, 36, .26);
+      --stage: #161108;
+      --head: rgba(14, 11, 6, .88);
+      --onacc: #0e0b06
+    }
+
+    [data-theme=frost] {
+      --bg: #07111e;
+      --line: rgba(186, 230, 253, .16);
+      --tx: #edf7ff;
+      --mu: #8eb4d0;
+      --cy: #38bdf8;
+      --in: #818cf8;
+      --ok: #34d399;
+      --g1: rgba(56, 189, 248, .18);
+      --g2: rgba(129, 140, 248, .15);
+      --g3: rgba(56, 189, 248, .28);
+      --stage: #0b1a2e;
+      --head: rgba(7, 17, 30, .88);
+      --onacc: #07111e
+    }
+
+    [data-theme=cosmos] {
+      --bg: #03040a;
+      --line: rgba(168, 85, 247, .16);
+      --tx: #f1ebff;
+      --mu: #988bb8;
+      --cy: #38bdf8;
+      --in: #a855f7;
+      --ok: #34d399;
+      --g1: rgba(168, 85, 247, .2);
+      --g2: rgba(56, 189, 248, .14);
+      --g3: rgba(168, 85, 247, .3);
+      --stage: #050712;
+      --head: rgba(3, 4, 10, .88);
+      --onacc: #03040a
+    }
+
+    .stage canvas {
+      position: relative;
+      z-index: 0
+    }
+
+    #stagemsg,
+    .hint,
+    .presets,
+    .stage-themes,
+    .stage-skel {
+      z-index: 2
+    }
+
+    .stage-skel {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 99px;
+      background: color-mix(in srgb, var(--stage) 82%, transparent);
+      border: 1px solid var(--line);
+      font-size: 12px;
+      color: var(--mu);
+      pointer-events: none;
+      backdrop-filter: blur(8px)
+    }
+
+    .stage-skel[hidden] {
+      display: none
+    }
+
+    .stage-skel i {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 2px solid color-mix(in srgb, var(--cy) 28%, transparent);
+      border-top-color: var(--cy);
+      animation: sdspin .8s linear infinite
+    }
+
+    @keyframes sdspin {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    .stage-fb {
+      position: absolute;
+      inset: 48px 16px 56px;
+      display: flex;
+      align-items: flex-end;
+      justify-content: center;
+      gap: 16px;
+      overflow-x: auto;
+      z-index: 1
+    }
+
+    .stage-fb-card {
+      display: grid;
+      justify-items: center;
+      gap: 6px;
+      flex: 0 0 auto
+    }
+
+    .stage-fb-card img {
+      object-fit: contain;
+      border-radius: 12px;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, .4)
+    }
+
+    .stage-fb-card b {
+      font-size: 11px;
+      color: var(--tx);
+      white-space: nowrap
+    }
+
+    .stage-themes {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      display: flex;
+      gap: 4px;
+      padding: 4px;
+      border-radius: 99px;
+      max-width: calc(100% - 24px);
+      overflow: auto;
+      scrollbar-width: none
+    }
+
+    .stage-themes::-webkit-scrollbar {
+      display: none
+    }
+
+    .stage-themes button {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: none;
+      border: 0;
+      border-radius: 99px;
+      padding: 5px 9px;
+      font-size: 11px;
+      color: var(--mu);
+      white-space: nowrap
+    }
+
+    .stage-themes button[aria-pressed=true] {
+      background: color-mix(in srgb, var(--cy) 22%, transparent);
+      color: var(--tx)
+    }
+
+    .stage-themes button i {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      flex: none
+    }
+
+    @media(max-width:720px) {
+      .hint {
+        display: none
+      }
+
+      .stage-themes {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%)
+      }
+    }
+
+    body {
+      background-image: radial-gradient(60% 40% at 15% 0%, var(--g1), transparent), radial-gradient(50% 35% at 90% 5%, var(--g2), transparent)
+    }
+
+    .slot.on {
+      border-color: color-mix(in srgb, var(--cy) 40%, transparent);
+      background: color-mix(in srgb, var(--cy) 8%, transparent)
+    }
+
+    .bar1 input[type=search] {
+      background: var(--field)
+    }
+
+    .pill[aria-pressed=true] {
+      color: var(--onacc)
+    }
+
+    .res {
+      background: var(--card)
+    }
+
+    .res:hover {
+      border-color: color-mix(in srgb, var(--cy) 55%, transparent)
+    }
+
+    .res[aria-pressed=true] {
+      border-color: var(--cy);
+      background: color-mix(in srgb, var(--cy) 10%, transparent)
+    }
+
+    .stage {
+      background: radial-gradient(80% 60% at 50% 105%, var(--g3), transparent 70%), radial-gradient(40% 30% at 50% 0%, var(--g2), transparent), var(--stage)
+    }
+
+    .presets button[aria-pressed=true] {
+      background: color-mix(in srgb, var(--cy) 20%, transparent)
+    }
+
+    .mhead {
+      background: var(--head)
+    }
+
+    .cell.win>span {
+      color: var(--ok)
+    }
+
+    .cell.lose>span {
+      color: var(--bad)
+    }
+
+    .bar {
+      background: var(--track)
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 16px;
+      padding: 10px 12px 10px 18px
+    }
+
+    .brand {
+      font: 700 20px Sora, system-ui, sans-serif;
+      letter-spacing: -.01em;
+      color: var(--tx);
+      text-decoration: none
+    }
+
+    .acts {
+      display: flex;
+      gap: 8px
+    }
+
+    .btn {
+      background: none;
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 8px 14px
+    }
+
+    .btn:hover {
+      border-color: var(--cy)
+    }
+
+    .primary {
+      background: linear-gradient(135deg, var(--in), var(--cy));
+      color: var(--onacc);
+      border: 0;
+      font-weight: 500
+    }
+
+    header {
+      padding: 28px 0 20px
+    }
+
+    header h1 {
+      font-size: clamp(24px, 4vw, 38px)
+    }
+
+    dialog {
+      background: var(--bg);
+      color: var(--tx);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 22px;
+      width: min(420px, 92vw)
+    }
+
+    dialog::backdrop {
+      background: rgba(0, 0, 0, .6);
+      backdrop-filter: blur(4px)
+    }
+
+    .dh {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 0 0 14px
+    }
+
+    #loginBody,
+    #setBody {
+      display: grid;
+      gap: 12px
+    }
+
+    .fld {
+      background: var(--field);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 10px 14px;
+      width: 100%
+    }
+
+    .themes {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px
+    }
+
+    .theme {
+      display: flex;
+      gap: 10px;
+      align-items: center;
+      border: 1px solid var(--line);
+      background: var(--card);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: left
+    }
+
+    .theme[aria-pressed=true] {
+      border-color: var(--cy)
+    }
+
+    .theme i {
+      width: 22px;
+      height: 22px;
+      border-radius: 7px;
+      flex: none
+    }
+
+    .lbl,
+    .note {
+      margin: 0;
+      color: var(--mu);
+      font-size: 13px
+    }
+
+    #authMsg {
+      color: #f87171;
+      font-size: 13px;
+      min-height: 1em;
+      margin: 0
+    }
+  </style>
 </head>
+
 <body>
-<div class="wrap">
-<nav class="top glass" aria-label="Site">
- <a class="brand" href="#">Spec Desk</a>
- <div class="acts">
-  <button class="btn" id="loginBtn" data-act="login">Log in</button>
-  <button class="btn" data-act="settings">Settings</button>
- </div>
-</nav>
-<header>
- <h1>Compare gadgets side by side, at true scale</h1>
- <p>Put up to four phones, tablets or laptops on one stage at their real size. Drag to turn them, scroll to zoom.</p>
-</header>
+  <div class="wrap">
+    <nav class="top glass" aria-label="Site">
+      <a class="brand" href="#">Spec Desk</a>
+      <div class="acts">
+        <button class="btn" id="loginBtn" data-act="login">Log in</button>
+        <button class="btn" data-act="settings">Settings</button>
+      </div>
+    </nav>
+    <header>
+      <h1>Compare smartphones side by side, at true scale</h1>
+      <p>Put up to four phones on one stage at their real size. Drag to turn them, scroll to zoom.</p>
+    </header>
 
-<section class="glass picker" aria-label="Choose devices">
- <div class="slots" id="slots"></div>
- <div class="bar1">
-  <input type="search" id="q" placeholder="Search brand or model" aria-label="Search devices">
-  <div class="pills" id="pills">
-   <button class="pill" data-cat="all" aria-pressed="true">All</button>
-   <button class="pill" data-cat="phone" aria-pressed="false">Phones</button>
-   <button class="pill" data-cat="tablet" aria-pressed="false">Tablets</button>
-   <button class="pill" data-cat="laptop" aria-pressed="false">Laptops</button>
+    <section class="glass picker" aria-label="Choose phones">
+      <div class="slots" id="slots"></div>
+      <div class="bar1">
+        <input type="search" id="q" placeholder="Search brand or model" aria-label="Search phones">
+        <div class="pills" id="pills"></div>
+      </div>
+      <div class="results" id="results"></div>
+    </section>
+
+
+    <section id="matrix" aria-label="Spec comparison"></section>
+    <section class="glass stage" aria-label="3D comparison stage">
+      <canvas id="gl"></canvas>
+      <div class="stage-skel" id="stageSkel" hidden><i></i><span>Loading 3D models…</span></div>
+      <div id="stagemsg">Scroll into view to load 3D stage…</div>
+      <div class="hint">Drag 360° to rotate · scroll or pinch to zoom</div>
+      <div class="stage-themes glass" id="stageThemes" aria-label="3D stage themes"></div>
+      <div class="presets glass" id="presets">
+        <button data-v="front" aria-pressed="true">Front display</button>
+        <button data-v="side" aria-pressed="false">Side profile</button>
+        <button data-v="back" aria-pressed="false">Back camera</button>
+        <button data-v="top" aria-pressed="false">Top-down scale</button>
+        <button data-v="live" aria-pressed="false">Live photo</button>
+      </div>
+    </section>
+    <footer>Specs come from manufacturer spec pages and Indian launch listings, with prices in ₹ for the base storage.
+      Third-party teardown figures are used where battery mAh is unpublished. Synced with Firebase Firestore when
+      connected.</footer>
   </div>
- </div>
- <div class="results" id="results"></div>
-</section>
 
+  <dialog id="loginDlg" aria-label="Log in">
+    <form method="dialog" class="dh"><b>Account</b><button class="x" aria-label="Close">×</button></form>
+    <div id="loginBody"></div>
+  </dialog>
+  <dialog id="setDlg" aria-label="Settings">
+    <form method="dialog" class="dh"><b>Settings</b><button class="x" aria-label="Close">×</button></form>
+    <div id="setBody"></div>
+  </dialog>
 
-<section id="matrix" aria-label="Spec comparison"></section>
-<section class="glass stage" aria-label="3D comparison stage">
- <canvas id="gl"></canvas>
- <div id="stagemsg">Loading 3D stage…</div>
- <div class="hint">Drag to rotate · scroll to zoom</div>
- <div class="presets glass" id="presets">
-  <button data-v="front" aria-pressed="true">Front display</button>
-  <button data-v="side" aria-pressed="false">Side profile</button>
-  <button data-v="back" aria-pressed="false">Back camera</button>
-  <button data-v="top" aria-pressed="false">Top-down scale</button>
- </div>
-</section>
-<section id="rankings" class="rankings" aria-label="Phone category rankings"></section>
-<footer>Specs come from manufacturer spec pages and Indian launch listings, with prices in ₹ for the base storage. Third-party teardown figures are used where battery mAh is unpublished. Synced with Firebase Firestore when connected.</footer>
-</div>
+  <script type="module">
+    import { FIREBASE_CONFIG } from './firebase-config.js';
+    import { MOCK, sortDevices } from './mockData.js';
 
-<dialog id="loginDlg" aria-label="Log in">
- <form method="dialog" class="dh"><b>Account</b><button class="x" aria-label="Close">×</button></form>
- <div id="loginBody"></div>
-</dialog>
-<dialog id="setDlg" aria-label="Settings">
- <form method="dialog" class="dh"><b>Settings</b><button class="x" aria-label="Close">×</button></form>
- <div id="setBody"></div>
-</dialog>
+    /* ============ DATA LAYER ============ */
+    const FB_BASE = 'https://www.gstatic.com/firebasejs/10.12.2/';
+    let fbApp = null, db = null, FS = null, dataSource = 'mock', dataNote = '';
 
-<script type="module">
-import { FIREBASE_CONFIG } from './firebase-config.js';
-import { MOCK, sortDevices } from './mockData.js';
+    async function getFirebaseApp() {
+      if (!FIREBASE_CONFIG) return null;
+      if (fbApp) return fbApp;
+      const { initializeApp, getApps, getApp } = await import(FB_BASE + 'firebase-app.js');
+      fbApp = getApps().length ? getApp() : initializeApp(FIREBASE_CONFIG);
+      return fbApp;
+    }
 
-/* ============ DATA LAYER ============ */
-const FB_BASE='https://www.gstatic.com/firebasejs/10.12.2/';
-let fbApp=null,db=null,FS=null,dataSource='mock',dataNote='';
+    async function getDb() {
+      if (!FIREBASE_CONFIG) return null;
+      if (db) return db;
+      const app = await getFirebaseApp();
+      FS = await import(FB_BASE + 'firebase-firestore.js');
+      db = FS.getFirestore(app);
+      return db;
+    }
 
-async function getFirebaseApp(){
- if(!FIREBASE_CONFIG)return null;
- if(fbApp)return fbApp;
- const {initializeApp,getApps,getApp}=await import(FB_BASE+'firebase-app.js');
- fbApp=getApps().length?getApp():initializeApp(FIREBASE_CONFIG);
- return fbApp;
-}
+    function normalizeDevice(raw) {
+      const v = raw.visuals || {};
+      const sp = raw.specs || {};
+      const dm = raw.dimensions || {};
+      const heightMm = raw.height_mm ?? dm.heightMm ?? null;
+      const widthMm = raw.width_mm ?? dm.widthMm ?? null;
+      const thicknessMm = raw.thickness_mm ?? dm.thicknessMm ?? null;
+      const frameColor = raw.frameColor || v.frameColor || '#88909c';
+      const frontImage = raw.frontImage || v.imageUrl || raw.imageUrl || null;
+      const backImage = raw.backImage || null;
+      return {
+        ...raw,
+        height_mm: heightMm,
+        width_mm: widthMm,
+        thickness_mm: thicknessMm,
+        frameColor,
+        displayCutout: raw.displayCutout || null,
+        cameraLayout: raw.cameraLayout || null,
+        frontImage,
+        backImage,
+        modelUrl: raw.modelUrl || null,
+        dimensions: { heightMm, widthMm, thicknessMm, weightGrams: dm.weightGrams ?? null },
+        visuals: {
+          frameColor,
+          backColor: v.backColor || '#2b2e38',
+          screenWallpaperGradient: Array.isArray(v.screenWallpaperGradient) && v.screenWallpaperGradient.length >= 2 ? v.screenWallpaperGradient : ['#4facfe', '#00f2fe'],
+          lenses: v.lenses ?? (raw.category === 'laptop' ? 0 : raw.category === 'tablet' ? 1 : 2),
+          imageUrl: frontImage
+        },
+        specs: {
+          display: sp.display || {},
+          performance: sp.performance || {},
+          battery: sp.battery || {},
+          connectivityAndExtras: sp.connectivityAndExtras || {},
+          build: sp.build || {}
+        }
+      };
+    }
 
-async function getDb(){
- if(!FIREBASE_CONFIG)return null;
- if(db)return db;
- const app=await getFirebaseApp();
- FS=await import(FB_BASE+'firebase-firestore.js');
- db=FS.getFirestore(app);
- return db;
-}
+    async function loadDevices() {
+      try {
+        const res = await fetch('./devices.json', { cache: 'no-store' });
+        if (res.ok) {
+          const raw = await res.json();
+          if (Array.isArray(raw) && raw.length) {
+            const phones = raw.filter(d => !d.category || d.category === 'phone');
+            dataSource = 'json';
+            dataNote = `Loaded ${phones.length} phones from devices.json.`;
+            return sortDevices(phones.map(normalizeDevice));
+          }
+          console.warn('devices.json empty, trying Firestore');
+        } else {
+          console.warn(`devices.json unavailable (HTTP ${res.status}), trying Firestore`);
+        }
+      } catch (e) {
+        console.warn('devices.json unavailable, trying Firestore', e);
+      }
+      if (FIREBASE_CONFIG) {
+        try {
+          const firestore = await getDb();
+          const snap = await FS.getDocs(FS.collection(firestore, 'devices'));
+          const list = snap.docs.map(d => normalizeDevice({ id: d.id, ...d.data() })).filter(d => !d.category || d.category === 'phone');
+          if (list.length) {
+            dataSource = 'firestore';
+            dataNote = `Loaded ${list.length} devices from Firestore.`;
+            return sortDevices(list);
+          }
+          console.warn('Firestore devices collection empty, using built-in mock list');
+        } catch (e) {
+          console.warn('Firestore unavailable, using built-in mock list', e);
+        }
+      } else {
+        console.warn('Firebase config missing, using built-in mock list');
+      }
+      dataSource = 'mock';
+      const mockPhones = MOCK.filter(d => !d.category || d.category === 'phone');
+      dataNote = `Loaded ${mockPhones.length} phones from built-in mock list.`;
+      return sortDevices(mockPhones.map(normalizeDevice));
+    }
 
-function normalizeDevice(raw){
- const v=raw.visuals||{};
- const sp=raw.specs||{};
- const dm=raw.dimensions||{};
- return{
-  ...raw,
-  dimensions:{heightMm:dm.heightMm??null,widthMm:dm.widthMm??null,thicknessMm:dm.thicknessMm??null,weightGrams:dm.weightGrams??null},
-  visuals:{
-   frameColor:v.frameColor||'#88909c',
-   backColor:v.backColor||'#2b2e38',
-   screenWallpaperGradient:Array.isArray(v.screenWallpaperGradient)&&v.screenWallpaperGradient.length>=2?v.screenWallpaperGradient:['#4facfe','#00f2fe'],
-   lenses:v.lenses??(raw.category==='laptop'?0:raw.category==='tablet'?1:2)
-  },
-  specs:{
-   display:sp.display||{},
-   performance:sp.performance||{},
-   battery:sp.battery||{},
-   connectivityAndExtras:sp.connectivityAndExtras||{},
-   build:sp.build||{}
-  }
- };
-}
+    /* ============ UI STATE ============ */
+    const $ = s => document.querySelector(s);
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
+    const DEF = { theme: 'obsidian', diff: false, remember: true, spin: true };
+    let cfg = { ...DEF, ...store.get('cfg', {}) };
+    const saveCfg = () => store.set('cfg', cfg);
+    const THEMES = [
+      { id: 'obsidian', name: 'Obsidian', a: '#6366f1', b: '#22d3ee' },
+      { id: 'cyber', name: 'Cyber Neon', a: '#ec4899', b: '#22d3ee' },
+      { id: 'paper', name: 'Paper', a: '#4f46e5', b: '#0e7490' },
+      { id: 'aurora', name: 'Aurora', a: '#22d3ee', b: '#34d399' },
+      { id: 'ember', name: 'Ember', a: '#f43f5e', b: '#fb923c' },
+      { id: 'gold', name: 'Gold Studio', a: '#d97706', b: '#fbbf24' },
+      { id: 'frost', name: 'Frost Ice', a: '#818cf8', b: '#38bdf8' },
+      { id: 'cosmos', name: 'Cosmos', a: '#a855f7', b: '#38bdf8' }
+    ];
+    function renderStageThemes() {
+      const el = $('#stageThemes'); if (!el) return;
+      el.innerHTML = THEMES.map(t => `<button data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme === t.id}" title="${esc(t.name)}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${esc(t.name)}</button>`).join('');
+    }
+    let stage = null;
+    const applyCfg = () => { if (!THEMES.some(t => t.id === cfg.theme)) cfg.theme = 'obsidian'; document.documentElement.dataset.theme = cfg.theme; renderStageThemes(); stage && stage.setTheme && stage.setTheme(cfg.theme) };
+    applyCfg();
 
-async function loadDevices(){
- try{
-  const res=await fetch('./devices.json',{cache:'no-store'});
-  if(res.ok){
-   const raw=await res.json();
-   if(Array.isArray(raw)&&raw.length){
-    dataSource='json';
-    dataNote=`Loaded ${raw.length} devices from devices.json.`;
-    return sortDevices(raw.map(normalizeDevice));
-   }
-   console.warn('devices.json empty, trying Firestore');
-  }else{
-   console.warn(`devices.json unavailable (HTTP ${res.status}), trying Firestore`);
-  }
- }catch(e){
-  console.warn('devices.json unavailable, trying Firestore',e);
- }
- if(FIREBASE_CONFIG){
-  try{
-   const firestore=await getDb();
-   const snap=await FS.getDocs(FS.collection(firestore,'devices'));
-   const list=snap.docs.map(d=>normalizeDevice({id:d.id,...d.data()}));
-   if(list.length){
-    dataSource='firestore';
-    dataNote=`Loaded ${list.length} devices from Firestore.`;
-    return sortDevices(list);
-   }
-   console.warn('Firestore devices collection empty, using built-in mock list');
-  }catch(e){
-   console.warn('Firestore unavailable, using built-in mock list',e);
-  }
- }else{
-  console.warn('Firebase config missing, using built-in mock list');
- }
- dataSource='mock';
- dataNote=`Loaded ${MOCK.length} devices from built-in mock list.`;
- return sortDevices(MOCK.map(normalizeDevice));
-}
+    let DEVICES = [], sel = [], brandFilter = 'all', query = '', diffOnly = false; const closed = new Set();
+    const grad = d => `linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
+    const nm = d => d.name.toLowerCase().startsWith(d.brand.toLowerCase()) ? d.name : `${d.brand} ${d.name}`;
+    const fmtPrice = v => { if (v == null || v === '') return 'Price not listed'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : 'Price not listed' };
+    const price = d => fmtPrice(d?.priceInr);
+    const catLabel = { phone: 'Phone' };
 
-/* ============ UI STATE ============ */
-const $=s=>document.querySelector(s);
-const store={get(k,d){try{const v=localStorage.getItem('sd_'+k);return v==null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('sd_'+k,JSON.stringify(v))}catch{}}};
-const DEF={theme:'obsidian',diff:false,remember:true,spin:false};
-let cfg={...DEF,...store.get('cfg',{})};
-const saveCfg=()=>store.set('cfg',cfg);
-const THEMES=[{id:'obsidian',name:'Obsidian',a:'#6366f1',b:'#22d3ee'},{id:'paper',name:'Paper (light)',a:'#4f46e5',b:'#0e7490'},{id:'aurora',name:'Aurora',a:'#22d3ee',b:'#34d399'},{id:'ember',name:'Ember',a:'#f43f5e',b:'#fb923c'}];
-const applyCfg=()=>{document.documentElement.dataset.theme=cfg.theme};
-applyCfg();
+    /* ============ SPEC MATRIX ============ */
+    const U = (v, u) => v == null || !Number.isFinite(Number(v)) ? '—' : Number(v).toLocaleString() + (u || '');
+    const SECTIONS = [
+      {
+        t: 'Display', rows: [
+          { l: 'Size', n: d => d.specs.display.sizeInches, u: ' in', b: 1 },
+          { l: 'Panel', s: d => d.specs.display.type },
+          { l: 'Resolution', s: d => d.specs.display.resolution, n: d => d.specs.display.resolution ? String(d.specs.display.resolution).split('x').reduce((a, c) => a * Number(c), 1) : null, b: 1 },
+          { l: 'Refresh rate', n: d => d.specs.display.refreshHz, u: ' Hz', b: 1 },
+          { l: 'Peak brightness', n: d => d.specs.display.peakNits, u: ' nits', b: 1 }]
+      },
+      {
+        t: 'Performance', rows: [
+          { l: 'Chipset', s: d => d.specs.performance.chipset },
+          { l: 'RAM', n: d => d.specs.performance.ramGb, u: ' GB', b: 1 },
+          { l: 'Storage', n: d => d.specs.performance.storageGb, u: ' GB', b: 1 },
+          { l: 'Benchmark score', n: d => d.specs.performance.benchmarkScore, b: 1, c: 1 }]
+      },
+      {
+        t: 'Dimensions & build', rows: [
+          { l: 'Height', n: d => d.dimensions.heightMm, u: ' mm' },
+          { l: 'Width', n: d => d.dimensions.widthMm, u: ' mm' },
+          { l: 'Thickness', n: d => d.dimensions.thicknessMm, u: ' mm', b: -1 },
+          { l: 'Weight', n: d => d.dimensions.weightGrams, u: ' g', b: -1 },
+          { l: 'Frame material', s: d => d.specs.build?.frameMaterial },
+          { l: 'Water & dust rating', s: d => d.specs.build?.ip }]
+      },
+      {
+        t: 'Battery & charging', rows: [
+          { l: 'Capacity', s: d => d.specs.battery.capacity, n: d => d.specs.battery.capacity ? parseFloat(String(d.specs.battery.capacity).replace(/,/g, '')) : null, b: 1, k: d => String(d.specs.battery.capacity).replace(/[\d.,\s]/g, '') },
+          { l: 'Wired charging', n: d => d.specs.battery.wiredWatts, u: ' W', b: 1 },
+          { l: 'Wireless charging', n: d => d.specs.battery.wirelessWatts, u: ' W', b: 1, z: 1 }]
+      },
+      {
+        t: 'Cameras', rows: [
+          { l: 'Standout feature', s: d => d.specs.connectivityAndExtras.primaryFeature },
+          { l: 'Ports & sensors', s: d => d.specs.connectivityAndExtras.portsOrSensors }]
+      }
+    ];
+    function cellText(r, d) {
+      if (r.s) { const v = r.s(d); return v == null || v === '' ? '—' : String(v) }
+      const n = r.n(d); return r.z && !n ? '—' : U(n, r.u);
+    }
+    function thumb(d, cls = 'sw') { return `<i class="${cls}" style="background:${grad(d)}">${d.visuals?.imageUrl ? `<img class="dev-img" src="${esc(d.visuals.imageUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</i>` }
+    function renderMatrix() {
+      const el = $('#matrix');
+      if (!sel.length) { el.innerHTML = '<div class="glass empty">Pick up to four devices above to compare their specs.</div>'; return }
+      el.style.setProperty('--n', sel.length);
+      el.dataset.scroll = sel.length > 2 ? '1' : '0';
+      el.style.setProperty('--cols', `minmax(clamp(96px,22vw,170px),170px) repeat(${sel.length},minmax(0,1fr))`);
+      let h = `<div class="mhead"><label class="tgl"><input type="checkbox" id="diff" ${diffOnly ? 'checked' : ''}>Show differences only</label>` +
+        sel.map(d => `<div class="mdev">${thumb(d, '')}<b>${esc(nm(d))}</b><span>${price(d)}</span><button data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">Remove</button></div>`).join('') + '</div>';
+      for (const S of SECTIONS) {
+        const title = typeof S.t === 'function' ? S.t(sel) : S.t;
+        let rows = '';
+        for (const r of S.rows) {
+          const txt = sel.map(d => cellText(r, d));
+          if (diffOnly && sel.length > 1 && new Set(txt).size === 1) continue;
+          const ns = r.n ? sel.map(d => { const v = r.n(d); return v == null || v === '' || !Number.isFinite(Number(v)) ? null : Number(v) }) : [];
+          const valid = ns.map((v, i) => ({ v, i })).filter(x => x.v != null && (!r.z || x.v > 0));
+          const ok = Boolean(r.b && valid.length > 1 && (!r.k || new Set(valid.map(x => r.k(sel[x.i]))).size === 1) && (!r.c || new Set(valid.map(x => sel[x.i].category)).size === 1));
+          const best = ok ? (r.b > 0 ? Math.max(...valid.map(x => x.v)) : Math.min(...valid.map(x => x.v))) : null;
+          const worst = ok ? (r.b > 0 ? Math.min(...valid.map(x => x.v)) : Math.max(...valid.map(x => x.v))) : null;
+          const tie = ok && valid.every(x => x.v === valid[0].v);
+          rows += `<div class="row"><div class="rl">${r.l}</div>` + sel.map((d, i) => {
+            const hasVal = ns[i] != null && (!r.z || ns[i] > 0);
+            const win = ok && hasVal && !tie && ns[i] === best && best !== 0;
+            const lose = ok && hasVal && !tie && ns[i] === worst && ns[i] !== best;
+            const w = ok && hasVal && ns[i] > 0 && best > 0 ? Math.round((r.b > 0 ? ns[i] / best : best / ns[i]) * 100) : 0;
+            return `<div class="cell ${win ? 'win' : lose ? 'lose' : ''}"><span>${esc(txt[i])}</span>${ok && hasVal ? `<div class="bar"><i style="width:${w}%"></i></div>` : ''}</div>`;
+          }).join('') + '</div>';
+        }
+        if (rows) h += `<details data-s="${esc(title)}" ${closed.has(title) ? '' : 'open'}><summary>${esc(title)}</summary>${rows}</details>`;
+      }
+      if (!h.includes('<details')) h += '<div class="glass empty">These devices have identical specs in every row.</div>';
+      el.innerHTML = h;
+    }
 
-const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-let DEVICES=[],sel=[],cat='all',query='',diffOnly=false;const closed=new Set();
-const grad=d=>`linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
-const nm=d=>`${d.brand} ${d.name}`;
-const fmtPrice=v=>{if(v==null||v==='')return 'Price not listed';const n=Number(v);return Number.isFinite(n)&&n>0?'₹'+n.toLocaleString('en-IN'):'Price not listed'};
-const price=d=>fmtPrice(d?.priceInr);
-const catLabel={phone:'Phone',tablet:'Tablet',laptop:'Laptop'};
+    /* ============ SELECTOR ============ */
+    function renderBrandPills() {
+      const el = $('#pills'); if (!el) return;
+      const brands = [...new Set(DEVICES.map(d => d.brand))].sort((a, b) => a.localeCompare(b));
+      el.innerHTML = `<button class="pill" data-brand="all" aria-pressed="${brandFilter === 'all'}">All (${DEVICES.length})</button>` +
+        brands.map(b => `<button class="pill" data-brand="${esc(b)}" aria-pressed="${brandFilter === b}">${esc(b)}</button>`).join('');
+    }
+    function renderSlots() {
+      $('#slots').innerHTML = [0, 1, 2, 3].map(i => {
+        const d = sel[i];
+        return d ? `<div class="slot on"><div><b>${esc(nm(d))}</b><small>${d.releaseYear || 'Phone'} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
+          : `<div class="slot">Slot ${i + 1}: search to add a phone</div>`
+      }).join('');
+    }
+    function renderResults() {
+      const el = $('#results');
+      const q = query.trim().toLowerCase();
+      if (!q) { el.innerHTML = ''; return }
+      const matched = DEVICES.filter(d => (brandFilter === 'all' || d.brand === brandFilter) && nm(d).toLowerCase().includes(q));
+      if (!matched.length) { el.innerHTML = '<div class="empty">No phones match. Try another name or brand.</div>'; return }
+      const capped = matched.slice(0, 90);
+      const groups = new Map();
+      for (const d of capped) {
+        if (!groups.has(d.brand)) groups.set(d.brand, { brand: d.brand, items: [] });
+        groups.get(d.brand).items.push(d);
+      }
+      el.innerHTML = (matched.length > capped.length ? `<div class="rgroup"><span>Showing top ${capped.length} of ${matched.length} matches — keep typing to narrow down</span><span></span></div>` : '') +
+        [...groups.values()].map(g =>
+          `<div class="rgroup"><span>${esc(g.brand)}</span><span>${g.items.length}</span></div>` +
+          g.items.map(d => `<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s => s.id === d.id)}">${thumb(d, 'sw')}<div><b>${esc(d.name)}</b><span>${esc(d.releaseYear || '')} · ${price(d)}</span></div></button>`).join('')
+        ).join('');
+    }
+    function update() { store.set('sel2', cfg.remember ? sel.map(d => d.id) : null); saveUserCloud(); renderSlots(); renderResults(); renderMatrix(); stage && stage.setDevices(sel); const m = $('#stagemsg'); if (m && stage) m.textContent = sel.length ? '' : 'Add a phone to put it on the stage.' }
+    document.addEventListener('click', e => {
+      const a = e.target.closest('[data-add]'), r = e.target.closest('[data-rm]'), p = e.target.closest('[data-brand]'), v = e.target.closest('[data-v]');
+      if (a) {
+        const d = DEVICES.find(x => x.id === a.dataset.add); const i = sel.findIndex(x => x.id === d.id);
+        if (i >= 0) sel.splice(i, 1); else { if (sel.length >= 4) sel.pop(); sel.push(d) } update()
+      }
+      else if (r) { sel = sel.filter(x => x.id !== r.dataset.rm); update() }
+      else if (p) { brandFilter = p.dataset.brand; document.querySelectorAll('.pill').forEach(b => b.setAttribute('aria-pressed', b === p)); renderResults() }
+      else if (v && !v.closest('[data-act="theme"]')) { document.querySelectorAll('#presets button').forEach(b => b.setAttribute('aria-pressed', b === v)); stage && stage.preset(v.dataset.v) }
+    });
+    $('#q').addEventListener('input', e => { query = e.target.value; renderResults() });
+    document.addEventListener('change', e => { if (e.target.id === 'diff') { diffOnly = e.target.checked; renderMatrix() } });
+    document.addEventListener('toggle', e => { const s = e.target.dataset?.s; if (s) { e.target.open ? closed.delete(s) : closed.add(s) } }, true);
 
-/* ============ SPEC MATRIX ============ */
-const U=(v,u)=>v==null||!Number.isFinite(Number(v))?'—':Number(v).toLocaleString()+(u||'');
-const SECTIONS=[
- {t:'Display',rows:[
-  {l:'Size',n:d=>d.specs.display.sizeInches,u:' in',b:1},
-  {l:'Panel',s:d=>d.specs.display.type},
-  {l:'Resolution',s:d=>d.specs.display.resolution,n:d=>d.specs.display.resolution?String(d.specs.display.resolution).split('x').reduce((a,c)=>a*Number(c),1):null,b:1},
-  {l:'Refresh rate',n:d=>d.specs.display.refreshHz,u:' Hz',b:1},
-  {l:'Peak brightness',n:d=>d.specs.display.peakNits,u:' nits',b:1}]},
- {t:'Performance',rows:[
-  {l:'Chipset',s:d=>d.specs.performance.chipset},
-  {l:'RAM',n:d=>d.specs.performance.ramGb,u:' GB',b:1},
-  {l:'Storage',n:d=>d.specs.performance.storageGb,u:' GB',b:1},
-  {l:'Benchmark score',n:d=>d.specs.performance.benchmarkScore,b:1,c:1}]},
- {t:'Dimensions & build',rows:[
-  {l:'Height (laptop: depth)',n:d=>d.dimensions.heightMm,u:' mm'},
-  {l:'Width',n:d=>d.dimensions.widthMm,u:' mm'},
-  {l:'Thickness',n:d=>d.dimensions.thicknessMm,u:' mm',b:-1},
-  {l:'Weight',n:d=>d.dimensions.weightGrams,u:' g',b:-1},
-  {l:'Frame material',s:d=>d.specs.build?.frameMaterial},
-  {l:'Water & dust rating',s:d=>d.specs.build?.ip}]},
- {t:'Battery & charging',rows:[
-  {l:'Capacity',s:d=>d.specs.battery.capacity,n:d=>d.specs.battery.capacity?parseFloat(String(d.specs.battery.capacity).replace(/,/g,'')):null,b:1,k:d=>String(d.specs.battery.capacity).replace(/[\d.,\s]/g,'')},
-  {l:'Wired charging',n:d=>d.specs.battery.wiredWatts,u:' W',b:1},
-  {l:'Wireless charging',n:d=>d.specs.battery.wirelessWatts,u:' W',b:1,z:1}]},
- {t:d=>d.every(x=>x.category==='laptop')?'Ports & webcam':d.every(x=>x.category!=='laptop')?'Cameras':'Cameras & ports',rows:[
-  {l:'Standout feature',s:d=>d.specs.connectivityAndExtras.primaryFeature},
-  {l:'Ports & sensors',s:d=>d.specs.connectivityAndExtras.portsOrSensors}]}
-];
-function cellText(r,d){
- if(r.s){const v=r.s(d);return v==null||v===''?'—':String(v)}
- const n=r.n(d);return r.z&&!n?'—':U(n,r.u);
-}
-function renderMatrix(){
- const el=$('#matrix');
- if(!sel.length){el.innerHTML='<div class="glass empty">Pick up to four devices above to compare their specs.</div>';return}
- el.style.setProperty('--cols',`minmax(110px,170px) repeat(${sel.length},minmax(0,1fr))`);
- let h=`<div class="mhead"><label class="tgl"><input type="checkbox" id="diff" ${diffOnly?'checked':''}>Show differences only</label>`+
-  sel.map(d=>`<div class="mdev"><i style="background:${grad(d)}"></i><b>${esc(nm(d))}</b><span>${price(d)}</span><button data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">Remove</button></div>`).join('')+'</div>';
- for(const S of SECTIONS){
-  const title=typeof S.t==='function'?S.t(sel):S.t;
-  let rows='';
-  for(const r of S.rows){
-   const txt=sel.map(d=>cellText(r,d));
-   if(diffOnly&&sel.length>1&&new Set(txt).size===1)continue;
-   const ns=r.n?sel.map(d=>{const v=r.n(d);return v==null||v===''||!Number.isFinite(Number(v))?null:Number(v)}):[];
-   const valid=ns.map((v,i)=>({v,i})).filter(x=>x.v!=null&&(!r.z||x.v>0));
-   const ok=Boolean(r.b&&valid.length>1&&(!r.k||new Set(valid.map(x=>r.k(sel[x.i]))).size===1)&&(!r.c||new Set(valid.map(x=>sel[x.i].category)).size===1));
-   const best=ok?(r.b>0?Math.max(...valid.map(x=>x.v)):Math.min(...valid.map(x=>x.v))):null;
-   const worst=ok?(r.b>0?Math.min(...valid.map(x=>x.v)):Math.max(...valid.map(x=>x.v))):null;
-   const tie=ok&&valid.every(x=>x.v===valid[0].v);
-   rows+=`<div class="row"><div class="rl">${r.l}</div>`+sel.map((d,i)=>{
-    const hasVal=ns[i]!=null&&(!r.z||ns[i]>0);
-    const win=ok&&hasVal&&!tie&&ns[i]===best&&best!==0;
-    const lose=ok&&hasVal&&!tie&&ns[i]===worst&&ns[i]!==best;
-    const w=ok&&hasVal&&ns[i]>0&&best>0?Math.round((r.b>0?ns[i]/best:best/ns[i])*100):0;
-    return `<div class="cell ${win?'win':lose?'lose':''}"><span>${esc(txt[i])}</span>${ok&&hasVal?`<div class="bar"><i style="width:${w}%"></i></div>`:''}</div>`;
-   }).join('')+'</div>';
-  }
-  if(rows)h+=`<details data-s="${esc(title)}" ${closed.has(title)?'':'open'}><summary>${esc(title)}</summary>${rows}</details>`;
- }
- if(!h.includes('<details'))h+='<div class="glass empty">These devices have identical specs in every row.</div>';
- el.innerHTML=h;
-}
-
-/* ============ PHONE RANKINGS ============ */
-const mah=d=>{const m=String(d.specs?.battery?.capacity||'').replace(/,/g,'').match(/(\d+(?:\.\d+)?)\s*mah/i);return m?Number(m[1]):0};
-const RANK_CATS=[
- {title:'Gaming',score:d=>(d.specs.display.refreshHz||60)*2+(d.specs.performance.ramGb||0)*14+(d.specs.display.peakNits||0)/40+(d.specs.performance.benchmarkScore||0)/25000+((d.releaseYear||2020)-2020)*12+(d.specs.battery.wiredWatts||0)*0.4,
-  meta:d=>`${d.specs.performance.chipset||'—'} · ${d.specs.display.refreshHz||60}Hz`},
- {title:'Camera',score:d=>(d.visuals.lenses||0)*35+(/telephoto|periscope|200mp|48mp|variable|fusion|lidar/i.test(d.specs.connectivityAndExtras.primaryFeature||'')?25:0)+(/pro|ultra/i.test(d.name)?20:0)+((d.releaseYear||2020)-2020)*5,
-  meta:d=>`${d.visuals.lenses||0} lenses · ${d.specs.connectivityAndExtras.primaryFeature||'—'}`},
- {title:'Battery life',score:d=>mah(d)/40+(d.specs.battery.wiredWatts||0)*1.1+(d.specs.battery.wirelessWatts||0)*0.8,
-  meta:d=>`${d.specs.battery.capacity||'—'} · ${d.specs.battery.wiredWatts||'—'}W`},
- {title:'Long-term use',score:d=>((d.releaseYear||2020)-2020)*28+(d.specs.performance.ramGb||0)*5+(d.specs.performance.storageGb||0)/32+(/ip6[89]/i.test(d.specs.build?.ip||'')?18:0)+(/titanium|stainless/i.test(d.specs.build?.frameMaterial||'')?10:4),
-  meta:d=>`${d.releaseYear||''} · ${d.specs.performance.ramGb||'—'}GB · ${d.specs.build?.ip||'—'}`},
- {title:'Multitasking',score:d=>(d.specs.performance.ramGb||0)*18+(d.specs.display.sizeInches||6)*18+(d.specs.display.refreshHz||60)*0.6+(d.specs.performance.storageGb||0)/16+(d.specs.performance.benchmarkScore||0)/30000,
-  meta:d=>`${d.specs.performance.ramGb||'—'}GB RAM · ${d.specs.display.sizeInches||'—'}"`},
- {title:'Value for money',score:d=>{const p=Number(d.priceInr);if(d.priceInr==null||!Number.isFinite(p)||p<=0)return -1;
-  const specPts=(d.specs.display.refreshHz||60)*1.2+(d.specs.performance.ramGb||4)*10+(d.specs.performance.storageGb||64)/8+mah(d)/60+(d.visuals.lenses||1)*15+((d.releaseYear||2020)-2020)*10;
-  return specPts/(p/10000)},
-  meta:d=>`${d.specs.performance.ramGb||'—'}GB/${d.specs.performance.storageGb||'—'}GB · ${d.specs.display.refreshHz||60}Hz`}
-];
-function renderRankings(){
- const el=$('#rankings');if(!el)return;
- const phones=DEVICES.filter(d=>d.category==='phone');
- if(!phones.length){el.innerHTML='';return}
- el.innerHTML=`<div class="rankings-hd"><h2>Top phones by category</h2><p>Click any phone to add it to the compare slots above.</p></div><div class="rank-grid">`+
-  RANK_CATS.map(c=>{
-   const top=[...phones].map(d=>({d,s:c.score(d)})).filter(x=>x.s>=0).sort((a,b)=>b.s-a.s).slice(0,4);
-   return `<div class="glass rank-card"><h3>${esc(c.title)}</h3><div class="rank-list">`+
-    top.map(({d},idx)=>`<button class="rank-item" data-add="${esc(d.id)}" aria-pressed="${sel.some(s=>s.id===d.id)}"><span class="rank-num">#${idx+1}</span><div><b>${esc(nm(d))}</b><small>${esc(c.meta(d))}</small></div><span class="rank-price">${price(d)}</span></button>`).join('')+
-    `</div></div>`;
-  }).join('')+`</div>`;
-}
-
-/* ============ SELECTOR ============ */
-function renderSlots(){
- $('#slots').innerHTML=[0,1,2,3].map(i=>{const d=sel[i];
-  return d?`<div class="slot on"><div><b>${esc(nm(d))}</b><small>${catLabel[d.category]} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
-  :`<div class="slot">Slot ${i+1}: pick a device below</div>`}).join('');
-}
-function renderResults(){
- const q=query.trim().toLowerCase();
- const list=DEVICES.filter(d=>(cat==='all'||d.category===cat)&&(!q||nm(d).toLowerCase().includes(q)));
- if(!list.length){$('#results').innerHTML='<div class="empty">No devices match. Try another name or category.</div>';return}
- const groups=new Map();
- for(const d of list){
-  const key=`${d.category}::${d.brand}`;
-  if(!groups.has(key))groups.set(key,{cat:d.category,brand:d.brand,items:[]});
-  groups.get(key).items.push(d);
- }
- const catPlural={phone:'Phones',tablet:'Tablets',laptop:'Laptops'};
- $('#results').innerHTML=[...groups.values()].map(g=>
-  `<div class="rgroup"><span>${esc(catPlural[g.cat]||g.cat)} · ${esc(g.brand)}</span><span>${g.items.length}</span></div>`+
-  g.items.map(d=>`<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s=>s.id===d.id)}"><i class="sw" style="background:${grad(d)}"></i><div><b>${esc(d.name)}</b><span>${esc(d.releaseYear||'')} · ${price(d)}</span></div></button>`).join('')
- ).join('');
-}
-function update(){store.set('sel',cfg.remember?sel.map(d=>d.id):null);saveUserCloud();renderSlots();renderResults();renderMatrix();renderRankings();stage&&stage.setDevices(sel);const m=$('#stagemsg');if(m&&stage)m.textContent=sel.length?'':'Add a device to put it on the stage.'}
-document.addEventListener('click',e=>{
- const a=e.target.closest('[data-add]'),r=e.target.closest('[data-rm]'),p=e.target.closest('[data-cat]'),v=e.target.closest('[data-v]');
- if(a){const d=DEVICES.find(x=>x.id===a.dataset.add);const i=sel.findIndex(x=>x.id===d.id);
-  if(i>=0)sel.splice(i,1);else{if(sel.length>=4)sel.pop();sel.push(d)}update()}
- else if(r){sel=sel.filter(x=>x.id!==r.dataset.rm);update()}
- else if(p){cat=p.dataset.cat;document.querySelectorAll('.pill').forEach(b=>b.setAttribute('aria-pressed',b===p));renderResults()}
- else if(v){document.querySelectorAll('#presets button').forEach(b=>b.setAttribute('aria-pressed',b===v));stage&&stage.preset(v.dataset.v)}
-});
-$('#q').addEventListener('input',e=>{query=e.target.value;renderResults()});
-document.addEventListener('change',e=>{if(e.target.id==='diff'){diffOnly=e.target.checked;renderMatrix()}});
-document.addEventListener('toggle',e=>{const s=e.target.dataset?.s;if(s){e.target.open?closed.delete(s):closed.add(s)}},true);
-
-/* ============ SETTINGS & LOGIN ============ */
-let user=FIREBASE_CONFIG?null:store.get('user',null),auth=null,A=null;
-function renderAuth(){$('#loginBtn').textContent=user?(user.name||'Account').split(/[ @]/)[0]:'Log in'}
-async function saveUserCloud(){
- if(!user||!user.uid||!FIREBASE_CONFIG)return;
- try{
-  const firestore=await getDb();
-  await FS.setDoc(FS.doc(firestore,'users',user.uid),{
-   cfg,
-   sel:cfg.remember?sel.map(d=>d.id):[],
-   updatedAt:new Date().toISOString()
-  },{merge:true});
- }catch(e){/* users collection rules optional */}
-}
-async function loadUserCloud(uid){
- if(!uid||!FIREBASE_CONFIG)return;
- try{
-  const firestore=await getDb();
-  const snap=await FS.getDoc(FS.doc(firestore,'users',uid));
-  if(!snap.exists())return;
-  const data=snap.data();
-  if(data.cfg){
-   cfg={...DEF,...data.cfg};saveCfg();applyCfg();
-   diffOnly=cfg.diff;stage&&stage.auto(cfg.spin);
-  }
-  if(cfg.remember&&Array.isArray(data.sel)){
-   const picked=data.sel.map(id=>DEVICES.find(d=>d.id===id)).filter(Boolean).slice(0,4);
-   if(picked.length)sel=picked;
-  }
-  update();
- }catch(e){/* users collection rules optional */}
-}
-function renderSettings(){
- const srcLabel={json:'devices.json (synced)',firestore:'Firestore (live)',mock:'Built-in mock list'}[dataSource]||'Built-in mock list';
- $('#setBody').innerHTML=`<p class="lbl">Theme</p><div class="themes">${THEMES.map(t=>`<button class="theme" data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme===t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${t.name}</button>`).join('')}</div>
- <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff?'checked':''}>Show differences only by default</label>
- <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember?'checked':''}>Remember the devices I picked</label>
- <label class="tgl"><input type="checkbox" data-cfg="spin" ${cfg.spin?'checked':''}>Slowly rotate the 3D stage</label>
- <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote?' — '+esc(dataNote):''}${FIREBASE_CONFIG?' <a href="review.html" style="color:var(--cy)">Review pending</a>':''}</p>
+    /* ============ SETTINGS & LOGIN ============ */
+    let user = FIREBASE_CONFIG ? null : store.get('user', null), auth = null, A = null;
+    function renderAuth() { $('#loginBtn').textContent = user ? (user.name || 'Account').split(/[ @]/)[0] : 'Log in' }
+    async function saveUserCloud() {
+      if (!user || !user.uid || !FIREBASE_CONFIG) return;
+      try {
+        const firestore = await getDb();
+        await FS.setDoc(FS.doc(firestore, 'users', user.uid), {
+          cfg,
+          sel: cfg.remember ? sel.map(d => d.id) : [],
+          updatedAt: new Date().toISOString()
+        }, { merge: true });
+      } catch (e) {/* users collection rules optional */ }
+    }
+    async function loadUserCloud(uid) {
+      if (!uid || !FIREBASE_CONFIG) return;
+      try {
+        const firestore = await getDb();
+        const snap = await FS.getDoc(FS.doc(firestore, 'users', uid));
+        if (!snap.exists()) return;
+        const data = snap.data();
+        if (data.cfg) {
+          cfg = { ...DEF, ...data.cfg }; saveCfg(); applyCfg();
+          diffOnly = cfg.diff; stage && stage.auto(cfg.spin);
+        }
+        if (cfg.remember && Array.isArray(data.sel)) {
+          const picked = data.sel.map(id => DEVICES.find(d => d.id === id)).filter(Boolean).slice(0, 4);
+          if (picked.length) sel = picked;
+        }
+        update();
+      } catch (e) {/* users collection rules optional */ }
+    }
+    function renderSettings() {
+      const srcLabel = { json: 'devices.json (synced)', firestore: 'Firestore (live)', mock: 'Built-in mock list' }[dataSource] || 'Built-in mock list';
+      $('#setBody').innerHTML = `<p class="lbl">Theme</p><div class="themes">${THEMES.map(t => `<button class="theme" data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme === t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${t.name}</button>`).join('')}</div>
+ <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff ? 'checked' : ''}>Show differences only by default</label>
+ <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember ? 'checked' : ''}>Remember the devices I picked</label>
+ <label class="tgl"><input type="checkbox" data-cfg="spin" ${cfg.spin ? 'checked' : ''}>Slowly rotate the 3D stage</label>
+ <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote ? ' — ' + esc(dataNote) : ''}${FIREBASE_CONFIG ? ' <a href="review.html" style="color:var(--cy)">Review pending</a>' : ''}</p>
  <button class="btn" data-act="reset">Reset settings</button>`;
-}
-function renderLogin(){
- const b=$('#loginBody');
- if(user){b.innerHTML=`<p>Signed in as <b>${esc(user.name)}</b>${user.demo?'<span class="note"> (local profile)</span>':''}</p><button class="btn" data-act="logout">Log out</button>`;return}
- if(auth){b.innerHTML=`<button class="btn primary" data-act="google">Continue with Google</button><p class="note">or use email</p>
+    }
+    function renderLogin() {
+      const b = $('#loginBody');
+      if (user) { b.innerHTML = `<p>Signed in as <b>${esc(user.name)}</b>${user.demo ? '<span class="note"> (local profile)</span>' : ''}</p><button class="btn" data-act="logout">Log out</button>`; return }
+      if (auth) {
+        b.innerHTML = `<button class="btn primary" data-act="google">Continue with Google</button><p class="note">or use email</p>
   <input class="fld" id="em" type="email" placeholder="Email" autocomplete="email" aria-label="Email"><input class="fld" id="pw" type="password" placeholder="Password (6+ characters)" autocomplete="current-password" aria-label="Password">
-  <div class="acts"><button class="btn primary" data-act="email-login">Log in</button><button class="btn" data-act="email-signup">Create account</button></div><p id="authMsg" role="alert"></p>`;return}
- b.innerHTML=`<p class="note">Firebase isn't connected yet, so this makes a profile that is saved only in this browser. There is no password. Add your config in <code>firebase-config.js</code> to turn on real accounts.</p>
+  <div class="acts"><button class="btn primary" data-act="email-login">Log in</button><button class="btn" data-act="email-signup">Create account</button></div><p id="authMsg" role="alert"></p>`; return
+      }
+      b.innerHTML = `<p class="note">Firebase isn't connected yet, so this makes a profile that is saved only in this browser. There is no password. Add your config in <code>firebase-config.js</code> to turn on real accounts.</p>
   <input class="fld" id="demoName" placeholder="Your name" aria-label="Your name"><button class="btn primary" data-act="demo">Continue</button><p id="authMsg" role="alert"></p>`;
-}
-const popupErr=e=>{
- const c=e?.code||'';
- if(c==='auth/popup-closed-by-user')return '';
- if(c==='auth/popup-blocked')return 'Allow popups for this site and try again.';
- if(c==='auth/unauthorized-domain')return "This website's address is not on Firebase's Authorized domains list.";
- return c?`Login failed (${c})`:'Login failed';
-};
-const authErr=e=>{
- const c=e?.code||'';
- if(c==='auth/popup-closed-by-user')return '';
- return ({
-  'auth/invalid-credential':'Wrong email or password.',
-  'auth/user-not-found':'No account found with that email.',
-  'auth/wrong-password':'Wrong password.',
-  'auth/email-already-in-use':'That email already has an account. Try logging in.',
-  'auth/weak-password':'Password must be at least 6 characters.',
-  'auth/popup-blocked':'Allow popups for this site and try again.',
-  'auth/invalid-email':'That email address looks wrong.',
-  'auth/operation-not-allowed':'Enable this sign-in provider in Firebase Console -> Authentication -> Sign-in method.',
-  'auth/unauthorized-domain':"This website's address is not on Firebase's Authorized domains list.",
-  'auth/network-request-failed':'Network error while contacting Firebase.'
- }[c]||(c?`Login failed (${c})`:'Login failed'));
-};
-async function authAction(a){
- const say=t=>{const m=$('#authMsg');if(m)m.textContent=t};
- try{
-  if(a==='demo'){const n=$('#demoName').value.trim();if(!n)return say('Enter a name to continue.');user={name:n,demo:true};store.set('user',user)}
-  else if(a==='logout'){if(auth)await A.signOut(auth);user=null;store.set('user',null)}
-  else{const em=$('#em').value.trim(),pw=$('#pw').value;if(!em||pw.length<6)return say('Enter your email and a password of at least 6 characters.');
-   const cred=await(a==='email-login'?A.signInWithEmailAndPassword(auth,em,pw):A.createUserWithEmailAndPassword(auth,em,pw));
-   if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email}}
-  renderAuth();$('#loginDlg').close();
- }catch(err){say(authErr(err))}
-}
-async function initAuth(){
- renderAuth();if(!FIREBASE_CONFIG)return;
- try{
-  const app=await getFirebaseApp();
-  A=await import(FB_BASE+'firebase-auth.js');
-  auth=A.getAuth(app);
-  A.onAuthStateChanged(auth,u=>{
-   user=u?{uid:u.uid,name:u.displayName||u.email}:null;
-   renderAuth();
-   if(u)loadUserCloud(u.uid);
-  });
- }catch(e){console.warn('Firebase Auth unavailable',e)}
-}
-document.addEventListener('click',e=>{
- const t=e.target.closest('[data-act]');if(!t)return;const a=t.dataset.act;
- if(a==='login'){renderLogin();$('#loginDlg').showModal()}
- else if(a==='settings'){renderSettings();$('#setDlg').showModal()}
- else if(a==='theme'){cfg.theme=t.dataset.v;saveCfg();saveUserCloud();applyCfg();renderSettings()}
- else if(a==='reset'){cfg={...DEF};saveCfg();saveUserCloud();applyCfg();diffOnly=cfg.diff;stage&&stage.auto(false);renderSettings();update()}
- else if(a==='google'){
-  const say=m=>{const el=$('#authMsg');if(el)el.textContent=m};
-  say('');
-  A.signInWithPopup(auth,new A.GoogleAuthProvider()).then(cred=>{
-   if(cred?.user)user={uid:cred.user.uid,name:cred.user.displayName||cred.user.email};
-   renderAuth();$('#loginDlg').close();
-  }).catch(err=>say(popupErr(err)));
- }
- else authAction(a);
-});
-document.addEventListener('change',e=>{
- const k=e.target.dataset&&e.target.dataset.cfg;if(!k)return;
- cfg[k]=e.target.checked;saveCfg();saveUserCloud();
- if(k==='diff'){diffOnly=cfg.diff;renderMatrix()}
- if(k==='spin')stage&&stage.auto(cfg.spin);
- if(k==='remember')update();
-});
+    }
+    const popupErr = e => {
+      const c = e?.code || '';
+      if (c === 'auth/popup-closed-by-user') return '';
+      if (c === 'auth/popup-blocked') return 'Allow popups for this site and try again.';
+      if (c === 'auth/unauthorized-domain') return "This website's address is not on Firebase's Authorized domains list.";
+      return c ? `Login failed (${c})` : 'Login failed';
+    };
+    const authErr = e => {
+      const c = e?.code || '';
+      if (c === 'auth/popup-closed-by-user') return '';
+      return ({
+        'auth/invalid-credential': 'Wrong email or password.',
+        'auth/user-not-found': 'No account found with that email.',
+        'auth/wrong-password': 'Wrong password.',
+        'auth/email-already-in-use': 'That email already has an account. Try logging in.',
+        'auth/weak-password': 'Password must be at least 6 characters.',
+        'auth/popup-blocked': 'Allow popups for this site and try again.',
+        'auth/invalid-email': 'That email address looks wrong.',
+        'auth/operation-not-allowed': 'Enable this sign-in provider in Firebase Console -> Authentication -> Sign-in method.',
+        'auth/unauthorized-domain': "This website's address is not on Firebase's Authorized domains list.",
+        'auth/network-request-failed': 'Network error while contacting Firebase.'
+      }[c] || (c ? `Login failed (${c})` : 'Login failed'));
+    };
+    async function authAction(a) {
+      const say = t => { const m = $('#authMsg'); if (m) m.textContent = t };
+      try {
+        if (a === 'demo') { const n = $('#demoName').value.trim(); if (!n) return say('Enter a name to continue.'); user = { name: n, demo: true }; store.set('user', user) }
+        else if (a === 'logout') { if (auth) await A.signOut(auth); user = null; store.set('user', null) }
+        else {
+          const em = $('#em').value.trim(), pw = $('#pw').value; if (!em || pw.length < 6) return say('Enter your email and a password of at least 6 characters.');
+          const cred = await (a === 'email-login' ? A.signInWithEmailAndPassword(auth, em, pw) : A.createUserWithEmailAndPassword(auth, em, pw));
+          if (cred?.user) user = { uid: cred.user.uid, name: cred.user.displayName || cred.user.email }
+        }
+        renderAuth(); $('#loginDlg').close();
+      } catch (err) { say(authErr(err)) }
+    }
+    async function initAuth() {
+      renderAuth(); if (!FIREBASE_CONFIG) return;
+      try {
+        const app = await getFirebaseApp();
+        A = await import(FB_BASE + 'firebase-auth.js');
+        auth = A.getAuth(app);
+        A.onAuthStateChanged(auth, u => {
+          user = u ? { uid: u.uid, name: u.displayName || u.email } : null;
+          renderAuth();
+          if (u) loadUserCloud(u.uid);
+        });
+      } catch (e) { console.warn('Firebase Auth unavailable', e) }
+    }
+    document.addEventListener('click', e => {
+      const t = e.target.closest('[data-act]'); if (!t) return; const a = t.dataset.act;
+      if (a === 'login') { renderLogin(); $('#loginDlg').showModal() }
+      else if (a === 'settings') { renderSettings(); $('#setDlg').showModal() }
+      else if (a === 'theme') { cfg.theme = t.dataset.v; saveCfg(); saveUserCloud(); applyCfg(); if ($('#setDlg').open) renderSettings() }
+      else if (a === 'reset') { cfg = { ...DEF }; saveCfg(); saveUserCloud(); applyCfg(); diffOnly = cfg.diff; stage && stage.auto(cfg.spin); renderSettings(); update() }
+      else if (a === 'google') {
+        const say = m => { const el = $('#authMsg'); if (el) el.textContent = m };
+        say('');
+        A.signInWithPopup(auth, new A.GoogleAuthProvider()).then(cred => {
+          if (cred?.user) user = { uid: cred.user.uid, name: cred.user.displayName || cred.user.email };
+          renderAuth(); $('#loginDlg').close();
+        }).catch(err => say(popupErr(err)));
+      }
+      else authAction(a);
+    });
+    document.addEventListener('change', e => {
+      const k = e.target.dataset && e.target.dataset.cfg; if (!k) return;
+      cfg[k] = e.target.checked; saveCfg(); saveUserCloud();
+      if (k === 'diff') { diffOnly = cfg.diff; renderMatrix() }
+      if (k === 'spin') stage && stage.auto(cfg.spin);
+      if (k === 'remember') update();
+    });
 
-/* ============ 3D STAGE (lazy-loaded) ============ */
-let stage=null;
-function makeStage(THREE,{OrbitControls,RoundedBoxGeometry,RoomEnvironment}){
- const S=0.01,host=$('.stage'),cv=$('#gl');
- const renderer=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
- renderer.setPixelRatio(Math.min(devicePixelRatio,2));
- renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
- renderer.toneMapping=THREE.ACESFilmicToneMapping;
- const scene=new THREE.Scene();
- const pm=new THREE.PMREMGenerator(renderer);
- scene.environment=pm.fromScene(new RoomEnvironment(),0.04).texture;
- const cam=new THREE.PerspectiveCamera(32,1,0.1,100);
- const ctl=new OrbitControls(cam,cv);ctl.enableDamping=true;ctl.minDistance=1;ctl.maxDistance=22;ctl.maxPolarAngle=Math.PI*0.52;
- const key=new THREE.DirectionalLight(0xffffff,2.4);key.position.set(3,7,5);key.castShadow=true;
- key.shadow.mapSize.set(1024,1024);Object.assign(key.shadow.camera,{left:-6,right:6,top:6,bottom:-6,near:1,far:20});key.shadow.radius=6;
- const rim=new THREE.DirectionalLight(0x22d3ee,1.4);rim.position.set(-5,3,-4);
- scene.add(key,rim,new THREE.AmbientLight(0x6677aa,0.35));
- const floor=new THREE.Mesh(new THREE.CircleGeometry(30,64),new THREE.ShadowMaterial({opacity:.5}));
- floor.rotation.x=-Math.PI/2;floor.receiveShadow=true;scene.add(floor);
- let items=[],mode='front',goal=null,group=null;
+    /* ============ 3D STAGE (lazy-loaded, true 3D) ============ */
+    const STAGE_THEMES = {
+      obsidian: { key: 0xffffff, ki: 2.4, rim: 0x22d3ee, ri: 1.5, rim2: 0x6366f1, r2i: .9, amb: 0x6677aa, ai: .42, ring: 0x22d3ee, ro: .42, grid: 0x38bdf8, go: .14, pts: 0x93c5fd, po: .55, sh: .5 },
+      cyber: { key: 0xfdf2f8, ki: 2.2, rim: 0xec4899, ri: 2.3, rim2: 0x22d3ee, r2i: 2.0, amb: 0x6b21a8, ai: .45, ring: 0xec4899, ro: .75, grid: 0xec4899, go: .32, pts: 0x22d3ee, po: .8, sh: .6 },
+      paper: { key: 0xfffbeb, ki: 2.8, rim: 0x4f46e5, ri: .85, rim2: 0x0e7490, r2i: .6, amb: 0xe2e8f0, ai: .9, ring: 0x94a3b8, ro: .38, grid: 0xcbd5e1, go: .35, pts: 0x64748b, po: .22, sh: .18 },
+      aurora: { key: 0xecfdf5, ki: 2.3, rim: 0x34d399, ri: 1.9, rim2: 0x22d3ee, r2i: 1.4, amb: 0x065f46, ai: .42, ring: 0x34d399, ro: .6, grid: 0x10b981, go: .22, pts: 0x6ee7b7, po: .7, sh: .48 },
+      ember: { key: 0xfff7ed, ki: 2.4, rim: 0xfb923c, ri: 2.0, rim2: 0xf43f5e, r2i: 1.5, amb: 0x7c2d12, ai: .42, ring: 0xfb923c, ro: .6, grid: 0xf43f5e, go: .2, pts: 0xfdba74, po: .7, sh: .52 },
+      gold: { key: 0xfffbeb, ki: 2.6, rim: 0xfbbf24, ri: 2.1, rim2: 0xd97706, r2i: 1.2, amb: 0x78350f, ai: .45, ring: 0xfbbf24, ro: .72, grid: 0xb45309, go: .22, pts: 0xfde68a, po: .75, sh: .52 },
+      frost: { key: 0xf0f9ff, ki: 2.6, rim: 0x38bdf8, ri: 1.8, rim2: 0x818cf8, r2i: 1.4, amb: 0x1e3a8a, ai: .48, ring: 0x7dd3fc, ro: .58, grid: 0x38bdf8, go: .28, pts: 0xe0f2fe, po: .78, sh: .42 },
+      cosmos: { key: 0xf5f3ff, ki: 2.3, rim: 0xa855f7, ri: 2.2, rim2: 0x38bdf8, r2i: 1.5, amb: 0x3b0764, ai: .42, ring: 0xa855f7, ro: .65, grid: 0x6366f1, go: .18, pts: 0xe9d5ff, po: .9, sh: .58 }
+    };
+    const COLOR_MAP = {
+      'desert titanium': '#bfa48a', 'natural titanium': '#8b8780', 'black titanium': '#2b2c30',
+      'white titanium': '#e4e3df', 'blue titanium': '#3c495b', 'titanium': '#8a867e',
+      'silver': '#d0d5dd', 'gold': '#d4b483', 'space black': '#242529', 'graphite': '#4b4e54',
+      'sierra blue': '#7894b0', 'alpine green': '#4a5f4d', 'deep purple': '#594b63',
+      'midnight': '#1f2430', 'starlight': '#f0ece3', 'cosmic orange': '#c8692a',
+      'burgundy': '#6b2737', 'glacier': '#d4e2ec', 'mist blue': '#9db4d6', 'sky blue': '#b9cfe5',
+      'ultramarine': '#5d7ce6', 'teal': '#6a96a3', 'lavender': '#c6b8e3', 'sage': '#8ea393',
+      'black': '#1f2329', 'white': '#eef0f4', 'pink': '#eab8c6', 'red': '#b91c1c', 'yellow': '#e8d26b'
+    };
+    const resolveColor = (c, fb = '#8e939c') => {
+      if (typeof c === 'string') {
+        const s = c.trim();
+        if (/^#[0-9a-fA-F]{6}$/.test(s) || /^#[0-9a-fA-F]{3}$/.test(s)) return s;
+        const mapped = COLOR_MAP[s.toLowerCase()];
+        if (mapped) return mapped;
+      }
+      return fb;
+    };
+    function showStageFallback(devs, errMsg) {
+      const host = $('.stage'), msg = $('#stagemsg'), sk = $('#stageSkel');
+      if (sk) sk.hidden = true;
+      let fb = host.querySelector('.stage-fb');
+      if (!fb) { fb = document.createElement('div'); fb.className = 'stage-fb'; host.appendChild(fb); }
+      const maxH = Math.max(150, ...devs.map(d => d.height_mm || d.dimensions?.heightMm || 150));
+      fb.innerHTML = devs.map(d => {
+        const hPx = Math.round(180 * ((d.height_mm || d.dimensions?.heightMm || 150) / maxH));
+        const img = d.frontImage || d.visuals?.imageUrl;
+        return `<div class="stage-fb-card">${img ? `<img src="${esc(img)}" alt="${esc(nm(d))}" style="height:${hPx}px" referrerpolicy="no-referrer">` : `<div style="height:${hPx}px;width:${Math.round(hPx * .48)}px;background:${grad(d)};border-radius:12px"></div>`}<b>${esc(nm(d))}</b></div>`;
+      }).join('');
+      if (msg && errMsg) msg.textContent = devs.length ? '' : errMsg;
+    }
 
- const lerp=(a,b,k)=>a+(b-a)*k;
- function disposeGroup(g){g.traverse(o=>{if(o.geometry)o.geometry.dispose();const ms=o.material?[].concat(o.material):[];
-  ms.forEach(m=>{['map','emissiveMap'].forEach(k=>m[k]&&m[k].dispose());m.dispose()})});scene.remove(g)}
- function screenTex(d,w,h,lap){
-  const k=1024/Math.max(w,h),c=document.createElement('canvas');c.width=Math.round(w*k);c.height=Math.round(h*k);
-  const x=c.getContext('2d'),W=c.width,H=c.height,m=Math.min(W,H),r=m*(lap?.03:.09),b=m*(lap?.03:.035);
-  x.fillStyle='#000';x.beginPath();x.roundRect(0,0,W,H,r);x.fill();
-  const g=x.createLinearGradient(0,0,W,H);g.addColorStop(0,d.visuals.screenWallpaperGradient[0]);g.addColorStop(1,d.visuals.screenWallpaperGradient[1]);
-  x.fillStyle=g;x.beginPath();x.roundRect(b,b,W-2*b,H-2*b,Math.max(r-b,4));x.fill();
-  x.fillStyle='rgba(0,0,0,.3)';x.fill();
-  x.fillStyle='rgba(255,255,255,.92)';x.textAlign='center';x.font=`600 ${m*.075}px Sora, sans-serif`;
-  x.fillText(d.name,W/2,H*.5);x.font=`400 ${m*.04}px "IBM Plex Sans", sans-serif`;x.fillStyle='rgba(255,255,255,.7)';x.fillText(d.brand,W/2,H*.5+m*.07);
-  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.anisotropy=8;return t;
- }
- const screenMat=t=>new THREE.MeshPhysicalMaterial({map:t,emissiveMap:t,emissive:0xffffff,emissiveIntensity:.85,roughness:.1,clearcoat:1,transparent:true,color:0x222222});
- function slab(w,h,t,cr,mat){
-  const bs=t*.12,W=w-2*bs,H=h-2*bs,R=Math.max(cr-bs,.01),sh=new THREE.Shape(),P=Math.PI;
-  sh.moveTo(-W/2+R,-H/2);sh.lineTo(W/2-R,-H/2);sh.absarc(W/2-R,-H/2+R,R,-P/2,0);sh.lineTo(W/2,H/2-R);
-  sh.absarc(W/2-R,H/2-R,R,0,P/2);sh.lineTo(-W/2+R,H/2);sh.absarc(-W/2+R,H/2-R,R,P/2,P);
-  sh.lineTo(-W/2,-H/2+R);sh.absarc(-W/2+R,-H/2+R,R,P,1.5*P);
-  const dp=t-2*bs,g=new THREE.ExtrudeGeometry(sh,{depth:dp,bevelEnabled:true,bevelThickness:bs,bevelSize:bs,bevelSegments:4,curveSegments:18});
-  g.translate(0,0,-dp/2);return new THREE.Mesh(g,mat);
- }
- function buildSlate(d){
-  const tab=d.category==='tablet';
-  const w=(d.dimensions.widthMm||(tab?178:72))*S,h=(d.dimensions.heightMm||(tab?248:150))*S,t=(d.dimensions.thicknessMm||(tab?6:8))*S;
-  const frame=new THREE.MeshPhysicalMaterial({color:d.visuals.frameColor,metalness:.92,roughness:.28});
-  const back=new THREE.MeshPhysicalMaterial({color:d.visuals.backColor,metalness:.3,roughness:.35,clearcoat:.6});
-  const root=new THREE.Group();root.add(slab(w,h,t,Math.min(w,h)*.09,frame));
-  const bp=new THREE.Mesh(new THREE.PlaneGeometry(w-.012,h-.012),back);bp.rotation.y=Math.PI;bp.position.z=-t/2-.0004;root.add(bp);
-  const sc=new THREE.Mesh(new THREE.PlaneGeometry(w-.002,h-.002),screenMat(screenTex(d,w/S,h/S,false)));sc.position.z=t/2+.0006;root.add(sc);
-  const bump=.03,iw=w*(tab?.17:.46),ih=tab?iw*1.25:iw,ix=w/2-iw/2-w*.06,iy=h/2-ih/2-h*.04;
-  const isl=new THREE.Mesh(new RoundedBoxGeometry(iw,ih,bump,3,bump*.4),frame);isl.position.set(ix,iy,-t/2-bump/2+.001);root.add(isl);
-  const lensM=new THREE.MeshPhysicalMaterial({color:0x05060a,metalness:.8,roughness:.08,clearcoat:1});
-  const two=!tab&&d.visuals.lenses===2;const spots=tab?(d.visuals.lenses===1?[[0,0]]:[[0,ih*.22],[0,-ih*.22]]):two?[[-iw*.22,iw*.22],[iw*.22,-iw*.22]]:[[-iw*.22,iw*.22],[iw*.22,iw*.22],[-iw*.22,-iw*.22]];
-  for(const[a,b]of spots){const l=new THREE.Mesh(new THREE.CylinderGeometry(iw*(tab?.3:.18),iw*(tab?.3:.18),.012,28),lensM);
-   l.rotation.x=Math.PI/2;l.position.set(ix+a,iy+b,-t/2-bump-.004);root.add(l)}
-  return {root,w,dep:t,h,vh:h,lap:false,t};
- }
- function buildLaptop(d){
-  const w=(d.dimensions.widthMm||310)*S,dp=(d.dimensions.heightMm||220)*S,t=(d.dimensions.thicknessMm||14)*S,tb=t*.55,tl=t*.45;
-  const frame=new THREE.MeshPhysicalMaterial({color:d.visuals.frameColor,metalness:.92,roughness:.3});
-  const root=new THREE.Group();
-  const base=new THREE.Mesh(new RoundedBoxGeometry(w,tb,dp,3,Math.min(tb*.4,.02)),frame);base.position.y=tb/2;root.add(base);
-  const kc=document.createElement('canvas');kc.width=700;kc.height=280;const kx=kc.getContext('2d');kx.fillStyle='#0a0b10';kx.fillRect(0,0,700,280);
-  kx.fillStyle='#1d2029';for(let r=0;r<5;r++)for(let c=0;c<14;c++){kx.beginPath();kx.roundRect(12+c*48.5,12+r*35,43,30,5);kx.fill()}
-  const kt=new THREE.CanvasTexture(kc);kt.colorSpace=THREE.SRGBColorSpace;
-  const kb=new THREE.Mesh(new THREE.PlaneGeometry(w*.9,w*.9*.4),new THREE.MeshStandardMaterial({map:kt,roughness:.6}));
-  kb.rotation.x=-Math.PI/2;kb.position.set(0,tb+.0008,-dp*.12);root.add(kb);
-  const tp=new THREE.Mesh(new THREE.PlaneGeometry(w*.3,dp*.22),new THREE.MeshStandardMaterial({color:0x2a2d38,roughness:.3,metalness:.5}));
-  tp.rotation.x=-Math.PI/2;tp.position.set(0,tb+.0008,dp*.33);root.add(tp);
-  const lid=new THREE.Group();lid.position.set(0,tb,-dp/2);lid.rotation.x=-100*Math.PI/180;
-  const shell=new THREE.Mesh(new RoundedBoxGeometry(w,tl,dp,3,Math.min(tl*.4,.015)),frame);shell.position.set(0,tl/2,dp/2);lid.add(shell);
-  const sc=new THREE.Mesh(new THREE.PlaneGeometry(w-.004,dp-.004),screenMat(screenTex(d,w/S,dp/S,true)));
-  sc.rotation.x=Math.PI/2;sc.position.set(0,-.0008,dp/2);lid.add(sc);root.add(lid);
-  return {root,w,dep:dp,h:0,vh:tb+dp*.985,lap:true,t};
- }
- function setDevices(devs){
-  if(group){disposeGroup(group);group=null}items=[];
-  if(!devs.length)return;
-  group=new THREE.Group();
-  for(const d of devs){const it=d.category==='laptop'?buildLaptop(d):buildSlate(d);
-   it.root.rotation.order='YXZ';it.root.traverse(o=>{if(o.isMesh){o.castShadow=true;o.receiveShadow=true}});
-   it.cur={x:0,ry:0,f:0};it.goal={x:0,ry:0,f:0};group.add(it.root);items.push(it)}
-  scene.add(group);layout(true);
- }
- function layout(snap){
-  if(!items.length)return;
-  const gap=.55,ext=items.map(i=>mode==='side'?i.dep:i.w),tot=ext.reduce((a,b)=>a+b,0)+gap*(items.length-1);
-  let x=-tot/2;
-  items.forEach((it,i)=>{it.goal.x=x+ext[i]/2;x+=ext[i]+gap;
-   it.goal.ry=mode==='side'?-Math.PI/2:mode==='back'?Math.PI:0;
-   it.goal.f=(mode==='top'&&!it.lap)?1:0;if(snap)Object.assign(it.cur,it.goal)});
-  const maxH=Math.max(...items.map(i=>i.vh)),vExt=mode==='top'?Math.max(...items.map(i=>i.lap?i.dep:i.h)):maxH;
-  const vf=cam.fov*Math.PI/180,dist=Math.max(tot/cam.aspect,vExt)/(2*Math.tan(vf/2))*1.3+.6;
-  goal=mode==='top'?{pos:new THREE.Vector3(0,dist+.5,.001),tg:new THREE.Vector3(0,0,0)}
-   :{pos:new THREE.Vector3(0,maxH*.55+.25,dist+.5),tg:new THREE.Vector3(0,maxH*.45,0)};
-  if(snap){cam.position.copy(goal.pos);ctl.target.copy(goal.tg);goal=null}
- }
- ctl.addEventListener('start',()=>{goal=null});
- function resize(){const r=host.getBoundingClientRect();renderer.setSize(r.width,r.height,false);cam.aspect=r.width/r.height;cam.updateProjectionMatrix();layout(false)}
- new ResizeObserver(resize).observe(host);resize();
- let vis=true;new IntersectionObserver(e=>{vis=e[0].isIntersecting}).observe(host);
- renderer.setAnimationLoop(()=>{
-  if(!vis||document.hidden)return;
-  for(const it of items){const c=it.cur,g=it.goal;c.x=lerp(c.x,g.x,.1);c.ry=lerp(c.ry,g.ry,.1);c.f=lerp(c.f,g.f,.1);
-   it.root.position.set(c.x,it.lap?0:lerp(it.h/2,it.t/2,c.f),0);it.root.rotation.set(-Math.PI/2*c.f,c.ry,0)}
-  if(goal){cam.position.lerp(goal.pos,.1);ctl.target.lerp(goal.tg,.1);if(cam.position.distanceTo(goal.pos)<.01)goal=null}
-  ctl.update();renderer.render(scene,cam);
- });
- return {setDevices,preset(v){mode=v;layout(false)},auto(on){ctl.autoRotate=on;ctl.autoRotateSpeed=1.2}};
-}
-async function boot3d(){
- const msg=$('#stagemsg');
- try{
-  const [THREE,o,r,e]=await Promise.all([import('three'),import('three/addons/controls/OrbitControls.js'),
-   import('three/addons/geometries/RoundedBoxGeometry.js'),import('three/addons/environments/RoomEnvironment.js')]);
-  stage=makeStage(THREE,{OrbitControls:o.OrbitControls,RoundedBoxGeometry:r.RoundedBoxGeometry,RoomEnvironment:e.RoomEnvironment});
-  stage.auto(cfg.spin);stage.setDevices(sel);msg.textContent=sel.length?'':'Add a device to put it on the stage.';
- }catch(err){console.error(err);msg.textContent='The 3D stage needs WebGL and an internet connection to load. The spec table below still works.'}
-}
+    function makeStage(THREE, { OrbitControls, RoundedBoxGeometry, RoomEnvironment, GLTFLoader, DRACOLoader, KTX2Loader }) {
+      const S = 0.01, host = $('.stage'), cv = $('#gl'), skel = $('#stageSkel');
+      const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      renderer.toneMappingExposure = 1.05;
+      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 4, 16);
 
-/* ============ BOOT ============ */
-DEVICES=await loadDevices();
-const savedIds=cfg.remember?store.get('sel',null):null;
-const saved=Array.isArray(savedIds)?savedIds.map(id=>DEVICES.find(d=>d.id===id)).filter(Boolean).slice(0,4):[];
-sel=saved.length?saved:[DEVICES.find(d=>d.category==='phone'),DEVICES.find(d=>d.category==='tablet'),DEVICES.find(d=>d.category==='laptop')].filter(Boolean);
-diffOnly=cfg.diff;
-update();
-initAuth();
-setTimeout(boot3d,0);
-</script>
+      const scene = new THREE.Scene();
+      const pm = new THREE.PMREMGenerator(renderer);
+      const envTex = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      scene.environment = envTex;
+      pm.dispose();
+
+      const cam = new THREE.PerspectiveCamera(34, 1, 0.05, 80);
+      const ctl = new OrbitControls(cam, cv);
+      ctl.enableDamping = true;
+      ctl.dampingFactor = 0.08;
+      ctl.minDistance = 0.7;
+      ctl.maxDistance = 12;
+      ctl.minPolarAngle = 0;
+      ctl.maxPolarAngle = Math.PI;
+      ctl.minAzimuthAngle = -Infinity;
+      ctl.maxAzimuthAngle = Infinity;
+      ctl.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
+
+      const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 7, 5); key.castShadow = true;
+      key.shadow.mapSize.set(1024, 1024); Object.assign(key.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 0.5, far: 20 }); key.shadow.radius = 5;
+      const rim = new THREE.DirectionalLight(0x22d3ee, 1.4); rim.position.set(-5, 3, -4);
+      const rim2 = new THREE.DirectionalLight(0x6366f1, 0.9); rim2.position.set(5, 2, -5);
+      const amb = new THREE.AmbientLight(0x6677aa, 0.42);
+      scene.add(key, rim, rim2, amb);
+
+      const shadowMat = new THREE.ShadowMaterial({ opacity: .5 });
+      const floor = new THREE.Mesh(new THREE.CircleGeometry(30, 64), shadowMat);
+      floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
+      const ringMat = new THREE.MeshBasicMaterial({ color: 0x22d3ee, transparent: true, opacity: .42, side: THREE.FrontSide });
+      const ring1 = new THREE.Mesh(new THREE.RingGeometry(2.8, 2.85, 96), ringMat);
+      ring1.rotation.x = -Math.PI / 2; ring1.position.y = 0.002; scene.add(ring1);
+      const ring2 = new THREE.Mesh(new THREE.RingGeometry(3.9, 3.93, 96), ringMat);
+      ring2.rotation.x = -Math.PI / 2; ring2.position.y = 0.002; scene.add(ring2);
+
+      const gridMat = new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: .14 });
+      const gridPts = []; for (let i = -8; i <= 8; i++) { gridPts.push(i * .6, 0.001, -4.8, i * .6, 0.001, 4.8, -4.8, 0.001, i * .6, 4.8, 0.001, i * .6) }
+      const gridGeo = new THREE.BufferGeometry(); gridGeo.setAttribute('position', new THREE.Float32BufferAttribute(gridPts, 3));
+      const baseGrid = new THREE.LineSegments(gridGeo, gridMat);
+      scene.add(baseGrid);
+
+      // Faint true-mm (10mm = 0.1 unit) grid revealed in Top-down scale view
+      const topGridMat = new THREE.LineBasicMaterial({ color: 0x94a3b8, transparent: true, opacity: 0 });
+      const topPts = []; for (let i = -30; i <= 30; i++) { topPts.push(i * .1, 0.003, -2.5, i * .1, 0.003, 2.5, -3.0, 0.003, i * .1, 3.0, 0.003, i * .1) }
+      const topGeo = new THREE.BufferGeometry(); topGeo.setAttribute('position', new THREE.Float32BufferAttribute(topPts, 3));
+      const topGrid = new THREE.LineSegments(topGeo, topGridMat);
+      scene.add(topGrid);
+
+      const pCount = 150, pArr = new Float32Array(pCount * 3);
+      for (let i = 0; i < pCount; i++) { pArr[i * 3] = (Math.random() - .5) * 14; pArr[i * 3 + 1] = Math.random() * 5.2 + .2; pArr[i * 3 + 2] = (Math.random() - .5) * 10 }
+      const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pArr, 3));
+      const pMat = new THREE.PointsMaterial({ color: 0x93c5fd, size: .042, transparent: true, opacity: .5, depthWrite: false });
+      const pts = new THREE.Points(pGeo, pMat); scene.add(pts);
+
+      // Shared reusable geometries & materials across phones (never disposed per swap)
+      const shared = {
+        unitBox: new THREE.BoxGeometry(1, 1, 1),
+        unitCyl: new THREE.CylinderGeometry(1, 1, 1, 28),
+        bezelMat: new THREE.MeshPhysicalMaterial({ color: 0x06070a, metalness: .15, roughness: .18, clearcoat: .9 }),
+        cutoutMat: new THREE.MeshBasicMaterial({ color: 0x030407 }),
+        lensRingMat: new THREE.MeshStandardMaterial({ color: 0x1e222b, metalness: .92, roughness: .22 }),
+        lensGlassMat: new THREE.MeshPhysicalMaterial({ color: 0x040712, metalness: .2, roughness: .05, clearcoat: 1, clearcoatRoughness: .04 }),
+        lensInnerMat: new THREE.MeshBasicMaterial({ color: 0x19386b }),
+        flashMat: new THREE.MeshStandardMaterial({ color: 0xf6eed6, emissive: 0xfff5d6, emissiveIntensity: .15, roughness: .25 }),
+        portMat: new THREE.MeshStandardMaterial({ color: 0x111318, metalness: .6, roughness: .5 })
+      };
+      shared.unitBox.userData.shared = true;
+      shared.unitCyl.userData.shared = true;
+      Object.values(shared).forEach(v => { v.userData = v.userData || {}; v.userData.shared = true; });
+
+      // Optional GLB loader setup (free CDN decoders only initialized when needed)
+      let gltfLoader = null;
+      function getGltfLoader() {
+        if (gltfLoader) return gltfLoader;
+        gltfLoader = new GLTFLoader();
+        if (DRACOLoader) {
+          const draco = new DRACOLoader();
+          draco.setDecoderPath('https://www.gstatic.com/draco/versioned/decoders/1.5.6/');
+          gltfLoader.setDRACOLoader(draco);
+        }
+        if (KTX2Loader) {
+          const ktx2 = new KTX2Loader();
+          ktx2.setTranscoderPath('https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/libs/basis/');
+          ktx2.detectSupport(renderer);
+          gltfLoader.setKTX2Loader(ktx2);
+        }
+        return gltfLoader;
+      }
+
+      // Render-on-demand scheduler + IntersectionObserver + visibility pause + 3s idle auto-rotate
+      let items = [], mode = 'front', goal = null, group = null;
+      let vis = true, dirty = true, rafId = 0, spinEnabled = cfg.spin !== false, userInteracting = false, idleTimer = 0, pendingLoads = 0;
+
+      function setLoading(delta) {
+        pendingLoads = Math.max(0, pendingLoads + delta);
+        if (skel) skel.hidden = pendingLoads === 0;
+      }
+      function updateAutoSpin() {
+        if (mode === 'live') {
+          ctl.autoRotate = true;
+          ctl.autoRotateSpeed = 1.65;
+        } else if (spinEnabled && !userInteracting && mode !== 'top') {
+          ctl.autoRotate = true;
+          ctl.autoRotateSpeed = 0.85;
+        } else {
+          ctl.autoRotate = false;
+        }
+      }
+      function requestRender() {
+        dirty = true;
+        if (!rafId && vis && !document.hidden) {
+          rafId = requestAnimationFrame(tick);
+        }
+      }
+      function scheduleIdleResume() {
+        clearTimeout(idleTimer);
+        idleTimer = setTimeout(() => {
+          userInteracting = false;
+          updateAutoSpin();
+          if (ctl.autoRotate) requestRender();
+        }, 3000);
+      }
+
+      ctl.addEventListener('start', () => {
+        goal = null;
+        userInteracting = true;
+        clearTimeout(idleTimer);
+        updateAutoSpin();
+        requestRender();
+      });
+      ctl.addEventListener('change', () => requestRender());
+      ctl.addEventListener('end', () => {
+        scheduleIdleResume();
+        requestRender();
+      });
+
+      function setTheme(id) {
+        const t = STAGE_THEMES[id] || STAGE_THEMES.obsidian;
+        key.color.setHex(t.key); key.intensity = t.ki;
+        rim.color.setHex(t.rim); rim.intensity = t.ri;
+        rim2.color.setHex(t.rim2); rim2.intensity = t.r2i;
+        amb.color.setHex(t.amb); amb.intensity = t.ai;
+        ringMat.color.setHex(t.ring); ringMat.opacity = t.ro;
+        gridMat.color.setHex(t.grid); gridMat.opacity = t.go;
+        pMat.color.setHex(t.pts); pMat.opacity = t.po;
+        shadowMat.opacity = t.sh;
+        requestRender();
+      }
+      setTheme(cfg.theme);
+
+      const lerp = (a, b, k) => a + (b - a) * k;
+      function disposeGroup(g) {
+        g.traverse(o => {
+          if (o.geometry && !o.geometry.userData?.shared) o.geometry.dispose();
+          const ms = o.material ? [].concat(o.material) : [];
+          ms.forEach(m => {
+            if (m.userData?.shared) return;
+            ['map', 'emissiveMap', 'roughnessMap', 'metalnessMap', 'normalMap'].forEach(k => m[k] && m[k].dispose());
+            m.dispose();
+          });
+        });
+        scene.remove(g);
+      }
+
+      // Rounded rect ShapeGeometry with normalized [0..1] UVs
+      function roundedPlaneGeo(w, h, r) {
+        const R = Math.min(r, w / 2 - .001, h / 2 - .001), sh = new THREE.Shape(), P = Math.PI;
+        sh.moveTo(-w / 2 + R, -h / 2); sh.lineTo(w / 2 - R, -h / 2); sh.absarc(w / 2 - R, -h / 2 + R, R, -P / 2, 0);
+        sh.lineTo(w / 2, h / 2 - R); sh.absarc(w / 2 - R, h / 2 - R, R, 0, P / 2);
+        sh.lineTo(-w / 2 + R, h / 2); sh.absarc(-w / 2 + R, h / 2 - R, R, P / 2, P);
+        sh.lineTo(-w / 2, -h / 2 + R); sh.absarc(-w / 2 + R, -h / 2 + R, R, P, 1.5 * P);
+        const geo = new THREE.ShapeGeometry(sh, 16);
+        const pos = geo.attributes.position, uv = new Float32Array(pos.count * 2);
+        for (let i = 0; i < pos.count; i++) {
+          uv[i * 2] = (pos.getX(i) + w / 2) / w;
+          uv[i * 2 + 1] = (pos.getY(i) + h / 2) / h;
+        }
+        geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+        return geo;
+      }
+
+      function configureTex(tex) {
+        tex.colorSpace = THREE.SRGBColorSpace;
+        tex.anisotropy = maxAniso;
+        tex.generateMipmaps = true;
+        tex.minFilter = THREE.LinearMipmapLinearFilter;
+        tex.magFilter = THREE.LinearFilter;
+        tex.needsUpdate = true;
+        return tex;
+      }
+
+      function wallpaperTex(d, wMm, hMm) {
+        const k = 1024 / Math.max(wMm, hMm);
+        const c = document.createElement('canvas');
+        c.width = Math.max(256, Math.round(wMm * k));
+        c.height = Math.max(256, Math.round(hMm * k));
+        const x = c.getContext('2d'), W = c.width, H = c.height, m = Math.min(W, H), r = m * .09, b = m * .025;
+        x.fillStyle = '#05060a'; x.fillRect(0, 0, W, H);
+        const g = x.createLinearGradient(0, 0, W, H);
+        g.addColorStop(0, d.visuals.screenWallpaperGradient[0]);
+        g.addColorStop(1, d.visuals.screenWallpaperGradient[1]);
+        x.fillStyle = g;
+        x.beginPath(); x.roundRect(b, b, W - 2 * b, H - 2 * b, Math.max(r - b, 8)); x.fill();
+        x.fillStyle = 'rgba(0,0,0,.22)'; x.fill();
+        x.fillStyle = 'rgba(255,255,255,.92)'; x.textAlign = 'center';
+        x.font = `600 ${Math.round(m * .08)}px Sora, sans-serif`;
+        x.fillText(d.name, W / 2, H * .48, W * .84);
+        x.fillStyle = 'rgba(255,255,255,.72)'; x.font = `400 ${Math.round(m * .044)}px "IBM Plex Sans", sans-serif`;
+        x.fillText(d.brand, W / 2, H * .56, W * .84);
+        return configureTex(new THREE.CanvasTexture(c));
+      }
+
+      function extractFaceCanvas(img, side, wMm, hMm) {
+        const nw = img.naturalWidth, nh = img.naturalHeight;
+        if (!nw || !nh) return null;
+        const scale = Math.min(1, 1024 / Math.max(nw, nh));
+        const cw0 = Math.max(64, Math.round(nw * scale)), ch0 = Math.max(64, Math.round(nh * scale));
+        const c = document.createElement('canvas'); c.width = cw0; c.height = ch0;
+        const ctx = c.getContext('2d', { willReadFrequently: true });
+        ctx.drawImage(img, 0, 0, cw0, ch0);
+        const im = ctx.getImageData(0, 0, cw0, ch0), px = im.data;
+        const isWhite = i => {
+          const r = px[i], g = px[i + 1], b = px[i + 2];
+          if (px[i + 3] < 24) return true;
+          const mx = r > g ? (r > b ? r : b) : (g > b ? g : b);
+          const mn = r < g ? (r < b ? r : b) : (g < b ? g : b);
+          return mn > 234 && (mx - mn) < 22;
+        };
+        let minX = cw0, minY = ch0, maxX = 0, maxY = 0;
+        for (let y = 0; y < ch0; y++) {
+          for (let x = 0; x < cw0; x++) {
+            if (!isWhite((y * cw0 + x) * 4)) {
+              if (x < minX) minX = x; if (x > maxX) maxX = x;
+              if (y < minY) minY = y; if (y > maxY) maxY = y;
+            }
+          }
+        }
+        if (maxX <= minX || maxY <= minY) return null;
+        let sx = minX, sy = minY, sw = maxX - minX + 1, sh = maxY - minY + 1;
+        const phoneRatio = wMm / hMm;
+        // If product shot shows Back + Front side by side (like Apple Compare / GSMArena bigpic), crop intact Front handset
+        if (side === 'front' && (sw / sh) > 0.62 && phoneRatio < 0.78) {
+          const frontW = Math.min(sw, Math.round(sh * Math.min(0.56, Math.max(0.43, phoneRatio))));
+          sx = Math.max(minX, maxX - frontW + 1);
+          sw = frontW;
+        }
+        const insetX = Math.round(sw * .022), insetY = Math.round(sh * .014);
+        sx += insetX; sy += insetY; sw = Math.max(32, sw - insetX * 2); sh = Math.max(32, sh - insetY * 2);
+        const out = document.createElement('canvas');
+        const outScale = Math.min(1, 1024 / Math.max(sw, sh));
+        out.width = Math.max(64, Math.round(sw * outScale));
+        out.height = Math.max(64, Math.round(sh * outScale));
+        const octx = out.getContext('2d');
+        octx.fillStyle = '#06070a';
+        octx.fillRect(0, 0, out.width, out.height);
+        octx.drawImage(c, sx, sy, sw, sh, 0, 0, out.width, out.height);
+        return out;
+      }
+
+      async function loadCorsImage(url) {
+        if (!url) return null;
+        const tryImg = src => new Promise((res, rej) => {
+          const im = new Image();
+          im.crossOrigin = 'anonymous';
+          im.onload = () => res(im);
+          im.onerror = rej;
+          im.src = src;
+        });
+        const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+        const candidates = isLocal
+          ? ['/img-proxy?u=' + encodeURIComponent(url), url, 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=1024&h=1024&fit=inside&output=webp']
+          : [url, 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=1024&h=1024&fit=inside&output=webp'];
+        for (const src of candidates) {
+          try {
+            const im = await tryImg(src);
+            if (im && im.naturalWidth > 16) return im;
+          } catch { }
+        }
+        return null;
+      }
+
+      function addCutout(root, d, w, h, t) {
+        const cut = (d.displayCutout || (/iphone\s*(14\s*pro|15|16(?!e)|17(?!e)|18|air|duo)/i.test(d.name) ? 'dynamic-island'
+          : /iphone\s*(13|14|16e|17e)/i.test(d.name) ? 'notch'
+            : /iphone\s*se/i.test(d.name) ? 'bezel' : 'punch-hole')).toLowerCase();
+        const z = t / 2 + 0.0014;
+        const bezelT = 0.011;
+        if (cut === 'bezel') {
+          const barH = h * .095, barW = w - bezelT * 2;
+          for (const sign of [1, -1]) {
+            const bar = new THREE.Mesh(shared.unitBox, shared.cutoutMat);
+            bar.scale.set(barW, barH, .0016);
+            bar.position.set(0, sign * (h / 2 - bezelT - barH / 2), z);
+            root.add(bar);
+          }
+          const home = new THREE.Mesh(shared.unitCyl, shared.lensRingMat);
+          home.rotation.x = Math.PI / 2;
+          home.scale.set(w * .085, .002, w * .085);
+          home.position.set(0, -h / 2 + bezelT + barH / 2, z + .0004);
+          root.add(home);
+          return;
+        }
+        if (cut === 'dynamic-island') {
+          const iw = Math.min(w * .28, .21), ih = .034;
+          const pill = new THREE.Mesh(new RoundedBoxGeometry(iw, ih, .002, 2, ih * .48), shared.cutoutMat);
+          pill.position.set(0, h / 2 - .062, z);
+          root.add(pill);
+          const camDot = new THREE.Mesh(shared.unitCyl, shared.lensGlassMat);
+          camDot.rotation.x = Math.PI / 2;
+          camDot.scale.set(.009, .0024, .009);
+          camDot.position.set(iw * .26, h / 2 - .062, z + .0003);
+          root.add(camDot);
+          return;
+        }
+        if (cut === 'notch') {
+          const nw = Math.min(w * .36, .27), nh = .044;
+          const n = new THREE.Mesh(new RoundedBoxGeometry(nw, nh, .002, 2, .012), shared.cutoutMat);
+          n.position.set(0, h / 2 - bezelT - nh * .42, z);
+          root.add(n);
+          return;
+        }
+        if (cut === 'teardrop') {
+          const n = new THREE.Mesh(new RoundedBoxGeometry(.038, .042, .002, 2, .016), shared.cutoutMat);
+          n.position.set(0, h / 2 - bezelT - .018, z);
+          root.add(n);
+          return;
+        }
+        if (cut === 'punch-hole') {
+          const dot = new THREE.Mesh(shared.unitCyl, shared.cutoutMat);
+          dot.rotation.x = Math.PI / 2;
+          dot.scale.set(.016, .002, .016);
+          dot.position.set(0, h / 2 - .052, z);
+          root.add(dot);
+        }
+      }
+
+      function addLens(root, x, y, z, r) {
+        const ring = new THREE.Mesh(shared.unitCyl, shared.lensRingMat);
+        ring.rotation.x = Math.PI / 2;
+        ring.scale.set(r, .016, r);
+        ring.position.set(x, y, z - .005);
+        root.add(ring);
+
+        const glass = new THREE.Mesh(shared.unitCyl, shared.lensGlassMat);
+        glass.rotation.x = Math.PI / 2;
+        glass.scale.set(r * .82, .018, r * .82);
+        glass.position.set(x, y, z - .0065);
+        root.add(glass);
+
+        const glint = new THREE.Mesh(shared.unitCyl, shared.lensInnerMat);
+        glint.rotation.x = Math.PI / 2;
+        glint.scale.set(r * .34, .019, r * .34);
+        glint.position.set(x, y, z - .007);
+        root.add(glint);
+      }
+
+      function addCameraModule(root, d, w, h, t, frameMat, cr) {
+        const count = Number(d.visuals?.lenses) || 2;
+        let layout = (d.cameraLayout || '').toLowerCase();
+        if (!layout) {
+          layout = count === 1 ? 'single' : count === 2 ? 'dual-vertical' : (d.brand === 'Apple' ? 'triple-triangle' : 'triple-vertical');
+        }
+        if (layout === 'none') return;
+
+        const bumpDepth = .024, bz = -t / 2 - bumpDepth / 2 + .001, lz = -t / 2 - bumpDepth;
+        const padX = w * .07, padY = h * .045;
+        let bw = w * .42, bh = w * .42, bx = w / 2 - bw / 2 - padX, by = h / 2 - bh / 2 - padY;
+        let lenses = [], flashPos = null;
+
+        if (layout === 'triple-plateau' || layout === 'dual-plateau' || layout === 'single-plateau') {
+          bw = w - padX * 1.4; bh = w * (layout === 'single-plateau' ? .26 : .41);
+          bx = 0; by = h / 2 - bh / 2 - padY;
+          if (layout === 'triple-plateau') {
+            lenses = [[bw * .27, bh * .22, w * .094], [bw * .27, -bh * .22, w * .094], [bw * .05, 0, w * .094]];
+            flashPos = [-bw * .31, bh * .22];
+          } else if (layout === 'dual-plateau') {
+            lenses = [[bw * .25, bh * .16, w * .088], [bw * .25, -bh * .16, w * .088]];
+            flashPos = [-bw * .3, 0];
+          } else {
+            lenses = [[bw * .3, 0, w * .09]];
+            flashPos = [-bw * .3, 0];
+          }
+        } else if (layout === 'bar-horizontal') {
+          bw = w * .92; bh = w * .24; bx = 0; by = h / 2 - bh / 2 - h * .10;
+          const lr = w * .068;
+          lenses = count >= 3 ? [[bw * .22, 0, lr], [0, 0, lr], [-bw * .22, 0, lr]] : [[bw * .16, 0, lr], [-bw * .16, 0, lr]];
+          flashPos = [-bw * .38, 0];
+        } else if (layout === 'circular-center') {
+          bw = w * .52; bh = bw; bx = 0; by = h / 2 - bh / 2 - h * .10;
+          const cyl = new THREE.Mesh(shared.unitCyl, frameMat);
+          cyl.rotation.x = Math.PI / 2; cyl.scale.set(bw / 2, bumpDepth, bw / 2); cyl.position.set(bx, by, bz); root.add(cyl);
+          const lr = w * .072;
+          lenses = [[bw * .18, bw * .16, lr], [-bw * .18, bw * .16, lr], [0, -bw * .18, lr]];
+          lenses.forEach(([lx, ly, r]) => addLens(root, bx + lx, by + ly, lz, r));
+          return;
+        } else if (layout === 'triple-triangle') {
+          const lr = w * .092;
+          lenses = [[bw * .21, bh * .21, lr], [bw * .21, -bh * .21, lr], [-bw * .19, 0, lr]];
+          flashPos = [-bw * .21, bh * .24];
+        } else if (layout === 'dual-diagonal') {
+          const lr = w * .088;
+          lenses = [[bw * .2, bh * .2, lr], [-bw * .2, -bh * .2, lr]];
+          flashPos = [-bw * .21, bh * .21];
+        } else if (layout === 'dual-vertical') {
+          bw = w * .23; bh = w * .43; bx = w / 2 - bw / 2 - padX; by = h / 2 - bh / 2 - padY;
+          const lr = w * .082;
+          lenses = [[0, bh * .24, lr], [0, -bh * .24, lr]];
+          flashPos = [-bw * .78, 0];
+        } else if (layout === 'triple-vertical') {
+          bw = w * .22; bh = w * .56; bx = w / 2 - bw / 2 - padX; by = h / 2 - bh / 2 - padY;
+          const lr = w * .072;
+          lenses = [[0, bh * .3, lr], [0, 0, lr], [0, -bh * .3, lr]];
+          flashPos = [-bw * .78, bh * .12];
+        } else {
+          bw = w * .22; bh = bw; bx = w / 2 - bw / 2 - padX; by = h / 2 - bh / 2 - padY;
+          lenses = [[0, 0, w * .082]];
+          flashPos = [-bw * .78, 0];
+        }
+
+        const isl = new THREE.Mesh(
+          new RoundedBoxGeometry(bw, bh, bumpDepth, 3, Math.min(bw, bh, cr) * .35),
+          frameMat
+        );
+        isl.position.set(bx, by, bz);
+        root.add(isl);
+
+        for (const [lx, ly, lr] of lenses) addLens(root, bx + lx, by + ly, lz, lr);
+        if (flashPos) {
+          const fl = new THREE.Mesh(shared.unitCyl, shared.flashMat);
+          fl.rotation.x = Math.PI / 2;
+          fl.scale.set(w * .034, .006, w * .034);
+          fl.position.set(bx + flashPos[0], by + flashPos[1], lz + .001);
+          root.add(fl);
+        }
+      }
+
+      function addSideButtons(root, d, w, h, t, frameMat) {
+        const bw = .008, bd = Math.min(t * .38, .024);
+        const mk = (x, y, len) => {
+          const b = new THREE.Mesh(shared.unitBox, frameMat);
+          b.scale.set(bw, len, bd);
+          b.position.set(x, y, 0);
+          root.add(b);
+        };
+        mk(w / 2 + bw * .35, h * .13, h * .12);   // Power button
+        mk(-w / 2 - bw * .35, h * .16, h * .09);  // Volume Up
+        mk(-w / 2 - bw * .35, h * .04, h * .09);  // Volume Down
+        mk(-w / 2 - bw * .35, h * .26, h * .045); // Action / Mute button
+        if (/iphone\s*(16(?!e)|17(?!e)|18|air|duo)/i.test(d.name)) {
+          mk(w / 2 + bw * .22, -h * .16, h * .085); // Camera Control
+        }
+        // Bottom USB-C / Lightning port
+        const port = new THREE.Mesh(shared.unitBox, shared.portMat);
+        port.scale.set(w * .14, .006, t * .34);
+        port.position.set(0, -h / 2 - .0002, 0);
+        root.add(port);
+      }
+
+      function buildParametricPhone(d, item) {
+        const wMm = d.width_mm || d.dimensions?.widthMm || 72;
+        const hMm = d.height_mm || d.dimensions?.heightMm || 150;
+        const tMm = d.thickness_mm || d.dimensions?.thicknessMm || 8;
+        const w = wMm * S, h = hMm * S, t = tMm * S;
+        const wideFold = w > h * 1.1;
+        const cr = wideFold ? Math.min(w, h) * .055 : Math.min(w, h) * .12;
+
+        const matSpec = String(d.specs?.build?.frameMaterial || '').toLowerCase();
+        const isTi = /titanium/.test(matSpec), isSS = /stainless/.test(matSpec);
+        const frameHex = resolveColor(d.frameColor || d.visuals?.frameColor, '#8e939c');
+        const backHex = resolveColor(d.visuals?.backColor, frameHex);
+
+        const frameMat = new THREE.MeshPhysicalMaterial({
+          color: frameHex,
+          metalness: isSS ? .96 : isTi ? .88 : .84,
+          roughness: isSS ? .14 : isTi ? .34 : .28,
+          clearcoat: .2
+        });
+        const backMat = new THREE.MeshPhysicalMaterial({
+          color: backHex,
+          metalness: .08,
+          roughness: .18,
+          clearcoat: .92,
+          clearcoatRoughness: .1
+        });
+
+        // Body geometry using RoundedBoxGeometry with scaled Z depth so XY corner radius looks flagship-smooth
+        const boxDepth = Math.max(t * 3, Math.min(w, h) * .28);
+        const bodyGeo = new RoundedBoxGeometry(w, h, boxDepth, 4, cr);
+        bodyGeo.scale(1, 1, t / boxDepth);
+        const body = new THREE.Mesh(bodyGeo, frameMat);
+
+        const bezelMesh = new THREE.Mesh(roundedPlaneGeo(w - .008, h - .008, Math.max(cr - .004, .012)), shared.bezelMat);
+        bezelMesh.position.z = t / 2 + .0004;
+
+        const screenGeo = roundedPlaneGeo(w - .022, h - .022, Math.max(cr - .011, .01));
+        const wpTex = wallpaperTex(d, wMm, hMm);
+        const screenMat = new THREE.MeshPhysicalMaterial({
+          map: wpTex, emissiveMap: wpTex, emissive: 0xffffff, emissiveIntensity: .38,
+          roughness: .08, clearcoat: 1, clearcoatRoughness: .06, color: 0xffffff
+        });
+        const screenMesh = new THREE.Mesh(screenGeo, screenMat);
+        screenMesh.position.z = t / 2 + .0009;
+
+        const backMesh = new THREE.Mesh(roundedPlaneGeo(w - .010, h - .010, Math.max(cr - .005, .01)), backMat);
+        backMesh.rotation.y = Math.PI;
+        backMesh.position.z = -t / 2 - .0004;
+
+        const root = new THREE.Group();
+        root.add(body, bezelMesh, screenMesh, backMesh);
+        addCutout(root, d, w, h, t);
+        addCameraModule(root, d, w, h, t, frameMat, cr);
+        addSideButtons(root, d, w, h, t, frameMat);
+
+        // Async lazy load official front/back face textures (<=1024px)
+        const fUrl = d.frontImage || d.visuals?.imageUrl;
+        const bUrl = d.backImage && d.backImage !== fUrl ? d.backImage : null;
+        if (fUrl) {
+          setLoading(1);
+          loadCorsImage(fUrl).then(img => {
+            if (!items.includes(item)) return;
+            const cut = img && extractFaceCanvas(img, 'front', wMm, hMm);
+            if (cut) {
+              const tex = configureTex(new THREE.CanvasTexture(cut));
+              const old = screenMat.map;
+              screenMat.map = tex;
+              screenMat.emissiveMap = tex;
+              screenMat.emissiveIntensity = .28;
+              screenMat.needsUpdate = true;
+              if (old && old !== tex) old.dispose();
+              requestRender();
+            }
+          }).finally(() => { setLoading(-1); requestRender(); });
+        }
+        if (bUrl) {
+          setLoading(1);
+          loadCorsImage(bUrl).then(img => {
+            if (!items.includes(item)) return;
+            const cut = img && extractFaceCanvas(img, 'back', wMm, hMm);
+            if (cut) {
+              const tex = configureTex(new THREE.CanvasTexture(cut));
+              backMat.map = tex;
+              backMat.color.setHex(0xffffff);
+              backMat.needsUpdate = true;
+              requestRender();
+            }
+          }).finally(() => { setLoading(-1); requestRender(); });
+        }
+        return root;
+      }
+
+      function buildPhone(d) {
+        const wMm = d.width_mm || d.dimensions?.widthMm || 72;
+        const hMm = d.height_mm || d.dimensions?.heightMm || 150;
+        const tMm = d.thickness_mm || d.dimensions?.thicknessMm || 8;
+        const w = wMm * S, h = hMm * S, t = tMm * S;
+        const container = new THREE.Group();
+        container.rotation.order = 'YXZ';
+        const item = { root: container, w, dep: t, h, vh: h, t, cur: { x: 0, ry: 0, f: 0 }, goal: { x: 0, ry: 0, f: 0 } };
+
+        const para = buildParametricPhone(d, item);
+        para.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true } });
+        container.add(para);
+
+        // Priority 1: Load GLB if modelUrl is present
+        if (d.modelUrl) {
+          setLoading(1);
+          getGltfLoader().loadAsync(d.modelUrl).then(gltf => {
+            if (!items.includes(item)) return;
+            const m = gltf.scene;
+            const box = new THREE.Box3().setFromObject(m);
+            const size = box.getSize(new THREE.Vector3());
+            const center = box.getCenter(new THREE.Vector3());
+            if (size.y > 0) {
+              const sc = h / size.y;
+              m.scale.multiplyScalar(sc);
+              m.position.set(-center.x * sc, -center.y * sc, -center.z * sc);
+            }
+            m.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true } });
+            container.remove(para);
+            disposeGroup(para);
+            container.add(m);
+            requestRender();
+          }).catch(() => {
+            // Silently keep parametric 3D phone if GLB fails
+          }).finally(() => { setLoading(-1); requestRender(); });
+        }
+
+        return item;
+      }
+
+      function setDevices(devs) {
+        if (group) { disposeGroup(group); group = null }
+        items = [];
+        const fb = host.querySelector('.stage-fb');
+        if (fb) fb.remove();
+        if (!devs.length) { requestRender(); return }
+        group = new THREE.Group();
+        for (const d of devs) {
+          const it = buildPhone(d);
+          group.add(it.root);
+          items.push(it);
+        }
+        scene.add(group);
+        layout(true);
+        requestRender();
+      }
+
+      function layout(snap) {
+        if (!items.length) return;
+        const vw = host.clientWidth || window.innerWidth;
+        const gap = vw < 540 ? 0.24 : vw < 900 ? 0.34 : 0.44;
+        const pad = cam.aspect < 1 ? 1.36 : 1.24;
+        const ext = items.map(i => mode === 'side' ? i.dep : i.w);
+        const tot = ext.reduce((a, b) => a + b, 0) + gap * (items.length - 1);
+        let x = -tot / 2;
+        items.forEach((it, i) => {
+          it.goal.x = x + ext[i] / 2;
+          x += ext[i] + gap;
+          it.goal.ry = mode === 'side' ? -Math.PI / 2 : mode === 'back' ? Math.PI : 0;
+          it.goal.f = mode === 'top' ? 1 : 0;
+          if (snap) Object.assign(it.cur, it.goal);
+        });
+        const maxH = Math.max(...items.map(i => i.vh));
+        const vExt = mode === 'top' ? Math.max(...items.map(i => i.h)) : maxH;
+        const vf = cam.fov * Math.PI / 180;
+        const dist = Math.max(tot / cam.aspect, vExt) / (2 * Math.tan(vf / 2)) * pad + .45;
+
+        if (mode === 'top') {
+          goal = { pos: new THREE.Vector3(0, Math.max(1.5, dist * .95), 0.015), tg: new THREE.Vector3(0, 0, 0) };
+        } else if (mode === 'back') {
+          const horizDist = tot / (2 * cam.aspect * Math.tan(vf / 2)) * 1.18 + .25;
+          goal = {
+            pos: new THREE.Vector3(0, maxH * .76, Math.max(1.15, dist * .74, horizDist)),
+            tg: new THREE.Vector3(0, maxH * .68, 0)
+          };
+        } else if (mode === 'side') {
+          goal = { pos: new THREE.Vector3(0, maxH * .54, Math.max(1.1, dist * .86)), tg: new THREE.Vector3(0, maxH * .5, 0) };
+        } else {
+          goal = { pos: new THREE.Vector3(0, maxH * .56 + .16, dist + .35), tg: new THREE.Vector3(0, maxH * .48, 0) };
+        }
+        if (snap) {
+          cam.position.copy(goal.pos);
+          ctl.target.copy(goal.tg);
+          goal = null;
+        }
+        updateAutoSpin();
+        requestRender();
+      }
+
+      function resize() {
+        const r = host.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setSize(r.width, r.height, false);
+        cam.aspect = r.width / r.height;
+        cam.fov = r.width < 540 ? 40 : r.width < 900 ? 36 : 33;
+        cam.updateProjectionMatrix();
+        layout(false);
+        requestRender();
+      }
+      function watchDpr() {
+        if (!window.matchMedia) return;
+        const mq = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
+        mq.addEventListener('change', () => { resize(); watchDpr() }, { once: true });
+      }
+      new ResizeObserver(resize).observe(host);
+      window.addEventListener('resize', resize);
+      window.addEventListener('orientationchange', resize);
+      window.visualViewport?.addEventListener('resize', resize);
+      document.addEventListener('visibilitychange', () => { if (!document.hidden) requestRender(); });
+      watchDpr();
+      resize();
+
+      new IntersectionObserver(e => {
+        vis = e[0].isIntersecting;
+        if (vis) requestRender();
+      }, { threshold: 0.01 }).observe(host);
+
+      const prevPos = new THREE.Vector3(), prevTg = new THREE.Vector3();
+      function tick() {
+        rafId = 0;
+        if (!vis || document.hidden) return;
+        let moving = dirty;
+        dirty = false;
+
+        // Smooth top-down grid fade
+        const wantTopGrid = mode === 'top' ? .28 : 0;
+        if (Math.abs(topGridMat.opacity - wantTopGrid) > .005) {
+          topGridMat.opacity = lerp(topGridMat.opacity, wantTopGrid, .12);
+          moving = true;
+        }
+
+        // Smooth model transitions
+        for (const it of items) {
+          const c = it.cur, g = it.goal;
+          if (Math.abs(c.x - g.x) > .0004 || Math.abs(c.ry - g.ry) > .0004 || Math.abs(c.f - g.f) > .0004) {
+            c.x = lerp(c.x, g.x, .12);
+            c.ry = lerp(c.ry, g.ry, .12);
+            c.f = lerp(c.f, g.f, .12);
+            moving = true;
+          } else {
+            Object.assign(c, g);
+          }
+          const py = lerp(it.h / 2 + .02, it.t / 2 + .01, c.f);
+          it.root.position.set(c.x, py, 0);
+          it.root.rotation.set(-Math.PI / 2 * c.f, c.ry, 0);
+        }
+
+        if (goal) {
+          cam.position.lerp(goal.pos, .12);
+          ctl.target.lerp(goal.tg, .12);
+          if (cam.position.distanceTo(goal.pos) < .004 && ctl.target.distanceTo(goal.tg) < .004) {
+            cam.position.copy(goal.pos);
+            ctl.target.copy(goal.tg);
+            goal = null;
+          } else {
+            moving = true;
+          }
+        }
+
+        prevPos.copy(cam.position);
+        prevTg.copy(ctl.target);
+        ctl.update();
+        if (prevPos.distanceToSquared(cam.position) > 1e-10 || prevTg.distanceToSquared(ctl.target) > 1e-10) {
+          moving = true;
+        }
+
+        if (ctl.autoRotate) {
+          pts.rotation.y += .0006;
+          moving = true;
+        }
+
+        renderer.render(scene, cam);
+        if (moving) rafId = requestAnimationFrame(tick);
+      }
+      updateAutoSpin();
+      requestRender();
+
+      return {
+        setDevices,
+        setTheme,
+        preset(v) {
+          mode = v;
+          if (v !== 'live') { userInteracting = true; scheduleIdleResume(); }
+          layout(false);
+          requestRender();
+        },
+        auto(on) { spinEnabled = Boolean(on); updateAutoSpin(); requestRender() }
+      };
+    }
+
+    async function boot3d() {
+      const msg = $('#stagemsg'), skel = $('#stageSkel');
+      if (skel) skel.hidden = false;
+      try {
+        const [THREE, o, r, e, gltfMod, dracoMod, ktxMod] = await Promise.all([
+          import('three'),
+          import('three/addons/controls/OrbitControls.js'),
+          import('three/addons/geometries/RoundedBoxGeometry.js'),
+          import('three/addons/environments/RoomEnvironment.js'),
+          import('three/addons/loaders/GLTFLoader.js'),
+          import('three/addons/loaders/DRACOLoader.js').catch(() => ({})),
+          import('three/addons/loaders/KTX2Loader.js').catch(() => ({}))
+        ]);
+        stage = makeStage(THREE, {
+          OrbitControls: o.OrbitControls,
+          RoundedBoxGeometry: r.RoundedBoxGeometry,
+          RoomEnvironment: e.RoomEnvironment,
+          GLTFLoader: gltfMod.GLTFLoader,
+          DRACOLoader: dracoMod.DRACOLoader,
+          KTX2Loader: ktxMod.KTX2Loader
+        });
+        stage.auto(cfg.spin); stage.setTheme(cfg.theme);
+        stage.setDevices(sel);
+        if (skel) skel.hidden = true;
+        msg.textContent = sel.length ? '' : 'Add a phone to put it on the stage.';
+      } catch (err) {
+        console.error(err);
+        showStageFallback(sel, 'WebGL unavailable — showing flat scale preview.');
+      }
+    }
+
+    function observeStageBoot() {
+      const host = $('.stage');
+      if (!host || !('IntersectionObserver' in window)) { boot3d(); return; }
+      let booted = false;
+      const io = new IntersectionObserver(entries => {
+        if (!booted && entries[0].isIntersecting) {
+          booted = true;
+          io.disconnect();
+          boot3d();
+        }
+      }, { rootMargin: '250px' });
+      io.observe(host);
+    }
+
+    /* ============ BOOT ============ */
+    const syncViewport = () => {
+      const w = window.visualViewport?.width || window.innerWidth;
+      document.documentElement.dataset.viewport = w <= 540 ? 'mobile' : w <= 960 ? 'tablet' : 'desktop';
+    };
+    syncViewport();
+    window.addEventListener('resize', syncViewport);
+    window.visualViewport?.addEventListener('resize', syncViewport);
+    DEVICES = await loadDevices();
+    renderBrandPills();
+    const savedIds = cfg.remember ? store.get('sel2', null) : null;
+    const saved = Array.isArray(savedIds) ? savedIds.map(id => DEVICES.find(d => d.id === id)).filter(Boolean).slice(0, 4) : [];
+    sel = saved.length ? saved : ['iphone-16-pro', 'galaxy-s25-ultra', 'google-pixel-9-pro', 'oneplus-13'].map(id => DEVICES.find(d => d.id === id)).filter(Boolean);
+    if (!sel.length && DEVICES.length) sel = [DEVICES[0]];
+    diffOnly = cfg.diff;
+    update();
+    initAuth();
+    observeStageBoot();
+  </script>
 </body>
+
 </html>

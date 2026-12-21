@@ -45,6 +45,11 @@ export const BRAND_SOURCES = {
       'https://www.mi.com/in/tablet'
     ]
   },
+  redmi: {
+    brand: 'Redmi',
+    domains: ['mi.com', 'xiaomi.com'],
+    urls: ['https://www.mi.com/in/phone/']
+  },
   realme: {
     brand: 'Realme',
     domains: ['realme.com'],
@@ -73,10 +78,65 @@ export const BRAND_SOURCES = {
     domains: ['nothing.tech'],
     urls: ['https://in.nothing.tech/']
   },
+  cmf: {
+    brand: 'CMF',
+    domains: ['nothing.tech'],
+    urls: ['https://in.nothing.tech/']
+  },
   motorola: {
     brand: 'Motorola',
     domains: ['motorola.in', 'motorola.com'],
     urls: ['https://www.motorola.in/smartphones']
+  },
+  iqoo: {
+    brand: 'iQOO',
+    domains: ['iqoo.com'],
+    urls: ['https://www.iqoo.com/in/products']
+  },
+  poco: {
+    brand: 'POCO',
+    domains: ['poco.in'],
+    urls: ['https://www.poco.in/']
+  },
+  infinix: {
+    brand: 'Infinix',
+    domains: ['infinixmobiles.in', 'infinixmobility.com'],
+    urls: ['https://www.infinixmobiles.in/']
+  },
+  tecno: {
+    brand: 'Tecno',
+    domains: ['tecno-mobile.in', 'tecno-mobile.com'],
+    urls: ['https://www.tecno-mobile.in/phones']
+  },
+  itel: {
+    brand: 'Itel',
+    domains: ['itel-india.com', 'itel-mobile.com'],
+    urls: ['https://www.itel-india.com/products/smartphones']
+  },
+  honor: {
+    brand: 'Honor',
+    domains: ['honor.com'],
+    urls: ['https://www.honor.com/in/phones/']
+  },
+  hmd: {
+    brand: 'HMD',
+    domains: ['hmd.com', 'nokia.com'],
+    urls: ['https://www.hmd.com/en_in/smartphones']
+  },
+  nokia: {
+    brand: 'Nokia',
+    domains: ['hmd.com', 'nokia.com'],
+    urls: ['https://www.hmd.com/en_in/nokia-smartphones']
+  },
+  lava: {
+    brand: 'Lava',
+    domains: ['lavamobiles.com'],
+    urls: ['https://www.lavamobiles.com/smartphones']
+  },
+  jio: {
+    brand: 'Jio',
+    domains: ['jio.com', 'reliancedigital.in'],
+    urls: ['https://www.jio.com/']
   }
 };
 
@@ -136,15 +196,18 @@ function numInRange(val, min, max) {
   return n;
 }
 
+const FALLBACK_DOMAINS = ['gsmarena.com', 'gadgets360.com', '91mobiles.com', 'smartprix.com', 'fonearena.com', 'amazon.in', 'amazon.com', 'flipkart.com'];
+
 function isOfficialSourceUrl(urlStr, allowedDomains = []) {
-  if (typeof urlStr !== 'string' || !urlStr.startsWith('https://')) return false;
+  if (typeof urlStr !== 'string' || !/^https?:\/\//i.test(urlStr)) return false;
   try {
     const host = new URL(urlStr).hostname.toLowerCase();
-    if (host.includes('wikipedia.org') || host.includes('wikimedia.org') || host.includes('gsmarena.com') || host.includes('91mobiles.com') || host.includes('smartprix.com')) {
+    if (host.includes('wikipedia.org') || host.includes('wikimedia.org')) {
       return false;
     }
     if (!allowedDomains.length) return true;
-    return allowedDomains.some(d => host === d || host.endsWith('.' + d));
+    const valid = [...allowedDomains, ...FALLBACK_DOMAINS];
+    return valid.some(d => host === d || host.endsWith('.' + d));
   } catch {
     return false;
   }
@@ -154,9 +217,9 @@ function parsePriceInr(val) {
   if (val === null || val === undefined || val === '') return null;
   if (typeof val === 'string') {
     const cleaned = val.replace(/[₹,\s]/g, '').replace(/\.00$/, '');
-    if (/^\d+$/.test(cleaned)) return numInRange(Number(cleaned), 2000, 1500000);
+    if (/^\d+$/.test(cleaned)) return numInRange(Number(cleaned), 800, 1500000);
   }
-  return numInRange(val, 2000, 1500000);
+  return numInRange(val, 800, 1500000);
 }
 
 export function validateAndNormalize(raw, allowedDomains = [], onReject = null) {
@@ -221,6 +284,19 @@ export function validateAndNormalize(raw, allowedDomains = [], onReject = null) 
       ? Number(lensesRaw)
       : (Number(lensesRaw) > 3 ? 3 : null);
 
+  const imgRaw = vis.imageUrl ?? raw.imageUrl;
+  const imageUrl = typeof imgRaw === 'string' && /^https?:\/\//i.test(imgRaw.trim()) ? imgRaw.trim() : null;
+  const safeUrl = v => typeof v === 'string' && /^https?:\/\/|^\/|^\.\//i.test(v.trim()) ? v.trim() : null;
+  const frameColorHex = isHex(raw.frameColor) ? raw.frameColor : (isHex(vis.frameColor) ? vis.frameColor : '#8e939c');
+  const height_mm = numInRange(raw.height_mm ?? dm.heightMm, 60, 450) ?? heightMm;
+  const width_mm = numInRange(raw.width_mm ?? dm.widthMm, 35, 450) ?? widthMm;
+  const thickness_mm = numInRange(raw.thickness_mm ?? dm.thicknessMm, 2.5, 45) ?? thicknessMm;
+  const frontImage = safeUrl(raw.frontImage) ?? imageUrl;
+  const backImage = safeUrl(raw.backImage);
+  const modelUrl = safeUrl(raw.modelUrl);
+  const displayCutout = typeof raw.displayCutout === 'string' && raw.displayCutout.trim() ? raw.displayCutout.trim().toLowerCase() : null;
+  const cameraLayout = typeof raw.cameraLayout === 'string' && raw.cameraLayout.trim() ? raw.cameraLayout.trim().toLowerCase() : null;
+
   return {
     id,
     category,
@@ -228,12 +304,22 @@ export function validateAndNormalize(raw, allowedDomains = [], onReject = null) 
     name,
     releaseYear,
     priceInr,
-    dimensions: { heightMm, widthMm, thicknessMm, weightGrams },
+    height_mm,
+    width_mm,
+    thickness_mm,
+    frameColor: frameColorHex,
+    displayCutout,
+    cameraLayout,
+    frontImage,
+    backImage,
+    modelUrl,
+    dimensions: { heightMm: heightMm ?? height_mm, widthMm: widthMm ?? width_mm, thicknessMm: thicknessMm ?? thickness_mm, weightGrams },
     visuals: {
-      frameColor: isHex(vis.frameColor) ? vis.frameColor : '#8e939c',
+      frameColor: frameColorHex,
       backColor: isHex(vis.backColor) ? vis.backColor : '#2b2e38',
       screenWallpaperGradient: grad,
-      lenses
+      lenses,
+      imageUrl: imageUrl ?? frontImage
     },
     specs: {
       display: {
@@ -436,6 +522,7 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
     '- Attach the exact official `sourceUrl` (`https://...`) for every record.',
     '- If a device already exists in the list, reuse its exact id.',
     '- Generate `visuals` (`frameColor` hex, `backColor` hex, `screenWallpaperGradient` [c1, c2] hexes, and `lenses`: 1|2|3 for phones/tablets or 0 for laptops) from the official color names and camera setup.',
+    '- Also fill the 3D phone fields when present on the official page (otherwise leave as null, NEVER guess): `height_mm`, `width_mm`, `thickness_mm`, `frameColor` (hex or official finish color), `displayCutout` ("dynamic-island" | "notch" | "punch-hole" | "teardrop" | "bezel" | "none"), `cameraLayout` ("triple-triangle" | "triple-plateau" | "triple-vertical" | "dual-vertical" | "dual-diagonal" | "dual-plateau" | "single" | "single-plateau" | "bar-horizontal" | "circular-center"), `frontImage`, `backImage`, `modelUrl`.',
     '',
     `Existing ${brandCfg.brand} devices in catalog:`,
     existingSummary,
@@ -448,8 +535,17 @@ async function callGeminiForBrand(brandCfg, existingForBrand, { query, category,
     '  "name": "Model Name",',
     '  "releaseYear": 2025,',
     '  "priceInr": 79900,',
+    '  "height_mm": 149.6,',
+    '  "width_mm": 71.5,',
+    '  "thickness_mm": 7.95,',
+    '  "frameColor": "#b8c3d1",',
+    '  "displayCutout": "dynamic-island",',
+    '  "cameraLayout": "dual-vertical",',
+    '  "frontImage": "https://...",',
+    '  "backImage": null,',
+    '  "modelUrl": null,',
     '  "dimensions": { "heightMm": 149.6, "widthMm": 71.5, "thicknessMm": 7.95, "weightGrams": 177 },',
-    '  "visuals": { "frameColor": "#b8c3d1", "backColor": "#9db4d6", "screenWallpaperGradient": ["#4facfe", "#00f2fe"], "lenses": 2 },',
+    '  "visuals": { "frameColor": "#b8c3d1", "backColor": "#9db4d6", "screenWallpaperGradient": ["#4facfe", "#00f2fe"], "lenses": 2, "imageUrl": "https://..." },',
     '  "specs": {',
     '    "display": { "sizeInches": 6.3, "type": "Super Retina XDR OLED", "resolution": "2622x1206", "refreshHz": 120, "peakNits": 3000 },',
     '    "performance": { "chipset": "A19", "ramGb": null, "storageGb": 256, "benchmarkScore": null },',
