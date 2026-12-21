@@ -16,37 +16,6 @@ export function sortDevices(list) {
 export const MOCK = [
   {
     "id": "iphone-18-pro",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "brand": "Apple",
-    "specs": {
-      "display": {
-        "peakNits": 3000,
-        "type": "Super Retina XDR OLED (ProMotion)",
-        "refreshHz": 120,
-        "resolution": "2622x1206",
-        "sizeInches": 6.3
-      },
-      "battery": {
-        "wirelessWatts": 25,
-        "capacity": "4056 mAh",
-        "wiredWatts": 60
-      },
-      "performance": {
-        "benchmarkScore": null,
-        "chipset": "A20 Pro",
-        "storageGb": 256,
-        "ramGb": 12
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "48MP triple, variable-aperture main, 4x telephoto",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Apple C2 modem"
-      },
-      "build": {
-        "frameMaterial": "Aluminum",
-        "ip": "IP68"
-      }
-    },
     "dimensions": {
       "widthMm": 71.9,
       "heightMm": 150,
@@ -55,359 +24,389 @@ export const MOCK = [
     },
     "priceInr": 164900,
     "name": "iPhone 18 Pro",
-    "visuals": {
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "backColor": "#6b2737",
-      "frameColor": "#6b2737",
-      "lenses": 3
-    },
-    "category": "phone",
-    "releaseYear": 2026
-  },
-  {
-    "id": "iphone-18-pro-max",
-    "visuals": {
-      "lenses": 3,
-      "backColor": "#c9ced6",
-      "frameColor": "#c9ced6",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ]
-    },
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "name": "iPhone 18 Pro Max",
-    "priceInr": 179900,
-    "dimensions": {
-      "widthMm": 78,
-      "heightMm": 163.4,
-      "thicknessMm": 8.75,
-      "weightGrams": 249
-    },
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "brand": "Apple",
-    "category": "phone",
     "specs": {
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "A20 Pro",
+        "storageGb": 256,
+        "ramGb": 12
+      },
+      "display": {
+        "refreshHz": 120,
+        "resolution": "2622x1206",
+        "sizeInches": 6.3,
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "peakNits": 3000
+      },
       "connectivityAndExtras": {
         "primaryFeature": "48MP triple, variable-aperture main, 4x telephoto",
         "portsOrSensors": "USB-C, Wi-Fi 7, Apple C2 modem"
-      },
-      "performance": {
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null,
-        "chipset": "A20 Pro"
-      },
-      "display": {
-        "resolution": "2868x1320",
-        "refreshHz": 120,
-        "type": "Super Retina XDR OLED (ProMotion)",
-        "peakNits": 3000,
-        "sizeInches": 6.9
       },
       "build": {
         "ip": "IP68",
         "frameMaterial": "Aluminum"
       },
       "battery": {
-        "wirelessWatts": 25,
         "wiredWatts": 60,
-        "capacity": "Not published"
+        "wirelessWatts": 25,
+        "capacity": "4056 mAh"
       }
     },
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 3,
+      "backColor": "#6b2737",
+      "frameColor": "#6b2737"
+    },
+    "brand": "Apple",
+    "category": "phone",
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "releaseYear": 2026
   },
   {
-    "id": "iphone-17",
+    "id": "iphone-18-pro-max",
+    "brand": "Apple",
+    "name": "iPhone 18 Pro Max",
+    "category": "phone",
+    "visuals": {
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "backColor": "#c9ced6",
+      "frameColor": "#c9ced6"
+    },
+    "releaseYear": 2026,
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "dimensions": {
+      "weightGrams": 249,
+      "heightMm": 163.4,
+      "widthMm": 78,
+      "thicknessMm": 8.75
+    },
+    "priceInr": 179900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "specs": {
       "battery": {
-        "wiredWatts": 40,
-        "capacity": "3692 mAh",
+        "capacity": "Not published",
+        "wiredWatts": 60,
         "wirelessWatts": 25
-      },
-      "connectivityAndExtras": {
-        "portsOrSensors": "USB-C, Wi-Fi 7, Ceramic Shield 2",
-        "primaryFeature": "48MP Fusion Main + 48MP Ultra Wide, 18MP Center Stage front"
-      },
-      "performance": {
-        "storageGb": 256,
-        "benchmarkScore": null,
-        "ramGb": 8,
-        "chipset": "A19"
       },
       "build": {
         "frameMaterial": "Aluminum",
         "ip": "IP68"
       },
+      "performance": {
+        "storageGb": 256,
+        "ramGb": 12,
+        "chipset": "A20 Pro",
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP triple, variable-aperture main, 4x telephoto",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Apple C2 modem"
+      },
       "display": {
-        "peakNits": 3000,
         "type": "Super Retina XDR OLED (ProMotion)",
-        "resolution": "2622x1206",
         "refreshHz": 120,
-        "sizeInches": 6.3
+        "resolution": "2868x1320",
+        "sizeInches": 6.9,
+        "peakNits": 3000
       }
-    },
-    "brand": "Apple",
-    "category": "phone",
-    "name": "iPhone 17",
-    "releaseYear": 2025,
+    }
+  },
+  {
+    "id": "iphone-17",
     "visuals": {
-      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "frameColor": "#b8c3d1",
-      "backColor": "#9db4d6"
+      "backColor": "#9db4d6",
+      "lenses": 2,
+      "frameColor": "#b8c3d1"
     },
-    "priceInr": 82900,
+    "releaseYear": 2025,
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "brand": "Apple",
+    "category": "phone",
+    "name": "iPhone 17",
     "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "dimensions": {
-      "heightMm": 149.6,
       "widthMm": 71.5,
-      "weightGrams": 177,
-      "thicknessMm": 7.95
+      "heightMm": 149.6,
+      "thicknessMm": 7.95,
+      "weightGrams": 177
     },
-    "updatedAt": "2026-12-09T15:43:33.184Z"
+    "priceInr": 82900,
+    "specs": {
+      "performance": {
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "chipset": "A19",
+        "ramGb": 8
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Aluminum"
+      },
+      "display": {
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "refreshHz": 120,
+        "resolution": "2622x1206",
+        "sizeInches": 6.3,
+        "peakNits": 3000
+      },
+      "battery": {
+        "wirelessWatts": 25,
+        "wiredWatts": 40,
+        "capacity": "3692 mAh"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Fusion Main + 48MP Ultra Wide, 18MP Center Stage front",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Ceramic Shield 2"
+      }
+    }
   },
   {
     "id": "iphone-17-pro",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "name": "iPhone 17 Pro",
-    "brand": "Apple",
-    "specs": {
-      "battery": {
-        "capacity": "3988 mAh",
-        "wiredWatts": 40,
-        "wirelessWatts": 25
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "48MP triple, 4x telephoto (8x optical-quality)",
-        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, LiDAR"
-      },
-      "performance": {
-        "ramGb": 12,
-        "chipset": "A19 Pro",
-        "benchmarkScore": null,
-        "storageGb": 256
-      },
-      "display": {
-        "sizeInches": 6.3,
-        "type": "Super Retina XDR OLED (ProMotion)",
-        "resolution": "2622x1206",
-        "refreshHz": 120,
-        "peakNits": 3000
-      },
-      "build": {
-        "frameMaterial": "Aluminum",
-        "ip": "IP68"
-      }
-    },
-    "priceInr": 134900,
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "releaseYear": 2025,
-    "visuals": {
-      "frameColor": "#c8692a",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 3,
-      "backColor": "#c8692a"
-    },
     "dimensions": {
       "thicknessMm": 8.75,
       "weightGrams": 206,
       "widthMm": 71.9,
       "heightMm": 150
     },
-    "category": "phone"
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "releaseYear": 2025,
+    "category": "phone",
+    "brand": "Apple",
+    "priceInr": 134900,
+    "specs": {
+      "performance": {
+        "chipset": "A19 Pro",
+        "benchmarkScore": null,
+        "ramGb": 12,
+        "storageGb": 256
+      },
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "IP68"
+      },
+      "display": {
+        "refreshHz": 120,
+        "sizeInches": 6.3,
+        "resolution": "2622x1206",
+        "peakNits": 3000,
+        "type": "Super Retina XDR OLED (ProMotion)"
+      },
+      "battery": {
+        "capacity": "3988 mAh",
+        "wirelessWatts": 25,
+        "wiredWatts": 40
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, LiDAR",
+        "primaryFeature": "48MP triple, 4x telephoto (8x optical-quality)"
+      }
+    },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "backColor": "#c8692a",
+      "frameColor": "#c8692a",
+      "lenses": 3
+    },
+    "name": "iPhone 17 Pro"
   },
   {
     "id": "iphone-16",
-    "category": "phone",
-    "dimensions": {
-      "widthMm": 71.6,
-      "heightMm": 147.6,
-      "thicknessMm": 7.8,
-      "weightGrams": 170
-    },
-    "priceInr": 79900,
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "name": "iPhone 16",
+    "releaseYear": 2024,
+    "updatedAt": "2026-12-09T15:43:33.184Z",
     "specs": {
       "display": {
         "resolution": "2556x1179",
+        "type": "Super Retina XDR OLED",
         "sizeInches": 6.1,
-        "peakNits": 2000,
         "refreshHz": 60,
-        "type": "Super Retina XDR OLED"
+        "peakNits": 2000
+      },
+      "performance": {
+        "storageGb": 128,
+        "chipset": "A18",
+        "ramGb": 8,
+        "benchmarkScore": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "48MP Fusion + 12MP Ultra Wide, Camera Control",
         "portsOrSensors": "USB-C (USB 2), Wi-Fi 7"
       },
-      "performance": {
-        "storageGb": 128,
-        "benchmarkScore": null,
-        "chipset": "A18",
-        "ramGb": 8
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "IP68"
       },
       "battery": {
         "capacity": "3561 mAh",
         "wiredWatts": 20,
         "wirelessWatts": 25
-      },
-      "build": {
-        "ip": "IP68",
-        "frameMaterial": "Aluminum"
       }
     },
-    "releaseYear": 2024,
-    "name": "iPhone 16",
+    "category": "phone",
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "brand": "Apple",
     "visuals": {
+      "backColor": "#6a8f9e",
+      "frameColor": "#bcc4c8",
       "screenWallpaperGradient": [
         "#43e97b",
         "#38f9d7"
       ],
-      "lenses": 2,
-      "frameColor": "#bcc4c8",
-      "backColor": "#6a8f9e"
+      "lenses": 2
     },
-    "updatedAt": "2026-12-09T15:43:33.184Z"
+    "priceInr": 79900,
+    "dimensions": {
+      "heightMm": 147.6,
+      "widthMm": 71.6,
+      "thicknessMm": 7.8,
+      "weightGrams": 170
+    }
   },
   {
     "id": "iphone-16-pro",
-    "name": "iPhone 16 Pro",
+    "priceInr": 119900,
+    "brand": "Apple",
+    "releaseYear": 2024,
     "visuals": {
+      "lenses": 3,
+      "backColor": "#a9835f",
+      "frameColor": "#a9835f",
       "screenWallpaperGradient": [
         "#ff9a9e",
         "#fad0c4"
-      ],
-      "frameColor": "#a9835f",
-      "backColor": "#a9835f",
-      "lenses": 3
+      ]
     },
-    "category": "phone",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "updatedAt": "2026-12-09T15:43:33.184Z",
-    "dimensions": {
-      "thicknessMm": 8.25,
-      "weightGrams": 199,
-      "widthMm": 71.5,
-      "heightMm": 149.6
-    },
-    "releaseYear": 2024,
-    "brand": "Apple",
     "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, LiDAR",
+        "primaryFeature": "48MP Fusion + 48MP Ultra Wide + 5x telephoto, Camera Control"
+      },
+      "battery": {
+        "wirelessWatts": 25,
+        "wiredWatts": 20,
+        "capacity": "3582 mAh"
+      },
       "display": {
-        "sizeInches": 6.3,
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "refreshHz": 120,
         "peakNits": 2000,
         "resolution": "2622x1206",
-        "refreshHz": 120,
-        "type": "Super Retina XDR OLED (ProMotion)"
+        "sizeInches": 6.3
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "48MP Fusion + 48MP Ultra Wide + 5x telephoto, Camera Control",
-        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, LiDAR"
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Titanium"
       },
       "performance": {
         "ramGb": 8,
         "benchmarkScore": null,
         "storageGb": 128,
         "chipset": "A18 Pro"
-      },
-      "battery": {
-        "wiredWatts": 20,
-        "capacity": "3582 mAh",
-        "wirelessWatts": 25
-      },
-      "build": {
-        "frameMaterial": "Titanium",
-        "ip": "IP68"
       }
     },
-    "priceInr": 119900
+    "dimensions": {
+      "widthMm": 71.5,
+      "thicknessMm": 8.25,
+      "weightGrams": 199,
+      "heightMm": 149.6
+    },
+    "category": "phone",
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "name": "iPhone 16 Pro"
   },
   {
     "id": "iphone-15",
-    "category": "phone",
-    "releaseYear": 2023,
-    "visuals": {
-      "backColor": "#f1d6d4",
-      "lenses": 2,
-      "frameColor": "#bdb7b0",
-      "screenWallpaperGradient": [
-        "#f093fb",
-        "#f5576c"
-      ]
-    },
     "specs": {
-      "build": {
-        "ip": "IP68",
-        "frameMaterial": "Aluminum"
+      "performance": {
+        "chipset": "A16 Bionic",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
       },
       "display": {
-        "peakNits": 2000,
+        "refreshHz": 60,
         "resolution": "2556x1179",
         "sizeInches": 6.1,
-        "refreshHz": 60,
+        "peakNits": 2000,
         "type": "Super Retina XDR OLED"
-      },
-      "battery": {
-        "capacity": "3349 mAh",
-        "wiredWatts": 20,
-        "wirelessWatts": 15
       },
       "connectivityAndExtras": {
         "portsOrSensors": "USB-C (USB 2), Wi-Fi 6, UWB",
         "primaryFeature": "48MP main, Dynamic Island"
       },
-      "performance": {
-        "ramGb": 6,
-        "chipset": "A16 Bionic",
-        "storageGb": 128,
-        "benchmarkScore": null
+      "battery": {
+        "wirelessWatts": 15,
+        "wiredWatts": 20,
+        "capacity": "3349 mAh"
+      },
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "IP68"
       }
     },
-    "brand": "Apple",
-    "priceInr": 79900,
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "dimensions": {
-      "widthMm": 71.6,
       "heightMm": 147.6,
-      "thicknessMm": 7.8,
-      "weightGrams": 171
+      "widthMm": 71.6,
+      "weightGrams": 171,
+      "thicknessMm": 7.8
+    },
+    "category": "phone",
+    "releaseYear": 2023,
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f093fb",
+        "#f5576c"
+      ],
+      "frameColor": "#bdb7b0",
+      "lenses": 2,
+      "backColor": "#f1d6d4"
     },
     "name": "iPhone 15",
+    "priceInr": 79900,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "brand": "Apple",
     "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "iphone-15-pro",
-    "dimensions": {
-      "heightMm": 146.6,
-      "thicknessMm": 8.25,
-      "weightGrams": 187,
-      "widthMm": 70.6
-    },
+    "releaseYear": 2023,
     "priceInr": 134900,
-    "brand": "Apple",
-    "visuals": {
-      "lenses": 3,
-      "backColor": "#6e6a66",
-      "screenWallpaperGradient": [
-        "#fda085",
-        "#f6d365"
-      ],
-      "frameColor": "#6e6a66"
-    },
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "specs": {
+      "display": {
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "refreshHz": 120,
+        "resolution": "2556x1179",
+        "peakNits": 2000,
+        "sizeInches": 6.1
+      },
       "build": {
         "ip": "IP68",
         "frameMaterial": "Titanium"
+      },
+      "performance": {
+        "chipset": "A17 Pro",
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "ramGb": 8
       },
       "connectivityAndExtras": {
         "portsOrSensors": "USB-C (USB 3), Wi-Fi 6E, LiDAR",
@@ -415,49 +414,52 @@ export const MOCK = [
       },
       "battery": {
         "wiredWatts": 20,
-        "capacity": "3274 mAh",
-        "wirelessWatts": 15
-      },
-      "performance": {
-        "chipset": "A17 Pro",
-        "benchmarkScore": null,
-        "storageGb": 128,
-        "ramGb": 8
-      },
-      "display": {
-        "refreshHz": 120,
-        "peakNits": 2000,
-        "type": "Super Retina XDR OLED (ProMotion)",
-        "resolution": "2556x1179",
-        "sizeInches": 6.1
+        "wirelessWatts": 15,
+        "capacity": "3274 mAh"
       }
     },
-    "releaseYear": 2023,
-    "category": "phone",
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#6e6a66",
+      "backColor": "#6e6a66",
+      "screenWallpaperGradient": [
+        "#fda085",
+        "#f6d365"
+      ]
+    },
     "updatedAt": "2026-12-09T15:43:33.184Z",
-    "name": "iPhone 15 Pro",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/"
+    "category": "phone",
+    "dimensions": {
+      "heightMm": 146.6,
+      "thicknessMm": 8.25,
+      "widthMm": 70.6,
+      "weightGrams": 187
+    },
+    "brand": "Apple",
+    "name": "iPhone 15 Pro"
   },
   {
     "id": "iphone-14",
+    "priceInr": 79900,
     "releaseYear": 2022,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "specs": {
+      "display": {
+        "resolution": "2532x1170",
+        "sizeInches": 6.1,
+        "type": "Super Retina XDR OLED",
+        "peakNits": 1200,
+        "refreshHz": 60
+      },
+      "performance": {
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "chipset": "A15 Bionic",
+        "ramGb": 6
+      },
       "connectivityAndExtras": {
         "primaryFeature": "Dual 12MP, Photonic Engine",
         "portsOrSensors": "Lightning, Wi-Fi 6, Crash Detection"
-      },
-      "performance": {
-        "chipset": "A15 Bionic",
-        "ramGb": 6,
-        "benchmarkScore": null,
-        "storageGb": 128
-      },
-      "display": {
-        "type": "Super Retina XDR OLED",
-        "refreshHz": 60,
-        "peakNits": 1200,
-        "resolution": "2532x1170",
-        "sizeInches": 6.1
       },
       "build": {
         "ip": "IP68",
@@ -465,1105 +467,1133 @@ export const MOCK = [
       },
       "battery": {
         "wiredWatts": 20,
-        "wirelessWatts": 15,
-        "capacity": "3279 mAh"
+        "capacity": "3279 mAh",
+        "wirelessWatts": 15
       }
     },
-    "category": "phone",
-    "brand": "Apple",
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "dimensions": {
+      "widthMm": 71.5,
+      "heightMm": 146.7,
+      "weightGrams": 172,
+      "thicknessMm": 7.8
+    },
     "visuals": {
+      "backColor": "#bda6d6",
       "lenses": 2,
       "screenWallpaperGradient": [
         "#a18cd1",
         "#fbc2eb"
       ],
-      "backColor": "#bda6d6",
       "frameColor": "#a8adb5"
     },
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "priceInr": 79900,
-    "dimensions": {
-      "widthMm": 71.5,
-      "heightMm": 146.7,
-      "thicknessMm": 7.8,
-      "weightGrams": 172
-    },
-    "name": "iPhone 14",
-    "updatedAt": "2026-12-09T15:43:33.184Z"
+    "brand": "Apple",
+    "category": "phone",
+    "name": "iPhone 14"
   },
   {
     "id": "iphone-14-pro",
-    "dimensions": {
-      "thicknessMm": 7.85,
-      "weightGrams": 206,
-      "heightMm": 147.5,
-      "widthMm": 71.5
-    },
-    "category": "phone",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "name": "iPhone 14 Pro",
-    "visuals": {
-      "backColor": "#2b2a2e",
-      "frameColor": "#3d3a38",
-      "screenWallpaperGradient": [
-        "#8e2de2",
-        "#4a00e0"
-      ],
-      "lenses": 3
-    },
-    "brand": "Apple",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "releaseYear": 2022,
     "specs": {
       "build": {
         "ip": "IP68",
         "frameMaterial": "Stainless steel"
       },
+      "display": {
+        "peakNits": 2000,
+        "resolution": "2556x1179",
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "sizeInches": 6.1,
+        "refreshHz": 120
+      },
       "battery": {
+        "capacity": "3200 mAh",
         "wirelessWatts": 15,
-        "wiredWatts": 20,
-        "capacity": "3200 mAh"
+        "wiredWatts": 20
       },
       "performance": {
-        "ramGb": 6,
         "benchmarkScore": null,
         "chipset": "A16 Bionic",
+        "ramGb": 6,
         "storageGb": 128
-      },
-      "display": {
-        "sizeInches": 6.1,
-        "resolution": "2556x1179",
-        "peakNits": 2000,
-        "type": "Super Retina XDR OLED (ProMotion)",
-        "refreshHz": 120
       },
       "connectivityAndExtras": {
         "portsOrSensors": "Lightning, Wi-Fi 6, LiDAR",
         "primaryFeature": "48MP main + 3x telephoto, Dynamic Island"
       }
     },
-    "priceInr": 129900
+    "dimensions": {
+      "widthMm": 71.5,
+      "thicknessMm": 7.85,
+      "heightMm": 147.5,
+      "weightGrams": 206
+    },
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "category": "phone",
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "name": "iPhone 14 Pro",
+    "priceInr": 129900,
+    "brand": "Apple",
+    "visuals": {
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#8e2de2",
+        "#4a00e0"
+      ],
+      "backColor": "#2b2a2e",
+      "frameColor": "#3d3a38"
+    },
+    "releaseYear": 2022
   },
   {
     "id": "iphone-13",
-    "name": "iPhone 13",
-    "dimensions": {
-      "widthMm": 71.5,
-      "thicknessMm": 7.65,
-      "weightGrams": 174,
-      "heightMm": 146.7
-    },
     "priceInr": 79900,
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "specs": {
-      "battery": {
-        "wirelessWatts": 15,
-        "capacity": "3227 mAh",
-        "wiredWatts": 20
-      },
-      "build": {
-        "ip": "IP68",
-        "frameMaterial": "Aluminum"
-      },
-      "performance": {
-        "storageGb": 128,
-        "ramGb": 4,
-        "chipset": "A15 Bionic",
-        "benchmarkScore": null
-      },
-      "display": {
-        "refreshHz": 60,
-        "sizeInches": 6.1,
-        "type": "Super Retina XDR OLED",
-        "resolution": "2532x1170",
-        "peakNits": 1200
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "Dual 12MP, sensor-shift stabilisation",
-        "portsOrSensors": "Lightning, Wi-Fi 6, MagSafe"
-      }
-    },
-    "brand": "Apple",
+    "name": "iPhone 13",
     "visuals": {
-      "frameColor": "#9ea3ab",
-      "backColor": "#1f2430",
-      "lenses": 2,
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
-      ]
+      ],
+      "backColor": "#1f2430",
+      "frameColor": "#9ea3ab",
+      "lenses": 2
     },
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
+    "specs": {
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "IP68"
+      },
+      "performance": {
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "chipset": "A15 Bionic"
+      },
+      "battery": {
+        "capacity": "3227 mAh",
+        "wirelessWatts": 15,
+        "wiredWatts": 20
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "Lightning, Wi-Fi 6, MagSafe",
+        "primaryFeature": "Dual 12MP, sensor-shift stabilisation"
+      },
+      "display": {
+        "resolution": "2532x1170",
+        "sizeInches": 6.1,
+        "type": "Super Retina XDR OLED",
+        "peakNits": 1200,
+        "refreshHz": 60
+      }
+    },
+    "brand": "Apple",
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "dimensions": {
+      "thicknessMm": 7.65,
+      "weightGrams": 174,
+      "widthMm": 71.5,
+      "heightMm": 146.7
+    },
     "category": "phone",
-    "releaseYear": 2021
+    "releaseYear": 2021,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/"
   },
   {
     "id": "iphone-13-pro",
-    "category": "phone",
-    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
-    "releaseYear": 2021,
+    "brand": "Apple",
     "dimensions": {
-      "thicknessMm": 7.65,
-      "weightGrams": 204,
       "heightMm": 146.7,
-      "widthMm": 71.5
+      "widthMm": 71.5,
+      "thicknessMm": 7.65,
+      "weightGrams": 204
     },
+    "name": "iPhone 13 Pro",
+    "category": "phone",
     "visuals": {
-      "backColor": "#6f8aa5",
       "frameColor": "#8a97a6",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "backColor": "#6f8aa5"
     },
-    "name": "iPhone 13 Pro",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "priceInr": 119900,
+    "releaseYear": 2021,
+    "sourceUrl": "https://www.apple.com/in/iphone/compare/",
     "specs": {
-      "display": {
-        "resolution": "2532x1170",
-        "sizeInches": 6.1,
-        "peakNits": 1200,
-        "refreshHz": 120,
-        "type": "Super Retina XDR OLED (ProMotion)"
+      "performance": {
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "chipset": "A15 Bionic",
+        "ramGb": 6
+      },
+      "battery": {
+        "wirelessWatts": 15,
+        "wiredWatts": 20,
+        "capacity": "3095 mAh"
       },
       "build": {
         "frameMaterial": "Stainless steel",
         "ip": "IP68"
       },
-      "performance": {
-        "storageGb": 128,
-        "chipset": "A15 Bionic",
-        "ramGb": 6,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "3095 mAh",
-        "wirelessWatts": 15,
-        "wiredWatts": 20
+      "display": {
+        "type": "Super Retina XDR OLED (ProMotion)",
+        "peakNits": 1200,
+        "resolution": "2532x1170",
+        "refreshHz": 120,
+        "sizeInches": 6.1
       },
       "connectivityAndExtras": {
-        "portsOrSensors": "Lightning, Wi-Fi 6, LiDAR",
-        "primaryFeature": "Triple 12MP with 3x telephoto"
+        "primaryFeature": "Triple 12MP with 3x telephoto",
+        "portsOrSensors": "Lightning, Wi-Fi 6, LiDAR"
       }
     },
-    "priceInr": 119900,
-    "brand": "Apple"
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "google-pixel-11",
     "name": "Google Pixel 11",
     "specs": {
       "display": {
-        "type": "Actua display",
-        "peakNits": 3000,
-        "resolution": null,
+        "refreshHz": null,
         "sizeInches": 6.3,
-        "refreshHz": null
+        "resolution": null,
+        "peakNits": 3000,
+        "type": "Actua display"
       },
-      "performance": {
-        "chipset": "Google Tensor G6",
-        "benchmarkScore": null,
-        "ramGb": null,
-        "storageGb": null
+      "connectivityAndExtras": {
+        "portsOrSensors": null,
+        "primaryFeature": null
       },
       "build": {
         "ip": null,
         "frameMaterial": null
       },
-      "battery": {
-        "capacity": null,
-        "wirelessWatts": null,
-        "wiredWatts": null
+      "performance": {
+        "ramGb": null,
+        "chipset": "Google Tensor G6",
+        "benchmarkScore": null,
+        "storageGb": null
       },
-      "connectivityAndExtras": {
-        "portsOrSensors": null,
-        "primaryFeature": null
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": null,
+        "wiredWatts": null
       }
     },
-    "priceInr": null,
-    "dimensions": {
-      "thicknessMm": null,
-      "weightGrams": null,
-      "heightMm": null,
-      "widthMm": null
-    },
-    "updatedAt": "2026-12-12T08:19:39.669Z",
     "category": "phone",
+    "priceInr": null,
+    "updatedAt": "2026-12-12T08:17:44.473Z",
+    "brand": "Google",
+    "releaseYear": 2026,
+    "dimensions": {
+      "weightGrams": null,
+      "thicknessMm": null,
+      "widthMm": null,
+      "heightMm": null
+    },
     "visuals": {
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
       "frameColor": "#b8c3d1",
-      "backColor": "#d1d5db",
-      "lenses": 2
+      "backColor": "#d1d5db"
     },
-    "brand": "Google",
-    "sourceUrl": "https://store.google.com/in/category/phones",
-    "releaseYear": 2026
+    "sourceUrl": "https://store.google.com/in/category/phones"
   },
   {
     "id": "google-pixel-11-pro",
+    "brand": "Google",
+    "category": "phone",
+    "visuals": {
+      "backColor": "#d1d5db",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3,
+      "frameColor": "#b8c3d1"
+    },
+    "name": "Google Pixel 11 Pro",
+    "dimensions": {
+      "widthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "thicknessMm": null
+    },
+    "sourceUrl": "https://store.google.com/in/category/phones",
     "priceInr": null,
+    "updatedAt": "2026-12-12T08:17:44.473Z",
     "releaseYear": 2026,
     "specs": {
-      "performance": {
-        "storageGb": null,
-        "benchmarkScore": null,
-        "ramGb": null,
-        "chipset": "Google Tensor G6"
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": null
       },
       "build": {
         "ip": null,
         "frameMaterial": null
       },
-      "display": {
-        "peakNits": 3600,
-        "resolution": null,
-        "sizeInches": 6.3,
-        "type": "Super Actua display",
-        "refreshHz": null
-      },
-      "battery": {
-        "wiredWatts": null,
-        "wirelessWatts": null,
-        "capacity": null
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "Google Tensor G6",
+        "ramGb": null,
+        "storageGb": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "HiLight, up to 120x zoom",
         "portsOrSensors": null
+      },
+      "display": {
+        "resolution": null,
+        "type": "Super Actua display",
+        "sizeInches": 6.3,
+        "refreshHz": null,
+        "peakNits": 3600
       }
-    },
-    "visuals": {
-      "frameColor": "#b8c3d1",
-      "lenses": 3,
-      "backColor": "#d1d5db",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ]
-    },
-    "dimensions": {
-      "widthMm": null,
-      "heightMm": null,
-      "thicknessMm": null,
-      "weightGrams": null
-    },
-    "name": "Google Pixel 11 Pro",
-    "brand": "Google",
-    "sourceUrl": "https://store.google.com/in/category/phones",
-    "updatedAt": "2026-12-12T08:19:41.781Z",
-    "category": "phone"
+    }
   },
   {
     "id": "google-pixel-11-pro-fold",
-    "updatedAt": "2026-12-12T08:19:42.455Z",
+    "dimensions": {
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null,
+      "heightMm": null
+    },
+    "priceInr": null,
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#d1d5db",
+      "lenses": 3,
+      "frameColor": "#b8c3d1"
+    },
+    "brand": "Google",
+    "updatedAt": "2026-12-12T08:17:44.473Z",
+    "category": "phone",
+    "releaseYear": 2026,
     "specs": {
-      "battery": {
-        "wiredWatts": null,
-        "wirelessWatts": null,
-        "capacity": null
-      },
       "display": {
         "refreshHz": null,
+        "resolution": null,
         "type": "Super Actua and Super Actua Flex display",
         "sizeInches": 8,
-        "resolution": null,
         "peakNits": 3600
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "performance": {
+        "storageGb": null,
+        "ramGb": null,
+        "chipset": "Google Tensor G6",
+        "benchmarkScore": null
       },
       "connectivityAndExtras": {
         "portsOrSensors": null,
         "primaryFeature": "HiLight"
       },
-      "performance": {
-        "storageGb": null,
-        "ramGb": null,
-        "chipset": "Google Tensor G6",
-        "benchmarkScore": null
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
-    "name": "Google Pixel 11 Pro Fold",
-    "sourceUrl": "https://store.google.com/in/category/phones",
-    "category": "phone",
-    "releaseYear": 2026,
-    "dimensions": {
-      "thicknessMm": null,
-      "weightGrams": null,
-      "heightMm": null,
-      "widthMm": null
-    },
-    "visuals": {
-      "backColor": "#d1d5db",
-      "frameColor": "#b8c3d1",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
-    "priceInr": null,
-    "brand": "Google"
-  },
-  {
-    "id": "google-pixel-11-pro-xl",
-    "updatedAt": "2026-12-12T08:19:43.904Z",
-    "brand": "Google",
-    "sourceUrl": "https://store.google.com/in/category/phones",
-    "priceInr": null,
-    "category": "phone",
-    "dimensions": {
-      "heightMm": null,
-      "thicknessMm": null,
-      "widthMm": null,
-      "weightGrams": null
-    },
-    "visuals": {
-      "frameColor": "#b8c3d1",
-      "backColor": "#d1d5db",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
-    "name": "Google Pixel 11 Pro XL",
-    "specs": {
-      "display": {
-        "type": "Super Actua display",
-        "resolution": null,
-        "sizeInches": 6.8,
-        "peakNits": 3600,
-        "refreshHz": null
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      },
-      "performance": {
-        "storageGb": null,
-        "chipset": "Google Tensor G6",
-        "benchmarkScore": null,
-        "ramGb": null
-      },
       "battery": {
         "wiredWatts": null,
         "wirelessWatts": null,
         "capacity": null
-      },
-      "connectivityAndExtras": {
-        "portsOrSensors": null,
-        "primaryFeature": "HiLight, up to 120x zoom"
       }
     },
-    "releaseYear": 2026
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "name": "Google Pixel 11 Pro Fold"
+  },
+  {
+    "id": "google-pixel-11-pro-xl",
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "specs": {
+      "display": {
+        "peakNits": 3600,
+        "refreshHz": null,
+        "sizeInches": 6.8,
+        "type": "Super Actua display",
+        "resolution": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "HiLight, up to 120x zoom",
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "performance": {
+        "ramGb": null,
+        "benchmarkScore": null,
+        "storageGb": null,
+        "chipset": "Google Tensor G6"
+      },
+      "battery": {
+        "wiredWatts": null,
+        "capacity": null,
+        "wirelessWatts": null
+      }
+    },
+    "dimensions": {
+      "widthMm": null,
+      "heightMm": null,
+      "weightGrams": null,
+      "thicknessMm": null
+    },
+    "priceInr": null,
+    "updatedAt": "2026-12-12T08:17:44.473Z",
+    "releaseYear": 2026,
+    "category": "phone",
+    "name": "Google Pixel 11 Pro XL",
+    "brand": "Google",
+    "visuals": {
+      "backColor": "#d1d5db",
+      "frameColor": "#b8c3d1",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    }
   },
   {
     "id": "oppo-a6-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A6 5G",
-    "releaseYear": 2026,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 166.6,
       "widthMm": 78.5,
-      "thicknessMm": 8.6,
-      "weightGrams": 216
+      "heightMm": 166.6,
+      "weightGrams": 216,
+      "thicknessMm": 8.6
     },
+    "brand": "Oppo",
+    "releaseYear": 2026,
+    "category": "phone",
+    "name": "A6 5G",
     "visuals": {
       "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
+      "backColor": "#d98a9b",
       "lenses": 2
     },
+    "priceInr": null,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-5g/specs/",
+    "updatedAt": "2026-12-12T17:01:40.081Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 45
+      },
+      "performance": {
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300",
+        "storageGb": 128
+      },
+      "display": {
+        "type": "LCD",
+        "resolution": "1570x720",
+        "peakNits": 1125,
+        "sizeInches": 6.75,
+        "refreshHz": 120
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+    }
   },
   {
     "id": "oppo-a6-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A6 Pro 5G",
-    "releaseYear": 2026,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 166.6,
+      "weightGrams": 216,
       "widthMm": 78.5,
       "thicknessMm": 8.6,
-      "weightGrams": 216
+      "heightMm": 166.6
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-pro-5g/specs/",
+    "specs": {
+      "performance": {
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 8,
+        "benchmarkScore": null
+      },
+      "display": {
+        "type": "LCD",
+        "refreshHz": 120,
+        "resolution": "1570x720",
+        "peakNits": 1125,
+        "sizeInches": 6.75
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69"
+      },
+      "build": {
+        "ip": "IP69",
+        "frameMaterial": null
+      },
+      "battery": {
+        "capacity": "7000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      }
+    },
+    "updatedAt": "2026-12-12T17:01:40.081Z",
+    "category": "phone",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "name": "A6 Pro 5G",
+    "brand": "Oppo",
     "visuals": {
-      "frameColor": "#705849",
-      "backColor": "#705849",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+      "backColor": "#705849",
+      "lenses": 2,
+      "frameColor": "#705849"
+    }
   },
   {
     "id": "oppo-a6c",
-    "category": "phone",
+    "dimensions": {
+      "thicknessMm": 9,
+      "heightMm": 166.5,
+      "weightGrams": 215,
+      "widthMm": 78.2
+    },
     "brand": "Oppo",
     "name": "A6c",
-    "releaseYear": 2026,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 166.5,
-      "widthMm": 78.2,
-      "thicknessMm": 9,
-      "weightGrams": 215
-    },
     "visuals": {
-      "frameColor": "#705849",
-      "backColor": "#705849",
+      "lenses": 1,
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 1
+      "backColor": "#705849",
+      "frameColor": "#705849"
     },
+    "updatedAt": "2026-12-12T17:01:40.082Z",
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6c/specs/",
     "specs": {
       "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
         "refreshHz": 120,
-        "peakNits": 900
+        "peakNits": 900,
+        "type": "LCD",
+        "sizeInches": 6.75,
+        "resolution": "1570x720"
       },
-      "performance": {
-        "chipset": "UNISOC T7250",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
       },
       "battery": {
-        "capacity": "7000 mAh",
+        "wirelessWatts": null,
         "wiredWatts": 15,
-        "wirelessWatts": null
+        "capacity": "7000 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "13MP camera, 5MP front, 15W charging, IP64",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
+      "performance": {
+        "chipset": "UNISOC T7250",
+        "storageGb": 64,
+        "ramGb": 4,
+        "benchmarkScore": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6c/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "releaseYear": 2026
   },
   {
     "id": "oppo-a6s-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "A6s 5G",
-    "releaseYear": 2026,
-    "priceInr": 18999,
+    "category": "phone",
+    "specs": {
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP dual camera, 5MP front, 45W SUPERVOOC, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "6500 mAh",
+        "wiredWatts": 45
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      },
+      "performance": {
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 6300",
+        "benchmarkScore": null,
+        "ramGb": 4
+      },
+      "display": {
+        "type": "LCD",
+        "sizeInches": 6.75,
+        "refreshHz": 120,
+        "resolution": "1570x720",
+        "peakNits": 1125
+      }
+    },
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "backColor": "#8a7ca8",
+      "lenses": 2
+    },
     "dimensions": {
       "heightMm": 166.6,
       "widthMm": 78.5,
       "thicknessMm": 8.6,
       "weightGrams": 212
     },
-    "visuals": {
-      "frameColor": "#8a7ca8",
-      "backColor": "#8a7ca8",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6500 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 5MP front, 45W SUPERVOOC, IP64",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
-      }
-    },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6s-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+    "brand": "Oppo",
+    "releaseYear": 2026,
+    "updatedAt": "2026-12-12T17:01:40.081Z",
+    "priceInr": 18999
   },
   {
     "id": "oppo-f33-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F33 5G",
+    "updatedAt": "2026-12-12T17:01:40.082Z",
     "releaseYear": 2026,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-5g/specs/",
     "priceInr": 31999,
     "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 75,
       "thicknessMm": 8,
-      "weightGrams": 189
+      "heightMm": 158.2,
+      "weightGrams": 189,
+      "widthMm": 75
     },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 2
-    },
+    "brand": "Oppo",
     "specs": {
-      "display": {
-        "sizeInches": 6.57,
-        "type": "AMOLED",
-        "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6360 MAX",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
+        "wirelessWatts": null,
         "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+        "wiredWatts": 80
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69K",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69K"
+      "display": {
+        "refreshHz": 120,
+        "peakNits": 1400,
+        "resolution": "2372x1080",
+        "sizeInches": 6.57,
+        "type": "AMOLED"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "ramGb": 6,
+        "chipset": "MediaTek Dimensity 6360 MAX"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "category": "phone",
+    "name": "F33 5G",
+    "visuals": {
+      "lenses": 2,
+      "frameColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "backColor": "#eceff4"
+    }
   },
   {
     "id": "oppo-f33-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F33 Pro 5G",
-    "releaseYear": 2026,
-    "priceInr": 37999,
     "dimensions": {
       "heightMm": 158.4,
       "widthMm": 75.2,
-      "thicknessMm": 8.3,
-      "weightGrams": 194
+      "weightGrams": 194,
+      "thicknessMm": 8.3
     },
+    "releaseYear": 2026,
     "visuals": {
       "frameColor": "#5b6472",
       "backColor": "#5b6472",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
-      ],
-      "lenses": 2
+      ]
     },
+    "category": "phone",
+    "brand": "Oppo",
+    "priceInr": 37999,
     "specs": {
-      "display": {
-        "sizeInches": 6.57,
-        "type": "AMOLED",
-        "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6360 MAX",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": 80
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
+      "performance": {
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 6360 MAX",
+        "benchmarkScore": null,
+        "ramGb": 8
+      },
+      "display": {
+        "type": "AMOLED",
+        "resolution": "2372x1080",
+        "sizeInches": 6.57,
+        "peakNits": 1400,
+        "refreshHz": 120
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP69K"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "updatedAt": "2026-12-12T17:01:40.082Z",
+    "name": "F33 Pro 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f33-pro-5g/specs/"
   },
   {
     "id": "oppo-f35-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F35 5G",
-    "releaseYear": 2026,
     "priceInr": null,
     "dimensions": {
-      "heightMm": 159.1,
-      "widthMm": 75.8,
       "thicknessMm": 8.8,
-      "weightGrams": 205
+      "weightGrams": 205,
+      "widthMm": 75.8,
+      "heightMm": 159.1
     },
-    "visuals": {
-      "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "lenses": 2
-    },
+    "name": "F35 5G",
     "specs": {
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69K"
+      },
       "display": {
+        "peakNits": 1400,
         "sizeInches": 6.57,
         "type": "AMOLED flexible screen",
         "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6360 MAX",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "refreshHz": 120
       },
       "battery": {
         "capacity": "8000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6360 MAX",
+        "storageGb": 128,
+        "ramGb": 6
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69K"
       }
     },
+    "releaseYear": 2026,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f35-5g/specs/",
+    "brand": "Oppo",
+    "category": "phone",
+    "visuals": {
+      "lenses": 2,
+      "backColor": "#d98a9b",
+      "frameColor": "#d98a9b",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ]
+    },
     "updatedAt": "2026-12-12T17:01:40.082Z"
   },
   {
     "id": "oppo-f35-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F35 Pro 5G",
-    "releaseYear": 2026,
     "priceInr": 45999,
+    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.082Z",
     "dimensions": {
-      "heightMm": 162.6,
-      "widthMm": 77.6,
+      "weightGrams": 210,
       "thicknessMm": 8.4,
-      "weightGrams": 210
+      "widthMm": 77.6,
+      "heightMm": 162.6
     },
+    "name": "F35 Pro 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f35-pro-5g/specs/",
     "visuals": {
-      "frameColor": "#705849",
+      "lenses": 2,
       "backColor": "#705849",
+      "frameColor": "#705849",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
-      ],
-      "lenses": 2
+      ]
     },
+    "category": "phone",
     "specs": {
       "display": {
-        "sizeInches": 6.78,
-        "type": "AMOLED flexible screen",
         "resolution": "2772x1272",
-        "refreshHz": 144,
-        "peakNits": 1800
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7360 MAX",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "8000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+        "sizeInches": 6.78,
+        "peakNits": 1800,
+        "type": "AMOLED flexible screen",
+        "refreshHz": 144
       },
       "build": {
         "frameMaterial": "Aerospace-grade aluminium alloy",
         "ip": "IP69K"
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "performance": {
+        "ramGb": 6,
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 7360 MAX"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP dual camera, 50MP front, 80W SUPERVOOC, IP69K"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f35-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "releaseYear": 2026
   },
   {
     "id": "oppo-find-x10",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "Find X10",
-    "releaseYear": 2026,
-    "priceInr": 139999,
-    "dimensions": {
-      "heightMm": 156.5,
-      "widthMm": 74.3,
-      "thicknessMm": 8.4,
-      "weightGrams": 216
-    },
+    "brand": "Oppo",
     "visuals": {
+      "lenses": 3,
       "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 3
+      "backColor": "#d98a9b"
     },
+    "releaseYear": 2026,
+    "dimensions": {
+      "widthMm": 74.3,
+      "thicknessMm": 8.4,
+      "weightGrams": 216,
+      "heightMm": 156.5
+    },
+    "category": "phone",
+    "priceInr": 139999,
+    "updatedAt": "2026-12-12T17:01:40.083Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED flexible screen",
-        "resolution": "2768x1272",
-        "refreshHz": 144,
-        "peakNits": 2000
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 9600M",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "8000 mAh",
         "wiredWatts": 80,
+        "capacity": "8000 mAh",
         "wirelessWatts": 50
       },
       "connectivityAndExtras": {
-        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint"
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint",
+        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
+      },
+      "performance": {
+        "ramGb": 12,
+        "chipset": "MediaTek Dimensity 9600M",
+        "benchmarkScore": null,
+        "storageGb": 256
+      },
+      "display": {
+        "peakNits": 2000,
+        "refreshHz": 144,
+        "sizeInches": 6.59,
+        "resolution": "2768x1272",
+        "type": "AMOLED flexible screen"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10/specs/"
+  },
+  {
+    "id": "oppo-find-x10-pro-max",
+    "priceInr": 199999,
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint",
+        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 12,
+        "chipset": "MediaTek Dimensity 9600 Pro",
+        "storageGb": 512
+      },
+      "battery": {
+        "capacity": "8000 mAh",
+        "wirelessWatts": 50,
+        "wiredWatts": 80
+      },
+      "display": {
+        "sizeInches": 6.78,
+        "refreshHz": 144,
+        "resolution": "2772x1272",
+        "peakNits": 2000,
+        "type": "AMOLED flexible screen"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP69"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10/specs/",
-    "updatedAt": "2026-12-12T17:01:40.083Z"
-  },
-  {
-    "id": "oppo-find-x10-pro-max",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "Find X10 Pro Max",
     "releaseYear": 2026,
-    "priceInr": 199999,
-    "dimensions": {
-      "heightMm": 161.3,
-      "widthMm": 76.6,
-      "thicknessMm": 8.4,
-      "weightGrams": 233
-    },
+    "updatedAt": "2026-12-12T17:01:40.083Z",
+    "brand": "Oppo",
     "visuals": {
       "frameColor": "#6e737c",
-      "backColor": "#6e737c",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "backColor": "#6e737c"
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.78,
-        "type": "AMOLED flexible screen",
-        "resolution": "2772x1272",
-        "refreshHz": 144,
-        "peakNits": 2000
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 9600 Pro",
-        "ramGb": 12,
-        "storageGb": 512,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "8000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": 50
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "200MP camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.2, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
-      }
+    "dimensions": {
+      "heightMm": 161.3,
+      "widthMm": 76.6,
+      "weightGrams": 233,
+      "thicknessMm": 8.4
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/",
-    "updatedAt": "2026-12-12T17:01:40.083Z"
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x10-pro-max/specs/"
   },
   {
     "id": "oppo-find-x9-ultra",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find X9 Ultra",
-    "releaseYear": 2026,
-    "priceInr": 169999,
     "dimensions": {
+      "weightGrams": 235,
       "heightMm": 163.2,
-      "widthMm": 77,
       "thicknessMm": 8.7,
-      "weightGrams": 235
+      "widthMm": 77
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-ultra/specs/",
+    "priceInr": 169999,
     "visuals": {
-      "frameColor": "#d97b48",
       "backColor": "#d97b48",
+      "lenses": 3,
+      "frameColor": "#d97b48",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
-      ],
-      "lenses": 3
+      ]
     },
+    "updatedAt": "2026-12-12T17:01:40.082Z",
+    "brand": "Oppo",
+    "releaseYear": 2026,
     "specs": {
       "display": {
-        "sizeInches": 6.82,
-        "type": "AMOLED",
+        "peakNits": 1800,
         "resolution": "3168x1440",
+        "type": "AMOLED",
         "refreshHz": 144,
-        "peakNits": 1800
+        "sizeInches": 6.82
       },
       "performance": {
         "chipset": "Snapdragon 8 Elite Gen 5 Mobile Platform",
-        "ramGb": 12,
         "storageGb": 512,
+        "ramGb": 12,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "7050 mAh",
-        "wiredWatts": 100,
-        "wirelessWatts": 50
+      "build": {
+        "ip": "IP69",
+        "frameMaterial": null
       },
       "connectivityAndExtras": {
-        "primaryFeature": "200MP camera, 50MP front, 100W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint",
+        "primaryFeature": "200MP camera, 50MP front, 100W SUPERVOOC, IP69"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+      "battery": {
+        "wirelessWatts": 50,
+        "wiredWatts": 100,
+        "capacity": "7050 mAh"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-ultra/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "category": "phone",
+    "name": "Find X9 Ultra"
   },
   {
     "id": "oppo-find-x9s",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find X9s",
-    "releaseYear": 2026,
     "priceInr": 79999,
+    "brand": "Oppo",
     "dimensions": {
-      "heightMm": 157,
       "widthMm": 73.9,
       "thicknessMm": 8,
-      "weightGrams": 202
+      "weightGrams": 202,
+      "heightMm": 157
     },
-    "visuals": {
-      "frameColor": "#5b6472",
-      "backColor": "#5b6472",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 3
-    },
+    "updatedAt": "2026-12-12T17:01:40.082Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED",
-        "resolution": "2760x1256",
-        "refreshHz": 120,
-        "peakNits": 1800
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.1, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC, IP69"
       },
       "performance": {
         "chipset": "MediaTek Dimensity 9500s",
-        "ramGb": 12,
         "storageGb": 256,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "ramGb": 12
       },
       "battery": {
-        "capacity": "7025 mAh",
+        "wirelessWatts": null,
         "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v6.1, NFC, Fingerprint"
+        "capacity": "7025 mAh"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP69"
+      },
+      "display": {
+        "peakNits": 1800,
+        "refreshHz": 120,
+        "sizeInches": 6.59,
+        "type": "AMOLED",
+        "resolution": "2760x1256"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9s/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
-  },
-  {
-    "id": "oppo-k14-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "K14 5G",
     "releaseYear": 2026,
-    "priceInr": 17999,
-    "dimensions": {
-      "heightMm": 166.6,
-      "widthMm": 78.5,
-      "thicknessMm": 8.6,
-      "weightGrams": 216
-    },
     "visuals": {
-      "frameColor": "#7aa6d6",
-      "backColor": "#7aa6d6",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "backColor": "#5b6472",
+      "frameColor": "#5b6472"
     },
+    "name": "Find X9s",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9s/specs/",
+    "category": "phone"
+  },
+  {
+    "id": "oppo-k14-5g",
+    "visuals": {
+      "lenses": 2,
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "backColor": "#7aa6d6",
+      "frameColor": "#7aa6d6"
+    },
+    "releaseYear": 2026,
+    "category": "phone",
+    "brand": "Oppo",
+    "priceInr": 17999,
+    "updatedAt": "2026-12-12T17:01:40.081Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 6,
         "storageGb": 128,
+        "ramGb": 6,
+        "chipset": "MediaTek Dimensity 6300",
         "benchmarkScore": null
       },
       "battery": {
         "capacity": "7000 mAh",
         "wiredWatts": 45,
         "wirelessWatts": null
+      },
+      "display": {
+        "type": "LCD",
+        "peakNits": 1125,
+        "sizeInches": 6.75,
+        "resolution": "1570x720",
+        "refreshHz": 120
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": null
       }
     },
+    "name": "K14 5G",
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+    "dimensions": {
+      "thicknessMm": 8.6,
+      "widthMm": 78.5,
+      "weightGrams": 216,
+      "heightMm": 166.6
+    }
   },
   {
     "id": "oppo-k14-lite",
-    "category": "phone",
-    "brand": "Oppo",
+    "priceInr": 16999,
     "name": "K14 Lite",
     "releaseYear": 2026,
-    "priceInr": 16999,
+    "specs": {
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "7000 mAh",
+        "wiredWatts": 15
+      },
+      "build": {
+        "ip": "IP64",
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP camera, 5MP front, 15W charging, IP64",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, NFC, Fingerprint"
+      },
+      "display": {
+        "peakNits": 900,
+        "refreshHz": 120,
+        "type": "LCD",
+        "resolution": "1570x720",
+        "sizeInches": 6.75
+      },
+      "performance": {
+        "storageGb": 64,
+        "chipset": "UNISOC T7250",
+        "benchmarkScore": null,
+        "ramGb": 4
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-lite/specs/",
     "dimensions": {
-      "heightMm": 166.5,
       "widthMm": 78.2,
       "thicknessMm": 9,
+      "heightMm": 166.5,
       "weightGrams": 215
     },
+    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.082Z",
+    "category": "phone",
     "visuals": {
       "frameColor": "#705849",
       "backColor": "#705849",
@@ -1572,209 +1602,208 @@ export const MOCK = [
         "#ff7eb3"
       ],
       "lenses": 1
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 900
-      },
-      "performance": {
-        "chipset": "UNISOC T7250",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 15,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "13MP camera, 5MP front, 15W charging, IP64",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.2, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-lite/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    }
   },
   {
     "id": "oppo-k14-plus-5g",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/",
     "category": "phone",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "backColor": "#eceff4",
+      "lenses": 2,
+      "frameColor": "#eceff4"
+    },
+    "updatedAt": "2026-12-12T17:01:40.082Z",
     "brand": "Oppo",
-    "name": "K14 Plus 5G",
-    "releaseYear": 2026,
-    "priceInr": null,
     "dimensions": {
       "heightMm": 162.6,
       "widthMm": 77.6,
       "thicknessMm": 8.4,
       "weightGrams": 207
     },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 2
-    },
+    "releaseYear": 2026,
     "specs": {
-      "display": {
-        "sizeInches": 6.78,
-        "type": "AMOLED flexible screen",
-        "resolution": "2772x1272",
-        "refreshHz": 144,
-        "peakNits": 1800
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7360 MAX",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "8000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 45W SUPERVOOC, IP69K",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
       },
+      "display": {
+        "refreshHz": 144,
+        "sizeInches": 6.78,
+        "peakNits": 1800,
+        "type": "AMOLED flexible screen",
+        "resolution": "2772x1272"
+      },
       "build": {
         "frameMaterial": null,
         "ip": "IP69K"
+      },
+      "performance": {
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 7360 MAX",
+        "ramGb": 6,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 45,
+        "capacity": "8000 mAh"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14-plus-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "name": "K14 Plus 5G",
+    "priceInr": null
   },
   {
     "id": "oppo-k14x-5g",
-    "category": "phone",
+    "visuals": {
+      "frameColor": "#8a7ca8",
+      "lenses": 2,
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "backColor": "#8a7ca8"
+    },
     "brand": "Oppo",
-    "name": "K14x 5G",
     "releaseYear": 2026,
     "priceInr": null,
+    "name": "K14x 5G",
     "dimensions": {
       "heightMm": 166.6,
       "widthMm": 78.5,
       "thicknessMm": 8.6,
       "weightGrams": 212
     },
-    "visuals": {
-      "frameColor": "#8a7ca8",
-      "backColor": "#8a7ca8",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 2
-    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14x-5g/specs/",
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.081Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6500 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 5MP front, 45W SUPERVOOC, IP64",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, 3.5mm jack, Fingerprint"
       },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 45,
+        "capacity": "6500 mAh"
+      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
+        "ip": "IP64",
+        "frameMaterial": null
+      },
+      "display": {
+        "type": "LCD",
+        "refreshHz": 120,
+        "resolution": "1570x720",
+        "sizeInches": 6.75,
+        "peakNits": 1125
+      },
+      "performance": {
+        "storageGb": 64,
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300"
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k14x-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+    }
   },
   {
     "id": "oppo-reno15-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno15 5G",
-    "releaseYear": 2026,
-    "priceInr": 45999,
+    "specs": {
+      "battery": {
+        "capacity": "6500 mAh",
+        "wiredWatts": 80,
+        "wirelessWatts": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "storageGb": 256,
+        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      },
+      "display": {
+        "peakNits": 1200,
+        "refreshHz": 120,
+        "sizeInches": 6.59,
+        "type": "Corning® Gorilla® GG7i Glass+AMOLED",
+        "resolution": "2760x1256"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15/specs/",
     "dimensions": {
       "heightMm": 158,
       "widthMm": 74.8,
       "thicknessMm": 7.8,
       "weightGrams": 197
     },
+    "updatedAt": "2026-12-12T17:01:40.081Z",
+    "priceInr": 45999,
     "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "backColor": "#eceff4",
+      "lenses": 3,
+      "frameColor": "#eceff4"
     },
+    "name": "Reno15 5G",
+    "category": "phone",
+    "releaseYear": 2026,
+    "brand": "Oppo"
+  },
+  {
+    "id": "oppo-reno15-pro-5g",
+    "priceInr": 67999,
+    "brand": "Oppo",
+    "name": "Reno15 Pro 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro/specs/",
     "specs": {
       "display": {
-        "sizeInches": 6.59,
-        "type": "Corning® Gorilla® GG7i Glass+AMOLED",
-        "resolution": "2760x1256",
+        "type": "Corning® Gorilla® Glass+AMOLED",
         "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6500 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
+        "resolution": "2772x1272",
+        "peakNits": 1800,
+        "sizeInches": 6.78
       },
       "build": {
         "frameMaterial": "Aerospace-grade aluminium alloy",
         "ip": "IP69"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "storageGb": 256,
+        "ramGb": 12,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "wiredWatts": 80,
+        "capacity": "6500 mAh",
+        "wirelessWatts": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
-  },
-  {
-    "id": "oppo-reno15-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno15 Pro 5G",
     "releaseYear": 2026,
-    "priceInr": 67999,
+    "category": "phone",
     "dimensions": {
       "heightMm": 161.3,
       "widthMm": 76.5,
-      "thicknessMm": 7.7,
-      "weightGrams": 205
+      "weightGrams": 205,
+      "thicknessMm": 7.7
     },
     "visuals": {
       "frameColor": "#d6b67b",
@@ -1785,262 +1814,222 @@ export const MOCK = [
       ],
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.78,
-        "type": "Corning® Gorilla® Glass+AMOLED",
-        "resolution": "2772x1272",
-        "refreshHz": 120,
-        "peakNits": 1800
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8450",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6500 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "200MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aerospace-grade aluminium alloy",
-        "ip": "IP69"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro/specs/",
     "updatedAt": "2026-12-12T17:01:40.081Z"
   },
   {
     "id": "oppo-reno15-pro-mini-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno15 Pro Mini 5G",
-    "releaseYear": 2026,
-    "priceInr": 59999,
     "dimensions": {
       "heightMm": 151.2,
+      "weightGrams": 187,
       "widthMm": 72.4,
-      "thicknessMm": 8,
-      "weightGrams": 187
+      "thicknessMm": 8
     },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 3
-    },
+    "category": "phone",
+    "name": "Reno15 Pro Mini 5G",
     "specs": {
-      "display": {
-        "sizeInches": 6.32,
-        "type": "Corning® Gorilla® Glass 7i+AMOLED",
-        "resolution": "2640x1216",
-        "refreshHz": 120,
-        "peakNits": 1800
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8450",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6200 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "200MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
       },
+      "battery": {
+        "capacity": "6200 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8450",
+        "storageGb": 256,
+        "ramGb": 12,
+        "benchmarkScore": null
+      },
       "build": {
-        "frameMaterial": "Aerospace-grade aluminium alloy",
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": "Aerospace-grade aluminium alloy"
+      },
+      "display": {
+        "sizeInches": 6.32,
+        "resolution": "2640x1216",
+        "peakNits": 1800,
+        "refreshHz": 120,
+        "type": "Corning® Gorilla® Glass 7i+AMOLED"
       }
     },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 3,
+      "backColor": "#eceff4",
+      "frameColor": "#eceff4"
+    },
+    "releaseYear": 2026,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15-pro-mini/specs/",
-    "updatedAt": "2026-12-12T17:01:40.081Z"
+    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.081Z",
+    "priceInr": 59999
   },
   {
     "id": "oppo-reno15c-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno15c 5G",
     "releaseYear": 2026,
-    "priceInr": 34999,
-    "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 74.9,
-      "thicknessMm": 8.1,
-      "weightGrams": 195
-    },
     "visuals": {
-      "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 3
+      "frameColor": "#d98a9b",
+      "lenses": 3,
+      "backColor": "#d98a9b"
     },
+    "name": "Reno15c 5G",
     "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "7000 mAh",
+        "wiredWatts": 80
+      },
+      "build": {
+        "ip": "IP69",
+        "frameMaterial": null
+      },
       "display": {
-        "sizeInches": 6.57,
-        "type": "Corning® Gorilla® Glass+AMOLED",
-        "resolution": "2372x1080",
+        "peakNits": 1400,
         "refreshHz": 120,
-        "peakNits": 1400
+        "resolution": "2372x1080",
+        "sizeInches": 6.57,
+        "type": "Corning® Gorilla® Glass+AMOLED"
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 6 Gen 1 Mobile Platform",
-        "ramGb": 8,
         "storageGb": 256,
+        "ramGb": 8,
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
       }
     },
+    "priceInr": 34999,
+    "category": "phone",
+    "brand": "Oppo",
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno15c/specs/",
+    "dimensions": {
+      "widthMm": 74.9,
+      "heightMm": 158.2,
+      "weightGrams": 195,
+      "thicknessMm": 8.1
+    },
     "updatedAt": "2026-12-12T17:01:40.081Z"
   },
   {
     "id": "oppo-reno16-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno16 5G",
-    "releaseYear": 2026,
-    "priceInr": 65999,
-    "dimensions": {
-      "heightMm": 151.2,
-      "widthMm": 72.4,
-      "thicknessMm": 8.2,
-      "weightGrams": 193
-    },
     "visuals": {
-      "frameColor": "#8a7ca8",
-      "backColor": "#8a7ca8",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "backColor": "#8a7ca8",
+      "frameColor": "#8a7ca8"
     },
+    "category": "phone",
+    "brand": "Oppo",
+    "dimensions": {
+      "thicknessMm": 8.2,
+      "weightGrams": 193,
+      "heightMm": 151.2,
+      "widthMm": 72.4
+    },
+    "updatedAt": "2026-12-12T17:01:40.082Z",
+    "releaseYear": 2026,
     "specs": {
       "display": {
-        "sizeInches": 6.32,
-        "type": "Crystal Guard+AMOLED",
         "resolution": "2640x1216",
+        "type": "Crystal Guard+AMOLED",
+        "sizeInches": 6.32,
         "refreshHz": 120,
         "peakNits": 1800
       },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6700 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
-      },
       "build": {
         "frameMaterial": null,
         "ip": "IP69K"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K"
+      },
+      "performance": {
+        "storageGb": 128,
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": "Qualcomm Snapdragon 7 Gen 4 Mobile Platform"
+      },
+      "battery": {
+        "wiredWatts": 80,
+        "wirelessWatts": null,
+        "capacity": "6700 mAh"
       }
     },
+    "name": "Reno16 5G",
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    "priceInr": 65999
   },
   {
     "id": "oppo-reno16c-5g",
-    "category": "phone",
     "brand": "Oppo",
-    "name": "Reno16c 5G",
-    "releaseYear": 2026,
     "priceInr": 52999,
     "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 74.9,
       "thicknessMm": 8.6,
-      "weightGrams": 197
+      "weightGrams": 197,
+      "widthMm": 74.9,
+      "heightMm": 158.2
     },
+    "name": "Reno16c 5G",
     "visuals": {
-      "frameColor": "#8a7ca8",
       "backColor": "#8a7ca8",
+      "frameColor": "#8a7ca8",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
       "lenses": 3
     },
+    "releaseYear": 2026,
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16-c/specs/",
+    "updatedAt": "2026-12-12T17:01:40.082Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.57,
-        "type": "Crystal Guard+AMOLED",
-        "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7300-Energy",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
+        "wirelessWatts": null,
         "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint"
+        "wiredWatts": 80
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP69K"
+        "ip": "IP69K",
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69K"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "storageGb": 128,
+        "ramGb": 8
+      },
+      "display": {
+        "peakNits": 1400,
+        "refreshHz": 120,
+        "type": "Crystal Guard+AMOLED",
+        "sizeInches": 6.57,
+        "resolution": "2372x1080"
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno16-c/specs/",
-    "updatedAt": "2026-12-12T17:01:40.082Z"
+    }
   },
   {
     "id": "oppo-a5-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A5 5G",
-    "releaseYear": 2025,
-    "priceInr": 15499,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76.2,
-      "thicknessMm": 7.9,
-      "weightGrams": 194
-    },
     "visuals": {
       "frameColor": "#6a9e8b",
       "backColor": "#6a9e8b",
@@ -2050,77 +2039,63 @@ export const MOCK = [
       ],
       "lenses": 2
     },
+    "updatedAt": "2026-12-12T17:01:40.073Z",
+    "brand": "Oppo",
+    "releaseYear": 2025,
+    "name": "A5 5G",
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-5g/specs/",
+    "priceInr": 15499,
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76.2,
+      "weightGrams": 194,
+      "thicknessMm": 7.9
+    },
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP65",
         "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, 3.5mm jack, Fingerprint"
       },
+      "battery": {
+        "capacity": "6000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 45
+      },
+      "performance": {
+        "ramGb": 6,
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 6300",
+        "benchmarkScore": null
+      },
       "build": {
         "frameMaterial": null,
         "ip": "IP65"
+      },
+      "display": {
+        "type": "LCD",
+        "resolution": "1604x720",
+        "peakNits": 1000,
+        "refreshHz": 120,
+        "sizeInches": 6.67
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.073Z"
+    }
   },
   {
     "id": "oppo-a5-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A5 Pro 5G",
-    "releaseYear": 2025,
-    "priceInr": 17999,
-    "dimensions": {
-      "heightMm": 164.8,
-      "widthMm": 75.5,
-      "thicknessMm": 7.8,
-      "weightGrams": 194
-    },
-    "visuals": {
-      "frameColor": "#7aa6d6",
-      "backColor": "#7aa6d6",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 2
-    },
     "specs": {
       "display": {
+        "resolution": "1604x720",
         "sizeInches": 6.67,
         "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
+        "peakNits": 1000,
+        "refreshHz": 120
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 8,
         "storageGb": 128,
+        "ramGb": 8,
+        "chipset": "MediaTek Dimensity 6300",
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5800 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP69",
@@ -2129,210 +2104,229 @@ export const MOCK = [
       "build": {
         "frameMaterial": null,
         "ip": "IP69"
+      },
+      "battery": {
+        "capacity": "5800 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.073Z"
-  },
-  {
-    "id": "oppo-a5x",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A5x",
+    "priceInr": 17999,
     "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76.2,
-      "thicknessMm": 8,
-      "weightGrams": 193
-    },
+    "updatedAt": "2026-12-12T17:01:40.073Z",
     "visuals": {
-      "frameColor": "#2c4670",
-      "backColor": "#2c4670",
+      "frameColor": "#7aa6d6",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 1
+      "backColor": "#7aa6d6",
+      "lenses": 2
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5-pro-5g/specs/",
+    "name": "A5 Pro 5G",
+    "brand": "Oppo",
+    "category": "phone",
+    "dimensions": {
+      "thicknessMm": 7.8,
+      "weightGrams": 194,
+      "widthMm": 75.5,
+      "heightMm": 164.8
+    }
+  },
+  {
+    "id": "oppo-a5x",
+    "updatedAt": "2026-12-12T17:01:40.080Z",
+    "category": "phone",
+    "name": "A5x",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x/specs/",
+    "releaseYear": 2025,
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 90,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "Snapdragon 6s 4G Gen 1 Mobile Platform",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "32MP camera, 5MP front, 45W SUPERVOOC, IP65",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.0, Fingerprint"
+        "wirelessWatts": null,
+        "wiredWatts": 45
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP65"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.0, Fingerprint",
+        "primaryFeature": "32MP camera, 5MP front, 45W SUPERVOOC, IP65"
+      },
+      "performance": {
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 6s 4G Gen 1 Mobile Platform"
+      },
+      "display": {
+        "refreshHz": 90,
+        "type": "LCD",
+        "peakNits": 1000,
+        "sizeInches": 6.67,
+        "resolution": "1604x720"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "brand": "Oppo",
+    "priceInr": null,
+    "visuals": {
+      "frameColor": "#2c4670",
+      "lenses": 1,
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "backColor": "#2c4670"
+    },
+    "dimensions": {
+      "weightGrams": 193,
+      "thicknessMm": 8,
+      "widthMm": 76.2,
+      "heightMm": 165.7
+    }
   },
   {
     "id": "oppo-a5x-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A5x 5G",
-    "releaseYear": 2025,
-    "priceInr": 13999,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76.2,
-      "thicknessMm": 8,
-      "weightGrams": 194
-    },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 1
-    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x-5g/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
+      "battery": {
+        "wiredWatts": 45,
+        "wirelessWatts": null,
+        "capacity": "6000 mAh"
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
+        "benchmarkScore": null,
         "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+        "chipset": "MediaTek Dimensity 6300",
+        "storageGb": 64
       },
       "connectivityAndExtras": {
         "primaryFeature": "32MP camera, 5MP front, 45W SUPERVOOC, IP65",
         "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, 3.5mm jack, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP65"
+        "ip": "IP65",
+        "frameMaterial": null
+      },
+      "display": {
+        "refreshHz": 120,
+        "sizeInches": 6.67,
+        "resolution": "1604x720",
+        "type": "LCD",
+        "peakNits": 1000
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a5x-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.074Z"
+    "releaseYear": 2025,
+    "priceInr": 13999,
+    "updatedAt": "2026-12-12T17:01:40.074Z",
+    "visuals": {
+      "backColor": "#eceff4",
+      "frameColor": "#eceff4",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 1
+    },
+    "category": "phone",
+    "dimensions": {
+      "thicknessMm": 8,
+      "weightGrams": 194,
+      "heightMm": 165.7,
+      "widthMm": 76.2
+    },
+    "name": "A5x 5G",
+    "brand": "Oppo"
   },
   {
     "id": "oppo-a6x",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A6x",
-    "releaseYear": 2025,
     "priceInr": null,
+    "brand": "Oppo",
+    "releaseYear": 2025,
+    "name": "A6x",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x/specs/",
     "dimensions": {
-      "heightMm": 166.6,
       "widthMm": 78.5,
       "thicknessMm": 8.6,
-      "weightGrams": 210
+      "weightGrams": 210,
+      "heightMm": 166.6
     },
     "visuals": {
-      "frameColor": "#6a9e8b",
-      "backColor": "#6a9e8b",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "backColor": "#6a9e8b",
+      "frameColor": "#6a9e8b"
     },
+    "updatedAt": "2026-12-12T17:01:40.080Z",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
+      "connectivityAndExtras": {
+        "portsOrSensors": "Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint",
+        "primaryFeature": "13MP dual camera, 5MP front, IP64"
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon685 Mobile Platform",
+        "benchmarkScore": null,
         "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
+        "storageGb": 64
       },
       "battery": {
         "capacity": "6500 mAh",
         "wiredWatts": null,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "13MP dual camera, 5MP front, IP64",
-        "portsOrSensors": "Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
+      "display": {
+        "resolution": "1570x720",
+        "sizeInches": 6.75,
+        "type": "LCD",
+        "refreshHz": 120,
+        "peakNits": 1125
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP64"
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    }
   },
   {
     "id": "oppo-a6x-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A6x 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
     "dimensions": {
       "heightMm": 166.6,
-      "widthMm": 78.5,
       "thicknessMm": 8.6,
+      "widthMm": 78.5,
       "weightGrams": 212
     },
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x-5g/specs/",
+    "releaseYear": 2025,
+    "updatedAt": "2026-12-12T17:01:40.080Z",
     "visuals": {
-      "frameColor": "#6a9e8b",
+      "lenses": 1,
       "backColor": "#6a9e8b",
+      "frameColor": "#6a9e8b",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
-      ],
-      "lenses": 1
+      ]
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.75,
-        "type": "LCD",
-        "resolution": "1570x720",
-        "refreshHz": 120,
-        "peakNits": 1125
-      },
       "performance": {
         "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
         "storageGb": 64,
+        "ramGb": 4,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "6500 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+      "display": {
+        "resolution": "1570x720",
+        "sizeInches": 6.75,
+        "refreshHz": 120,
+        "peakNits": 1125,
+        "type": "LCD"
       },
       "connectivityAndExtras": {
         "primaryFeature": "13MP camera, 5MP front, 45W SUPERVOOC, IP64",
@@ -2341,200 +2335,181 @@ export const MOCK = [
       "build": {
         "frameMaterial": null,
         "ip": "IP64"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "6500 mAh",
+        "wiredWatts": 45
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a6x-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "name": "A6x 5G",
+    "brand": "Oppo",
+    "priceInr": null
   },
   {
     "id": "oppo-f29-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F29 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-5g/specs/",
     "releaseYear": 2025,
-    "priceInr": 23999,
-    "dimensions": {
-      "heightMm": 161.6,
-      "widthMm": 74.5,
-      "thicknessMm": 7.7,
-      "weightGrams": 185
-    },
+    "brand": "Oppo",
     "visuals": {
-      "frameColor": "#7aa6d6",
-      "backColor": "#7aa6d6",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "frameColor": "#7aa6d6",
+      "backColor": "#7aa6d6"
+    },
+    "priceInr": 23999,
+    "name": "F29 5G",
+    "updatedAt": "2026-12-12T17:01:40.076Z",
+    "category": "phone",
+    "dimensions": {
+      "heightMm": 161.6,
+      "weightGrams": 185,
+      "widthMm": 74.5,
+      "thicknessMm": 7.7
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "AMOLED",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 6 Gen 1",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "6500 mAh",
+        "wirelessWatts": null,
         "wiredWatts": 45,
-        "wirelessWatts": null
+        "capacity": "6500 mAh"
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 45W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.1, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Aluminium alloy",
-        "ip": "IP69"
+      "display": {
+        "resolution": "2412x1080",
+        "type": "AMOLED",
+        "sizeInches": 6.7,
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 6 Gen 1",
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "ramGb": 8
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
+    }
   },
   {
     "id": "oppo-f29-pro-5g",
     "category": "phone",
     "brand": "Oppo",
-    "name": "F29 Pro 5G",
     "releaseYear": 2025,
-    "priceInr": 27999,
-    "dimensions": {
-      "heightMm": 161.5,
-      "widthMm": 74.9,
-      "thicknessMm": 7.6,
-      "weightGrams": 180
-    },
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "frameColor": "#23272f",
+      "backColor": "#23272f"
     },
+    "priceInr": 27999,
+    "updatedAt": "2026-12-12T17:01:40.076Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "AMOLED",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 1200
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
       },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7300-Energy",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
+      "display": {
+        "resolution": "2412x1080",
+        "sizeInches": 6.7,
+        "peakNits": 1200,
+        "refreshHz": 120,
+        "type": "AMOLED"
       },
       "battery": {
-        "capacity": "6000 mAh",
         "wiredWatts": 80,
+        "capacity": "6000 mAh",
         "wirelessWatts": null
+      },
+      "performance": {
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "chipset": "MediaTek Dimensity 7300-Energy"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aluminium alloy",
-        "ip": "IP69"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
+    "dimensions": {
+      "heightMm": 161.5,
+      "weightGrams": 180,
+      "widthMm": 74.9,
+      "thicknessMm": 7.6
+    },
+    "name": "F29 Pro 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f29-pro-5g/specs/"
   },
   {
     "id": "oppo-f31-5g",
+    "updatedAt": "2026-12-12T17:01:40.080Z",
     "category": "phone",
-    "brand": "Oppo",
-    "name": "F31 5G",
-    "releaseYear": 2025,
-    "priceInr": 22999,
-    "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 75,
-      "thicknessMm": 8,
-      "weightGrams": 185
-    },
     "visuals": {
-      "frameColor": "#2c4670",
-      "backColor": "#2c4670",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "frameColor": "#2c4670",
+      "backColor": "#2c4670"
     },
+    "releaseYear": 2025,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-5g/specs/",
+    "dimensions": {
+      "thicknessMm": 8,
+      "heightMm": 158.2,
+      "weightGrams": 185,
+      "widthMm": 75
+    },
+    "brand": "Oppo",
     "specs": {
-      "display": {
-        "sizeInches": 6.57,
-        "type": "AGC DT-Star D+",
-        "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.4, NFC, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "7000 mAh",
+        "wiredWatts": 80
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "ramGb": 8,
+        "chipset": "MediaTek Dimensity 6300"
+      },
+      "display": {
+        "type": "AGC DT-Star D+",
+        "peakNits": 1400,
+        "refreshHz": 120,
+        "sizeInches": 6.57,
+        "resolution": "2372x1080"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "name": "F31 5G",
+    "priceInr": 22999
   },
   {
     "id": "oppo-f31-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "F31 Pro 5G",
-    "releaseYear": 2025,
     "priceInr": 26999,
-    "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 75,
-      "thicknessMm": 8,
-      "weightGrams": 191
-    },
-    "visuals": {
-      "frameColor": "#6e737c",
-      "backColor": "#6e737c",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.57,
-        "type": "AMOLED",
-        "resolution": "2372x1080",
-        "refreshHz": 120,
-        "peakNits": 1400
-      },
       "performance": {
         "chipset": "MediaTek Dimensity 7300-Energy",
         "ramGb": 8,
@@ -2543,61 +2518,75 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "display": {
+        "resolution": "2372x1080",
+        "sizeInches": 6.57,
+        "refreshHz": 120,
+        "type": "AMOLED",
+        "peakNits": 1400
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 32MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
       },
       "build": {
-        "frameMaterial": "Aluminium alloy",
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": "Aluminium alloy"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "visuals": {
+      "lenses": 2,
+      "backColor": "#6e737c",
+      "frameColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ]
+    },
+    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.080Z",
+    "dimensions": {
+      "widthMm": 75,
+      "thicknessMm": 8,
+      "heightMm": 158.2,
+      "weightGrams": 191
+    },
+    "category": "phone",
+    "releaseYear": 2025,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-5g/specs/"
   },
   {
     "id": "oppo-f31-pro-plus-5g",
     "category": "phone",
     "brand": "Oppo",
     "name": "F31 Pro+ 5G",
-    "releaseYear": 2025,
-    "priceInr": 32999,
-    "dimensions": {
-      "heightMm": 163.1,
-      "widthMm": 77.6,
-      "thicknessMm": 7.7,
-      "weightGrams": 195
-    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-plus-5g/specs/",
     "visuals": {
-      "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 2
+      "backColor": "#d98a9b",
+      "lenses": 2,
+      "frameColor": "#d98a9b"
     },
+    "dimensions": {
+      "weightGrams": 195,
+      "thicknessMm": 7.7,
+      "heightMm": 163.1,
+      "widthMm": 77.6
+    },
+    "releaseYear": 2025,
+    "priceInr": 32999,
+    "updatedAt": "2026-12-12T17:01:40.080Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "AMOLED (BOE Q10)",
-        "resolution": "2800x1280",
-        "refreshHz": 120,
-        "peakNits": 1600
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 7 Gen 3 CPU @2.63GHz",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "7000 mAh",
         "wiredWatts": 80,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "capacity": "7000 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 32MP front, 80W SUPERVOOC, IP69",
@@ -2606,182 +2595,215 @@ export const MOCK = [
       "build": {
         "frameMaterial": "Aluminium alloy",
         "ip": "IP69"
+      },
+      "performance": {
+        "storageGb": 256,
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": "Qualcomm Snapdragon 7 Gen 3 CPU @2.63GHz"
+      },
+      "display": {
+        "resolution": "2800x1280",
+        "type": "AMOLED (BOE Q10)",
+        "sizeInches": 6.8,
+        "refreshHz": 120,
+        "peakNits": 1600
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f31-pro-plus-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    }
   },
   {
     "id": "oppo-find-x9",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find X9",
-    "releaseYear": 2025,
-    "priceInr": 74999,
     "dimensions": {
-      "heightMm": 157,
       "widthMm": 73.9,
-      "thicknessMm": 8,
-      "weightGrams": 203
+      "weightGrams": 203,
+      "heightMm": 157,
+      "thicknessMm": 8
     },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
+    "priceInr": 74999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9/specs/",
+    "name": "Find X9",
+    "updatedAt": "2026-12-12T17:01:40.080Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED",
-        "resolution": "2760x1256",
-        "refreshHz": 120,
-        "peakNits": 1800
+      "battery": {
+        "wirelessWatts": 50,
+        "capacity": "7025 mAh",
+        "wiredWatts": 80
       },
       "performance": {
         "chipset": "MediaTek Dimensity 9500",
-        "ramGb": 12,
         "storageGb": 256,
+        "ramGb": 12,
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7025 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": 50
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP camera, 32MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP69"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint",
+        "primaryFeature": "50MP camera, 32MP front, 80W SUPERVOOC, IP69"
+      },
+      "display": {
+        "resolution": "2760x1256",
+        "peakNits": 1800,
+        "sizeInches": 6.59,
+        "refreshHz": 120,
+        "type": "AMOLED"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "releaseYear": 2025,
+    "visuals": {
+      "frameColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3,
+      "backColor": "#23272f"
+    },
+    "brand": "Oppo",
+    "category": "phone"
   },
   {
     "id": "oppo-find-x9-pro",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find X9 Pro",
-    "releaseYear": 2025,
     "priceInr": 109999,
     "dimensions": {
       "heightMm": 161.3,
       "widthMm": 76.5,
-      "thicknessMm": 8.3,
-      "weightGrams": 224
+      "weightGrams": 224,
+      "thicknessMm": 8.3
     },
     "visuals": {
       "frameColor": "#eceff4",
-      "backColor": "#eceff4",
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "backColor": "#eceff4"
     },
+    "brand": "Oppo",
+    "releaseYear": 2025,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-pro/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.78,
-        "type": "AMOLED",
-        "resolution": "2772x1272",
-        "refreshHz": 120,
-        "peakNits": 1800
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP69"
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 9500",
         "ramGb": 16,
-        "storageGb": 512,
-        "benchmarkScore": null
+        "chipset": "MediaTek Dimensity 9500",
+        "benchmarkScore": null,
+        "storageGb": 512
       },
-      "battery": {
-        "capacity": "7500 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": 50
+      "display": {
+        "peakNits": 1800,
+        "type": "AMOLED",
+        "refreshHz": 120,
+        "sizeInches": 6.78,
+        "resolution": "2772x1272"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP camera, 50MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+      "battery": {
+        "wiredWatts": 80,
+        "wirelessWatts": 50,
+        "capacity": "7500 mAh"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x9-pro/specs/",
+    "name": "Find X9 Pro",
+    "category": "phone",
     "updatedAt": "2026-12-12T17:01:40.080Z"
   },
   {
     "id": "oppo-k13-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "K13 5G",
-    "releaseYear": 2025,
-    "priceInr": 17999,
-    "dimensions": {
-      "heightMm": 163.2,
-      "widthMm": 76.1,
-      "thicknessMm": 8.5,
-      "weightGrams": 208
-    },
     "visuals": {
-      "frameColor": "#23272f",
+      "lenses": 2,
       "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "frameColor": "#23272f"
     },
+    "name": "K13 5G",
+    "priceInr": 17999,
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "Rigid AMOLED",
-        "resolution": "2400x1080",
-        "refreshHz": 120,
-        "peakNits": 1200
+      "battery": {
+        "wiredWatts": 80,
+        "capacity": "7000 mAh",
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 2, Fingerprint",
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP65"
+      },
+      "build": {
+        "ip": "IP65",
+        "frameMaterial": null
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 6 Gen 4",
-        "ramGb": 8,
         "storageGb": 128,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "ramGb": 8
       },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP65",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP65"
+      "display": {
+        "refreshHz": 120,
+        "sizeInches": 6.67,
+        "resolution": "2400x1080",
+        "peakNits": 1200,
+        "type": "Rigid AMOLED"
       }
     },
+    "category": "phone",
+    "brand": "Oppo",
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+    "releaseYear": 2025,
+    "updatedAt": "2026-12-12T17:01:40.078Z",
+    "dimensions": {
+      "widthMm": 76.1,
+      "thicknessMm": 8.5,
+      "heightMm": 163.2,
+      "weightGrams": 208
+    }
   },
   {
     "id": "oppo-k13-turbo-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "K13 Turbo 5G",
-    "releaseYear": 2025,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 162.8,
-      "widthMm": 77.2,
-      "thicknessMm": 8.3,
-      "weightGrams": 207
+    "brand": "Oppo",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo/specs/",
+    "updatedAt": "2026-12-12T17:01:40.080Z",
+    "specs": {
+      "display": {
+        "resolution": "2800x1280",
+        "type": "DT-Star D+, AMOLED (BOE B23)",
+        "sizeInches": 6.8,
+        "peakNits": 1600,
+        "refreshHz": 120
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP66"
+      },
+      "battery": {
+        "wiredWatts": 80,
+        "capacity": "7000 mAh",
+        "wirelessWatts": null
+      },
+      "performance": {
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 8450"
+      }
     },
     "visuals": {
       "frameColor": "#5b6472",
@@ -2792,50 +2814,18 @@ export const MOCK = [
       ],
       "lenses": 2
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "DT-Star D+, AMOLED (BOE B23)",
-        "resolution": "2800x1280",
-        "refreshHz": 120,
-        "peakNits": 1600
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8450",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.4, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP66"
-      }
+    "releaseYear": 2025,
+    "dimensions": {
+      "heightMm": 162.8,
+      "thicknessMm": 8.3,
+      "weightGrams": 207,
+      "widthMm": 77.2
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo/specs/",
-    "updatedAt": "2026-12-12T17:01:40.080Z"
+    "category": "phone"
   },
   {
     "id": "oppo-k13-turbo-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "K13 Turbo Pro 5G",
-    "releaseYear": 2025,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 162.8,
-      "widthMm": 77.2,
-      "thicknessMm": 8.3,
-      "weightGrams": 208
-    },
     "visuals": {
       "frameColor": "#5b6472",
       "backColor": "#5b6472",
@@ -2845,527 +2835,526 @@ export const MOCK = [
       ],
       "lenses": 2
     },
+    "releaseYear": 2025,
+    "brand": "Oppo",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo-pro/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "DT-Star D+, AMOLED (BOE B23)",
-        "resolution": "2800x1280",
-        "refreshHz": 120,
-        "peakNits": 1600
+      "battery": {
+        "capacity": "7000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66"
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 8s Gen 4 Mobile Platform",
-        "ramGb": 8,
         "storageGb": 256,
+        "ramGb": 8,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "7000 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 16MP front, 80W SUPERVOOC, IP66",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Bluetooth v5.4, Fingerprint"
+      "display": {
+        "peakNits": 1600,
+        "type": "DT-Star D+, AMOLED (BOE B23)",
+        "refreshHz": 120,
+        "sizeInches": 6.8,
+        "resolution": "2800x1280"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP66"
+        "ip": "IP66",
+        "frameMaterial": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13-turbo-pro/specs/",
+    "dimensions": {
+      "widthMm": 77.2,
+      "thicknessMm": 8.3,
+      "weightGrams": 208,
+      "heightMm": 162.8
+    },
+    "category": "phone",
+    "name": "K13 Turbo Pro 5G",
     "updatedAt": "2026-12-12T17:01:40.080Z"
   },
   {
     "id": "oppo-k13x-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "K13x 5G",
-    "releaseYear": 2025,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13x-5g/specs/",
     "priceInr": 11999,
+    "name": "K13x 5G",
+    "updatedAt": "2026-12-12T17:01:40.078Z",
+    "specs": {
+      "display": {
+        "type": "LCD",
+        "refreshHz": 120,
+        "peakNits": 1000,
+        "sizeInches": 6.67,
+        "resolution": "1604x720"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP65"
+      },
+      "build": {
+        "ip": "IP65",
+        "frameMaterial": null
+      },
+      "battery": {
+        "wiredWatts": 45,
+        "wirelessWatts": null,
+        "capacity": "6000 mAh"
+      },
+      "performance": {
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300",
+        "storageGb": 128
+      }
+    },
+    "brand": "Oppo",
     "dimensions": {
       "heightMm": 165.7,
-      "widthMm": 76.2,
+      "weightGrams": 194,
       "thicknessMm": 7.9,
-      "weightGrams": 194
+      "widthMm": 76.2
     },
+    "category": "phone",
+    "releaseYear": 2025,
     "visuals": {
       "frameColor": "#d98a9b",
       "backColor": "#d98a9b",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC, IP65",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP65"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k13x-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+      ]
+    }
   },
   {
     "id": "oppo-reno13-5g",
+    "specs": {
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 80,
+        "capacity": "5600 mAh"
+      },
+      "build": {
+        "ip": "IP69",
+        "frameMaterial": "Aerospace-grade aluminium alloy"
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8350",
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "storageGb": 128
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "display": {
+        "type": "AMOLED",
+        "refreshHz": 120,
+        "sizeInches": 6.59,
+        "resolution": "2760x1256",
+        "peakNits": 1200
+      }
+    },
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "dimensions": {
+      "widthMm": 74.7,
+      "heightMm": 157.9,
+      "weightGrams": 181,
+      "thicknessMm": 7.2
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13/specs/",
     "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno13 5G",
     "releaseYear": 2025,
     "priceInr": 37999,
-    "dimensions": {
-      "heightMm": 157.9,
-      "widthMm": 74.7,
-      "thicknessMm": 7.2,
-      "weightGrams": 181
-    },
+    "name": "Reno13 5G",
+    "brand": "Oppo",
     "visuals": {
-      "frameColor": "#eceff4",
       "backColor": "#eceff4",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED",
-        "resolution": "2760x1256",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8350",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5600 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aerospace-grade aluminium alloy",
-        "ip": "IP69"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+      "frameColor": "#eceff4"
+    }
   },
   {
     "id": "oppo-reno13-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno13 Pro 5G",
-    "releaseYear": 2025,
-    "priceInr": 49999,
-    "dimensions": {
-      "heightMm": 162.7,
-      "widthMm": 76.6,
-      "thicknessMm": 7.6,
-      "weightGrams": 195
-    },
     "visuals": {
-      "frameColor": "#6e737c",
-      "backColor": "#6e737c",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "backColor": "#6e737c",
+      "frameColor": "#6e737c"
     },
     "specs": {
       "display": {
+        "peakNits": 1200,
+        "refreshHz": 120,
         "sizeInches": 6.83,
         "type": "AMOLED",
-        "resolution": "2800x1272",
-        "refreshHz": 120,
-        "peakNits": 1200
+        "resolution": "2800x1272"
       },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8350",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5800 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+      "build": {
+        "ip": "IP69",
+        "frameMaterial": "Aerospace-grade aluminium alloy"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Aerospace-grade aluminium alloy",
-        "ip": "IP69"
+      "performance": {
+        "storageGb": 256,
+        "chipset": "MediaTek Dimensity 8350",
+        "benchmarkScore": null,
+        "ramGb": 12
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5800 mAh",
+        "wiredWatts": 80
       }
     },
+    "category": "phone",
+    "releaseYear": 2025,
+    "dimensions": {
+      "widthMm": 76.6,
+      "thicknessMm": 7.6,
+      "weightGrams": 195,
+      "heightMm": 162.7
+    },
+    "priceInr": 49999,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno13-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "name": "Reno13 Pro 5G",
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "brand": "Oppo"
   },
   {
     "id": "oppo-reno14-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno14 5G",
-    "releaseYear": 2025,
-    "priceInr": 37999,
     "dimensions": {
       "heightMm": 157.9,
       "widthMm": 74.7,
-      "thicknessMm": 7.4,
-      "weightGrams": 187
+      "weightGrams": 187,
+      "thicknessMm": 7.4
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14/specs/",
     "visuals": {
-      "frameColor": "#eceff4",
       "backColor": "#eceff4",
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#eceff4"
     },
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "brand": "Oppo",
+    "priceInr": 37999,
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED",
-        "resolution": "2760x1256",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8350",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "6000 mAh",
         "wiredWatts": 80,
+        "capacity": "6000 mAh",
         "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint"
       },
       "build": {
         "frameMaterial": "Aerospace-grade aluminium alloy",
         "ip": "IP69"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69"
+      },
+      "performance": {
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 8350"
+      },
+      "display": {
+        "sizeInches": 6.59,
+        "resolution": "2760x1256",
+        "type": "AMOLED",
+        "peakNits": 1200,
+        "refreshHz": 120
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "name": "Reno14 5G",
+    "releaseYear": 2025
   },
   {
     "id": "oppo-reno14-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.079Z",
     "name": "Reno14 Pro 5G",
-    "releaseYear": 2025,
-    "priceInr": 49999,
-    "dimensions": {
-      "heightMm": 163.3,
-      "widthMm": 76.9,
-      "thicknessMm": 7.5,
-      "weightGrams": 201
-    },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 3
-    },
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14-pro/specs/",
     "specs": {
+      "build": {
+        "frameMaterial": "Aerospace-grade aluminium alloy",
+        "ip": "IP69"
+      },
       "display": {
         "sizeInches": 6.83,
-        "type": "AMOLED",
         "resolution": "2800x1272",
         "refreshHz": 120,
-        "peakNits": 1200
+        "peakNits": 1200,
+        "type": "AMOLED"
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 8450",
         "ramGb": 12,
+        "chipset": "MediaTek Dimensity 8450",
         "storageGb": 256,
         "benchmarkScore": null
       },
       "battery": {
-        "capacity": "6200 mAh",
         "wiredWatts": 80,
-        "wirelessWatts": 50
+        "wirelessWatts": 50,
+        "capacity": "6200 mAh"
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aerospace-grade aluminium alloy",
-        "ip": "IP69"
+        "portsOrSensors": "USB-C, Wi-Fi 2, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC, IP69"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno14-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "priceInr": 49999,
+    "releaseYear": 2025,
+    "brand": "Oppo",
+    "visuals": {
+      "backColor": "#eceff4",
+      "frameColor": "#eceff4",
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ]
+    },
+    "dimensions": {
+      "widthMm": 76.9,
+      "weightGrams": 201,
+      "thicknessMm": 7.5,
+      "heightMm": 163.3
+    }
   },
   {
     "id": "oppo-a3-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "A3 5G",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76,
-      "thicknessMm": 7.7,
-      "weightGrams": 187
-    },
-    "visuals": {
-      "frameColor": "#2c4670",
-      "backColor": "#2c4670",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 1
-    },
+    "updatedAt": "2026-12-12T17:01:40.072Z",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5100 mAh",
+        "wiredWatts": 45
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
         "ramGb": 6,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5100 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300"
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP camera, 5MP front, 45W SUPERVOOC, IP54",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint",
+        "primaryFeature": "50MP camera, 5MP front, 45W SUPERVOOC, IP54"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP54"
+      },
+      "display": {
+        "peakNits": 1000,
+        "refreshHz": 120,
+        "resolution": "1604x720",
+        "type": "LCD",
+        "sizeInches": 6.67
       }
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.072Z"
+    "brand": "Oppo",
+    "visuals": {
+      "lenses": 1,
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "frameColor": "#2c4670",
+      "backColor": "#2c4670"
+    },
+    "releaseYear": 2024,
+    "priceInr": null,
+    "dimensions": {
+      "heightMm": 165.7,
+      "weightGrams": 187,
+      "thicknessMm": 7.7,
+      "widthMm": 76
+    }
   },
   {
     "id": "oppo-a3-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A3 Pro 5G",
-    "releaseYear": 2024,
-    "priceInr": 17999,
     "dimensions": {
       "heightMm": 165.8,
-      "widthMm": 76.1,
       "thicknessMm": 7.7,
-      "weightGrams": 186
+      "weightGrams": 186,
+      "widthMm": 76.1
     },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
+    "name": "A3 Pro 5G",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint",
+        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC"
       },
       "performance": {
         "chipset": "MediaTek Dimensity 6300",
         "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "storageGb": 128
       },
       "battery": {
+        "wirelessWatts": null,
         "capacity": "5100 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+        "wiredWatts": 45
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 8MP front, 45W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      "display": {
+        "sizeInches": 6.67,
+        "refreshHz": 120,
+        "peakNits": 1000,
+        "resolution": "1604x720",
+        "type": "LCD"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.072Z"
-  },
-  {
-    "id": "oppo-a3x",
-    "category": "phone",
     "brand": "Oppo",
-    "name": "A3x",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 165.8,
-      "widthMm": 76.1,
-      "thicknessMm": 7.7,
-      "weightGrams": 186
-    },
-    "visuals": {
-      "frameColor": "#a82c38",
-      "backColor": "#a82c38",
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "lenses": 1
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 90,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 6s 4G Gen1",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5100 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "8MP camera, 5MP front, IP54",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x/specs/",
-    "updatedAt": "2026-12-12T17:01:40.073Z"
-  },
-  {
-    "id": "oppo-a3x-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A3x 5G",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76,
-      "thicknessMm": 7.7,
-      "weightGrams": 187
-    },
     "visuals": {
       "frameColor": "#23272f",
-      "backColor": "#23272f",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 1
+      "backColor": "#23272f"
+    },
+    "priceInr": 17999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3-pro-5g/specs/",
+    "releaseYear": 2024,
+    "updatedAt": "2026-12-12T17:01:40.072Z"
+  },
+  {
+    "id": "oppo-a3x",
+    "priceInr": null,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x/specs/",
+    "dimensions": {
+      "thicknessMm": 7.7,
+      "weightGrams": 186,
+      "widthMm": 76.1,
+      "heightMm": 165.8
+    },
+    "updatedAt": "2026-12-12T17:01:40.073Z",
+    "brand": "Oppo",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 1,
+      "frameColor": "#a82c38",
+      "backColor": "#a82c38"
     },
     "specs": {
       "display": {
-        "sizeInches": 6.67,
+        "refreshHz": 90,
+        "peakNits": 1000,
         "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5100 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "8MP camera, 5MP front, 45W SUPERVOOC, IP54",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+        "sizeInches": 6.67,
+        "resolution": "1604x720"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP54"
+      },
+      "performance": {
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "storageGb": 64,
+        "chipset": "Qualcomm Snapdragon 6s 4G Gen1"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, Fingerprint",
+        "primaryFeature": "8MP camera, 5MP front, IP54"
+      },
+      "battery": {
+        "wiredWatts": null,
+        "capacity": "5100 mAh",
+        "wirelessWatts": null
       }
     },
+    "category": "phone",
+    "name": "A3x",
+    "releaseYear": 2024
+  },
+  {
+    "id": "oppo-a3x-5g",
+    "brand": "Oppo",
+    "category": "phone",
+    "name": "A3x 5G",
+    "releaseYear": 2024,
+    "specs": {
+      "battery": {
+        "capacity": "5100 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 45
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint",
+        "primaryFeature": "8MP camera, 5MP front, 45W SUPERVOOC, IP54"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 64,
+        "ramGb": 4,
+        "chipset": "MediaTek Dimensity 6300"
+      },
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
+      "display": {
+        "type": "LCD",
+        "resolution": "1604x720",
+        "sizeInches": 6.67,
+        "peakNits": 1000,
+        "refreshHz": 120
+      }
+    },
+    "priceInr": null,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a3x-5g/specs/",
+    "dimensions": {
+      "widthMm": 76,
+      "heightMm": 165.7,
+      "thicknessMm": 7.7,
+      "weightGrams": 187
+    },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#23272f",
+      "lenses": 1,
+      "frameColor": "#23272f"
+    },
     "updatedAt": "2026-12-12T17:01:40.072Z"
   },
   {
     "id": "oppo-f27-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F27 5G",
-    "releaseYear": 2024,
-    "priceInr": 22999,
-    "dimensions": {
-      "heightMm": 163.1,
-      "widthMm": 75.8,
-      "thicknessMm": 7.8,
-      "weightGrams": 187
-    },
     "visuals": {
       "frameColor": "#6a9e8b",
       "backColor": "#6a9e8b",
@@ -3375,24 +3364,32 @@ export const MOCK = [
       ],
       "lenses": 2
     },
+    "name": "F27 5G",
+    "brand": "Oppo",
+    "updatedAt": "2026-12-12T17:01:40.076Z",
+    "dimensions": {
+      "heightMm": 163.1,
+      "weightGrams": 187,
+      "thicknessMm": 7.8,
+      "widthMm": 75.8
+    },
+    "priceInr": 22999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-5g/specs/",
+    "releaseYear": 2024,
+    "category": "phone",
     "specs": {
       "display": {
-        "sizeInches": 6.67,
-        "type": "Flat OLED",
-        "resolution": "2400x1080",
+        "peakNits": 2100,
         "refreshHz": 120,
-        "peakNits": 2100
+        "resolution": "2400x1080",
+        "type": "Flat OLED",
+        "sizeInches": 6.67
       },
       "performance": {
         "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 8,
         "storageGb": 128,
+        "ramGb": 8,
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 32MP front, 45W SUPERVOOC, IP64",
@@ -3401,288 +3398,317 @@ export const MOCK = [
       "build": {
         "frameMaterial": null,
         "ip": "IP64"
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 45
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
+    }
   },
   {
     "id": "oppo-f27-pro-plus-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F27 Pro+ 5G",
     "releaseYear": 2024,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-pro-plus-5g/specs/",
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.076Z",
+    "name": "F27 Pro+ 5G",
+    "specs": {
+      "display": {
+        "refreshHz": 120,
+        "resolution": "2412x1080",
+        "type": "3D Curved AMOLED Screen",
+        "sizeInches": 6.7,
+        "peakNits": 950
+      },
+      "build": {
+        "frameMaterial": "Aluminium alloy",
+        "ip": "IP69"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP dual camera, 8MP front, 67W SUPERVOOC, IP69",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 7050",
+        "storageGb": 128,
+        "ramGb": 8
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 67
+      }
+    },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "backColor": "#d98a9b",
+      "frameColor": "#d98a9b",
+      "lenses": 2
+    },
+    "brand": "Oppo",
     "priceInr": 27999,
     "dimensions": {
       "heightMm": 162.7,
       "widthMm": 74.3,
       "thicknessMm": 7.9,
       "weightGrams": 177
-    },
-    "visuals": {
-      "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "3D Curved AMOLED Screen",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 950
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7050",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 67,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "64MP dual camera, 8MP front, 67W SUPERVOOC, IP69",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aluminium alloy",
-        "ip": "IP69"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f27-pro-plus-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
+    }
   },
   {
     "id": "oppo-find-x8",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find X8",
     "releaseYear": 2024,
-    "priceInr": 69999,
-    "dimensions": {
-      "heightMm": 157.4,
-      "widthMm": 74.3,
-      "thicknessMm": 7.9,
-      "weightGrams": 193
-    },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "AMOLED",
-        "resolution": "2760x1256",
-        "refreshHz": 120,
-        "peakNits": 4500
-      },
       "performance": {
+        "benchmarkScore": null,
         "chipset": "MediaTek Dimensity 9400",
         "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
+        "storageGb": 256
+      },
+      "display": {
+        "peakNits": 4500,
+        "refreshHz": 120,
+        "type": "AMOLED",
+        "sizeInches": 6.59,
+        "resolution": "2760x1256"
       },
       "battery": {
-        "capacity": "5630 mAh",
+        "wirelessWatts": 50,
         "wiredWatts": 80,
-        "wirelessWatts": 50
+        "capacity": "5630 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "Wi-Fi 6, NFC, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP69"
+        "ip": "IP69",
+        "frameMaterial": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
-  },
-  {
-    "id": "oppo-find-x8-pro",
     "category": "phone",
+    "priceInr": 69999,
+    "name": "Find X8",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8/specs/",
     "brand": "Oppo",
-    "name": "Find X8 Pro",
-    "releaseYear": 2024,
-    "priceInr": 99999,
     "dimensions": {
-      "heightMm": 162.3,
-      "widthMm": 76.7,
-      "thicknessMm": 8.2,
-      "weightGrams": 215
+      "weightGrams": 193,
+      "heightMm": 157.4,
+      "thicknessMm": 7.9,
+      "widthMm": 74.3
     },
+    "updatedAt": "2026-12-12T17:01:40.078Z",
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
       "lenses": 3
-    },
+    }
+  },
+  {
+    "id": "oppo-find-x8-pro",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.78,
-        "type": "AMOLED",
-        "resolution": "2780x1264",
-        "refreshHz": 120,
-        "peakNits": 4500
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 9400",
-        "ramGb": 16,
-        "storageGb": 512,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5910 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": 50
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP camera, 32MP front, 80W SUPERVOOC, IP69",
         "portsOrSensors": "Wi-Fi 7, NFC, Fingerprint"
       },
+      "display": {
+        "type": "AMOLED",
+        "peakNits": 4500,
+        "resolution": "2780x1264",
+        "sizeInches": 6.78,
+        "refreshHz": 120
+      },
       "build": {
         "frameMaterial": null,
         "ip": "IP69"
+      },
+      "battery": {
+        "wirelessWatts": 50,
+        "wiredWatts": 80,
+        "capacity": "5910 mAh"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 9400",
+        "ramGb": 16,
+        "storageGb": 512
       }
     },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3,
+      "frameColor": "#23272f",
+      "backColor": "#23272f"
+    },
+    "releaseYear": 2024,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 76.7,
+      "weightGrams": 215,
+      "thicknessMm": 8.2
+    },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-x/find-x8-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.077Z"
+    "updatedAt": "2026-12-12T17:01:40.077Z",
+    "name": "Find X8 Pro",
+    "brand": "Oppo",
+    "priceInr": 99999
   },
   {
     "id": "oppo-k12x-5g",
-    "category": "phone",
     "brand": "Oppo",
-    "name": "K12x 5G",
-    "releaseYear": 2024,
     "priceInr": 12999,
-    "dimensions": {
-      "heightMm": 165.7,
-      "widthMm": 76,
-      "thicknessMm": 7.7,
-      "weightGrams": 186
-    },
     "visuals": {
+      "lenses": 2,
       "frameColor": "#8a7ca8",
-      "backColor": "#8a7ca8",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "backColor": "#8a7ca8"
     },
+    "name": "K12x 5G",
+    "releaseYear": 2024,
+    "updatedAt": "2026-12-12T17:01:40.078Z",
+    "dimensions": {
+      "heightMm": 165.7,
+      "widthMm": 76,
+      "weightGrams": 186,
+      "thicknessMm": 7.7
+    },
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k12x-5g/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.67,
-        "type": "LCD",
-        "resolution": "1604x720",
-        "refreshHz": 120,
-        "peakNits": 1000
+      "build": {
+        "frameMaterial": null,
+        "ip": null
       },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
+      "display": {
+        "peakNits": 1000,
+        "type": "LCD",
+        "refreshHz": 120,
+        "resolution": "1604x720",
+        "sizeInches": 6.67
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP dual camera, 8MP front, 45W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
       },
       "battery": {
         "capacity": "5100 mAh",
         "wiredWatts": 45,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "32MP dual camera, 8MP front, 45W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+      "performance": {
+        "storageGb": 128,
+        "ramGb": 6,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300"
+      }
+    }
+  },
+  {
+    "id": "oppo-reno11-5g",
+    "specs": {
+      "battery": {
+        "wiredWatts": 67,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "performance": {
+        "storageGb": 128,
+        "chipset": "MediaTek Dimensity 7050",
+        "benchmarkScore": null,
+        "ramGb": 8
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 32MP front, 67W SUPERVOOC"
+      },
+      "display": {
+        "refreshHz": 120,
+        "peakNits": 800,
+        "resolution": "2412x1080",
+        "type": "3D flexible AMOLED",
+        "sizeInches": 6.7
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k12x-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
-  },
-  {
-    "id": "oppo-reno11-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno11 5G",
     "releaseYear": 2024,
     "priceInr": 29999,
+    "name": "Reno11 5G",
+    "updatedAt": "2026-12-12T17:01:40.083Z",
     "dimensions": {
-      "heightMm": 162.4,
       "widthMm": 74.3,
+      "weightGrams": 182,
       "thicknessMm": 7.9,
-      "weightGrams": 182
+      "heightMm": 162.4
     },
+    "category": "phone",
     "visuals": {
-      "frameColor": "#6a9e8b",
-      "backColor": "#6a9e8b",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "3D flexible AMOLED",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 800
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7050",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 67,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 67W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
+      "lenses": 3,
+      "backColor": "#6a9e8b",
+      "frameColor": "#6a9e8b"
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno11/specs/",
-    "updatedAt": "2026-12-12T17:01:40.083Z"
+    "brand": "Oppo"
   },
   {
     "id": "oppo-reno11-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno11 Pro 5G",
-    "releaseYear": 2024,
-    "priceInr": 39999,
     "dimensions": {
-      "heightMm": 162.4,
-      "widthMm": 74.1,
+      "weightGrams": 181,
       "thicknessMm": 7.6,
-      "weightGrams": 181
+      "widthMm": 74.1,
+      "heightMm": 162.4
+    },
+    "brand": "Oppo",
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.083Z",
+    "specs": {
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "battery": {
+        "capacity": "4600 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 80
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 8200",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "display": {
+        "peakNits": 950,
+        "sizeInches": 6.7,
+        "resolution": "2412x1080",
+        "refreshHz": 120,
+        "type": "AMOLED curved screen"
+      }
     },
     "visuals": {
       "frameColor": "#eceff4",
@@ -3693,125 +3719,91 @@ export const MOCK = [
       ],
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "AMOLED curved screen",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 950
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8200",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4600 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno11-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.083Z"
+    "priceInr": 39999,
+    "name": "Reno11 Pro 5G",
+    "releaseYear": 2024,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno11-pro/specs/"
   },
   {
     "id": "oppo-reno12-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno12 5G",
-    "releaseYear": 2024,
-    "priceInr": 32999,
-    "dimensions": {
-      "heightMm": 161.4,
-      "widthMm": 74.1,
-      "thicknessMm": 7.6,
-      "weightGrams": 177
-    },
     "visuals": {
-      "frameColor": "#d98a9b",
-      "backColor": "#d98a9b",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
+      "frameColor": "#d98a9b",
+      "backColor": "#d98a9b",
       "lenses": 3
     },
+    "brand": "Oppo",
+    "name": "Reno12 5G",
+    "priceInr": 32999,
+    "releaseYear": 2024,
+    "dimensions": {
+      "widthMm": 74.1,
+      "heightMm": 161.4,
+      "weightGrams": 177,
+      "thicknessMm": 7.6
+    },
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "3D Flexible AMOLED with two curved edges of equal height",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 600
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7300-Energy",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "5000 mAh",
         "wiredWatts": 80,
         "wirelessWatts": null
+      },
+      "performance": {
+        "ramGb": 8,
+        "storageGb": 256,
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "benchmarkScore": null
+      },
+      "display": {
+        "peakNits": 600,
+        "type": "3D Flexible AMOLED with two curved edges of equal height",
+        "sizeInches": 6.7,
+        "resolution": "2412x1080",
+        "refreshHz": 120
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 6, NFC, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "ip": null,
+        "frameMaterial": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno12/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno12/specs/"
   },
   {
     "id": "oppo-reno12-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "Reno12 Pro 5G",
-    "releaseYear": 2024,
     "priceInr": 36999,
     "dimensions": {
-      "heightMm": 161.4,
-      "widthMm": 74.8,
       "thicknessMm": 7.4,
-      "weightGrams": 180
-    },
-    "visuals": {
-      "frameColor": "#705849",
-      "backColor": "#705849",
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "lenses": 3
+      "widthMm": 74.8,
+      "weightGrams": 180,
+      "heightMm": 161.4
     },
     "specs": {
+      "performance": {
+        "chipset": "MediaTek Dimensity 7300-Energy",
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "ramGb": 12
+      },
       "display": {
+        "refreshHz": 120,
         "sizeInches": 6.7,
         "type": "Flexible AMOLED with four curved sides of equal height",
         "resolution": "2412x1080",
-        "refreshHz": 120,
         "peakNits": 600
       },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7300-Energy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
+      "build": {
+        "ip": null,
+        "frameMaterial": null
       },
       "battery": {
         "capacity": "5000 mAh",
@@ -3819,40 +3811,54 @@ export const MOCK = [
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+        "portsOrSensors": "USB-C, Wi-Fi 6, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 50MP front, 80W SUPERVOOC"
       }
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno12-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "brand": "Oppo",
+    "visuals": {
+      "frameColor": "#705849",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "backColor": "#705849",
+      "lenses": 3
+    },
+    "releaseYear": 2024,
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "category": "phone"
   },
   {
     "id": "oppo-a18",
     "category": "phone",
-    "brand": "Oppo",
-    "name": "A18",
     "releaseYear": 2023,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 163.7,
-      "widthMm": 75,
-      "thicknessMm": 8.16,
-      "weightGrams": 188
-    },
     "visuals": {
       "frameColor": "#23272f",
       "backColor": "#23272f",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
-      ],
-      "lenses": 2
+      ]
     },
     "specs": {
+      "battery": {
+        "capacity": "5000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 64,
+        "chipset": "MediaTek Helio G85",
+        "ramGb": 4
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint",
+        "primaryFeature": "8MP dual camera, 5MP front, IP5X"
+      },
       "display": {
         "sizeInches": 6.56,
         "type": "LCD",
@@ -3860,69 +3866,52 @@ export const MOCK = [
         "refreshHz": 60,
         "peakNits": 720
       },
-      "performance": {
-        "chipset": "MediaTek Helio G85",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "8MP dual camera, 5MP front, IP5X",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.3, 3.5mm jack, Fingerprint"
-      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP5X"
+        "ip": "IP5X",
+        "frameMaterial": null
       }
     },
+    "dimensions": {
+      "widthMm": 75,
+      "heightMm": 163.7,
+      "weightGrams": 188,
+      "thicknessMm": 8.16
+    },
+    "updatedAt": "2026-12-12T17:01:40.069Z",
+    "brand": "Oppo",
+    "name": "A18",
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a18/specs/",
-    "updatedAt": "2026-12-12T17:01:40.069Z"
+    "priceInr": null
   },
   {
     "id": "oppo-a78",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "A78",
-    "releaseYear": 2023,
-    "priceInr": 17499,
-    "dimensions": {
-      "heightMm": 160,
-      "widthMm": 73.2,
-      "thicknessMm": 7.93,
-      "weightGrams": 180
-    },
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "frameColor": "#23272f",
+      "backColor": "#23272f"
     },
+    "brand": "Oppo",
+    "priceInr": 17499,
+    "releaseYear": 2023,
+    "dimensions": {
+      "thicknessMm": 7.93,
+      "heightMm": 160,
+      "weightGrams": 180,
+      "widthMm": 73.2
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a78/specs/",
     "specs": {
       "display": {
-        "sizeInches": 6.43,
         "type": "AMOLED",
+        "peakNits": 430,
+        "sizeInches": 6.43,
         "resolution": "2400x1080",
-        "refreshHz": 90,
-        "peakNits": 430
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 680",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 67,
-        "wirelessWatts": null
+        "refreshHz": 90
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 67W SUPERVOOC, IP54",
@@ -3931,888 +3920,890 @@ export const MOCK = [
       "build": {
         "frameMaterial": null,
         "ip": "IP54"
+      },
+      "performance": {
+        "storageGb": 128,
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 8,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "wiredWatts": 67,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a78/specs/",
+    "category": "phone",
     "updatedAt": "2026-12-12T17:01:40.075Z"
   },
   {
     "id": "oppo-a79-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A79 5G",
-    "releaseYear": 2023,
     "priceInr": 19999,
-    "dimensions": {
-      "heightMm": 165.6,
-      "widthMm": 76,
-      "thicknessMm": 7.99,
-      "weightGrams": 193
-    },
+    "updatedAt": "2026-12-12T17:01:40.075Z",
     "visuals": {
       "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "backColor": "#23272f"
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a79-5g/specs/",
+    "brand": "Oppo",
+    "dimensions": {
+      "widthMm": 76,
+      "thicknessMm": 7.99,
+      "heightMm": 165.6,
+      "weightGrams": 193
+    },
+    "releaseYear": 2023,
     "specs": {
-      "display": {
-        "sizeInches": 6.72,
-        "type": "LCD (LTPS)",
-        "resolution": "2400x1080",
-        "refreshHz": 60,
-        "peakNits": 680
-      },
-      "performance": {
-        "chipset": "MT6833",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 8MP front, 33W SUPERVOOC, IPX4",
         "portsOrSensors": "USB-C, Bluetooth v5.3, 3.5mm jack, Fingerprint"
       },
+      "display": {
+        "peakNits": 680,
+        "type": "LCD (LTPS)",
+        "refreshHz": 60,
+        "resolution": "2400x1080",
+        "sizeInches": 6.72
+      },
+      "performance": {
+        "chipset": "MT6833",
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "ramGb": 8
+      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IPX4"
+        "ip": "IPX4",
+        "frameMaterial": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5000 mAh",
+        "wiredWatts": 33
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a79-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.075Z"
+    "category": "phone",
+    "name": "A79 5G"
   },
   {
     "id": "oppo-find-n2-flip",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Find N2 Flip",
+    "updatedAt": "2026-12-12T17:01:40.077Z",
     "releaseYear": 2023,
+    "brand": "Oppo",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n2-flip/specs/",
     "priceInr": 89999,
-    "dimensions": {
-      "heightMm": 166.2,
-      "widthMm": 75.2,
-      "thicknessMm": 7.45,
-      "weightGrams": 191
-    },
+    "name": "Find N2 Flip",
     "visuals": {
-      "frameColor": "#23272f",
       "backColor": "#23272f",
+      "frameColor": "#23272f",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
-      ],
-      "lenses": 2
+      ]
+    },
+    "category": "phone",
+    "dimensions": {
+      "weightGrams": 191,
+      "widthMm": 75.2,
+      "heightMm": 166.2,
+      "thicknessMm": 7.45
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "AMOLED",
-        "resolution": "2520x1080",
-        "refreshHz": 120,
-        "peakNits": 500
-      },
       "performance": {
-        "chipset": "Dimensity 9000+",
-        "ramGb": 8,
         "storageGb": 256,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "chipset": "Dimensity 9000+",
+        "ramGb": 8
       },
       "battery": {
-        "capacity": "4300 mAh",
         "wiredWatts": 44,
+        "capacity": "4300 mAh",
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 32MP front, 44W SUPERVOOC",
-        "portsOrSensors": "USB-C, Bluetooth v5.3, NFC, Fingerprint"
-      },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "ip": null,
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Bluetooth v5.3, NFC, Fingerprint",
+        "primaryFeature": "50MP dual camera, 32MP front, 44W SUPERVOOC"
+      },
+      "display": {
+        "refreshHz": 120,
+        "peakNits": 500,
+        "type": "AMOLED",
+        "sizeInches": 6.8,
+        "resolution": "2520x1080"
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n2-flip/specs/",
-    "updatedAt": "2026-12-12T17:01:40.077Z"
+    }
   },
   {
     "id": "oppo-find-n3-flip",
+    "updatedAt": "2026-12-12T17:01:40.077Z",
     "category": "phone",
-    "brand": "Oppo",
-    "name": "Find N3 Flip",
-    "releaseYear": 2023,
-    "priceInr": 94999,
     "dimensions": {
-      "heightMm": 166.4,
-      "widthMm": 75.8,
       "thicknessMm": 7.8,
-      "weightGrams": 198
+      "weightGrams": 198,
+      "widthMm": 75.8,
+      "heightMm": 166.4
     },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n3-flip/specs/",
     "visuals": {
-      "frameColor": "#d6b67b",
-      "backColor": "#d6b67b",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "backColor": "#d6b67b",
+      "frameColor": "#d6b67b"
     },
+    "name": "Find N3 Flip",
     "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "AMOLED",
-        "resolution": "2520x1080",
-        "refreshHz": 120,
-        "peakNits": 500
+      "battery": {
+        "wiredWatts": 44,
+        "wirelessWatts": null,
+        "capacity": "4300 mAh"
       },
       "performance": {
+        "benchmarkScore": null,
         "chipset": "MediaTek Dimensity 9200",
-        "ramGb": 12,
         "storageGb": 256,
-        "benchmarkScore": null
+        "ramGb": 12
       },
-      "battery": {
-        "capacity": "4300 mAh",
-        "wiredWatts": 44,
-        "wirelessWatts": null
+      "build": {
+        "frameMaterial": null,
+        "ip": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 32MP front, 44W SUPERVOOC",
         "portsOrSensors": "USB-C, Bluetooth v5.3, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "refreshHz": 120,
+        "peakNits": 500,
+        "type": "AMOLED",
+        "sizeInches": 6.8,
+        "resolution": "2520x1080"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-find-n/find-n3-flip/specs/",
-    "updatedAt": "2026-12-12T17:01:40.077Z"
+    "releaseYear": 2023,
+    "brand": "Oppo",
+    "priceInr": 94999
   },
   {
     "id": "oppo-reno10-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno10 5G",
-    "releaseYear": 2023,
-    "priceInr": 32999,
-    "dimensions": {
-      "heightMm": 162.4,
-      "widthMm": 74.2,
-      "thicknessMm": 7.9,
-      "weightGrams": 185
-    },
     "visuals": {
-      "frameColor": "#6e737c",
       "backColor": "#6e737c",
+      "frameColor": "#6e737c",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
       "lenses": 3
     },
+    "releaseYear": 2023,
+    "brand": "Oppo",
+    "priceInr": 32999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10/specs/",
+    "name": "Reno10 5G",
+    "dimensions": {
+      "weightGrams": 185,
+      "heightMm": 162.4,
+      "thicknessMm": 7.9,
+      "widthMm": 74.2
+    },
+    "updatedAt": "2026-12-12T17:01:40.078Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "3D AMOLED",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 500
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 7050",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": 67,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "64MP triple camera, 32MP front, 67W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
       },
+      "performance": {
+        "chipset": "MediaTek Dimensity 7050",
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "ramGb": 8
+      },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "peakNits": 500,
+        "resolution": "2412x1080",
+        "sizeInches": 6.7,
+        "refreshHz": 120,
+        "type": "3D AMOLED"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+    "category": "phone"
   },
   {
     "id": "oppo-reno10-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "Reno10 Pro 5G",
-    "releaseYear": 2023,
-    "priceInr": 39999,
-    "dimensions": {
-      "heightMm": 162.3,
-      "widthMm": 74.2,
-      "thicknessMm": 7.9,
-      "weightGrams": 185
-    },
-    "visuals": {
-      "frameColor": "#6e737c",
-      "backColor": "#6e737c",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
     "specs": {
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
       "display": {
         "sizeInches": 6.7,
-        "type": "3D AMOLED",
-        "resolution": "2412x1080",
         "refreshHz": 120,
-        "peakNits": 500
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 778G (SDM778G)",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4600 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
+        "resolution": "2412x1080",
+        "peakNits": 500,
+        "type": "3D AMOLED"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "4600 mAh",
+        "wiredWatts": 80
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "ramGb": 12,
+        "chipset": "Qualcomm Snapdragon 778G (SDM778G)"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
-  },
-  {
-    "id": "oppo-reno10-pro-plus-5g",
+    "priceInr": 39999,
     "category": "phone",
     "brand": "Oppo",
-    "name": "Reno10 Pro+ 5G",
     "releaseYear": 2023,
-    "priceInr": 54999,
-    "dimensions": {
-      "heightMm": 162.9,
-      "widthMm": 74,
-      "thicknessMm": 8.28,
-      "weightGrams": 194
-    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10-pro/specs/",
     "visuals": {
-      "frameColor": "#6e737c",
-      "backColor": "#6e737c",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "frameColor": "#6e737c",
+      "backColor": "#6e737c",
       "lenses": 3
     },
+    "dimensions": {
+      "heightMm": 162.3,
+      "weightGrams": 185,
+      "widthMm": 74.2,
+      "thicknessMm": 7.9
+    },
+    "updatedAt": "2026-12-12T17:01:40.078Z"
+  },
+  {
+    "id": "oppo-reno10-pro-plus-5g",
+    "name": "Reno10 Pro+ 5G",
     "specs": {
       "display": {
-        "sizeInches": 6.74,
+        "peakNits": 500,
         "type": "3D AMOLED",
-        "resolution": "2772x1240",
         "refreshHz": 120,
-        "peakNits": 500
+        "sizeInches": 6.74,
+        "resolution": "2772x1240"
       },
       "performance": {
-        "chipset": "Snapdragon 8+ Gen 1 Mobile Platform",
-        "ramGb": 12,
         "storageGb": 256,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "ramGb": 12,
+        "chipset": "Snapdragon 8+ Gen 1 Mobile Platform"
       },
-      "battery": {
-        "capacity": "4700 mAh",
-        "wiredWatts": 100,
-        "wirelessWatts": null
+      "build": {
+        "frameMaterial": null,
+        "ip": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 32MP front, 100W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "4700 mAh",
+        "wiredWatts": 100
       }
     },
+    "priceInr": 54999,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno10-pro-plus/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+    "brand": "Oppo",
+    "dimensions": {
+      "widthMm": 74,
+      "weightGrams": 194,
+      "heightMm": 162.9,
+      "thicknessMm": 8.28
+    },
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.078Z",
+    "releaseYear": 2023,
+    "visuals": {
+      "frameColor": "#6e737c",
+      "lenses": 3,
+      "backColor": "#6e737c",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ]
+    }
   },
   {
     "id": "oppo-reno8-t-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno8 T 5G",
-    "releaseYear": 2023,
-    "priceInr": 29999,
     "dimensions": {
       "heightMm": 162.3,
-      "widthMm": 74.3,
       "thicknessMm": 7.7,
+      "widthMm": 74.3,
       "weightGrams": 171
     },
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "backColor": "#23272f",
+      "lenses": 3,
+      "frameColor": "#23272f"
     },
+    "priceInr": 29999,
+    "brand": "Oppo",
+    "category": "phone",
     "specs": {
       "display": {
-        "sizeInches": 6.7,
+        "peakNits": 500,
         "type": "3D flexible OLED",
-        "resolution": "2412x1080",
+        "sizeInches": 6.7,
         "refreshHz": 120,
-        "peakNits": 500
+        "resolution": "2412x1080"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint",
+        "primaryFeature": "108MP triple camera, 32MP front, 67W SUPERVOOC"
       },
       "performance": {
-        "chipset": "Qualcomm Snapdragon 695 (SDM 695)",
         "ramGb": 8,
+        "chipset": "Qualcomm Snapdragon 695 (SDM 695)",
         "storageGb": 128,
         "benchmarkScore": null
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
       },
       "battery": {
         "capacity": "4800 mAh",
         "wiredWatts": 67,
         "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "108MP triple camera, 32MP front, 67W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
       }
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-t-5g/specs/",
+    "name": "Reno8 T 5G",
+    "releaseYear": 2023,
     "updatedAt": "2026-12-12T17:01:40.079Z"
   },
   {
     "id": "oppo-a16e",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A16e",
-    "releaseYear": 2022,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 164,
-      "widthMm": 75.4,
-      "thicknessMm": 7.85,
-      "weightGrams": 175
-    },
-    "visuals": {
-      "frameColor": "#eceff4",
-      "backColor": "#eceff4",
-      "screenWallpaperGradient": [
-        "#f6d365",
-        "#fda085"
-      ],
-      "lenses": 1
-    },
+    "updatedAt": "2026-12-12T17:01:40.069Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.52,
-        "type": ": LCD",
-        "resolution": "1600x720",
-        "refreshHz": 60,
-        "peakNits": 480
-      },
-      "performance": {
-        "chipset": "P22",
-        "ramGb": 3,
-        "storageGb": 32,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4230 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "13MP camera, 5MP front, IPX4",
         "portsOrSensors": "Wi-Fi 2, Bluetooth v5.0, 3.5mm jack"
       },
+      "battery": {
+        "capacity": "4230 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": null
+      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IPX4"
+        "ip": "IPX4",
+        "frameMaterial": null
+      },
+      "display": {
+        "type": ": LCD",
+        "sizeInches": 6.52,
+        "peakNits": 480,
+        "resolution": "1600x720",
+        "refreshHz": 60
+      },
+      "performance": {
+        "storageGb": 32,
+        "chipset": "P22",
+        "ramGb": 3,
+        "benchmarkScore": null
       }
     },
+    "dimensions": {
+      "heightMm": 164,
+      "widthMm": 75.4,
+      "weightGrams": 175,
+      "thicknessMm": 7.85
+    },
+    "priceInr": null,
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a16e/specs/",
-    "updatedAt": "2026-12-12T17:01:40.069Z"
+    "name": "A16e",
+    "brand": "Oppo",
+    "category": "phone",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "backColor": "#eceff4",
+      "lenses": 1,
+      "frameColor": "#eceff4"
+    },
+    "releaseYear": 2022
   },
   {
     "id": "oppo-a57",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A57",
     "releaseYear": 2022,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 163.74,
-      "widthMm": 75.03,
       "thicknessMm": 7.99,
-      "weightGrams": 187
+      "weightGrams": 187,
+      "widthMm": 75.03,
+      "heightMm": 163.74
     },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
+    "name": "A57",
     "specs": {
       "display": {
-        "sizeInches": 6.56,
         "type": "LCD (a-Si)",
+        "peakNits": 600,
         "resolution": "1612x720",
         "refreshHz": 60,
-        "peakNits": 600
-      },
-      "performance": {
-        "chipset": "MediaTek Helio G35",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "13MP dual camera, 8MP front, 33W SUPERVOOC, IP5X",
-        "portsOrSensors": "USB-C, Bluetooth v5.3, 3.5mm jack, Fingerprint"
+        "sizeInches": 6.56
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP5X"
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G35",
+        "benchmarkScore": null,
+        "ramGb": 4,
+        "storageGb": 64
+      },
+      "battery": {
+        "wiredWatts": 33,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "13MP dual camera, 8MP front, 33W SUPERVOOC, IP5X",
+        "portsOrSensors": "USB-C, Bluetooth v5.3, 3.5mm jack, Fingerprint"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a57/specs/",
-    "updatedAt": "2026-12-12T17:01:40.073Z"
-  },
-  {
-    "id": "oppo-a76",
     "category": "phone",
-    "brand": "Oppo",
-    "name": "A76",
-    "releaseYear": 2022,
+    "updatedAt": "2026-12-12T17:01:40.073Z",
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 75.7,
-      "thicknessMm": 8.4,
-      "weightGrams": 189
-    },
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "backColor": "#23272f",
+      "lenses": 2,
+      "frameColor": "#23272f"
     },
+    "brand": "Oppo",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a57/specs/"
+  },
+  {
+    "id": "oppo-a76",
     "specs": {
-      "display": {
-        "sizeInches": 6.56,
-        "type": "LCD (A-Si)",
-        "resolution": "1612x720",
-        "refreshHz": 90,
-        "peakNits": 480
-      },
       "performance": {
         "chipset": "Qualcomm Snapdragon 680",
+        "benchmarkScore": null,
         "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "storageGb": 128
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": 33
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "13MP dual camera, 8MP front, 33W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, 3.5mm jack, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "resolution": "1612x720",
+        "sizeInches": 6.56,
+        "refreshHz": 90,
+        "type": "LCD (A-Si)",
+        "peakNits": 480
       }
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a76/specs/",
-    "updatedAt": "2026-12-12T17:01:40.075Z"
+    "priceInr": null,
+    "updatedAt": "2026-12-12T17:01:40.075Z",
+    "releaseYear": 2022,
+    "name": "A76",
+    "visuals": {
+      "backColor": "#23272f",
+      "frameColor": "#23272f",
+      "lenses": 2,
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ]
+    },
+    "category": "phone",
+    "brand": "Oppo",
+    "dimensions": {
+      "widthMm": 75.7,
+      "thicknessMm": 8.4,
+      "heightMm": 164.4,
+      "weightGrams": 189
+    }
   },
   {
     "id": "oppo-a77s",
-    "category": "phone",
-    "brand": "Oppo",
     "name": "A77s",
-    "releaseYear": 2022,
-    "priceInr": 17999,
+    "brand": "Oppo",
     "dimensions": {
       "heightMm": 163.74,
-      "widthMm": 75.03,
       "thicknessMm": 7.99,
-      "weightGrams": 187
+      "weightGrams": 187,
+      "widthMm": 75.03
     },
+    "category": "phone",
+    "releaseYear": 2022,
     "visuals": {
-      "frameColor": "#d97b48",
-      "backColor": "#d97b48",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
-      "lenses": 2
+      "backColor": "#d97b48",
+      "lenses": 2,
+      "frameColor": "#d97b48"
     },
+    "priceInr": 17999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a77s/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.56,
-        "type": "LCD (a-Si)",
-        "resolution": "1612x720",
-        "refreshHz": 90,
-        "peakNits": 600
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 680",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": 33,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP dual camera, 8MP front, 33W SUPERVOOC, IP5X",
-        "portsOrSensors": "USB-C, Bluetooth v5.0, 3.5mm jack, Fingerprint"
+        "portsOrSensors": "USB-C, Bluetooth v5.0, 3.5mm jack, Fingerprint",
+        "primaryFeature": "50MP dual camera, 8MP front, 33W SUPERVOOC, IP5X"
+      },
+      "performance": {
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null,
+        "chipset": "Qualcomm Snapdragon 680"
+      },
+      "display": {
+        "peakNits": 600,
+        "type": "LCD (a-Si)",
+        "sizeInches": 6.56,
+        "resolution": "1612x720",
+        "refreshHz": 90
       },
       "build": {
-        "frameMaterial": "Fiberglass leather",
-        "ip": "IP5X"
+        "ip": "IP5X",
+        "frameMaterial": "Fiberglass leather"
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a77s/specs/",
     "updatedAt": "2026-12-12T17:01:40.075Z"
   },
   {
     "id": "oppo-a96",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "A96",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a96/specs/",
     "releaseYear": 2022,
     "priceInr": null,
     "dimensions": {
-      "heightMm": 164.4,
       "widthMm": 75.7,
-      "thicknessMm": 8.5,
-      "weightGrams": 191
+      "heightMm": 164.4,
+      "weightGrams": 191,
+      "thicknessMm": 8.5
     },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
+    "updatedAt": "2026-12-12T17:01:40.075Z",
+    "brand": "Oppo",
+    "name": "A96",
     "specs": {
       "display": {
-        "sizeInches": 6.59,
-        "type": "LCD (LTPS)",
         "resolution": "2412x1080",
+        "sizeInches": 6.59,
         "refreshHz": 90,
-        "peakNits": 480
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 680",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
+        "peakNits": 480,
+        "type": "LCD (LTPS)"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP dual camera, 16MP front, 33W SUPERVOOC, IP5X",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
       },
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "chipset": "Qualcomm Snapdragon 680"
+      },
       "build": {
         "frameMaterial": null,
         "ip": "IP5X"
+      },
+      "battery": {
+        "wiredWatts": 33,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a96/specs/",
-    "updatedAt": "2026-12-12T17:01:40.075Z"
+    "category": "phone",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2,
+      "backColor": "#23272f",
+      "frameColor": "#23272f"
+    }
   },
   {
     "id": "oppo-f21-pro",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "F21 Pro",
-    "releaseYear": 2022,
+    "specs": {
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 680",
+        "ramGb": 8,
+        "storageGb": 128
+      },
+      "display": {
+        "peakNits": 430,
+        "refreshHz": 90,
+        "sizeInches": 6.43,
+        "resolution": "2400x1080",
+        "type": "AMOLED"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, NFC, Fingerprint",
+        "primaryFeature": "64MP triple camera, 32MP front, 33W SUPERVOOC, IPX4"
+      },
+      "build": {
+        "frameMaterial": "Fiberglass leather",
+        "ip": "IPX4"
+      },
+      "battery": {
+        "wiredWatts": 33,
+        "capacity": "4500 mAh",
+        "wirelessWatts": null
+      }
+    },
     "priceInr": 22999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro/specs/",
+    "updatedAt": "2026-12-12T17:01:40.076Z",
     "dimensions": {
       "heightMm": 159.9,
       "widthMm": 73.2,
-      "thicknessMm": 7.5,
-      "weightGrams": 175
+      "weightGrams": 175,
+      "thicknessMm": 7.5
     },
+    "releaseYear": 2022,
     "visuals": {
-      "frameColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3,
+      "backColor": "#23272f",
+      "frameColor": "#23272f"
+    },
+    "category": "phone",
+    "name": "F21 Pro",
+    "brand": "Oppo"
+  },
+  {
+    "id": "oppo-f21-pro-5g",
+    "priceInr": 26999,
+    "visuals": {
+      "lenses": 3,
       "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "frameColor": "#23272f"
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.43,
-        "type": "AMOLED",
-        "resolution": "2400x1080",
-        "refreshHz": 90,
-        "peakNits": 430
-      },
-      "performance": {
-        "chipset": "Snapdragon 680",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4500 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "64MP triple camera, 32MP front, 33W SUPERVOOC, IPX4",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Fiberglass leather",
-        "ip": "IPX4"
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
-  },
-  {
-    "id": "oppo-f21-pro-5g",
-    "category": "phone",
     "brand": "Oppo",
-    "name": "F21 Pro 5G",
-    "releaseYear": 2022,
-    "priceInr": 26999,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro-5g/specs/",
     "dimensions": {
       "heightMm": 159.9,
       "widthMm": 73.2,
       "thicknessMm": 7.5,
       "weightGrams": 173
     },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
+    "releaseYear": 2022,
     "specs": {
       "display": {
-        "sizeInches": 6.43,
-        "type": "AMOLED",
-        "resolution": "2400x1080",
+        "peakNits": 430,
         "refreshHz": 60,
-        "peakNits": 430
+        "type": "AMOLED",
+        "sizeInches": 6.43,
+        "resolution": "2400x1080"
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 695 (SDM695)",
-        "ramGb": 8,
+        "benchmarkScore": null,
         "storageGb": 128,
-        "benchmarkScore": null
+        "ramGb": 8
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, 3.5mm jack, Fingerprint",
+        "primaryFeature": "64MP triple camera, 16MP front, 33W SUPERVOOC, IPX4"
       },
       "battery": {
         "capacity": "4500 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "64MP triple camera, 16MP front, 33W SUPERVOOC, IPX4",
-        "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.1, 3.5mm jack, Fingerprint"
+        "wirelessWatts": null,
+        "wiredWatts": 33
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IPX4"
+        "ip": "IPX4",
+        "frameMaterial": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-f/f21-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.076Z"
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.076Z",
+    "name": "F21 Pro 5G"
   },
   {
     "id": "oppo-k10",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "K10",
-    "releaseYear": 2022,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 75.7,
-      "thicknessMm": 8.4,
-      "weightGrams": 189
-    },
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "frameColor": "#23272f",
+      "backColor": "#23272f",
       "lenses": 3
     },
+    "dimensions": {
+      "weightGrams": 189,
+      "heightMm": 164.4,
+      "thicknessMm": 8.4,
+      "widthMm": 75.7
+    },
+    "priceInr": null,
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10/specs/",
+    "updatedAt": "2026-12-12T17:01:40.078Z",
+    "brand": "Oppo",
     "specs": {
-      "display": {
-        "sizeInches": 6.59,
-        "type": "LCD (LTPS)",
-        "resolution": "2412x1080",
-        "refreshHz": 90,
-        "peakNits": 480
-      },
-      "performance": {
-        "chipset": "Qualcomm Snapdragon 680",
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP triple camera, 16MP front, 33W SUPERVOOC, IP5X",
         "portsOrSensors": "USB-C, Wi-Fi 5, Bluetooth v5.0, NFC, Fingerprint"
       },
+      "display": {
+        "resolution": "2412x1080",
+        "type": "LCD (LTPS)",
+        "sizeInches": 6.59,
+        "refreshHz": 90,
+        "peakNits": 480
+      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP5X"
+        "ip": "IP5X",
+        "frameMaterial": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "Qualcomm Snapdragon 680",
+        "ramGb": 6,
+        "storageGb": 128
+      },
+      "battery": {
+        "capacity": "5000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 33
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+    "category": "phone",
+    "name": "K10",
+    "releaseYear": 2022
   },
   {
     "id": "oppo-k10-5g",
-    "category": "phone",
     "brand": "Oppo",
-    "name": "K10 5G",
-    "releaseYear": 2022,
-    "priceInr": 17499,
+    "updatedAt": "2026-12-12T17:01:40.078Z",
     "dimensions": {
-      "heightMm": 163.8,
-      "widthMm": 75.1,
       "thicknessMm": 7.99,
-      "weightGrams": 190
+      "widthMm": 75.1,
+      "weightGrams": 190,
+      "heightMm": 163.8
     },
+    "name": "K10 5G",
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10-5g/specs/",
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "frameColor": "#23272f",
+      "backColor": "#23272f"
     },
+    "priceInr": 17499,
     "specs": {
       "display": {
-        "sizeInches": 6.56,
-        "type": "LCD(A-Si)",
         "resolution": "1612x720",
-        "refreshHz": 90,
-        "peakNits": 480
+        "sizeInches": 6.56,
+        "peakNits": 480,
+        "type": "LCD(A-Si)",
+        "refreshHz": 90
       },
-      "performance": {
-        "chipset": "MediaTek Dimensity 810",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 33,
-        "wirelessWatts": null
+      "build": {
+        "frameMaterial": null,
+        "ip": "IPX4"
       },
       "connectivityAndExtras": {
         "primaryFeature": "48MP dual camera, 8MP front, 33W SUPERVOOC, IPX4",
         "portsOrSensors": "USB-C, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IPX4"
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 33,
+        "capacity": "5000 mAh"
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 810",
+        "storageGb": 128,
+        "ramGb": 8,
+        "benchmarkScore": null
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-k/k10-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.078Z"
+    "releaseYear": 2022
   },
   {
     "id": "oppo-reno7-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno7 5G",
     "releaseYear": 2022,
     "priceInr": 28999,
-    "dimensions": {
-      "heightMm": 160.6,
-      "widthMm": 73.2,
-      "thicknessMm": 7.8,
-      "weightGrams": 173
-    },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
     "specs": {
       "display": {
-        "sizeInches": 6.4,
-        "type": "Rigid LTPS AMOLED",
-        "resolution": "2400x1080",
         "refreshHz": 90,
-        "peakNits": 430
+        "sizeInches": 6.4,
+        "resolution": "2400x1080",
+        "peakNits": 430,
+        "type": "Rigid LTPS AMOLED"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 65,
+        "wirelessWatts": null
       },
       "performance": {
         "chipset": "MediaTek Dimensity 900",
@@ -4820,89 +4811,98 @@ export const MOCK = [
         "storageGb": 256,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "4500 mAh",
-        "wiredWatts": 65,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "32MP front, 65W SUPERVOOC",
         "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
       }
     },
+    "dimensions": {
+      "widthMm": 73.2,
+      "heightMm": 160.6,
+      "weightGrams": 173,
+      "thicknessMm": 7.8
+    },
+    "visuals": {
+      "backColor": "#23272f",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "frameColor": "#23272f",
+      "lenses": 2
+    },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno7-5g/specs/",
+    "name": "Reno7 5G",
+    "brand": "Oppo",
+    "category": "phone",
     "updatedAt": "2026-12-12T17:01:40.079Z"
   },
   {
     "id": "oppo-reno7-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno7 Pro 5G",
+    "updatedAt": "2026-12-12T17:01:40.079Z",
     "releaseYear": 2022,
-    "priceInr": 39999,
-    "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 73.2,
-      "thicknessMm": 7.5,
-      "weightGrams": 180
-    },
-    "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
+    "brand": "Oppo",
+    "category": "phone",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno7-pro-5g/specs/",
     "specs": {
-      "display": {
-        "sizeInches": 6.54,
-        "type": "Soft AMOLED",
-        "resolution": "2400x1080",
-        "refreshHz": 90,
-        "peakNits": 500
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, NFC, Fingerprint",
+        "primaryFeature": "50MP triple camera, 32MP front, 65W SUPERVOOC"
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 1200-MAX",
-        "ramGb": 12,
         "storageGb": 256,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "ramGb": 12,
+        "chipset": "MediaTek Dimensity 1200-MAX"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
       },
       "battery": {
         "capacity": "4500 mAh",
         "wiredWatts": 65,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 65W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.2, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "peakNits": 500,
+        "sizeInches": 6.54,
+        "resolution": "2400x1080",
+        "type": "Soft AMOLED",
+        "refreshHz": 90
       }
     },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno7-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    "visuals": {
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#23272f",
+      "frameColor": "#23272f"
+    },
+    "priceInr": 39999,
+    "name": "Reno7 Pro 5G",
+    "dimensions": {
+      "widthMm": 73.2,
+      "weightGrams": 180,
+      "heightMm": 158.2,
+      "thicknessMm": 7.5
+    }
   },
   {
     "id": "oppo-reno8-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno8 5G",
-    "releaseYear": 2022,
     "priceInr": 29999,
+    "releaseYear": 2022,
+    "brand": "Oppo",
     "dimensions": {
-      "heightMm": 160,
-      "widthMm": 73.4,
+      "weightGrams": 179,
       "thicknessMm": 7.67,
-      "weightGrams": 179
+      "widthMm": 73.4,
+      "heightMm": 160
     },
+    "name": "Reno8 5G",
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-5g/specs/",
     "visuals": {
       "frameColor": "#23272f",
       "backColor": "#23272f",
@@ -4912,13 +4912,21 @@ export const MOCK = [
       ],
       "lenses": 3
     },
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.4,
-        "type": "AMOLED",
-        "resolution": "2400x1080",
-        "refreshHz": 90,
-        "peakNits": 800
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 80,
+        "capacity": "4500 mAh"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
       },
       "performance": {
         "chipset": "MediaTek Dimensity 1300",
@@ -4926,900 +4934,741 @@ export const MOCK = [
         "storageGb": 128,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "4500 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "refreshHz": 90,
+        "resolution": "2400x1080",
+        "peakNits": 800,
+        "sizeInches": 6.4,
+        "type": "AMOLED"
       }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    }
   },
   {
     "id": "oppo-reno8-pro-5g",
-    "category": "phone",
-    "brand": "Oppo",
-    "name": "Reno8 Pro 5G",
+    "specs": {
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 8100-MAX",
+        "storageGb": 256,
+        "ramGb": 12
+      },
+      "display": {
+        "refreshHz": 120,
+        "sizeInches": 6.7,
+        "resolution": "2412x1080",
+        "peakNits": 950,
+        "type": "Flexible AMOLED"
+      },
+      "battery": {
+        "wiredWatts": 80,
+        "capacity": "4500 mAh",
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC"
+      }
+    },
+    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-pro-5g/specs/",
     "releaseYear": 2022,
-    "priceInr": 45999,
     "dimensions": {
       "heightMm": 161.2,
       "widthMm": 74.2,
       "thicknessMm": 7.34,
       "weightGrams": 183
     },
+    "category": "phone",
+    "updatedAt": "2026-12-12T17:01:40.079Z",
+    "name": "Reno8 Pro 5G",
+    "priceInr": 45999,
+    "brand": "Oppo",
     "visuals": {
-      "frameColor": "#23272f",
-      "backColor": "#23272f",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "backColor": "#23272f",
+      "frameColor": "#23272f",
       "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Flexible AMOLED",
-        "resolution": "2412x1080",
-        "refreshHz": 120,
-        "peakNits": 950
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 8100-MAX",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4500 mAh",
-        "wiredWatts": 80,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP triple camera, 32MP front, 80W SUPERVOOC",
-        "portsOrSensors": "USB-C, Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
-    "sourceUrl": "https://www.oppo.com/in/smartphones/series-reno/reno8-pro-5g/specs/",
-    "updatedAt": "2026-12-12T17:01:40.079Z"
+    }
   },
   {
     "id": "galaxy-a07-5g",
-    "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy A07 5G",
-    "releaseYear": 2026,
-    "priceInr": 22999,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8.2,
-      "weightGrams": 199
-    },
     "visuals": {
-      "frameColor": "#4a4f59",
-      "backColor": "#4a4f59",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "backColor": "#4a4f59",
+      "frameColor": "#4a4f59",
       "lenses": 2
     },
+    "releaseYear": 2026,
+    "name": "Galaxy A07 5G",
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "weightGrams": 199,
+      "thicknessMm": 8.2
+    },
+    "priceInr": 22999,
+    "category": "phone",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076bzkbins/",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 120,
-        "peakNits": 800
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "6000 mAh"
       },
       "performance": {
-        "chipset": null,
         "ramGb": 4,
         "storageGb": 128,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "chipset": null
       },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
+      "display": {
+        "resolution": "720x1600",
+        "peakNits": 800,
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "refreshHz": 120
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-5g-black-128gb-sm-a076bzkbins/",
     "updatedAt": "2026-12-12T16:04:26.661Z"
   },
   {
     "id": "galaxy-a08-lte",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A08 LTE",
-    "releaseYear": 2026,
     "priceInr": 18499,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8,
-      "weightGrams": 197
-    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdins/",
     "visuals": {
-      "frameColor": "#041e42",
       "backColor": "#041e42",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
+      "frameColor": "#041e42",
       "lenses": 2
     },
+    "name": "Galaxy A08 LTE",
+    "updatedAt": "2026-12-12T16:04:26.661Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
       "performance": {
-        "chipset": "MediaTek Helio G99+",
-        "ramGb": 4,
         "storageGb": 64,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "chipset": "MediaTek Helio G99+",
+        "ramGb": 4
       },
       "battery": {
         "capacity": "6000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": 25
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      "display": {
+        "refreshHz": null,
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "resolution": "720x1600",
+        "type": "PLS LCD"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
+        "ip": "IP64",
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a08-dark-blue-64gb-sm-a085fdbdins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "brand": "Samsung",
+    "category": "phone",
+    "releaseYear": 2026,
+    "dimensions": {
+      "thicknessMm": 8,
+      "widthMm": 77.4,
+      "weightGrams": 197,
+      "heightMm": 167.4
+    }
   },
   {
     "id": "galaxy-a27-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A27 5G",
-    "releaseYear": 2026,
     "priceInr": 28999,
-    "dimensions": {
-      "heightMm": 162.4,
-      "widthMm": 78.2,
-      "thicknessMm": 7.8,
-      "weightGrams": 200
-    },
+    "brand": "Samsung",
     "visuals": {
-      "frameColor": "#3e4043",
-      "backColor": "#3e4043",
       "screenWallpaperGradient": [
         "#f093fb",
         "#f5576c"
       ],
+      "backColor": "#3e4043",
+      "frameColor": "#3e4043",
       "lenses": 3
     },
+    "dimensions": {
+      "thicknessMm": 7.8,
+      "widthMm": 78.2,
+      "heightMm": 162.4,
+      "weightGrams": 200
+    },
+    "name": "Galaxy A27 5G",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdins/",
+    "releaseYear": 2026,
     "specs": {
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 120Hz Super AMOLED",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP64"
+      },
       "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
         "refreshHz": 120,
-        "peakNits": null
+        "type": "Super AMOLED",
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "resolution": "1080x2340"
       },
       "performance": {
         "chipset": "Snapdragon 6 Gen 3",
         "ramGb": 6,
         "storageGb": 128,
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 120Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP64"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a27-5g-black-128gb-sm-a276bzkdins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "category": "phone"
   },
   {
     "id": "galaxy-a37-5g",
+    "updatedAt": "2026-12-12T16:04:26.661Z",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A37 5G",
     "releaseYear": 2026,
-    "priceInr": 48999,
-    "dimensions": {
-      "heightMm": 162.9,
-      "widthMm": 78.2,
-      "thicknessMm": 7.4,
-      "weightGrams": 196
-    },
-    "visuals": {
-      "frameColor": "#525257",
-      "backColor": "#525257",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ],
-      "lenses": 3
-    },
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Exynos 1480",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+      "build": {
+        "frameMaterial": "Plastic",
+        "ip": "IP68"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 8MP + 5MP triple camera, Awesome Intelligence",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Plastic",
-        "ip": "IP68"
+      "display": {
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "type": "Super AMOLED"
+      },
+      "performance": {
+        "chipset": "Exynos 1480",
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "storageGb": 128
+      },
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a37-5g-awesome-charcoal-128gb-sm-a376ezadins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "name": "Galaxy A37 5G",
+    "priceInr": 48999,
+    "visuals": {
+      "frameColor": "#525257",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "backColor": "#525257",
+      "lenses": 3
+    },
+    "dimensions": {
+      "heightMm": 162.9,
+      "widthMm": 78.2,
+      "thicknessMm": 7.4,
+      "weightGrams": 196
+    }
   },
   {
     "id": "galaxy-a57-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A57 5G",
     "releaseYear": 2026,
-    "priceInr": 63999,
-    "dimensions": {
-      "heightMm": 161.5,
-      "widthMm": 76.8,
-      "thicknessMm": 6.9,
-      "weightGrams": 179
-    },
+    "brand": "Samsung",
     "visuals": {
-      "frameColor": "#c8d8eb",
-      "backColor": "#c8d8eb",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
+      "backColor": "#c8d8eb",
+      "frameColor": "#c8d8eb",
       "lenses": 3
     },
+    "category": "phone",
+    "priceInr": 63999,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED Plus",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Exynos 1680",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
+        "wirelessWatts": null,
         "wiredWatts": null,
-        "wirelessWatts": null
+        "capacity": "5000 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 12MP + 5MP triple camera, 6.9mm slim, Awesome Intelligence",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6E, Bluetooth v6.0, Fingerprint"
       },
+      "display": {
+        "type": "Super AMOLED Plus",
+        "peakNits": null,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "sizeInches": 6.7
+      },
       "build": {
         "frameMaterial": "Metal",
         "ip": "IP68"
+      },
+      "performance": {
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "chipset": "Exynos 1680"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "dimensions": {
+      "widthMm": 76.8,
+      "heightMm": 161.5,
+      "thicknessMm": 6.9,
+      "weightGrams": 179
+    },
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "name": "Galaxy A57 5G",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-256gb-sm-a576blbfins/"
   },
   {
     "id": "galaxy-f08-lte",
-    "category": "phone",
     "brand": "Samsung",
+    "updatedAt": "2026-12-12T16:04:26.662Z",
     "name": "Galaxy F08 LTE",
-    "releaseYear": 2026,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8,
-      "weightGrams": 197
-    },
     "visuals": {
-      "frameColor": "#041e42",
-      "backColor": "#041e42",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "lenses": 2,
+      "backColor": "#041e42",
+      "frameColor": "#041e42"
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/",
+    "releaseYear": 2026,
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Helio G99+",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
       "battery": {
+        "wirelessWatts": null,
         "capacity": "6000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "wiredWatts": 25
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP64"
+      },
+      "performance": {
+        "ramGb": 4,
+        "chipset": "MediaTek Helio G99+",
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery"
+      },
+      "display": {
+        "refreshHz": null,
+        "resolution": "720x1600",
+        "sizeInches": 6.7,
+        "peakNits": null,
+        "type": "PLS LCD"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "weightGrams": 197,
+      "thicknessMm": 8
+    }
   },
   {
     "id": "galaxy-f70-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F70 5G",
-    "releaseYear": 2026,
+    "specs": {
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Exynos 1330"
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "refreshHz": 90,
+        "peakNits": null,
+        "sizeInches": 6.7
+      },
+      "performance": {
+        "chipset": "Exynos 1330",
+        "storageGb": 128,
+        "ramGb": 4,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "wiredWatts": 25,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      }
+    },
     "priceInr": null,
+    "visuals": {
+      "frameColor": "#8b96c9",
+      "lenses": 3,
+      "backColor": "#8b96c9",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ]
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-vivid-violet-128gb-sm-e176elvains/",
     "dimensions": {
       "heightMm": 164.4,
       "widthMm": 77.9,
       "thicknessMm": 7.5,
       "weightGrams": 192
     },
-    "visuals": {
-      "frameColor": "#8b96c9",
-      "backColor": "#8b96c9",
-      "screenWallpaperGradient": [
-        "#a18cd1",
-        "#fbc2eb"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Exynos 1330",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Exynos 1330",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-5g-vivid-violet-128gb-sm-e176elvains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "category": "phone",
+    "releaseYear": 2026,
+    "brand": "Samsung",
+    "name": "Galaxy F70 5G"
   },
   {
     "id": "galaxy-f70-pro-5g",
-    "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy F70 Pro 5G",
-    "releaseYear": 2026,
     "priceInr": 39999,
     "dimensions": {
-      "heightMm": 162.4,
-      "widthMm": 78.2,
+      "weightGrams": 206,
       "thicknessMm": 8.1,
-      "weightGrams": 206
+      "heightMm": 162.4,
+      "widthMm": 78.2
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-pro-5g-alpha-black-128gb-sm-e476bzkbins/",
     "visuals": {
       "frameColor": "#000000",
+      "lenses": 3,
       "backColor": "#000000",
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
-      ],
-      "lenses": 3
+      ]
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "6000 mAh",
+        "wiredWatts": 45
       },
       "performance": {
         "chipset": "Snapdragon 6 Gen 3",
-        "ramGb": 6,
         "storageGb": 128,
+        "ramGb": 6,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+      "display": {
+        "resolution": "1080x2340",
+        "sizeInches": 6.7,
+        "refreshHz": 120,
+        "type": "Super AMOLED",
+        "peakNits": null
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70-pro-5g-alpha-black-128gb-sm-e476bzkbins/",
+    "category": "phone",
+    "releaseYear": 2026,
+    "name": "Galaxy F70 Pro 5G",
     "updatedAt": "2026-12-12T16:04:26.662Z"
   },
   {
     "id": "galaxy-f70e-5g",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F70e 5G",
-    "releaseYear": 2026,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8.2,
-      "weightGrams": 199
-    },
     "visuals": {
       "frameColor": "#749d8c",
-      "backColor": "#749d8c",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#43e97b",
         "#38f9d7"
       ],
-      "lenses": 2
+      "backColor": "#749d8c"
     },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "releaseYear": 2026,
+    "dimensions": {
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "weightGrams": 199,
+      "thicknessMm": 8.2
+    },
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/",
+    "name": "Galaxy F70e 5G",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 120,
-        "peakNits": 800
-      },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "chipset": "MediaTek Dimensity 6300",
+        "benchmarkScore": null,
+        "ramGb": 4
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+      },
+      "display": {
+        "peakNits": 800,
+        "sizeInches": 6.7,
+        "resolution": "720x1600",
+        "refreshHz": 120,
+        "type": "PLS LCD"
+      },
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "6000 mAh"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP54"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f70e-5g-limelight-green-128gb-sm-e076blgains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "priceInr": null
   },
   {
     "id": "galaxy-m08-lte",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M08 LTE",
-    "releaseYear": 2026,
-    "priceInr": 16999,
     "dimensions": {
-      "heightMm": 167.4,
+      "weightGrams": 197,
       "widthMm": 77.4,
-      "thicknessMm": 8,
-      "weightGrams": 197
-    },
-    "visuals": {
-      "frameColor": "#cbd3ea",
-      "backColor": "#cbd3ea",
-      "screenWallpaperGradient": [
-        "#a18cd1",
-        "#fbc2eb"
-      ],
-      "lenses": 2
+      "heightMm": 167.4,
+      "thicknessMm": 8
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Helio G99+",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "6000 mAh",
         "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "wirelessWatts": null,
+        "capacity": "6000 mAh"
       },
       "build": {
         "frameMaterial": null,
         "ip": "IP64"
+      },
+      "performance": {
+        "storageGb": 64,
+        "chipset": "MediaTek Helio G99+",
+        "benchmarkScore": null,
+        "ramGb": 4
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 6000mAh battery"
+      },
+      "display": {
+        "refreshHz": null,
+        "peakNits": null,
+        "type": "PLS LCD",
+        "sizeInches": 6.7,
+        "resolution": "720x1600"
       }
     },
+    "visuals": {
+      "frameColor": "#cbd3ea",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 2,
+      "backColor": "#cbd3ea"
+    },
+    "releaseYear": 2026,
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m08-silver-64gb-sm-m085fzsdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "name": "Galaxy M08 LTE",
+    "brand": "Samsung",
+    "priceInr": 16999
   },
   {
     "id": "galaxy-m17e-5g",
-    "category": "phone",
-    "brand": "Samsung",
     "name": "Galaxy M17e 5G",
-    "releaseYear": 2026,
-    "priceInr": 13999,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8.2,
-      "weightGrams": 199
-    },
     "visuals": {
-      "frameColor": "#72b0bd",
       "backColor": "#72b0bd",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 2
+      "frameColor": "#72b0bd"
     },
+    "brand": "Samsung",
+    "category": "phone",
+    "dimensions": {
+      "widthMm": 77.4,
+      "thicknessMm": 8.2,
+      "heightMm": 167.4,
+      "weightGrams": 199
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbains/",
+    "releaseYear": 2026,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, 120Hz display, 6000mAh battery",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
       },
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "6000 mAh"
+      },
       "build": {
         "frameMaterial": null,
         "ip": "IP54"
+      },
+      "display": {
+        "type": "PLS LCD",
+        "refreshHz": 120,
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "resolution": "720x1600"
+      },
+      "performance": {
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "storageGb": 128
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17e-5g-blitz-blue-128gb-sm-m076blbains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "priceInr": 13999
   },
   {
     "id": "galaxy-m47-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M47 5G",
     "releaseYear": 2026,
-    "priceInr": 39999,
-    "dimensions": {
-      "heightMm": 162.4,
-      "widthMm": 78.2,
-      "thicknessMm": 8.1,
-      "weightGrams": 206
-    },
+    "category": "phone",
+    "name": "Galaxy M47 5G",
     "visuals": {
-      "frameColor": "#1f9eaf",
       "backColor": "#1f9eaf",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#1f9eaf"
     },
     "specs": {
       "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
         "refreshHz": 120,
-        "peakNits": null
+        "resolution": "1080x2340",
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "type": "Super AMOLED"
       },
       "performance": {
-        "chipset": "Snapdragon 6 Gen 3",
         "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint"
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 6 Gen 3",
+        "storageGb": 128
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.1, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery, 45W charging"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "6000 mAh",
+        "wiredWatts": 45
       }
     },
+    "dimensions": {
+      "widthMm": 78.2,
+      "heightMm": 162.4,
+      "thicknessMm": 8.1,
+      "weightGrams": 206
+    },
+    "priceInr": 39999,
+    "brand": "Samsung",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m47-5g-blaze-blue-128gb-sm-m476blbbins/",
     "updatedAt": "2026-12-12T16:04:26.662Z"
   },
   {
     "id": "galaxy-s26",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S26",
-    "releaseYear": 2026,
-    "priceInr": 87999,
-    "dimensions": {
-      "heightMm": 149.6,
-      "widthMm": 71.7,
-      "thicknessMm": 7.2,
-      "weightGrams": 167
-    },
     "visuals": {
       "frameColor": "#6a5acd",
-      "backColor": "#6a5acd",
       "screenWallpaperGradient": [
         "#8e2de2",
         "#4a00e0"
       ],
+      "backColor": "#6a5acd",
       "lenses": 3
+    },
+    "brand": "Samsung",
+    "priceInr": 87999,
+    "releaseYear": 2026,
+    "updatedAt": "2026-12-12T15:55:00.000Z",
+    "category": "phone",
+    "dimensions": {
+      "weightGrams": 167,
+      "thicknessMm": 7.2,
+      "heightMm": 149.6,
+      "widthMm": 71.7
     },
     "specs": {
       "display": {
-        "sizeInches": 6.3,
         "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
         "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Exynos 2600",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4300 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "resolution": "2340x1080",
+        "peakNits": 2600,
+        "sizeInches": 6.3
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 10MP + 12MP triple camera, Ambient Island, Galaxy AI",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, NFC, Fingerprint"
       },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-s26-fe",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S26 FE",
-    "releaseYear": 2026,
-    "priceInr": 79999,
-    "dimensions": {
-      "heightMm": 161.6,
-      "widthMm": 76.9,
-      "thicknessMm": 7.4,
-      "weightGrams": 193
-    },
-    "visuals": {
-      "frameColor": "#bdcfce",
-      "backColor": "#bdcfce",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Exynos 2500",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4900 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": 15
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Aluminum alloy",
-        "ip": "IP68"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blgcins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-s26-ultra",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S26 Ultra",
-    "releaseYear": 2026,
-    "priceInr": 139999,
-    "dimensions": {
-      "heightMm": 163.6,
-      "widthMm": 78.1,
-      "thicknessMm": 7.9,
-      "weightGrams": 214
-    },
-    "visuals": {
-      "frameColor": "#686884",
-      "backColor": "#686884",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.9,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 60,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "200MP quad camera + 50MP periscope, S Pen, Privacy Display",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, UWB, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-s26-plus",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S26+",
-    "releaseYear": 2026,
-    "priceInr": 119999,
-    "dimensions": {
-      "heightMm": 158.4,
-      "widthMm": 75.8,
-      "thicknessMm": 7.3,
-      "weightGrams": 190
-    },
-    "visuals": {
-      "frameColor": "#6a5acd",
-      "backColor": "#6a5acd",
-      "screenWallpaperGradient": [
-        "#8e2de2",
-        "#4a00e0"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
-        "refreshHz": 120,
-        "peakNits": 2600
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
       },
       "performance": {
         "chipset": "Exynos 2600",
@@ -5828,211 +5677,335 @@ export const MOCK = [
         "benchmarkScore": null
       },
       "battery": {
-        "capacity": "4900 mAh",
+        "wirelessWatts": null,
+        "capacity": "4300 mAh",
+        "wiredWatts": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26/specs/",
+    "name": "Galaxy S26"
+  },
+  {
+    "id": "galaxy-s26-fe",
+    "dimensions": {
+      "thicknessMm": 7.4,
+      "weightGrams": 193,
+      "widthMm": 76.9,
+      "heightMm": 161.6
+    },
+    "category": "phone",
+    "brand": "Samsung",
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#bdcfce",
+      "backColor": "#bdcfce",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ]
+    },
+    "name": "Galaxy S26 FE",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "priceInr": 79999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blgcins/",
+    "specs": {
+      "performance": {
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "chipset": "Exynos 2500"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 2600,
+        "refreshHz": 120,
+        "resolution": "1080x2340",
+        "sizeInches": 6.7
+      },
+      "battery": {
+        "wirelessWatts": 15,
+        "wiredWatts": 45,
+        "capacity": "4900 mAh"
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Aluminum alloy"
+      }
+    },
+    "releaseYear": 2026
+  },
+  {
+    "id": "galaxy-s26-ultra",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26-ultra/specs/",
+    "specs": {
+      "battery": {
+        "wiredWatts": 60,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, UWB, Fingerprint",
+        "primaryFeature": "200MP quad camera + 50MP periscope, S Pen, Privacy Display"
+      },
+      "display": {
+        "peakNits": 2600,
+        "type": "Dynamic AMOLED 2X",
+        "sizeInches": 6.9,
+        "refreshHz": 120,
+        "resolution": "3120x1440"
+      }
+    },
+    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "visuals": {
+      "lenses": 3,
+      "backColor": "#686884",
+      "frameColor": "#686884",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ]
+    },
+    "releaseYear": 2026,
+    "name": "Galaxy S26 Ultra",
+    "dimensions": {
+      "thicknessMm": 7.9,
+      "widthMm": 78.1,
+      "weightGrams": 214,
+      "heightMm": 163.6
+    },
+    "brand": "Samsung",
+    "priceInr": 139999
+  },
+  {
+    "id": "galaxy-s26-plus",
+    "specs": {
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      },
+      "display": {
+        "resolution": "3120x1440",
+        "sizeInches": 6.7,
+        "refreshHz": 120,
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 2600
+      },
+      "battery": {
         "wiredWatts": null,
+        "capacity": "4900 mAh",
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 10MP + 12MP triple camera, Ambient Island, Galaxy AI",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+      "performance": {
+        "ramGb": 12,
+        "chipset": "Exynos 2600",
+        "storageGb": 256,
+        "benchmarkScore": null
       }
     },
+    "priceInr": 119999,
+    "releaseYear": 2026,
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s26/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-z-flip8",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Flip8",
-    "releaseYear": 2026,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 166.9,
-      "widthMm": 75.4,
-      "thicknessMm": 6.1,
-      "weightGrams": 180
+      "thicknessMm": 7.3,
+      "widthMm": 75.8,
+      "weightGrams": 190,
+      "heightMm": 158.4
     },
-    "visuals": {
-      "frameColor": "#efc2e1",
-      "backColor": "#efc2e1",
-      "screenWallpaperGradient": [
-        "#ff758c",
-        "#ff7eb3"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.9,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2520x1080",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Exynos 2600 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4300 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "6.9-inch foldable AMOLED + FlexWindow, 50MP dual camera, 180g",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP48"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip8/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-z-fold8",
     "category": "phone",
+    "name": "Galaxy S26+",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
     "brand": "Samsung",
-    "name": "Galaxy Z Fold8",
-    "releaseYear": 2026,
-    "priceInr": 179999,
-    "dimensions": {
-      "heightMm": 123.9,
-      "widthMm": 161.4,
-      "thicknessMm": 4.5,
-      "weightGrams": 201
-    },
     "visuals": {
-      "frameColor": "#bcb7ca",
-      "backColor": "#bcb7ca",
-      "screenWallpaperGradient": [
-        "#a18cd1",
-        "#fbc2eb"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 7.6,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "1848x2448",
-        "refreshHz": 120,
-        "peakNits": 3000
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4800 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "7.6-inch 4:3 foldable AMOLED, 201g lightweight, Flex Titanium",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP48"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold8/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-z-fold8-ultra",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Fold8 Ultra",
-    "releaseYear": 2026,
-    "priceInr": 199999,
-    "dimensions": {
-      "heightMm": 158.4,
-      "widthMm": 143.2,
-      "thicknessMm": 4.1,
-      "weightGrams": 215
-    },
-    "visuals": {
-      "frameColor": "#4f4f5c",
-      "backColor": "#4f4f5c",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#8e2de2",
         "#4a00e0"
       ],
-      "lenses": 3
+      "frameColor": "#6a5acd",
+      "backColor": "#6a5acd"
+    }
+  },
+  {
+    "id": "galaxy-z-flip8",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "category": "phone",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip8/specs/",
+    "brand": "Samsung",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ],
+      "lenses": 2,
+      "frameColor": "#efc2e1",
+      "backColor": "#efc2e1"
     },
     "specs": {
       "display": {
-        "sizeInches": 8,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2504x2256",
+        "sizeInches": 6.9,
         "refreshHz": 120,
-        "peakNits": 3000
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2520x1080",
+        "peakNits": 2600
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "6.9-inch foldable AMOLED + FlexWindow, 50MP dual camera, 180g"
       },
       "performance": {
-        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy",
+        "chipset": "Exynos 2600 for Galaxy",
         "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "storageGb": 256
       },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": null,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "capacity": "4300 mAh"
       },
+      "build": {
+        "ip": "IP48",
+        "frameMaterial": "Armor Aluminum"
+      }
+    },
+    "releaseYear": 2026,
+    "name": "Galaxy Z Flip8",
+    "dimensions": {
+      "widthMm": 75.4,
+      "weightGrams": 180,
+      "heightMm": 166.9,
+      "thicknessMm": 6.1
+    },
+    "priceInr": null
+  },
+  {
+    "id": "galaxy-z-fold8",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold8/specs/",
+    "releaseYear": 2026,
+    "dimensions": {
+      "widthMm": 161.4,
+      "heightMm": 123.9,
+      "thicknessMm": 4.5,
+      "weightGrams": 201
+    },
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "priceInr": 179999,
+    "name": "Galaxy Z Fold8",
+    "specs": {
+      "build": {
+        "ip": "IP48",
+        "frameMaterial": "Armor Aluminum"
+      },
+      "display": {
+        "refreshHz": 120,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "1848x2448",
+        "peakNits": 3000,
+        "sizeInches": 7.6
+      },
+      "battery": {
+        "capacity": "4800 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 12,
+        "storageGb": 256,
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, NFC, Fingerprint",
+        "primaryFeature": "7.6-inch 4:3 foldable AMOLED, 201g lightweight, Flex Titanium"
+      }
+    },
+    "brand": "Samsung",
+    "category": "phone",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "backColor": "#bcb7ca",
+      "lenses": 2,
+      "frameColor": "#bcb7ca"
+    }
+  },
+  {
+    "id": "galaxy-z-fold8-ultra",
+    "specs": {
       "connectivityAndExtras": {
         "primaryFeature": "8.0-inch foldable AMOLED, 200MP triple camera, 4.1mm slim",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v6.0, UWB, Fingerprint"
       },
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP48"
+        "ip": "IP48",
+        "frameMaterial": "Armor Aluminum"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 3000,
+        "refreshHz": 120,
+        "sizeInches": 8,
+        "resolution": "2504x2256"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "ramGb": 12,
+        "chipset": "Snapdragon 8 Elite Gen 5 for Galaxy"
       }
     },
+    "priceInr": 199999,
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#8e2de2",
+        "#4a00e0"
+      ],
+      "backColor": "#4f4f5c",
+      "frameColor": "#4f4f5c",
+      "lenses": 3
+    },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold8-ultra/specs/",
+    "name": "Galaxy Z Fold8 Ultra",
+    "dimensions": {
+      "thicknessMm": 4.1,
+      "widthMm": 143.2,
+      "weightGrams": 215,
+      "heightMm": 158.4
+    },
+    "releaseYear": 2026,
+    "brand": "Samsung",
+    "category": "phone",
     "updatedAt": "2026-12-12T16:04:26.660Z"
   },
   {
     "id": "galaxy-a06-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A06 5G",
-    "releaseYear": 2025,
-    "priceInr": 10499,
-    "dimensions": {
-      "heightMm": 167.3,
-      "widthMm": 77.3,
-      "thicknessMm": 8,
-      "weightGrams": 191
-    },
-    "visuals": {
-      "frameColor": "#cad9d3",
-      "backColor": "#cad9d3",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 2
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 90,
-        "peakNits": null
-      },
       "performance": {
         "chipset": "MediaTek Dimensity 6300",
         "ramGb": 4,
@@ -6040,168 +6013,170 @@ export const MOCK = [
         "benchmarkScore": null
       },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": 25,
+        "capacity": "5000 mAh",
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 12 5G bands",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
       "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
+        "ip": "IP54",
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 12 5G bands"
+      },
+      "display": {
+        "refreshHz": 90,
+        "resolution": "720x1600",
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "peakNits": null
       }
     },
+    "dimensions": {
+      "thicknessMm": 8,
+      "weightGrams": 191,
+      "heightMm": 167.3,
+      "widthMm": 77.3
+    },
+    "visuals": {
+      "frameColor": "#cad9d3",
+      "lenses": 2,
+      "backColor": "#cad9d3",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ]
+    },
+    "priceInr": 10499,
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "category": "phone",
+    "name": "Galaxy A06 5G",
+    "brand": "Samsung",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-5g-light-green-64gb-sm-a066blgdins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "releaseYear": 2025
   },
   {
     "id": "galaxy-a07",
-    "category": "phone",
-    "brand": "Samsung",
     "name": "Galaxy A07",
     "releaseYear": 2025,
     "priceInr": 13499,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 7.6,
-      "weightGrams": 184
+    "specs": {
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "performance": {
+        "storageGb": 64,
+        "chipset": "MediaTek Helio G99",
+        "ramGb": 4,
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim design, 6 OS upgrades"
+      },
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "720x1600",
+        "refreshHz": null,
+        "peakNits": null,
+        "type": "PLS LCD"
+      }
     },
+    "brand": "Samsung",
     "visuals": {
-      "frameColor": "#4a4f59",
+      "lenses": 2,
       "backColor": "#4a4f59",
+      "frameColor": "#4a4f59",
       "screenWallpaperGradient": [
         "#3b82f6",
         "#22d3ee"
-      ],
-      "lenses": 2
+      ]
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Helio G99",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim design, 6 OS upgrades",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
-      }
+    "dimensions": {
+      "weightGrams": 184,
+      "heightMm": 167.4,
+      "widthMm": 77.4,
+      "thicknessMm": 7.6
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a07-black-64gb-sm-a075fzkdins/",
+    "category": "phone",
     "updatedAt": "2026-12-12T16:04:26.661Z"
   },
   {
     "id": "galaxy-a17-5g",
-    "category": "phone",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzklins/",
     "brand": "Samsung",
-    "name": "Galaxy A17 5G",
-    "releaseYear": 2025,
+    "updatedAt": "2026-12-12T16:04:26.661Z",
     "priceInr": 29999,
+    "name": "Galaxy A17 5G",
     "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 77.9,
       "thicknessMm": 7.5,
-      "weightGrams": 192
+      "weightGrams": 192,
+      "widthMm": 77.9,
+      "heightMm": 164.4
     },
     "visuals": {
+      "lenses": 3,
       "frameColor": "#404145",
-      "backColor": "#404145",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
-      "lenses": 3
+      "backColor": "#404145"
     },
+    "category": "phone",
+    "releaseYear": 2025,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": null
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
       },
       "performance": {
-        "chipset": null,
         "ramGb": 6,
         "storageGb": 128,
+        "chipset": null,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+      "display": {
+        "resolution": "1080x2340",
+        "type": "Super AMOLED",
+        "sizeInches": 6.7,
+        "peakNits": null,
+        "refreshHz": 90
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 5MP + 2MP triple camera, Gorilla Glass Victus, Gemini Live",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
+      "battery": {
+        "capacity": "5000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a17-5g-black-128gb-sm-a176bzklins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    }
   },
   {
     "id": "galaxy-a26-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A26 5G",
-    "releaseYear": 2025,
-    "priceInr": 22999,
-    "dimensions": {
-      "heightMm": 164,
-      "widthMm": 77.5,
-      "thicknessMm": 7.7,
-      "weightGrams": 200
-    },
-    "visuals": {
-      "frameColor": "#bce5df",
-      "backColor": "#bce5df",
-      "screenWallpaperGradient": [
-        "#84fab0",
-        "#8fd3f4"
-      ],
-      "lenses": 3
-    },
     "specs": {
       "display": {
+        "peakNits": null,
         "sizeInches": 6.7,
         "type": "Super AMOLED",
         "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
+        "refreshHz": 120
       },
       "performance": {
-        "chipset": "Exynos 1380",
         "ramGb": 6,
+        "chipset": "Exynos 1380",
         "storageGb": 128,
         "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 8MP + 2MP triple camera, 120Hz Super AMOLED",
@@ -6210,77 +6185,121 @@ export const MOCK = [
       "build": {
         "frameMaterial": null,
         "ip": "IP67"
+      },
+      "battery": {
+        "wiredWatts": 25,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
       }
     },
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#bce5df",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "backColor": "#bce5df"
+    },
+    "priceInr": 22999,
+    "releaseYear": 2025,
+    "dimensions": {
+      "heightMm": 164,
+      "weightGrams": 200,
+      "widthMm": 77.5,
+      "thicknessMm": 7.7
+    },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a26-5g-mint-128gb-sm-a266blgmins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "category": "phone",
+    "name": "Galaxy A26 5G",
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-a36-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A36 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 162.9,
-      "widthMm": 78.2,
-      "thicknessMm": 7.4,
-      "weightGrams": 195
-    },
     "visuals": {
-      "frameColor": "#c6cce7",
       "backColor": "#c6cce7",
       "screenWallpaperGradient": [
         "#a18cd1",
         "#fbc2eb"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#c6cce7"
     },
+    "dimensions": {
+      "thicknessMm": 7.4,
+      "widthMm": 78.2,
+      "weightGrams": 195,
+      "heightMm": 162.9
+    },
+    "name": "Galaxy A36 5G",
     "specs": {
       "display": {
         "sizeInches": 6.7,
         "type": "Super AMOLED",
-        "resolution": "1080x2340",
         "refreshHz": 120,
+        "resolution": "1080x2340",
         "peakNits": 1200
       },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.4, Fingerprint",
+        "primaryFeature": "50MP + 8MP + 5MP triple camera, Awesome Intelligence"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP67"
+      },
       "performance": {
-        "chipset": "Snapdragon 6 Gen 3",
+        "benchmarkScore": null,
         "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "chipset": "Snapdragon 6 Gen 3",
+        "storageGb": 128
       },
       "battery": {
         "capacity": "5000 mAh",
         "wiredWatts": 45,
         "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 8MP + 5MP triple camera, Awesome Intelligence",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.4, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP67"
       }
     },
+    "priceInr": null,
+    "category": "phone",
+    "releaseYear": 2025,
+    "brand": "Samsung",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a36-5g-awesome-lavender-128gb-sm-a366elvjins/",
     "updatedAt": "2026-12-12T16:04:26.661Z"
   },
   {
     "id": "galaxy-a56-5g",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A56 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 162.2,
-      "widthMm": 77.5,
-      "thicknessMm": 7.4,
-      "weightGrams": 198
+    "specs": {
+      "display": {
+        "resolution": "1080x2340",
+        "sizeInches": 6.7,
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "type": "Super AMOLED"
+      },
+      "build": {
+        "ip": "IP67",
+        "frameMaterial": "Metal"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 12MP + 5MP triple camera, Awesome Intelligence",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      },
+      "battery": {
+        "wiredWatts": null,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
+      },
+      "performance": {
+        "storageGb": 128,
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": "Exynos 1580"
+      }
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566ezkzins/",
     "visuals": {
       "frameColor": "#53565a",
       "backColor": "#53565a",
@@ -6290,384 +6309,355 @@ export const MOCK = [
       ],
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": "Exynos 1580",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 12MP + 5MP triple camera, Awesome Intelligence",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Metal",
-        "ip": "IP67"
-      }
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "releaseYear": 2025,
+    "name": "Galaxy A56 5G",
+    "dimensions": {
+      "weightGrams": 198,
+      "thicknessMm": 7.4,
+      "widthMm": 77.5,
+      "heightMm": 162.2
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a56-5g-awesome-graphite-128gb-sm-a566ezkzins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "brand": "Samsung",
+    "priceInr": null
   },
   {
     "id": "galaxy-f06-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F06 5G",
-    "releaseYear": 2025,
-    "priceInr": 9499,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 8,
-      "weightGrams": 191
-    },
-    "visuals": {
-      "frameColor": "#7ab7dc",
-      "backColor": "#7ab7dc",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f06-bahama-blue-64gb-sm-e066bzbdins/",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 90,
-        "peakNits": null
-      },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
         "storageGb": 64,
-        "benchmarkScore": null
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6300"
       },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": 25,
+        "capacity": "5000 mAh",
         "wirelessWatts": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, Dimensity 6300 5G",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "resolution": "720x1600",
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "peakNits": null,
+        "refreshHz": 90
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f06-bahama-blue-64gb-sm-e066bzbdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "category": "phone",
+    "dimensions": {
+      "thicknessMm": 8,
+      "weightGrams": 191,
+      "heightMm": 167.4,
+      "widthMm": 77.4
+    },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2,
+      "backColor": "#7ab7dc",
+      "frameColor": "#7ab7dc"
+    },
+    "priceInr": 9499,
+    "releaseYear": 2025,
+    "name": "Galaxy F06 5G",
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-f07",
     "category": "phone",
-    "brand": "Samsung",
+    "visuals": {
+      "backColor": "#304e53",
+      "frameColor": "#304e53",
+      "lenses": 2,
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ]
+    },
     "name": "Galaxy F07",
-    "releaseYear": 2025,
-    "priceInr": null,
+    "specs": {
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "display": {
+        "peakNits": null,
+        "refreshHz": null,
+        "sizeInches": 6.7,
+        "type": "PLS LCD",
+        "resolution": "720x1600"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim, Helio G99"
+      },
+      "performance": {
+        "storageGb": 64,
+        "chipset": "MediaTek Helio G99",
+        "benchmarkScore": null,
+        "ramGb": 4
+      },
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      }
+    },
     "dimensions": {
       "heightMm": 167.4,
       "widthMm": 77.4,
       "thicknessMm": 7.6,
       "weightGrams": 184
     },
-    "visuals": {
-      "frameColor": "#304e53",
-      "backColor": "#304e53",
-      "screenWallpaperGradient": [
-        "#84fab0",
-        "#8fd3f4"
-      ],
-      "lenses": 2
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Helio G99",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim, Helio G99",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
-      }
-    },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "brand": "Samsung",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f07-green-64gb-sm-e075fzgdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "priceInr": null,
+    "releaseYear": 2025
   },
   {
     "id": "galaxy-f16-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F16 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
     "dimensions": {
       "heightMm": 164.4,
+      "weightGrams": 191,
       "widthMm": 77.9,
-      "thicknessMm": 7.9,
-      "weightGrams": 191
+      "thicknessMm": 7.9
     },
-    "visuals": {
-      "frameColor": "#006ebc",
-      "backColor": "#006ebc",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
+    "category": "phone",
+    "releaseYear": 2025,
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f16-5g-blue-128gb-sm-e166pzbdins/",
     "specs": {
       "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
         "refreshHz": 90,
-        "peakNits": null
+        "resolution": "1080x2340",
+        "sizeInches": 6.7,
+        "peakNits": null,
+        "type": "Super AMOLED"
       },
       "performance": {
-        "chipset": null,
-        "ramGb": 4,
+        "benchmarkScore": null,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "ramGb": 4,
+        "chipset": null
       },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f16-5g-blue-128gb-sm-e166pzbdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "visuals": {
+      "backColor": "#006ebc",
+      "lenses": 3,
+      "frameColor": "#006ebc",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ]
+    },
+    "name": "Galaxy F16 5G",
+    "priceInr": null
   },
   {
     "id": "galaxy-f17-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F17 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 77.9,
-      "thicknessMm": 7.5,
-      "weightGrams": 192
+    "specs": {
+      "performance": {
+        "ramGb": 4,
+        "chipset": "Exynos 1330",
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "wiredWatts": 25,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus"
+      },
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
+      "display": {
+        "refreshHz": 90,
+        "peakNits": 1100,
+        "sizeInches": 6.7,
+        "resolution": "1080x2340",
+        "type": "Super AMOLED"
+      }
     },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "priceInr": null,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f17-5g-black-128gb-sm-e176bzkains/",
+    "releaseYear": 2025,
     "visuals": {
-      "frameColor": "#404145",
       "backColor": "#404145",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
+      "frameColor": "#404145",
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": 1100
-      },
-      "performance": {
-        "chipset": "Exynos 1330",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
-      }
+    "category": "phone",
+    "name": "Galaxy F17 5G",
+    "dimensions": {
+      "thicknessMm": 7.5,
+      "weightGrams": 192,
+      "heightMm": 164.4,
+      "widthMm": 77.9
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f17-5g-black-128gb-sm-e176bzkains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-f36-5g",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F36 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, Circle to Search, 120Hz Super AMOLED"
+      },
+      "battery": {
+        "wiredWatts": 25,
+        "capacity": "5000 mAh",
+        "wirelessWatts": null
+      },
+      "display": {
+        "peakNits": null,
+        "refreshHz": 120,
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "1080x2340"
+      },
+      "performance": {
+        "chipset": null,
+        "benchmarkScore": null,
+        "storageGb": 128,
+        "ramGb": 6
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      }
+    },
     "dimensions": {
       "heightMm": 164.4,
       "widthMm": 77.9,
       "thicknessMm": 7.7,
       "weightGrams": 197
     },
+    "releaseYear": 2025,
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "name": "Galaxy F36 5G",
     "visuals": {
-      "frameColor": "#d85f67",
-      "backColor": "#d85f67",
       "screenWallpaperGradient": [
         "#ff758c",
         "#ff7eb3"
       ],
+      "frameColor": "#d85f67",
+      "backColor": "#d85f67",
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 8MP + 2MP triple camera, Circle to Search, 120Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
+    "brand": "Samsung",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f36-5g-coral-red-128gb-sm-e366bzrbins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "priceInr": null
   },
   {
     "id": "galaxy-f56-5g",
+    "specs": {
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 45,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "resolution": "1080x2340",
+        "sizeInches": 6.7,
+        "type": "Super AMOLED Plus",
+        "refreshHz": 120,
+        "peakNits": 1200
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, 7.2mm slim, glass back"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f56-5g-green-128gb-sm-e566bzgains/",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F56 5G",
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "visuals": {
+      "frameColor": "#1c6c78",
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "backColor": "#1c6c78"
+    },
     "releaseYear": 2025,
     "priceInr": 25999,
+    "name": "Galaxy F56 5G",
+    "brand": "Samsung",
     "dimensions": {
       "heightMm": 162,
       "widthMm": 77.3,
       "thicknessMm": 7.2,
       "weightGrams": 180
-    },
-    "visuals": {
-      "frameColor": "#1c6c78",
-      "backColor": "#1c6c78",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED Plus",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 8MP + 2MP triple camera, 7.2mm slim, glass back",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f56-5g-green-128gb-sm-e566bzgains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    }
   },
   {
     "id": "galaxy-m06-5g",
-    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.662Z",
     "brand": "Samsung",
-    "name": "Galaxy M06 5G",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-blazing-black-64gb-sm-m066bzkdins/",
     "releaseYear": 2025,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
       "thicknessMm": 8,
-      "weightGrams": 191
+      "weightGrams": 191,
+      "heightMm": 167.4,
+      "widthMm": 77.4
     },
-    "visuals": {
-      "frameColor": "#3d3f49",
-      "backColor": "#3d3f49",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 2
-    },
+    "priceInr": null,
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": 90,
-        "peakNits": null
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 25,
+        "capacity": "5000 mAh"
       },
       "performance": {
         "chipset": "MediaTek Dimensity 6300",
@@ -6675,423 +6665,420 @@ export const MOCK = [
         "storageGb": 64,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, Dimensity 6300 5G",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, Dimensity 6300 5G"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "display": {
+        "type": "PLS LCD",
+        "resolution": "720x1600",
+        "sizeInches": 6.7,
+        "peakNits": null,
+        "refreshHz": 90
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m06-5g-blazing-black-64gb-sm-m066bzkdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "name": "Galaxy M06 5G",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#3d3f49",
+      "frameColor": "#3d3f49",
+      "lenses": 2
+    }
   },
   {
     "id": "galaxy-m07",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M07",
     "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 167.4,
-      "widthMm": 77.4,
-      "thicknessMm": 7.6,
-      "weightGrams": 184
-    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/",
     "visuals": {
-      "frameColor": "#211e16",
       "backColor": "#211e16",
+      "frameColor": "#211e16",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#3b82f6",
         "#22d3ee"
-      ],
-      "lenses": 2
+      ]
     },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "dimensions": {
+      "weightGrams": 184,
+      "widthMm": 77.4,
+      "thicknessMm": 7.6,
+      "heightMm": 167.4
+    },
+    "brand": "Samsung",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP54"
       },
       "performance": {
-        "chipset": "MediaTek Helio G99",
         "ramGb": 4,
+        "benchmarkScore": null,
         "storageGb": 64,
-        "benchmarkScore": null
+        "chipset": "MediaTek Helio G99"
       },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+      "display": {
+        "refreshHz": null,
+        "peakNits": null,
+        "type": "PLS LCD",
+        "sizeInches": 6.7,
+        "resolution": "720x1600"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, 7.6mm slim, Helio G99",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m07-black-64gb-sm-m075fzkdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "name": "Galaxy M07",
+    "priceInr": null
   },
   {
     "id": "galaxy-m16-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M16 5G",
-    "releaseYear": 2025,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 77.9,
-      "thicknessMm": 7.9,
-      "weightGrams": 191
-    },
-    "visuals": {
-      "frameColor": "#484754",
-      "backColor": "#484754",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ],
-      "lenses": 3
-    },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "releaseYear": 2025,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m16-5g-black-128gb-sm-m166pzkdins/",
+    "name": "Galaxy M16 5G",
     "specs": {
       "display": {
+        "resolution": "1080x2340",
         "sizeInches": 6.7,
         "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": null
+        "peakNits": null,
+        "refreshHz": 90
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 6300",
-        "ramGb": 4,
+        "benchmarkScore": null,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "chipset": "MediaTek Dimensity 6300",
+        "ramGb": 4
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "5000 mAh"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m16-5g-black-128gb-sm-m166pzkdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "dimensions": {
+      "heightMm": 164.4,
+      "thicknessMm": 7.9,
+      "widthMm": 77.9,
+      "weightGrams": 191
+    },
+    "brand": "Samsung",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "backColor": "#484754",
+      "frameColor": "#484754",
+      "lenses": 3
+    },
+    "category": "phone"
   },
   {
     "id": "galaxy-m17-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M17 5G",
-    "releaseYear": 2025,
-    "priceInr": 22999,
     "dimensions": {
+      "weightGrams": 192,
       "heightMm": 164.4,
       "widthMm": 77.9,
-      "thicknessMm": 7.5,
-      "weightGrams": 192
+      "thicknessMm": 7.5
     },
     "visuals": {
       "frameColor": "#c9c9c8",
+      "lenses": 3,
       "backColor": "#c9c9c8",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
-      ],
-      "lenses": 3
+      ]
     },
+    "name": "Galaxy M17 5G",
     "specs": {
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
       "display": {
-        "sizeInches": 6.7,
         "type": "Super AMOLED",
         "resolution": "1080x2340",
+        "sizeInches": 6.7,
         "refreshHz": 90,
         "peakNits": null
       },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus"
+      },
       "performance": {
+        "benchmarkScore": null,
         "chipset": "Exynos 1330",
         "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "storageGb": 128
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 7.5mm slim, Gorilla Glass Victus",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
+        "wirelessWatts": null,
+        "wiredWatts": 25
       }
     },
+    "priceInr": 22999,
+    "category": "phone",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m17-5g-moonlight-silver-128gb-sm-m176bzsains/",
+    "brand": "Samsung",
+    "releaseYear": 2025,
     "updatedAt": "2026-12-12T16:04:26.662Z"
   },
   {
     "id": "galaxy-m36-5g",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M36 5G",
-    "releaseYear": 2025,
-    "priceInr": 16499,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 77.9,
-      "thicknessMm": 7.7,
-      "weightGrams": 197
-    },
+    "updatedAt": "2026-12-12T16:04:26.662Z",
     "visuals": {
-      "frameColor": "#749d8c",
-      "backColor": "#749d8c",
       "screenWallpaperGradient": [
         "#84fab0",
         "#8fd3f4"
       ],
+      "backColor": "#749d8c",
+      "frameColor": "#749d8c",
       "lenses": 3
     },
+    "dimensions": {
+      "weightGrams": 197,
+      "heightMm": 164.4,
+      "thicknessMm": 7.7,
+      "widthMm": 77.9
+    },
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m36-5g-serene-green-128gb-sm-m366blgbins/",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "5000 mAh",
         "wiredWatts": 25,
         "wirelessWatts": null
       },
+      "performance": {
+        "ramGb": 6,
+        "benchmarkScore": null,
+        "chipset": null,
+        "storageGb": 128
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP OIS triple camera, Circle to Search, Gemini Live",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "refreshHz": 120,
+        "peakNits": null,
+        "type": "Super AMOLED",
+        "sizeInches": 6.7,
+        "resolution": "1080x2340"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m36-5g-serene-green-128gb-sm-m366blgbins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "releaseYear": 2025,
+    "priceInr": 16499,
+    "name": "Galaxy M36 5G"
   },
   {
     "id": "galaxy-m56-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M56 5G",
-    "releaseYear": 2025,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 162,
-      "widthMm": 77.3,
-      "thicknessMm": 7.2,
-      "weightGrams": 180
-    },
     "visuals": {
-      "frameColor": "#cad9d3",
       "backColor": "#cad9d3",
       "screenWallpaperGradient": [
         "#43e97b",
         "#38f9d7"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#cad9d3"
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-light-green-128gb-sm-m566blgains/",
+    "brand": "Samsung",
+    "priceInr": null,
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "dimensions": {
+      "widthMm": 77.3,
+      "thicknessMm": 7.2,
+      "heightMm": 162,
+      "weightGrams": 180
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED Plus",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 1200
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "5000 mAh",
         "wiredWatts": 45,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 7.2mm slim, Gorilla Glass Victus+",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": null,
+        "ramGb": 8,
+        "storageGb": 128
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "display": {
+        "sizeInches": 6.7,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1200,
+        "type": "Super AMOLED Plus"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP OIS triple camera, 7.2mm slim, Gorilla Glass Victus+",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m-light-green-128gb-sm-m566blgains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "name": "Galaxy M56 5G",
+    "category": "phone",
+    "releaseYear": 2025
   },
   {
     "id": "galaxy-s25",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "lenses": 3,
+      "frameColor": "#1f305e",
+      "backColor": "#1f305e"
+    },
     "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy S25",
     "releaseYear": 2025,
-    "priceInr": 80999,
+    "specs": {
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, NFC, Fingerprint"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "sizeInches": 6.2,
+        "peakNits": 2600,
+        "resolution": "2340x1080",
+        "refreshHz": 120
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": null,
+        "capacity": "4000 mAh"
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      },
+      "performance": {
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "ramGb": 12
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
+    "name": "Galaxy S25",
     "dimensions": {
       "heightMm": 146.9,
       "widthMm": 70.5,
       "thicknessMm": 7.2,
       "weightGrams": 162
     },
-    "visuals": {
-      "frameColor": "#1f305e",
-      "backColor": "#1f305e",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.2,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Elite for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
+    "priceInr": 80999,
     "updatedAt": "2026-12-12T16:04:26.659Z"
   },
   {
     "id": "galaxy-s25-edge",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S25 Edge",
-    "releaseYear": 2025,
-    "priceInr": 109999,
-    "dimensions": {
-      "heightMm": 158.2,
-      "widthMm": 75.6,
-      "thicknessMm": 5.8,
-      "weightGrams": 163
-    },
     "visuals": {
-      "frameColor": "#c3c7cc",
       "backColor": "#c3c7cc",
+      "frameColor": "#c3c7cc",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
       "lenses": 2
     },
+    "category": "phone",
+    "brand": "Samsung",
+    "releaseYear": 2025,
+    "name": "Galaxy S25 Edge",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "dimensions": {
+      "thicknessMm": 5.8,
+      "weightGrams": 163,
+      "widthMm": 75.6,
+      "heightMm": 158.2
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25-edge/specs/",
+    "priceInr": 109999,
     "specs": {
       "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
         "refreshHz": 120,
+        "sizeInches": 6.7,
+        "resolution": "3120x1440",
+        "type": "Dynamic AMOLED 2X",
         "peakNits": null
       },
-      "performance": {
-        "chipset": "Snapdragon 8 Elite for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "3900 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+      "build": {
+        "frameMaterial": "Titanium",
+        "ip": "IP68"
       },
       "connectivityAndExtras": {
         "primaryFeature": "200MP + 12MP dual camera, 5.8mm slim titanium design",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Titanium",
-        "ip": "IP68"
+      "performance": {
+        "storageGb": 256,
+        "ramGb": 12,
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 8 Elite for Galaxy"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "3900 mAh",
+        "wiredWatts": null
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25-edge/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    }
   },
   {
     "id": "galaxy-s25-fe",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S25 FE",
     "releaseYear": 2025,
-    "priceInr": 59999,
-    "dimensions": {
-      "heightMm": 161.3,
-      "widthMm": 76.6,
-      "thicknessMm": 7.4,
-      "weightGrams": 190
-    },
-    "visuals": {
-      "frameColor": "#202226",
-      "backColor": "#202226",
-      "screenWallpaperGradient": [
-        "#3b82f6",
-        "#22d3ee"
-      ],
-      "lenses": 3
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
+      "battery": {
+        "wirelessWatts": 15,
+        "wiredWatts": 45,
+        "capacity": "4900 mAh"
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint",
+        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI"
       },
       "performance": {
         "chipset": "Exynos 2400",
@@ -7099,116 +7086,124 @@ export const MOCK = [
         "storageGb": 128,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "4900 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": 15
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 12MP + 8MP triple camera, 12MP front, Galaxy AI",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": null,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "sizeInches": 6.7
       }
     },
+    "priceInr": 59999,
+    "visuals": {
+      "lenses": 3,
+      "backColor": "#202226",
+      "frameColor": "#202226",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ]
+    },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s/galaxy-s25-fe-jetblack-128gb-sm-s731bzkbins/",
+    "category": "phone",
+    "name": "Galaxy S25 FE",
+    "brand": "Samsung",
+    "dimensions": {
+      "widthMm": 76.6,
+      "thicknessMm": 7.4,
+      "heightMm": 161.3,
+      "weightGrams": 190
+    },
     "updatedAt": "2026-12-12T16:04:26.660Z"
   },
   {
     "id": "galaxy-s25-ultra",
-    "name": "Galaxy S25 Ultra",
+    "releaseYear": 2025,
+    "brand": "Samsung",
     "dimensions": {
       "widthMm": 77.6,
-      "weightGrams": 218,
       "thicknessMm": 8.2,
-      "heightMm": 162.8
+      "heightMm": 162.8,
+      "weightGrams": 218
     },
-    "priceInr": 129999,
-    "brand": "Samsung",
     "category": "phone",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "visuals": {
-      "backColor": "#6b7280",
-      "lenses": 3,
-      "frameColor": "#8f939a",
-      "screenWallpaperGradient": [
-        "#2563eb",
-        "#06b6d4"
-      ]
-    },
     "specs": {
-      "display": {
-        "type": "Dynamic AMOLED 2X",
-        "sizeInches": 6.9,
-        "resolution": "3120x1440",
-        "peakNits": 2600,
-        "refreshHz": 120
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "200MP quad camera + 50MP periscope, S Pen",
-        "portsOrSensors": "USB-C, Wi-Fi 7, Ultrasonic fingerprint"
-      },
       "build": {
-        "ip": "IP68",
-        "frameMaterial": "Titanium"
-      },
-      "performance": {
-        "benchmarkScore": null,
-        "storageGb": 256,
-        "chipset": "Snapdragon 8 Elite for Galaxy",
-        "ramGb": 12
+        "frameMaterial": "Titanium",
+        "ip": "IP68"
       },
       "battery": {
         "capacity": "5000 mAh",
         "wirelessWatts": 15,
         "wiredWatts": 45
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "sizeInches": 6.9,
+        "peakNits": 2600,
+        "refreshHz": 120
+      },
+      "performance": {
+        "ramGb": 12,
+        "chipset": "Snapdragon 8 Elite for Galaxy",
+        "benchmarkScore": null,
+        "storageGb": 256
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "200MP quad camera + 50MP periscope, S Pen",
+        "portsOrSensors": "USB-C, Wi-Fi 7, Ultrasonic fingerprint"
       }
     },
-    "releaseYear": 2025,
-    "sourceUrl": "https://www.samsung.com/in/smartphones/"
+    "name": "Galaxy S25 Ultra",
+    "priceInr": 129999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "visuals": {
+      "backColor": "#6b7280",
+      "screenWallpaperGradient": [
+        "#2563eb",
+        "#06b6d4"
+      ],
+      "frameColor": "#8f939a",
+      "lenses": 3
+    },
+    "updatedAt": "2026-12-09T15:43:33.184Z"
   },
   {
     "id": "galaxy-s25-plus",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
     "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy S25+",
-    "releaseYear": 2025,
-    "priceInr": 99999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
     "dimensions": {
-      "heightMm": 158.4,
-      "widthMm": 75.8,
+      "weightGrams": 190,
       "thicknessMm": 7.3,
-      "weightGrams": 190
+      "widthMm": 75.8,
+      "heightMm": 158.4
     },
+    "name": "Galaxy S25+",
     "visuals": {
       "frameColor": "#a8c1d8",
       "backColor": "#a8c1d8",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
-      ],
-      "lenses": 3
+      ]
     },
+    "releaseYear": 2025,
+    "priceInr": 99999,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
       "performance": {
         "chipset": "Snapdragon 8 Elite for Galaxy",
-        "ramGb": 12,
         "storageGb": 256,
+        "ramGb": 12,
         "benchmarkScore": null
       },
       "battery": {
-        "capacity": "4900 mAh",
+        "wirelessWatts": null,
         "wiredWatts": null,
-        "wirelessWatts": null
+        "capacity": "4900 mAh"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
@@ -7217,258 +7212,252 @@ export const MOCK = [
       "build": {
         "frameMaterial": "Armor Aluminum",
         "ip": "IP68"
+      },
+      "display": {
+        "peakNits": 2600,
+        "resolution": "3120x1440",
+        "refreshHz": 120,
+        "type": "Dynamic AMOLED 2X",
+        "sizeInches": 6.7
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    }
   },
   {
     "id": "galaxy-z-flip7",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Flip7",
-    "releaseYear": 2025,
-    "priceInr": 109999,
-    "dimensions": {
-      "heightMm": 166.7,
-      "widthMm": 75.2,
-      "thicknessMm": 6.5,
-      "weightGrams": 188
+    "specs": {
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": "4300 mAh"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "chipset": null,
+        "ramGb": 12
+      },
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "6.9-inch foldable AMOLED + 4.1-inch FlexWindow, 50MP dual camera"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2520x1080",
+        "peakNits": 2600,
+        "refreshHz": 120,
+        "sizeInches": 6.9
+      }
     },
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "category": "phone",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7/specs/",
     "visuals": {
-      "frameColor": "#3c5b8a",
-      "backColor": "#3c5b8a",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 2
+      "backColor": "#3c5b8a",
+      "lenses": 2,
+      "frameColor": "#3c5b8a"
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.9,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2520x1080",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4300 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "6.9-inch foldable AMOLED + 4.1-inch FlexWindow, 50MP dual camera",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": null
-      }
+    "dimensions": {
+      "weightGrams": 188,
+      "thicknessMm": 6.5,
+      "heightMm": 166.7,
+      "widthMm": 75.2
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "priceInr": 109999,
+    "name": "Galaxy Z Flip7",
+    "releaseYear": 2025,
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-z-flip7-fe",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Flip7 FE",
-    "releaseYear": 2025,
-    "priceInr": null,
     "dimensions": {
-      "heightMm": 165.1,
+      "weightGrams": 187,
       "widthMm": 71.9,
       "thicknessMm": 6.9,
-      "weightGrams": 187
+      "heightMm": 165.1
     },
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7-fe/specs/",
+    "category": "phone",
     "visuals": {
+      "lenses": 2,
       "frameColor": "#212721",
-      "backColor": "#212721",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
-      "lenses": 2
+      "backColor": "#212721"
     },
+    "name": "Galaxy Z Flip7 FE",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "priceInr": null,
+    "releaseYear": 2025,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2640x1080",
-        "refreshHz": 120,
-        "peakNits": 2600
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "4000 mAh",
+        "wiredWatts": null
       },
       "performance": {
-        "chipset": null,
         "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "benchmarkScore": null,
+        "chipset": null,
+        "storageGb": 128
       },
       "connectivityAndExtras": {
-        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint"
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 2600,
+        "refreshHz": 120,
+        "sizeInches": 6.7,
+        "resolution": "2640x1080"
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip7-fe/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    }
   },
   {
     "id": "galaxy-z-fold7",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Fold7",
-    "releaseYear": 2025,
-    "priceInr": 174999,
     "dimensions": {
       "heightMm": 158.4,
-      "widthMm": 143.2,
       "thicknessMm": 4.2,
+      "widthMm": 143.2,
       "weightGrams": 215
     },
+    "brand": "Samsung",
     "visuals": {
       "frameColor": "#3c5b8a",
-      "backColor": "#3c5b8a",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#2563eb",
         "#06b6d4"
       ],
-      "lenses": 3
+      "backColor": "#3c5b8a"
     },
+    "priceInr": 174999,
+    "name": "Galaxy Z Fold7",
+    "releaseYear": 2025,
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "category": "phone",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold7/specs/",
     "specs": {
       "display": {
+        "peakNits": 2600,
         "sizeInches": 8,
-        "type": "Dynamic AMOLED 2X",
         "resolution": "2184x1968",
-        "refreshHz": 120,
-        "peakNits": 2600
+        "type": "Dynamic AMOLED 2X",
+        "refreshHz": 120
       },
       "performance": {
-        "chipset": "Snapdragon 8 Elite for Galaxy",
         "ramGb": 12,
+        "chipset": "Snapdragon 8 Elite for Galaxy",
         "storageGb": 256,
         "benchmarkScore": null
       },
       "battery": {
-        "capacity": "4400 mAh",
         "wiredWatts": null,
+        "capacity": "4400 mAh",
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
-        "primaryFeature": "8.0-inch foldable AMOLED, 200MP triple camera, 4.2mm slim fold",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint"
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, Bluetooth v5.4, NFC, Fingerprint",
+        "primaryFeature": "8.0-inch foldable AMOLED, 200MP triple camera, 4.2mm slim fold"
       },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": null
+        "ip": null,
+        "frameMaterial": "Armor Aluminum"
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold7/specs/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    }
   },
   {
     "id": "galaxy-a06",
     "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A06",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 167.3,
-      "widthMm": 77.3,
-      "thicknessMm": 8,
-      "weightGrams": 189
+    "specs": {
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "battery": {
+        "wiredWatts": 25,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "display": {
+        "peakNits": null,
+        "refreshHz": null,
+        "type": "PLS LCD",
+        "sizeInches": 6.7,
+        "resolution": "720x1600"
+      },
+      "performance": {
+        "storageGb": 64,
+        "chipset": null,
+        "ramGb": 4,
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 2MP dual camera, 5000mAh battery"
+      }
     },
     "visuals": {
-      "frameColor": "#d5e0ea",
       "backColor": "#d5e0ea",
+      "lenses": 2,
       "screenWallpaperGradient": [
         "#84fab0",
         "#8fd3f4"
       ],
-      "lenses": 2
+      "frameColor": "#d5e0ea"
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, 5000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
+    "releaseYear": 2024,
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "dimensions": {
+      "weightGrams": 189,
+      "thicknessMm": 8,
+      "widthMm": 77.3,
+      "heightMm": 167.3
     },
+    "name": "Galaxy A06",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a06-light-blue-64gb-sm-a065flbdins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "priceInr": null,
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-a16-5g",
+    "dimensions": {
+      "thicknessMm": 7.9,
+      "heightMm": 164.4,
+      "weightGrams": 192,
+      "widthMm": 77.9
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166pzkbins/",
     "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy A16 5G",
-    "releaseYear": 2024,
+    "updatedAt": "2026-12-12T16:04:26.660Z",
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 164.4,
-      "widthMm": 77.9,
-      "thicknessMm": 7.9,
-      "weightGrams": 192
-    },
-    "visuals": {
-      "frameColor": "#444e5a",
-      "backColor": "#444e5a",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 3
-    },
     "specs": {
+      "build": {
+        "ip": "IP54",
+        "frameMaterial": null
+      },
       "display": {
+        "resolution": "1080x2340",
         "sizeInches": 6.7,
         "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 6,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "peakNits": null,
+        "refreshHz": 90
       },
       "battery": {
         "capacity": "5000 mAh",
@@ -7479,497 +7468,513 @@ export const MOCK = [
         "primaryFeature": "50MP + 5MP + 2MP triple camera, 6 OS upgrades",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP54"
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": null,
+        "ramGb": 6,
+        "storageGb": 128
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a16-5g-blue-black-128gb-sm-a166pzkbins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "visuals": {
+      "lenses": 3,
+      "backColor": "#444e5a",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "frameColor": "#444e5a"
+    },
+    "releaseYear": 2024,
+    "name": "Galaxy A16 5G"
   },
   {
     "id": "galaxy-a35-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A35 5G",
-    "releaseYear": 2024,
-    "priceInr": 27999,
     "dimensions": {
       "heightMm": 161.7,
-      "widthMm": 78,
       "thicknessMm": 8.2,
+      "widthMm": 78,
       "weightGrams": 209
     },
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP OIS triple camera, 120Hz Super AMOLED"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "wiredWatts": 25,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "ip": "IP67",
+        "frameMaterial": "Metal"
+      },
+      "performance": {
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": "Exynos 1380",
+        "storageGb": 128
+      },
+      "display": {
+        "peakNits": 1000,
+        "sizeInches": 6.6,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "type": "Super AMOLED"
+      }
+    },
+    "priceInr": 27999,
+    "releaseYear": 2024,
     "visuals": {
-      "frameColor": "#3e424b",
-      "backColor": "#3e424b",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
-    },
-    "specs": {
-      "display": {
-        "sizeInches": 6.6,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "Exynos 1380",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 120Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Metal",
-        "ip": "IP67"
-      }
+      "frameColor": "#3e424b",
+      "lenses": 3,
+      "backColor": "#3e424b"
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a35-5g-awesome-navy-128gb-sm-a356ezkjins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "name": "Galaxy A35 5G",
+    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "brand": "Samsung"
   },
   {
     "id": "galaxy-a55-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A55 5G",
     "releaseYear": 2024,
-    "priceInr": 36999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a55-5g-awesome-navy-128gb-sm-a556ezkzins/",
+    "brand": "Samsung",
+    "category": "phone",
     "dimensions": {
       "heightMm": 161.1,
       "widthMm": 77.4,
       "thicknessMm": 8.2,
       "weightGrams": 213
     },
+    "updatedAt": "2026-12-12T16:04:26.660Z",
     "visuals": {
-      "frameColor": "#3e424b",
-      "backColor": "#3e424b",
+      "lenses": 3,
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
-      "lenses": 3
+      "frameColor": "#3e424b",
+      "backColor": "#3e424b"
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.6,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "Exynos 1480",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "5000 mAh",
         "wiredWatts": 25,
         "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 32MP front, Knox Vault",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
       },
       "build": {
         "frameMaterial": "Aluminum",
         "ip": "IP67"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP OIS triple camera, 32MP front, Knox Vault"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "storageGb": 128,
+        "chipset": "Exynos 1480"
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "sizeInches": 6.6,
+        "resolution": "1080x2340",
+        "refreshHz": 120,
+        "peakNits": 1000
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a55-5g-awesome-navy-128gb-sm-a556ezkzins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "name": "Galaxy A55 5G",
+    "priceInr": 36999
   },
   {
     "id": "galaxy-f05",
-    "category": "phone",
-    "brand": "Samsung",
     "name": "Galaxy F05",
-    "releaseYear": 2024,
-    "priceInr": 7999,
     "dimensions": {
-      "heightMm": 168.8,
-      "widthMm": 78.2,
       "thicknessMm": 8.8,
-      "weightGrams": 195
+      "heightMm": 168.8,
+      "weightGrams": 195,
+      "widthMm": 78.2
     },
-    "visuals": {
-      "frameColor": "#3a5081",
-      "backColor": "#3a5081",
-      "screenWallpaperGradient": [
-        "#3b82f6",
-        "#22d3ee"
-      ],
-      "lenses": 2
-    },
+    "priceInr": 7999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f05-blue-64gb-sm-e055fdbdins/",
     "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3",
+        "primaryFeature": "50MP + 2MP dual camera, leather pattern finish"
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 64,
+        "ramGb": 4,
+        "chipset": "MediaTek Helio G85"
+      },
       "display": {
-        "sizeInches": 6.7,
         "type": "PLS LCD",
         "resolution": "720x1600",
         "refreshHz": null,
+        "sizeInches": 6.7,
         "peakNits": null
       },
-      "performance": {
-        "chipset": "MediaTek Helio G85",
-        "ramGb": 4,
-        "storageGb": 64,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
+        "wirelessWatts": null,
         "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 2MP dual camera, leather pattern finish",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3"
+        "capacity": "5000 mAh"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f05-blue-64gb-sm-e055fdbdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "brand": "Samsung",
+    "visuals": {
+      "frameColor": "#3a5081",
+      "screenWallpaperGradient": [
+        "#3b82f6",
+        "#22d3ee"
+      ],
+      "lenses": 2,
+      "backColor": "#3a5081"
+    },
+    "category": "phone",
+    "releaseYear": 2024
   },
   {
     "id": "galaxy-f15-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F15 5G",
-    "releaseYear": 2024,
-    "priceInr": 11999,
-    "dimensions": {
-      "heightMm": 160.1,
-      "widthMm": 76.8,
-      "thicknessMm": 9.3,
-      "weightGrams": 217
+    "specs": {
+      "battery": {
+        "wiredWatts": null,
+        "capacity": "6000 mAh",
+        "wirelessWatts": null
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "resolution": "1080x2340",
+        "sizeInches": 6.5,
+        "refreshHz": 90,
+        "type": "Super AMOLED",
+        "peakNits": null
+      },
+      "performance": {
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Dimensity 6100+",
+        "storageGb": 128
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery"
+      }
     },
+    "priceInr": 11999,
+    "releaseYear": 2024,
     "visuals": {
+      "lenses": 3,
       "frameColor": "#211e16",
       "backColor": "#211e16",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
-      ],
-      "lenses": 3
+      ]
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.5,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "MediaTek Dimensity 6100+",
-        "ramGb": 4,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "6000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
+    "dimensions": {
+      "widthMm": 76.8,
+      "thicknessMm": 9.3,
+      "heightMm": 160.1,
+      "weightGrams": 217
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f15-5g-black-128gb-sm-e156bzkdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "brand": "Samsung",
+    "name": "Galaxy F15 5G"
   },
   {
     "id": "galaxy-f55-5g",
-    "category": "phone",
-    "brand": "Samsung",
     "name": "Galaxy F55 5G",
+    "brand": "Samsung",
     "releaseYear": 2024,
+    "updatedAt": "2026-12-12T16:04:26.662Z",
     "priceInr": 26999,
     "dimensions": {
-      "heightMm": 163.9,
+      "weightGrams": 180,
       "widthMm": 76.5,
       "thicknessMm": 7.8,
-      "weightGrams": 180
+      "heightMm": 163.9
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f55-raisin-black-128gb-sm-e556bzkains/",
     "visuals": {
+      "lenses": 3,
       "frameColor": "#000000",
-      "backColor": "#000000",
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "backColor": "#000000"
     },
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED Plus",
-        "resolution": "1080x2400",
-        "refreshHz": 120,
-        "peakNits": null
-      },
       "performance": {
-        "chipset": "Snapdragon 7 Gen 1",
+        "benchmarkScore": null,
         "ramGb": 8,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 50MP front, Vegan Leather design",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+        "chipset": "Snapdragon 7 Gen 1"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5000 mAh",
+        "wiredWatts": 45
+      },
+      "display": {
+        "type": "Super AMOLED Plus",
+        "refreshHz": 120,
+        "peakNits": null,
+        "sizeInches": 6.7,
+        "resolution": "1080x2400"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint",
+        "primaryFeature": "50MP OIS triple camera, 50MP front, Vegan Leather design"
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f55-raisin-black-128gb-sm-e556bzkains/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    }
   },
   {
     "id": "galaxy-m05",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M05",
-    "releaseYear": 2024,
     "priceInr": null,
-    "dimensions": {
-      "heightMm": 168.8,
-      "widthMm": 78.2,
-      "thicknessMm": 8.8,
-      "weightGrams": 195
-    },
-    "visuals": {
-      "frameColor": "#a5dfd3",
-      "backColor": "#a5dfd3",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 2
-    },
+    "brand": "Samsung",
+    "updatedAt": "2026-12-12T16:04:26.662Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "PLS LCD",
-        "resolution": "720x1600",
-        "refreshHz": null,
-        "peakNits": null
+      "battery": {
+        "wiredWatts": 25,
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
       },
       "performance": {
-        "chipset": "MediaTek Helio G85",
-        "ramGb": 4,
         "storageGb": 64,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
+        "ramGb": 4,
+        "benchmarkScore": null,
+        "chipset": "MediaTek Helio G85"
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 2MP dual camera, 5000mAh battery",
         "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3"
       },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+      "display": {
+        "peakNits": null,
+        "refreshHz": null,
+        "type": "PLS LCD",
+        "sizeInches": 6.7,
+        "resolution": "720x1600"
       }
     },
+    "releaseYear": 2024,
+    "name": "Galaxy M05",
+    "visuals": {
+      "backColor": "#a5dfd3",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 2,
+      "frameColor": "#a5dfd3"
+    },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m05-light-blue-64gb-sm-m055flgdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "dimensions": {
+      "heightMm": 168.8,
+      "widthMm": 78.2,
+      "weightGrams": 195,
+      "thicknessMm": 8.8
+    },
+    "category": "phone"
   },
   {
     "id": "galaxy-m15-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M15 5G",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 160.1,
-      "widthMm": 76.8,
-      "thicknessMm": 9.3,
-      "weightGrams": 217
-    },
     "visuals": {
-      "frameColor": "#3a414a",
-      "backColor": "#3a414a",
       "screenWallpaperGradient": [
         "#3b82f6",
         "#22d3ee"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#3a414a",
+      "backColor": "#3a414a"
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m15-5g-dark-blue-128gb-sm-m156bdbhinu/",
+    "name": "Galaxy M15 5G",
+    "category": "phone",
     "specs": {
-      "display": {
-        "sizeInches": 6.5,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": 800
-      },
       "performance": {
-        "chipset": "MediaTek Dimensity 6100+",
         "ramGb": 8,
+        "chipset": "MediaTek Dimensity 6100+",
         "storageGb": 128,
         "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
       },
       "battery": {
         "capacity": "6000 mAh",
         "wiredWatts": null,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
-      },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "resolution": "1080x2340",
+        "sizeInches": 6.5,
+        "peakNits": 800,
+        "refreshHz": 90
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m15-5g-dark-blue-128gb-sm-m156bdbhinu/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "releaseYear": 2024,
+    "priceInr": null,
+    "brand": "Samsung",
+    "dimensions": {
+      "widthMm": 76.8,
+      "weightGrams": 217,
+      "heightMm": 160.1,
+      "thicknessMm": 9.3
+    }
   },
   {
     "id": "galaxy-m35-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M35 5G",
-    "releaseYear": 2024,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 162.3,
-      "widthMm": 78.6,
-      "thicknessMm": 9.1,
-      "weightGrams": 222
-    },
-    "visuals": {
-      "frameColor": "#9db9c3",
-      "backColor": "#9db9c3",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
     "specs": {
       "display": {
-        "sizeInches": 6.6,
         "type": "Super AMOLED",
-        "resolution": "1080x2340",
         "refreshHz": 120,
+        "resolution": "1080x2340",
+        "sizeInches": 6.6,
         "peakNits": 1000
       },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 8MP + 2MP triple camera, 6000mAh battery, Vapor Chamber"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
       "performance": {
-        "chipset": "Exynos 1380",
         "ramGb": 6,
+        "chipset": "Exynos 1380",
         "storageGb": 128,
         "benchmarkScore": null
       },
       "battery": {
         "capacity": "6000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 8MP + 2MP triple camera, 6000mAh battery, Vapor Chamber",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.3, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
+        "wirelessWatts": null,
+        "wiredWatts": 25
       }
     },
+    "priceInr": null,
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m35-5g-light-blue-128gb-sm-m356blbbins/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "releaseYear": 2024,
+    "dimensions": {
+      "widthMm": 78.6,
+      "thicknessMm": 9.1,
+      "heightMm": 162.3,
+      "weightGrams": 222
+    },
+    "updatedAt": "2026-12-12T16:04:26.661Z",
+    "visuals": {
+      "frameColor": "#9db9c3",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#9db9c3",
+      "lenses": 3
+    },
+    "name": "Galaxy M35 5G",
+    "brand": "Samsung",
+    "category": "phone"
   },
   {
     "id": "galaxy-m55-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M55 5G",
-    "releaseYear": 2024,
-    "priceInr": 26999,
-    "dimensions": {
-      "heightMm": 163.9,
-      "widthMm": 76.5,
-      "thicknessMm": 7.8,
-      "weightGrams": 180
+    "specs": {
+      "performance": {
+        "benchmarkScore": null,
+        "ramGb": 8,
+        "chipset": "Snapdragon 7 Gen 1",
+        "storageGb": 128
+      },
+      "display": {
+        "type": "Super AMOLED Plus",
+        "peakNits": 1000,
+        "refreshHz": 120,
+        "sizeInches": 6.7,
+        "resolution": "1080x2400"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint",
+        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging"
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5000 mAh",
+        "wiredWatts": 45
+      }
     },
+    "updatedAt": "2026-12-12T16:04:26.661Z",
     "visuals": {
       "frameColor": "#14192f",
-      "backColor": "#14192f",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
+      "backColor": "#14192f",
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Super AMOLED Plus",
-        "resolution": "1080x2400",
-        "refreshHz": 120,
-        "peakNits": 1000
-      },
-      "performance": {
-        "chipset": "Snapdragon 7 Gen 1",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": null
-      }
-    },
+    "category": "phone",
+    "releaseYear": 2024,
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55-5g-black-128gb-sm-m556bzkains/",
-    "updatedAt": "2026-12-12T16:04:26.661Z"
+    "name": "Galaxy M55 5G",
+    "priceInr": 26999,
+    "brand": "Samsung",
+    "dimensions": {
+      "thicknessMm": 7.8,
+      "widthMm": 76.5,
+      "weightGrams": 180,
+      "heightMm": 163.9
+    }
   },
   {
     "id": "galaxy-m55s-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy M55s 5G",
-    "releaseYear": 2024,
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#303233",
+      "backColor": "#303233",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ]
+    },
     "priceInr": null,
     "dimensions": {
       "heightMm": 163.9,
@@ -7977,37 +7982,30 @@ export const MOCK = [
       "thicknessMm": 7.8,
       "weightGrams": 180
     },
-    "visuals": {
-      "frameColor": "#303233",
-      "backColor": "#303233",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ],
-      "lenses": 3
-    },
+    "brand": "Samsung",
+    "releaseYear": 2024,
     "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint",
+        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging"
+      },
+      "performance": {
+        "storageGb": 128,
+        "ramGb": 8,
+        "chipset": "Snapdragon 7 Gen 1",
+        "benchmarkScore": null
+      },
       "display": {
-        "sizeInches": 6.7,
         "type": "Super AMOLED Plus",
         "resolution": "1080x2400",
         "refreshHz": 120,
+        "sizeInches": 6.7,
         "peakNits": 1000
       },
-      "performance": {
-        "chipset": "Snapdragon 7 Gen 1",
-        "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": 45,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP OIS triple camera, 50MP front, 45W charging",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 6, Bluetooth v5.2, Fingerprint"
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
       },
       "build": {
         "frameMaterial": null,
@@ -8015,657 +8013,649 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-m/galaxy-m55s-black-128gb-sm-m558bzkains/",
+    "name": "Galaxy M55s 5G",
+    "category": "phone",
     "updatedAt": "2026-12-12T16:04:26.661Z"
   },
   {
     "id": "galaxy-s24",
     "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy S24",
-    "releaseYear": 2024,
     "priceInr": 79999,
     "dimensions": {
-      "heightMm": 147,
       "widthMm": 70.6,
+      "heightMm": 147,
       "thicknessMm": 7.6,
       "weightGrams": 167
     },
-    "visuals": {
-      "frameColor": "#4e476e",
-      "backColor": "#4e476e",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ],
-      "lenses": 3
-    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
     "specs": {
-      "display": {
-        "sizeInches": 6.2,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": null,
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "4000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "wiredWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
       },
+      "performance": {
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": null,
+        "storageGb": 256
+      },
+      "display": {
+        "peakNits": 2600,
+        "resolution": "2340x1080",
+        "type": "Dynamic AMOLED 2X",
+        "sizeInches": 6.2,
+        "refreshHz": 120
+      },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
+    "visuals": {
+      "frameColor": "#4e476e",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "backColor": "#4e476e",
+      "lenses": 3
+    },
+    "releaseYear": 2024,
+    "name": "Galaxy S24",
     "updatedAt": "2026-12-12T16:04:26.659Z"
   },
   {
     "id": "galaxy-s24-fe",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S24 FE",
-    "releaseYear": 2024,
-    "priceInr": 59999,
-    "dimensions": {
-      "heightMm": 162,
-      "widthMm": 77.3,
-      "thicknessMm": 8,
-      "weightGrams": 213
-    },
-    "visuals": {
-      "frameColor": "#759bc4",
-      "backColor": "#759bc4",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
     "specs": {
       "display": {
-        "sizeInches": 6.7,
         "type": "Dynamic AMOLED 2X",
         "resolution": "1080x2340",
+        "peakNits": null,
         "refreshHz": 120,
-        "peakNits": null
+        "sizeInches": 6.7
       },
       "performance": {
+        "benchmarkScore": null,
         "chipset": "Exynos 2400e",
         "ramGb": 8,
-        "storageGb": 128,
-        "benchmarkScore": null
+        "storageGb": 128
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": null
       },
       "battery": {
-        "capacity": "4700 mAh",
         "wiredWatts": null,
+        "capacity": "4700 mAh",
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 12MP + 8MP triple camera, Galaxy AI",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP68"
       }
     },
+    "updatedAt": "2026-12-12T16:04:26.659Z",
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-fe/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
-  },
-  {
-    "id": "galaxy-s24-ultra",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S24 Ultra",
+    "priceInr": 59999,
     "releaseYear": 2024,
-    "priceInr": 129999,
     "dimensions": {
-      "heightMm": 162.3,
-      "widthMm": 79,
-      "thicknessMm": 8.6,
-      "weightGrams": 232
+      "thicknessMm": 8,
+      "weightGrams": 213,
+      "heightMm": 162,
+      "widthMm": 77.3
     },
     "visuals": {
-      "frameColor": "#8b8882",
-      "backColor": "#8b8882",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "lenses": 3
+      "backColor": "#759bc4",
+      "lenses": 3,
+      "frameColor": "#759bc4"
+    },
+    "name": "Galaxy S24 FE",
+    "category": "phone",
+    "brand": "Samsung"
+  },
+  {
+    "id": "galaxy-s24-ultra",
+    "brand": "Samsung",
+    "updatedAt": "2026-12-12T16:04:26.659Z",
+    "releaseYear": 2024,
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#8b8882",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#8b8882"
+    },
+    "priceInr": 129999,
+    "name": "Galaxy S24 Ultra",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-ultra/buy/",
+    "category": "phone",
+    "dimensions": {
+      "weightGrams": 232,
+      "thicknessMm": 8.6,
+      "heightMm": 162.3,
+      "widthMm": 79
     },
     "specs": {
-      "display": {
-        "sizeInches": 6.8,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
-        "capacity": "5000 mAh",
         "wiredWatts": null,
-        "wirelessWatts": null
+        "wirelessWatts": null,
+        "capacity": "5000 mAh"
+      },
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": "Titanium"
+      },
+      "display": {
+        "resolution": "3120x1440",
+        "sizeInches": 6.8,
+        "refreshHz": 120,
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 2600
       },
       "connectivityAndExtras": {
         "primaryFeature": "200MP quad camera + 5x optical zoom, S Pen, Galaxy AI",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 7, UWB, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Titanium",
-        "ip": "IP68"
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "ramGb": 12,
+        "storageGb": 256
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-ultra/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
+    }
   },
   {
     "id": "galaxy-s24-plus",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S24+",
-    "releaseYear": 2024,
-    "priceInr": 99999,
-    "dimensions": {
-      "heightMm": 158.5,
-      "widthMm": 75.9,
-      "thicknessMm": 7.7,
-      "weightGrams": 196
-    },
     "visuals": {
-      "frameColor": "#f1d77b",
       "backColor": "#f1d77b",
       "screenWallpaperGradient": [
         "#f6d365",
         "#fda085"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "frameColor": "#f1d77b"
     },
+    "name": "Galaxy S24+",
+    "releaseYear": 2024,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "3120x1440",
-        "refreshHz": 120,
-        "peakNits": 2600
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint",
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI"
       },
       "performance": {
-        "chipset": null,
+        "benchmarkScore": null,
         "ramGb": 12,
         "storageGb": 256,
-        "benchmarkScore": null
+        "chipset": null
+      },
+      "display": {
+        "refreshHz": 120,
+        "peakNits": 2600,
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "3120x1440",
+        "sizeInches": 6.7
       },
       "battery": {
-        "capacity": "4900 mAh",
         "wiredWatts": null,
+        "capacity": "4900 mAh",
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 10MP + 12MP triple camera, Galaxy AI",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
-      },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
+    "dimensions": {
+      "heightMm": 158.5,
+      "weightGrams": 196,
+      "widthMm": 75.9,
+      "thicknessMm": 7.7
+    },
+    "priceInr": 99999,
+    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.659Z",
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/"
   },
   {
     "id": "galaxy-z-flip6",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Flip6",
     "releaseYear": 2024,
-    "priceInr": 109999,
+    "brand": "Samsung",
     "dimensions": {
       "heightMm": 165.1,
       "widthMm": 71.9,
       "thicknessMm": 6.9,
       "weightGrams": 187
     },
-    "visuals": {
-      "frameColor": "#6c92b8",
-      "backColor": "#6c92b8",
-      "screenWallpaperGradient": [
-        "#84fab0",
-        "#8fd3f4"
-      ],
-      "lenses": 2
-    },
+    "category": "phone",
+    "name": "Galaxy Z Flip6",
+    "priceInr": 109999,
     "specs": {
-      "display": {
-        "sizeInches": 6.7,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2640x1080",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
       "battery": {
         "capacity": "4000 mAh",
         "wiredWatts": null,
         "wirelessWatts": null
       },
+      "performance": {
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "ramGb": 12
+      },
+      "build": {
+        "ip": "IP48",
+        "frameMaterial": "Armor Aluminum"
+      },
       "connectivityAndExtras": {
-        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint"
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint",
+        "primaryFeature": "6.7-inch foldable AMOLED + FlexWindow, 50MP dual camera"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "sizeInches": 6.7,
+        "peakNits": null,
+        "resolution": "2640x1080",
+        "refreshHz": 120
+      }
+    },
+    "updatedAt": "2026-12-12T16:04:26.660Z",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip6/buy/",
+    "visuals": {
+      "lenses": 2,
+      "backColor": "#6c92b8",
+      "frameColor": "#6c92b8",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ]
+    }
+  },
+  {
+    "id": "galaxy-z-fold6",
+    "name": "Galaxy Z Fold6",
+    "releaseYear": 2024,
+    "category": "phone",
+    "specs": {
+      "performance": {
+        "ramGb": 12,
+        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
+        "storageGb": 256,
+        "benchmarkScore": null
       },
       "build": {
         "frameMaterial": "Armor Aluminum",
         "ip": "IP48"
+      },
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "peakNits": 2600,
+        "refreshHz": 120,
+        "resolution": "2160x1856",
+        "sizeInches": 7.6
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "7.6-inch foldable AMOLED, 50MP triple camera, Galaxy AI",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint"
+      },
+      "battery": {
+        "capacity": "4400 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": null
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip6/buy/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
-  },
-  {
-    "id": "galaxy-z-fold6",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy Z Fold6",
-    "releaseYear": 2024,
-    "priceInr": 164999,
     "dimensions": {
-      "heightMm": 153.5,
       "widthMm": 132.6,
-      "thicknessMm": 5.6,
-      "weightGrams": 239
+      "weightGrams": 239,
+      "heightMm": 153.5,
+      "thicknessMm": 5.6
     },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold6/buy/",
+    "brand": "Samsung",
     "visuals": {
-      "frameColor": "#2f3b52",
       "backColor": "#2f3b52",
+      "frameColor": "#2f3b52",
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
       "lenses": 3
     },
-    "specs": {
-      "display": {
-        "sizeInches": 7.6,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2160x1856",
-        "refreshHz": 120,
-        "peakNits": 2600
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Gen 3 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4400 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "7.6-inch foldable AMOLED, 50MP triple camera, Galaxy AI",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, Bluetooth v5.3, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP48"
-      }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold6/buy/",
+    "priceInr": 164999,
     "updatedAt": "2026-12-12T16:04:26.660Z"
   },
   {
     "id": "galaxy-a15-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy A15 5G",
-    "releaseYear": 2023,
-    "priceInr": null,
-    "dimensions": {
-      "heightMm": 160.1,
-      "widthMm": 76.8,
-      "thicknessMm": 8.4,
-      "weightGrams": 200
-    },
+    "updatedAt": "2026-12-12T16:04:26.660Z",
     "visuals": {
       "frameColor": "#3f4251",
-      "backColor": "#3f4251",
       "screenWallpaperGradient": [
         "#3b82f6",
         "#22d3ee"
       ],
-      "lenses": 3
+      "lenses": 3,
+      "backColor": "#3f4251"
     },
+    "brand": "Samsung",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a15-5g-blue-black-128gb-sm-a156ezknins/",
+    "category": "phone",
+    "dimensions": {
+      "widthMm": 76.8,
+      "heightMm": 160.1,
+      "weightGrams": 200,
+      "thicknessMm": 8.4
+    },
+    "priceInr": null,
     "specs": {
-      "display": {
-        "sizeInches": 6.5,
-        "type": "Super AMOLED",
-        "resolution": "1080x2340",
-        "refreshHz": 90,
-        "peakNits": 800
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "5000 mAh",
+        "wiredWatts": 25
       },
       "performance": {
-        "chipset": "MediaTek Dimensity 6100+",
         "ramGb": 6,
+        "benchmarkScore": null,
         "storageGb": 128,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint"
+        "chipset": "MediaTek Dimensity 6100+"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "type": "Super AMOLED",
+        "refreshHz": 90,
+        "peakNits": 800,
+        "sizeInches": 6.5,
+        "resolution": "1080x2340"
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.3, Fingerprint",
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 90Hz Super AMOLED"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-a/galaxy-a15-5g-blue-black-128gb-sm-a156ezknins/",
-    "updatedAt": "2026-12-12T16:04:26.660Z"
+    "name": "Galaxy A15 5G",
+    "releaseYear": 2023
   },
   {
     "id": "galaxy-s23",
-    "category": "phone",
-    "brand": "Samsung",
     "name": "Galaxy S23",
-    "releaseYear": 2023,
-    "priceInr": 74999,
     "dimensions": {
-      "heightMm": 146.3,
       "widthMm": 70.9,
+      "heightMm": 146.3,
       "thicknessMm": 7.6,
       "weightGrams": 168
     },
-    "visuals": {
-      "frameColor": "#2a2b2e",
-      "backColor": "#2a2b2e",
-      "screenWallpaperGradient": [
-        "#667eea",
-        "#764ba2"
-      ],
-      "lenses": 3
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.1,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
-        "refreshHz": 120,
-        "peakNits": null
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint",
+        "primaryFeature": "50MP + 10MP + 12MP triple camera, 3x optical zoom"
       },
       "performance": {
-        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
-        "ramGb": 8,
         "storageGb": 128,
-        "benchmarkScore": null
+        "ramGb": 8,
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy"
       },
       "battery": {
         "capacity": "3900 mAh",
         "wiredWatts": null,
         "wirelessWatts": null
       },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 10MP + 12MP triple camera, 3x optical zoom",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
+      "display": {
+        "refreshHz": 120,
+        "sizeInches": 6.1,
+        "resolution": "2340x1080",
+        "peakNits": null,
+        "type": "Dynamic AMOLED 2X"
       },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
-  },
-  {
-    "id": "galaxy-s23-fe",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S23 FE",
-    "releaseYear": 2023,
-    "priceInr": 49999,
-    "dimensions": {
-      "heightMm": 158,
-      "widthMm": 76.5,
-      "thicknessMm": 8.2,
-      "weightGrams": 209
-    },
     "visuals": {
-      "frameColor": "#a8d5c2",
-      "backColor": "#a8d5c2",
+      "backColor": "#2a2b2e",
+      "frameColor": "#2a2b2e",
       "screenWallpaperGradient": [
-        "#84fab0",
-        "#8fd3f4"
+        "#667eea",
+        "#764ba2"
       ],
       "lenses": 3
     },
+    "category": "phone",
+    "brand": "Samsung",
+    "priceInr": 74999,
+    "updatedAt": "2026-12-12T16:04:26.659Z",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
+    "releaseYear": 2023
+  },
+  {
+    "id": "galaxy-s23-fe",
+    "dimensions": {
+      "weightGrams": 209,
+      "thicknessMm": 8.2,
+      "heightMm": 158,
+      "widthMm": 76.5
+    },
+    "brand": "Samsung",
+    "category": "phone",
+    "priceInr": 49999,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-fe/buy/",
     "specs": {
+      "build": {
+        "ip": "IP68",
+        "frameMaterial": null
+      },
       "display": {
-        "sizeInches": 6.4,
+        "peakNits": null,
         "type": "Dynamic AMOLED 2X",
         "resolution": "1080x2340",
-        "refreshHz": 120,
-        "peakNits": null
+        "sizeInches": 6.4,
+        "refreshHz": 120
       },
       "performance": {
-        "chipset": null,
-        "ramGb": 8,
         "storageGb": 128,
-        "benchmarkScore": null
+        "chipset": null,
+        "benchmarkScore": null,
+        "ramGb": 8
       },
       "battery": {
+        "wirelessWatts": null,
         "capacity": "4500 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": null
       },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 12MP + 8MP triple camera, 3x optical zoom",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP68"
       }
     },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-fe/buy/",
+    "visuals": {
+      "lenses": 3,
+      "frameColor": "#a8d5c2",
+      "screenWallpaperGradient": [
+        "#84fab0",
+        "#8fd3f4"
+      ],
+      "backColor": "#a8d5c2"
+    },
+    "name": "Galaxy S23 FE",
+    "releaseYear": 2023,
     "updatedAt": "2026-12-12T16:04:26.659Z"
   },
   {
     "id": "galaxy-s23-ultra",
-    "category": "phone",
     "brand": "Samsung",
-    "name": "Galaxy S23 Ultra",
-    "releaseYear": 2023,
-    "priceInr": 124999,
+    "updatedAt": "2026-12-12T16:04:26.659Z",
+    "category": "phone",
     "dimensions": {
-      "heightMm": 163.4,
       "widthMm": 78.1,
-      "thicknessMm": 8.9,
-      "weightGrams": 233
+      "weightGrams": 233,
+      "heightMm": 163.4,
+      "thicknessMm": 8.9
     },
+    "name": "Galaxy S23 Ultra",
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-ultra/buy/",
+    "releaseYear": 2023,
     "visuals": {
       "frameColor": "#5c665d",
+      "lenses": 3,
       "backColor": "#5c665d",
       "screenWallpaperGradient": [
         "#43e97b",
         "#38f9d7"
-      ],
-      "lenses": 3
+      ]
     },
+    "priceInr": 124999,
     "specs": {
+      "build": {
+        "frameMaterial": "Armor Aluminum",
+        "ip": "IP68"
+      },
       "display": {
-        "sizeInches": 6.8,
         "type": "Dynamic AMOLED 2X",
-        "resolution": "3088x1440",
         "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
-        "ramGb": 12,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "5000 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
+        "peakNits": null,
+        "sizeInches": 6.8,
+        "resolution": "3088x1440"
       },
       "connectivityAndExtras": {
         "primaryFeature": "200MP quad camera + 10x optical zoom, S Pen",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
       },
-      "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+      "battery": {
+        "capacity": "5000 mAh",
+        "wirelessWatts": null,
+        "wiredWatts": 45
+      },
+      "performance": {
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy"
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-ultra/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
+    }
   },
   {
     "id": "galaxy-s23-plus",
-    "category": "phone",
     "brand": "Samsung",
     "name": "Galaxy S23+",
-    "releaseYear": 2023,
     "priceInr": 94999,
-    "dimensions": {
-      "heightMm": 157.8,
-      "widthMm": 76.2,
-      "thicknessMm": 7.6,
-      "weightGrams": 195
-    },
     "visuals": {
-      "frameColor": "#e7e4dc",
-      "backColor": "#e7e4dc",
       "screenWallpaperGradient": [
         "#a18cd1",
         "#fbc2eb"
       ],
+      "backColor": "#e7e4dc",
+      "frameColor": "#e7e4dc",
       "lenses": 3
     },
+    "releaseYear": 2023,
+    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
+    "dimensions": {
+      "heightMm": 157.8,
+      "thicknessMm": 7.6,
+      "weightGrams": 195,
+      "widthMm": 76.2
+    },
+    "category": "phone",
+    "updatedAt": "2026-12-12T16:04:26.659Z",
     "specs": {
-      "display": {
-        "sizeInches": 6.6,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
-        "refreshHz": 120,
-        "peakNits": null
-      },
-      "performance": {
-        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
-        "ramGb": 8,
-        "storageGb": 256,
-        "benchmarkScore": null
-      },
-      "battery": {
-        "capacity": "4700 mAh",
-        "wiredWatts": 45,
-        "wirelessWatts": null
-      },
       "connectivityAndExtras": {
         "primaryFeature": "50MP + 10MP + 12MP triple camera, 3x optical zoom",
         "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6E, UWB, NFC, Fingerprint"
       },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": 256,
+        "chipset": "Snapdragon 8 Gen 2 for Galaxy",
+        "ramGb": 8
+      },
       "build": {
-        "frameMaterial": "Armor Aluminum",
-        "ip": "IP68"
+        "ip": "IP68",
+        "frameMaterial": "Armor Aluminum"
+      },
+      "display": {
+        "peakNits": null,
+        "refreshHz": 120,
+        "resolution": "2340x1080",
+        "sizeInches": 6.6,
+        "type": "Dynamic AMOLED 2X"
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": "4700 mAh",
+        "wiredWatts": 45
       }
-    },
-    "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
+    }
   },
   {
     "id": "galaxy-f13",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy F13",
-    "releaseYear": 2022,
-    "priceInr": 11999,
-    "dimensions": {
-      "heightMm": 165.4,
-      "widthMm": 76.9,
-      "thicknessMm": 9.3,
-      "weightGrams": 207
-    },
-    "visuals": {
-      "frameColor": "#7ab7dc",
-      "backColor": "#7ab7dc",
-      "screenWallpaperGradient": [
-        "#4facfe",
-        "#00f2fe"
-      ],
-      "lenses": 3
-    },
     "specs": {
-      "display": {
-        "sizeInches": 6.6,
-        "type": "PLS LCD",
-        "resolution": "1080x2408",
-        "refreshHz": null,
-        "peakNits": null
-      },
       "performance": {
-        "chipset": "Exynos 850",
-        "ramGb": 4,
         "storageGb": 64,
-        "benchmarkScore": null
+        "benchmarkScore": null,
+        "ramGb": 4,
+        "chipset": "Exynos 850"
       },
       "battery": {
-        "capacity": "6000 mAh",
         "wiredWatts": 15,
+        "capacity": "6000 mAh",
         "wirelessWatts": null
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
-        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.0, Fingerprint"
       },
       "build": {
         "frameMaterial": null,
         "ip": null
+      },
+      "display": {
+        "sizeInches": 6.6,
+        "resolution": "1080x2408",
+        "refreshHz": null,
+        "peakNits": null,
+        "type": "PLS LCD"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "50MP + 5MP + 2MP triple camera, 6000mAh battery",
+        "portsOrSensors": "USB-C (USB 2.0), Wi-Fi 5, Bluetooth v5.0, Fingerprint"
       }
     },
+    "releaseYear": 2022,
+    "priceInr": 11999,
+    "updatedAt": "2026-12-12T16:04:26.662Z",
+    "category": "phone",
+    "dimensions": {
+      "thicknessMm": 9.3,
+      "heightMm": 165.4,
+      "weightGrams": 207,
+      "widthMm": 76.9
+    },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f13-4gb-ram-awesomeblue-64gb-sm-e135flbdins/",
-    "updatedAt": "2026-12-12T16:04:26.662Z"
+    "brand": "Samsung",
+    "name": "Galaxy F13",
+    "visuals": {
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "backColor": "#7ab7dc",
+      "frameColor": "#7ab7dc"
+    }
   },
   {
     "id": "galaxy-s21-fe-5g",
-    "category": "phone",
-    "brand": "Samsung",
-    "name": "Galaxy S21 FE 5G",
-    "releaseYear": 2022,
-    "priceInr": 49999,
-    "dimensions": {
-      "heightMm": 155.7,
-      "widthMm": 74.5,
-      "thicknessMm": 7.9,
-      "weightGrams": 177
-    },
+    "updatedAt": "2026-12-12T16:04:26.659Z",
     "visuals": {
       "frameColor": "#8b9384",
       "backColor": "#8b9384",
@@ -8675,13 +8665,21 @@ export const MOCK = [
       ],
       "lenses": 3
     },
+    "category": "phone",
+    "name": "Galaxy S21 FE 5G",
     "specs": {
-      "display": {
-        "sizeInches": 6.4,
-        "type": "Dynamic AMOLED 2X",
-        "resolution": "2340x1080",
-        "refreshHz": 120,
-        "peakNits": null
+      "battery": {
+        "wirelessWatts": 15,
+        "capacity": "4500 mAh",
+        "wiredWatts": 25
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": "IP68"
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP + 12MP + 8MP triple camera, 3x optical zoom, 32MP front",
+        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6, NFC, Fingerprint"
       },
       "performance": {
         "chipset": "Exynos 2100",
@@ -8689,167 +8687,268 @@ export const MOCK = [
         "storageGb": 256,
         "benchmarkScore": null
       },
-      "battery": {
-        "capacity": "4500 mAh",
-        "wiredWatts": 25,
-        "wirelessWatts": 15
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "12MP + 12MP + 8MP triple camera, 3x optical zoom, 32MP front",
-        "portsOrSensors": "USB-C (USB 3.2 Gen 1), Wi-Fi 6, NFC, Fingerprint"
-      },
-      "build": {
-        "frameMaterial": null,
-        "ip": "IP68"
+      "display": {
+        "type": "Dynamic AMOLED 2X",
+        "resolution": "2340x1080",
+        "sizeInches": 6.4,
+        "refreshHz": 120,
+        "peakNits": null
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s21-5g/specs/",
-    "updatedAt": "2026-12-12T16:04:26.659Z"
+    "brand": "Samsung",
+    "priceInr": 49999,
+    "releaseYear": 2022,
+    "dimensions": {
+      "weightGrams": 177,
+      "thicknessMm": 7.9,
+      "widthMm": 74.5,
+      "heightMm": 155.7
+    }
+  },
+  {
+    "id": "redmi-17c-5g",
+    "priceInr": 21999,
+    "name": "Redmi 17C 5G",
+    "sourceUrl": "https://www.mi.com/in/phone",
+    "brand": "Xiaomi",
+    "category": "phone",
+    "updatedAt": "2026-12-21T04:30:11.425Z",
+    "releaseYear": 2026,
+    "dimensions": {
+      "widthMm": null,
+      "weightGrams": null,
+      "heightMm": null,
+      "thicknessMm": null
+    },
+    "visuals": {
+      "backColor": "#2b2b2b",
+      "screenWallpaperGradient": [
+        "#ff9966",
+        "#ff5e62"
+      ],
+      "lenses": 2,
+      "frameColor": "#1c1c1c"
+    },
+    "specs": {
+      "battery": {
+        "wiredWatts": null,
+        "wirelessWatts": null,
+        "capacity": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "display": {
+        "type": null,
+        "peakNits": null,
+        "refreshHz": null,
+        "resolution": null,
+        "sizeInches": null
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "5G",
+        "portsOrSensors": null
+      }
+    }
+  },
+  {
+    "id": "redmi-note-17-pro-max-5g",
+    "specs": {
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "display": {
+        "type": null,
+        "peakNits": null,
+        "refreshHz": null,
+        "resolution": null,
+        "sizeInches": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "mAhster of Strength",
+        "portsOrSensors": null
+      },
+      "battery": {
+        "capacity": null,
+        "wirelessWatts": null,
+        "wiredWatts": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "storageGb": null,
+        "ramGb": null,
+        "chipset": null
+      }
+    },
+    "visuals": {
+      "backColor": "#34495e",
+      "lenses": 3,
+      "screenWallpaperGradient": [
+        "#3494e6",
+        "#ec6ead"
+      ],
+      "frameColor": "#2c3e50"
+    },
+    "releaseYear": 2026,
+    "dimensions": {
+      "weightGrams": null,
+      "widthMm": null,
+      "heightMm": null,
+      "thicknessMm": null
+    },
+    "priceInr": 52999,
+    "brand": "Xiaomi",
+    "category": "phone",
+    "name": "Redmi Note 17 Pro Max 5G",
+    "sourceUrl": "https://www.mi.com/in/phone",
+    "updatedAt": "2026-12-21T04:30:12.248Z"
   },
   {
     "id": "ipad-air-11-m4",
-    "dimensions": {
-      "widthMm": 178.5,
-      "heightMm": 247.6,
-      "thicknessMm": 6.1,
-      "weightGrams": 464
-    },
+    "category": "tablet",
     "releaseYear": 2026,
-    "priceInr": 64900,
     "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "name": "iPad Air 11-inch (M4)",
     "specs": {
-      "connectivityAndExtras": {
-        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, Touch ID",
-        "primaryFeature": "12MP rear, 12MP landscape front"
-      },
       "battery": {
         "wiredWatts": 20,
         "wirelessWatts": 0,
         "capacity": "28.93 Wh"
       },
-      "performance": {
-        "storageGb": 128,
-        "benchmarkScore": null,
-        "ramGb": 12,
-        "chipset": "Apple M4"
-      },
-      "display": {
-        "type": "Liquid Retina LCD",
-        "sizeInches": 11,
-        "refreshHz": 60,
-        "resolution": "2360x1640",
-        "peakNits": 500
-      },
       "build": {
         "ip": "None",
         "frameMaterial": "Aluminum"
-      }
-    },
-    "name": "iPad Air 11-inch (M4)",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "category": "tablet",
-    "brand": "Apple",
-    "visuals": {
-      "frameColor": "#6f8aa5",
-      "lenses": 1,
-      "backColor": "#6f8aa5",
-      "screenWallpaperGradient": [
-        "#43e97b",
-        "#38f9d7"
-      ]
-    }
-  },
-  {
-    "id": "ipad-air-13-m4",
-    "visuals": {
-      "frameColor": "#8e939c",
-      "backColor": "#8e939c",
-      "lenses": 1,
-      "screenWallpaperGradient": [
-        "#a18cd1",
-        "#fbc2eb"
-      ]
-    },
-    "specs": {
+      },
       "connectivityAndExtras": {
         "primaryFeature": "12MP rear, 12MP landscape front",
         "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, Touch ID"
       },
-      "display": {
-        "type": "Liquid Retina LCD",
-        "peakNits": 500,
-        "resolution": "2732x2048",
-        "refreshHz": 60,
-        "sizeInches": 13
-      },
-      "battery": {
-        "capacity": "36.59 Wh",
-        "wirelessWatts": 0,
-        "wiredWatts": 20
-      },
       "performance": {
         "ramGb": 12,
         "chipset": "Apple M4",
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "display": {
+        "peakNits": 500,
+        "resolution": "2360x1640",
+        "sizeInches": 11,
+        "type": "Liquid Retina LCD",
+        "refreshHz": 60
+      }
+    },
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "frameColor": "#6f8aa5",
+      "lenses": 1,
+      "backColor": "#6f8aa5"
+    },
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "brand": "Apple",
+    "dimensions": {
+      "heightMm": 247.6,
+      "weightGrams": 464,
+      "widthMm": 178.5,
+      "thicknessMm": 6.1
+    },
+    "priceInr": 64900
+  },
+  {
+    "id": "ipad-air-13-m4",
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "USB-C (USB 3), Wi-Fi 7, Touch ID",
+        "primaryFeature": "12MP rear, 12MP landscape front"
+      },
+      "display": {
+        "peakNits": 500,
+        "type": "Liquid Retina LCD",
+        "refreshHz": 60,
+        "sizeInches": 13,
+        "resolution": "2732x2048"
+      },
+      "performance": {
         "benchmarkScore": null,
-        "storageGb": 128
+        "storageGb": 128,
+        "ramGb": 12,
+        "chipset": "Apple M4"
       },
       "build": {
         "frameMaterial": "Aluminum",
         "ip": "None"
+      },
+      "battery": {
+        "wiredWatts": 20,
+        "wirelessWatts": 0,
+        "capacity": "36.59 Wh"
       }
     },
-    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
     "releaseYear": 2026,
-    "brand": "Apple",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "dimensions": {
-      "widthMm": 214.9,
-      "heightMm": 280.6,
-      "thicknessMm": 6.1,
-      "weightGrams": 617
-    },
     "category": "tablet",
+    "dimensions": {
+      "heightMm": 280.6,
+      "weightGrams": 617,
+      "thicknessMm": 6.1,
+      "widthMm": 214.9
+    },
+    "priceInr": 84900,
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "brand": "Apple",
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
     "name": "iPad Air 13-inch (M4)",
-    "priceInr": 84900
+    "visuals": {
+      "backColor": "#8e939c",
+      "lenses": 1,
+      "frameColor": "#8e939c",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ]
+    }
   },
   {
     "id": "ipad-pro-11-m5",
-    "category": "tablet",
     "dimensions": {
-      "heightMm": 249.7,
       "thicknessMm": 5.3,
-      "weightGrams": 444,
-      "widthMm": 177.5
+      "widthMm": 177.5,
+      "heightMm": 249.7,
+      "weightGrams": 444
     },
-    "releaseYear": 2025,
-    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "category": "tablet",
     "visuals": {
-      "frameColor": "#a7adb8",
+      "lenses": 1,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
       "backColor": "#a7adb8",
-      "lenses": 1
+      "frameColor": "#a7adb8"
     },
-    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
-    "priceInr": 99900,
+    "releaseYear": 2025,
+    "brand": "Apple",
     "specs": {
       "display": {
-        "refreshHz": 120,
+        "type": "Ultra Retina XDR tandem OLED (ProMotion)",
         "resolution": "2420x1668",
-        "peakNits": 1600,
         "sizeInches": 11,
-        "type": "Ultra Retina XDR tandem OLED (ProMotion)"
+        "peakNits": 1600,
+        "refreshHz": 120
       },
-      "connectivityAndExtras": {
-        "portsOrSensors": "Thunderbolt / USB4, Wi-Fi 7, Face ID",
-        "primaryFeature": "12MP rear, 12MP landscape Center Stage front"
-      },
-      "battery": {
-        "wirelessWatts": 0,
-        "capacity": "31.29 Wh",
-        "wiredWatts": null
+      "build": {
+        "ip": "None",
+        "frameMaterial": "Aluminum"
       },
       "performance": {
         "ramGb": 12,
@@ -8857,277 +8956,443 @@ export const MOCK = [
         "benchmarkScore": null,
         "storageGb": 256
       },
-      "build": {
-        "frameMaterial": "Aluminum",
-        "ip": "None"
-      }
-    },
-    "name": "iPad Pro 11-inch (M5)",
-    "brand": "Apple"
-  },
-  {
-    "id": "ipad-pro-13-m5",
-    "releaseYear": 2025,
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "category": "tablet",
-    "name": "iPad Pro 13-inch (M5)",
-    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
-    "specs": {
-      "build": {
-        "frameMaterial": "Aluminum",
-        "ip": "None"
-      },
-      "display": {
-        "refreshHz": 120,
-        "sizeInches": 13,
-        "type": "Ultra Retina XDR tandem OLED (ProMotion)",
-        "resolution": "2752x2064",
-        "peakNits": 1600
-      },
-      "performance": {
-        "benchmarkScore": null,
-        "chipset": "Apple M5",
-        "storageGb": 256,
-        "ramGb": 12
-      },
       "battery": {
-        "capacity": "38.99 Wh",
         "wirelessWatts": 0,
-        "wiredWatts": null
+        "wiredWatts": null,
+        "capacity": "31.29 Wh"
       },
       "connectivityAndExtras": {
         "portsOrSensors": "Thunderbolt / USB4, Wi-Fi 7, Face ID",
         "primaryFeature": "12MP rear, 12MP landscape Center Stage front"
       }
     },
-    "brand": "Apple",
+    "priceInr": 99900,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "name": "iPad Pro 11-inch (M5)",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
+  },
+  {
+    "id": "ipad-pro-13-m5",
     "dimensions": {
-      "heightMm": 281.6,
-      "thicknessMm": 5.1,
       "widthMm": 215.5,
-      "weightGrams": 579
+      "weightGrams": 579,
+      "thicknessMm": 5.1,
+      "heightMm": 281.6
     },
-    "priceInr": 129900,
     "visuals": {
-      "frameColor": "#2a2b2e",
       "screenWallpaperGradient": [
         "#667eea",
         "#764ba2"
       ],
+      "frameColor": "#2a2b2e",
       "backColor": "#2a2b2e",
       "lenses": 1
+    },
+    "brand": "Apple",
+    "priceInr": 129900,
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": "Thunderbolt / USB4, Wi-Fi 7, Face ID",
+        "primaryFeature": "12MP rear, 12MP landscape Center Stage front"
+      },
+      "battery": {
+        "wirelessWatts": 0,
+        "capacity": "38.99 Wh",
+        "wiredWatts": null
+      },
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "None"
+      },
+      "display": {
+        "sizeInches": 13,
+        "resolution": "2752x2064",
+        "refreshHz": 120,
+        "peakNits": 1600,
+        "type": "Ultra Retina XDR tandem OLED (ProMotion)"
+      },
+      "performance": {
+        "chipset": "Apple M5",
+        "storageGb": 256,
+        "benchmarkScore": null,
+        "ramGb": 12
+      }
+    },
+    "category": "tablet",
+    "name": "iPad Pro 13-inch (M5)",
+    "releaseYear": 2025,
+    "sourceUrl": "https://www.apple.com/in/ipad/compare/",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
+  },
+  {
+    "id": "redmi-pad-2",
+    "priceInr": 20999,
+    "brand": "Xiaomi",
+    "sourceUrl": "https://www.mi.com/in/tablet",
+    "dimensions": {
+      "heightMm": null,
+      "weightGrams": null,
+      "widthMm": null,
+      "thicknessMm": null
+    },
+    "category": "tablet",
+    "updatedAt": "2026-12-21T04:30:12.847Z",
+    "releaseYear": 2026,
+    "visuals": {
+      "backColor": "#cccccc",
+      "lenses": 1,
+      "frameColor": "#555555",
+      "screenWallpaperGradient": [
+        "#ff758c",
+        "#ff7eb3"
+      ]
+    },
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": null,
+        "primaryFeature": "9000mAh Battery"
+      },
+      "battery": {
+        "capacity": "9000",
+        "wirelessWatts": null,
+        "wiredWatts": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "performance": {
+        "benchmarkScore": null,
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null
+      },
+      "display": {
+        "refreshHz": null,
+        "type": null,
+        "resolution": null,
+        "sizeInches": null,
+        "peakNits": null
+      }
+    },
+    "name": "Redmi Pad 2"
+  },
+  {
+    "id": "redmi-pad-2-pro",
+    "name": "Redmi Pad 2 Pro",
+    "category": "tablet",
+    "brand": "Xiaomi",
+    "priceInr": 30999,
+    "sourceUrl": "https://www.mi.com/in/tablet",
+    "updatedAt": "2026-12-21T04:30:13.415Z",
+    "visuals": {
+      "screenWallpaperGradient": [
+        "#f7ff00",
+        "#db36a4"
+      ],
+      "backColor": "#f5f5f5",
+      "frameColor": "#4a4a4a",
+      "lenses": 1
+    },
+    "releaseYear": 2026,
+    "specs": {
+      "connectivityAndExtras": {
+        "portsOrSensors": null,
+        "primaryFeature": "2.5K Crystal-Clear Display 30.73cm"
+      },
+      "display": {
+        "refreshHz": null,
+        "type": "2.5K Crystal-Clear Display",
+        "resolution": null,
+        "sizeInches": 12.1,
+        "peakNits": null
+      },
+      "battery": {
+        "wirelessWatts": null,
+        "capacity": null,
+        "wiredWatts": null
+      },
+      "build": {
+        "ip": null,
+        "frameMaterial": null
+      },
+      "performance": {
+        "storageGb": null,
+        "ramGb": null,
+        "benchmarkScore": null,
+        "chipset": null
+      }
+    },
+    "dimensions": {
+      "thicknessMm": null,
+      "heightMm": null,
+      "widthMm": null,
+      "weightGrams": null
     }
   },
   {
-    "id": "macbook-air-13-m5",
-    "sourceUrl": "https://www.apple.com/in/mac/",
+    "id": "xiaomi-pad-8",
+    "name": "Xiaomi Pad 8",
+    "category": "tablet",
+    "priceInr": 39999,
+    "specs": {
+      "display": {
+        "refreshHz": null,
+        "peakNits": null,
+        "resolution": null,
+        "sizeInches": null,
+        "type": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      },
+      "battery": {
+        "wiredWatts": null,
+        "capacity": null,
+        "wirelessWatts": null
+      },
+      "performance": {
+        "chipset": null,
+        "storageGb": null,
+        "ramGb": null,
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": null,
+        "primaryFeature": "Future of Computing"
+      }
+    },
+    "releaseYear": 2026,
     "visuals": {
-      "backColor": "#9ca3af",
+      "screenWallpaperGradient": [
+        "#00c6ff",
+        "#0072ff"
+      ],
+      "backColor": "#e0e0e0",
+      "frameColor": "#333333",
+      "lenses": 1
+    },
+    "dimensions": {
+      "thicknessMm": null,
+      "widthMm": null,
+      "heightMm": null,
+      "weightGrams": null
+    },
+    "updatedAt": "2026-12-21T04:30:13.988Z",
+    "brand": "Xiaomi",
+    "sourceUrl": "https://www.mi.com/in/tablet"
+  },
+  {
+    "id": "macbook-air-13-m5",
+    "priceInr": 119900,
+    "brand": "Apple",
+    "dimensions": {
+      "heightMm": 215,
+      "widthMm": 304.1,
+      "thicknessMm": 11.3,
+      "weightGrams": 1230
+    },
+    "visuals": {
       "lenses": 0,
       "frameColor": "#9ca3af",
       "screenWallpaperGradient": [
         "#84fab0",
         "#8fd3f4"
-      ]
+      ],
+      "backColor": "#9ca3af"
     },
-    "dimensions": {
-      "heightMm": 215,
-      "widthMm": 304.1,
-      "weightGrams": 1230,
-      "thicknessMm": 11.3
-    },
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "category": "laptop",
-    "releaseYear": 2026,
-    "name": "MacBook Air 13-inch (M5)",
-    "brand": "Apple",
+    "sourceUrl": "https://www.apple.com/in/mac/",
     "specs": {
-      "connectivityAndExtras": {
-        "primaryFeature": "12MP Center Stage webcam with Desk View",
-        "portsOrSensors": "2x Thunderbolt 4, MagSafe 3, headphone jack"
-      },
-      "battery": {
-        "wiredWatts": 70,
-        "capacity": "53.8 Wh",
-        "wirelessWatts": 0
-      },
-      "display": {
-        "sizeInches": 13.6,
-        "type": "Liquid Retina",
-        "resolution": "2560x1664",
-        "peakNits": 500,
-        "refreshHz": 60
-      },
-      "performance": {
-        "ramGb": 16,
-        "storageGb": 512,
-        "benchmarkScore": null,
-        "chipset": "Apple M5"
-      },
       "build": {
         "frameMaterial": "Aluminum",
         "ip": "None"
-      }
-    },
-    "priceInr": 119900
-  },
-  {
-    "id": "macbook-air-15-m5",
-    "sourceUrl": "https://www.apple.com/in/mac/",
-    "brand": "Apple",
-    "specs": {
-      "build": {
-        "ip": "None",
-        "frameMaterial": "Aluminum"
+      },
+      "battery": {
+        "capacity": "53.8 Wh",
+        "wiredWatts": 70,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "portsOrSensors": "2x Thunderbolt 4, MagSafe 3, headphone jack",
         "primaryFeature": "12MP Center Stage webcam with Desk View"
       },
+      "performance": {
+        "storageGb": 512,
+        "chipset": "Apple M5",
+        "ramGb": 16,
+        "benchmarkScore": null
+      },
       "display": {
         "type": "Liquid Retina",
         "peakNits": 500,
-        "resolution": "2880x1864",
         "refreshHz": 60,
-        "sizeInches": 15.3
-      },
-      "performance": {
-        "chipset": "Apple M5",
-        "benchmarkScore": null,
-        "ramGb": 16,
-        "storageGb": 512
-      },
-      "battery": {
-        "capacity": "66.5 Wh",
-        "wiredWatts": 70,
-        "wirelessWatts": 0
+        "resolution": "2560x1664",
+        "sizeInches": 13.6
       }
     },
-    "name": "MacBook Air 15-inch (M5)",
     "category": "laptop",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "releaseYear": 2026,
+    "name": "MacBook Air 13-inch (M5)",
+    "updatedAt": "2026-12-09T15:43:33.184Z"
+  },
+  {
+    "id": "macbook-air-15-m5",
+    "priceInr": 144900,
     "dimensions": {
       "heightMm": 237.6,
       "widthMm": 340.4,
-      "weightGrams": 1510,
-      "thicknessMm": 11.5
+      "thicknessMm": 11.5,
+      "weightGrams": 1510
     },
+    "sourceUrl": "https://www.apple.com/in/mac/",
     "releaseYear": 2026,
+    "brand": "Apple",
+    "updatedAt": "2026-12-09T15:43:33.184Z",
     "visuals": {
+      "frameColor": "#b8c3d1",
+      "lenses": 0,
       "screenWallpaperGradient": [
         "#4facfe",
         "#00f2fe"
       ],
-      "frameColor": "#b8c3d1",
-      "lenses": 0,
       "backColor": "#b8c3d1"
     },
-    "priceInr": 144900
-  },
-  {
-    "id": "macbook-pro-14-m6",
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "category": "laptop",
-    "name": "MacBook Pro 14-inch (M6)",
-    "releaseYear": 2026,
-    "sourceUrl": "https://www.apple.com/in/mac/",
     "specs": {
+      "performance": {
+        "storageGb": 512,
+        "ramGb": 16,
+        "chipset": "Apple M5",
+        "benchmarkScore": null
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "2x Thunderbolt 4, MagSafe 3, headphone jack",
+        "primaryFeature": "12MP Center Stage webcam with Desk View"
+      },
       "battery": {
         "wiredWatts": 70,
-        "capacity": "72.6 Wh",
-        "wirelessWatts": 0
+        "wirelessWatts": 0,
+        "capacity": "66.5 Wh"
+      },
+      "display": {
+        "resolution": "2880x1864",
+        "sizeInches": 15.3,
+        "type": "Liquid Retina",
+        "peakNits": 500,
+        "refreshHz": 60
       },
       "build": {
         "ip": "None",
         "frameMaterial": "Aluminum"
-      },
-      "performance": {
-        "chipset": "Apple M6",
-        "ramGb": 16,
-        "benchmarkScore": null,
-        "storageGb": 1024
-      },
-      "connectivityAndExtras": {
-        "portsOrSensors": "3x Thunderbolt, HDMI, SDXC, MagSafe 3",
-        "primaryFeature": "12MP Center Stage webcam, studio-quality mics"
-      },
-      "display": {
-        "refreshHz": 120,
-        "peakNits": 1600,
-        "type": "Liquid Retina XDR (ProMotion)",
-        "resolution": "3024x1964",
-        "sizeInches": 14.2
       }
     },
-    "visuals": {
-      "backColor": "#2a2b2e",
-      "lenses": 0,
-      "screenWallpaperGradient": [
-        "#ff9a9e",
-        "#fad0c4"
-      ],
-      "frameColor": "#2a2b2e"
-    },
+    "name": "MacBook Air 15-inch (M5)",
+    "category": "laptop"
+  },
+  {
+    "id": "macbook-pro-14-m6",
     "priceInr": 239900,
-    "brand": "Apple",
+    "specs": {
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP Center Stage webcam, studio-quality mics",
+        "portsOrSensors": "3x Thunderbolt, HDMI, SDXC, MagSafe 3"
+      },
+      "display": {
+        "peakNits": 1600,
+        "type": "Liquid Retina XDR (ProMotion)",
+        "refreshHz": 120,
+        "sizeInches": 14.2,
+        "resolution": "3024x1964"
+      },
+      "build": {
+        "frameMaterial": "Aluminum",
+        "ip": "None"
+      },
+      "performance": {
+        "ramGb": 16,
+        "storageGb": 1024,
+        "chipset": "Apple M6",
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "72.6 Wh",
+        "wirelessWatts": 0,
+        "wiredWatts": 70
+      }
+    },
     "dimensions": {
       "widthMm": 312.6,
       "heightMm": 221.2,
       "thicknessMm": 15.5,
       "weightGrams": 1550
-    }
+    },
+    "releaseYear": 2026,
+    "updatedAt": "2026-12-09T15:43:33.184Z",
+    "name": "MacBook Pro 14-inch (M6)",
+    "category": "laptop",
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "visuals": {
+      "backColor": "#2a2b2e",
+      "screenWallpaperGradient": [
+        "#ff9a9e",
+        "#fad0c4"
+      ],
+      "lenses": 0,
+      "frameColor": "#2a2b2e"
+    },
+    "brand": "Apple"
   },
   {
     "id": "asus-zenbook-s14-ux5406",
+    "category": "laptop",
+    "brand": "ASUS",
+    "dimensions": {
+      "widthMm": 310.3,
+      "heightMm": 214.7,
+      "weightGrams": 1200,
+      "thicknessMm": 11.9
+    },
+    "releaseYear": 2024,
+    "name": "Zenbook S 14 OLED (UX5406)",
+    "updatedAt": "2026-12-09T15:43:33.184Z",
     "visuals": {
-      "frameColor": "#9ea3aa",
       "screenWallpaperGradient": [
         "#3b82f6",
         "#22d3ee"
       ],
+      "frameColor": "#9ea3aa",
       "backColor": "#9ea3aa",
       "lenses": 0
     },
+    "sourceUrl": "https://www.asus.com/in/laptops/for-home/zenbook/",
     "priceInr": 142990,
-    "releaseYear": 2024,
     "specs": {
+      "battery": {
+        "wiredWatts": 65,
+        "wirelessWatts": 0,
+        "capacity": "77 Wh"
+      },
+      "display": {
+        "peakNits": 500,
+        "type": "3K ASUS Lumina OLED",
+        "resolution": "2880x1800",
+        "refreshHz": 120,
+        "sizeInches": 14
+      },
+      "connectivityAndExtras": {
+        "portsOrSensors": "Thunderbolt 4, USB-C, HDMI, 3.5mm audio jack",
+        "primaryFeature": "FHD IR webcam, Wi-Fi 7, Copilot+ PC"
+      },
+      "performance": {
+        "storageGb": 512,
+        "ramGb": 16,
+        "chipset": "Intel Core Ultra 7 256V",
+        "benchmarkScore": null
+      },
       "build": {
         "frameMaterial": "Ceraluminum",
         "ip": "None"
-      },
-      "connectivityAndExtras": {
-        "primaryFeature": "FHD IR webcam, Wi-Fi 7, Copilot+ PC",
-        "portsOrSensors": "Thunderbolt 4, USB-C, HDMI, 3.5mm audio jack"
-      },
-      "battery": {
-        "wirelessWatts": 0,
-        "capacity": "77 Wh",
-        "wiredWatts": 65
-      },
-      "performance": {
-        "benchmarkScore": null,
-        "chipset": "Intel Core Ultra 7 256V",
-        "storageGb": 512,
-        "ramGb": 16
-      },
-      "display": {
-        "refreshHz": 120,
-        "resolution": "2880x1800",
-        "peakNits": 500,
-        "sizeInches": 14,
-        "type": "3K ASUS Lumina OLED"
       }
-    },
-    "brand": "ASUS",
-    "sourceUrl": "https://www.asus.com/in/laptops/for-home/zenbook/",
-    "category": "laptop",
-    "dimensions": {
-      "heightMm": 214.7,
-      "thicknessMm": 11.9,
-      "weightGrams": 1200,
-      "widthMm": 310.3
-    },
-    "updatedAt": "2026-12-09T15:43:33.184Z",
-    "name": "Zenbook S 14 OLED (UX5406)"
+    }
   }
 ];
