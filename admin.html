@@ -1,0 +1,828 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spec Desk – 3D Admin Panel</title>
+  <script>try { var t = JSON.parse(localStorage.getItem('sd_cfg')).theme; if (t) document.documentElement.dataset.theme = t } catch (e) { }</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">
+{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}
+</script>
+  <style>
+    :root {
+      --bg: #090A0F;
+      --glass: rgba(255, 255, 255, .045);
+      --line: rgba(255, 255, 255, .09);
+      --tx: #e8eaf2;
+      --mu: #8b90a3;
+      --cy: #22d3ee;
+      --in: #6366f1;
+      --ok: #34d399;
+      --bad: #f87171;
+      --warn: #fbbf24;
+      --g1: rgba(99, 102, 241, .18);
+      --g2: rgba(34, 211, 238, .12);
+      --stage: #0b0d14;
+      --field: rgba(0, 0, 0, .34);
+      --card: rgba(255, 255, 255, .03);
+      --onacc: #04060b
+    }
+
+    [data-theme=paper] {
+      --bg: #f3f4f8; --glass: rgba(255, 255, 255, .78); --line: rgba(20, 24, 40, .12); --tx: #12141c; --mu: #586078;
+      --cy: #0e7490; --in: #4f46e5; --ok: #047857; --bad: #dc2626; --g1: rgba(79, 70, 229, .12); --g2: rgba(14, 116, 144, .1);
+      --stage: #e9ebf3; --field: rgba(255, 255, 255, .92); --card: rgba(20, 24, 40, .03); --onacc: #fff; color-scheme: light
+    }
+    [data-theme=aurora] { --bg: #04110f; --line: rgba(167, 243, 208, .12); --tx: #e6f5ef; --mu: #86a89b; --cy: #34d399; --in: #22d3ee; --g1: rgba(34, 211, 238, .16); --g2: rgba(52, 211, 153, .14); --stage: #061a16; --onacc: #04110f }
+    [data-theme=ember] { --bg: #120a08; --line: rgba(255, 200, 170, .12); --tx: #f7ece6; --mu: #a8918a; --cy: #fb923c; --in: #f43f5e; --g1: rgba(244, 63, 94, .16); --g2: rgba(251, 146, 60, .14); --stage: #1a0e0b; --onacc: #1a0e0b }
+    [data-theme=cyber] { --bg: #0a0514; --line: rgba(236, 72, 153, .2); --tx: #f5ecff; --mu: #a792c2; --cy: #22d3ee; --in: #ec4899; --g1: rgba(236, 72, 153, .2); --g2: rgba(34, 211, 238, .18); --stage: #0f0720; --onacc: #0a0514 }
+    [data-theme=gold] { --bg: #0e0b06; --line: rgba(251, 191, 36, .18); --tx: #faf3e0; --mu: #b5a47d; --cy: #fbbf24; --in: #d97706; --g1: rgba(251, 191, 36, .16); --g2: rgba(217, 119, 6, .14); --stage: #161108; --onacc: #0e0b06 }
+    [data-theme=frost] { --bg: #07111e; --line: rgba(186, 230, 253, .16); --tx: #edf7ff; --mu: #8eb4d0; --cy: #38bdf8; --in: #818cf8; --g1: rgba(56, 189, 248, .18); --g2: rgba(129, 140, 248, .15); --stage: #0b1a2e; --onacc: #07111e }
+    [data-theme=cosmos] { --bg: #03040a; --line: rgba(168, 85, 247, .18); --tx: #f1ebff; --mu: #988bb8; --cy: #38bdf8; --in: #a855f7; --g1: rgba(168, 85, 247, .2); --g2: rgba(56, 189, 248, .14); --stage: #050712; --onacc: #03040a }
+
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100vh; background: var(--bg); color: var(--tx);
+      font: 14px/1.5 "IBM Plex Sans", system-ui, sans-serif;
+      background-image: radial-gradient(60% 40% at 15% 0%, var(--g1), transparent), radial-gradient(50% 35% at 90% 5%, var(--g2), transparent);
+      background-repeat: no-repeat;
+      perspective: 1400px;
+    }
+    h1, h2, h3, b, .tab { font-family: Sora, system-ui, sans-serif }
+    .wrap { max-width: 1380px; margin: 0 auto; padding: 14px clamp(12px, 3vw, 24px) 60px; display: grid; gap: 16px }
+    .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px) }
+    .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 18px; flex-wrap: wrap }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; text-decoration: none; color: var(--tx) }
+    .brand i { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--in), var(--cy)); box-shadow: 0 0 14px var(--cy) }
+    .acts { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+    .btn { display: inline-flex; align-items: center; gap: 6px; background: none; border: 1px solid var(--line); color: var(--tx); border-radius: 10px; padding: 7px 13px; font: inherit; cursor: pointer; text-decoration: none; transition: transform .2s, border-color .2s, box-shadow .2s }
+    .btn:hover { border-color: var(--cy); transform: translateY(-1px) }
+    .btn:disabled { opacity: .45; cursor: not-allowed; transform: none }
+    .primary { background: linear-gradient(135deg, var(--in), var(--cy)); color: var(--onacc); border: 0; font-weight: 600 }
+    .badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-size: 12px; border: 1px solid var(--line); color: var(--mu) }
+    .badge.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); background: color-mix(in srgb, var(--ok) 10%, transparent) }
+    .badge.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, transparent); background: color-mix(in srgb, var(--warn) 10%, transparent) }
+
+    /* 3D Tab Bar */
+    .tabs {
+      display: flex; gap: 6px; padding: 6px; overflow-x: auto; scrollbar-width: none;
+      transform-style: preserve-3d;
+    }
+    .tabs::-webkit-scrollbar { display: none }
+    .tab {
+      background: none; border: 1px solid transparent; color: var(--mu); border-radius: 11px;
+      padding: 9px 14px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
+      transition: transform .28s cubic-bezier(.2, .8, .2, 1), background .2s, color .2s, border-color .2s, box-shadow .25s;
+    }
+    .tab:hover { color: var(--tx); transform: translateZ(10px) translateY(-2px); border-color: var(--line) }
+    .tab[aria-selected=true] {
+      color: var(--onacc);
+      background: linear-gradient(135deg, var(--in), var(--cy));
+      transform: translateZ(18px) scale(1.02);
+      box-shadow: 0 10px 26px color-mix(in srgb, var(--cy) 28%, transparent);
+    }
+
+    /* 3D Panel Entrance Animation */
+    .panel { display: none; transform-origin: 50% 0%; }
+    .panel.active {
+      display: grid; gap: 16px;
+      animation: panel3d .42s cubic-bezier(.16, 1, .3, 1) both;
+    }
+    @keyframes panel3d {
+      from { opacity: 0; transform: perspective(1200px) rotateX(-6deg) translateY(14px) scale(.985) }
+      to { opacity: 1; transform: perspective(1200px) rotateX(0deg) translateY(0) scale(1) }
+    }
+
+    /* 3D Interactive KPI Cards */
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; perspective: 1000px }
+    .kpi {
+      padding: 16px; display: grid; gap: 6px; position: relative; overflow: hidden;
+      transform-style: preserve-3d;
+      transition: transform .28s cubic-bezier(.2, .8, .2, 1), border-color .25s, box-shadow .25s;
+    }
+    .kpi:hover {
+      transform: rotateX(4deg) rotateY(-4deg) translateY(-4px);
+      border-color: color-mix(in srgb, var(--cy) 50%, transparent);
+      box-shadow: 0 16px 36px rgba(0, 0, 0, .35);
+    }
+    .kpi span { font-size: 12px; color: var(--mu); transform: translateZ(10px) }
+    .kpi b { font-size: 26px; line-height: 1.1; transform: translateZ(18px) }
+    .kpi small { font-size: 12px; color: var(--cy); transform: translateZ(12px) }
+
+    .grid2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 16px; align-items: start }
+    @media(max-width:960px) { .grid2 { grid-template-columns: 1fr } }
+
+    .card { padding: 18px; display: grid; gap: 12px }
+    .card h2, .card h3 { margin: 0; font-size: 16px }
+    .mu { color: var(--mu); font-size: 13px; margin: 0 }
+
+    /* Fields & Controls */
+    .fld, select.fld {
+      width: 100%; background: var(--field); border: 1px solid var(--line); border-radius: 10px;
+      padding: 8px 11px; color: var(--tx); font: inherit; outline: none;
+    }
+    .fld:focus { border-color: var(--cy) }
+    .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px }
+    .fg { display: grid; gap: 4px }
+    .fg label { font-size: 11px; color: var(--mu); font-weight: 500 }
+
+    /* Catalog table */
+    .tbl-wrap { overflow-x: auto; max-height: 540px; border: 1px solid var(--line); border-radius: 12px }
+    table { width: 100%; border-collapse: collapse; font-size: 13px }
+    th, td { padding: 9px 11px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap }
+    th { position: sticky; top: 0; background: var(--bg); color: var(--mu); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; z-index: 1 }
+    tr.dev-row { cursor: pointer; transition: background .15s }
+    tr.dev-row:hover { background: color-mix(in srgb, var(--cy) 8%, transparent) }
+    tr.dev-row.sel { background: color-mix(in srgb, var(--cy) 14%, transparent) }
+    .thumb { width: 26px; height: 26px; border-radius: 6px; object-fit: contain; background: rgba(255, 255, 255, .05); vertical-align: middle; margin-right: 8px }
+
+    /* Live 3D Workbench Canvas */
+    .stage3d {
+      position: relative; height: clamp(320px, 52vh, 520px); border-radius: 16px; overflow: hidden;
+      background: radial-gradient(80% 60% at 50% 105%, var(--g1), transparent 70%), var(--stage);
+      border: 1px solid var(--line);
+    }
+    .stage3d canvas { width: 100%; height: 100%; display: block; touch-action: none }
+    .stage-hud { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; pointer-events: none }
+    .stage-hud button { pointer-events: auto; background: rgba(9, 10, 15, .74); backdrop-filter: blur(8px); border: 1px solid var(--line); color: var(--tx); border-radius: 99px; padding: 6px 12px; font-size: 12px; cursor: pointer }
+    .stage-hud button[aria-pressed=true] { border-color: var(--cy); color: var(--cy) }
+    .stage-top { position: absolute; top: 10px; left: 12px; right: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; pointer-events: none; flex-wrap: wrap }
+    .stage-title { background: rgba(9, 10, 15, .72); backdrop-filter: blur(8px); border: 1px solid var(--line); padding: 5px 11px; border-radius: 99px; font-size: 12px; font-weight: 600 }
+
+    /* Bars */
+    .bars { display: grid; gap: 8px }
+    .bar-row { display: grid; grid-template-columns: 110px 1fr 48px; gap: 10px; align-items: center; font-size: 12px }
+    .bar-track { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .06); overflow: hidden }
+    .bar-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--in), var(--cy)); transition: width .5s cubic-bezier(.2, .8, .2, 1) }
+
+    pre.code { margin: 0; padding: 12px; border-radius: 12px; background: var(--field); border: 1px solid var(--line); overflow: auto; font-size: 12px; max-height: 260px }
+    .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(125px, 1fr)); gap: 8px }
+    .theme { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); color: var(--tx); cursor: pointer; font: inherit; transition: transform .2s, border-color .2s }
+    .theme:hover { transform: translateY(-2px); border-color: var(--cy) }
+    .theme[aria-pressed=true] { border-color: var(--cy); background: color-mix(in srgb, var(--cy) 12%, transparent) }
+    .theme i { width: 14px; height: 14px; border-radius: 50%; flex: none }
+    .tgl { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px }
+    .tgl input { accent-color: var(--cy) }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <nav class="top glass" aria-label="Admin navigation">
+      <a class="brand" href="index.html"><i></i>Spec Desk · 3D Admin Panel</a>
+      <div class="acts">
+        <span class="badge" id="srcBadge">Loading catalog…</span>
+        <a class="btn" href="index.html">&larr; Live Site</a>
+        <a class="btn" href="review.html">Pending Review</a>
+        <button class="btn primary" id="authBtn">Sign in</button>
+      </div>
+    </nav>
+
+    <div class="tabs glass" role="tablist" aria-label="Admin sections" id="tabBar">
+      <button class="tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+      <button class="tab" role="tab" data-tab="catalog" aria-selected="false">Catalog &amp; 3D Editor</button>
+      <button class="tab" role="tab" data-tab="studio" aria-selected="false">3D Studio</button>
+      <button class="tab" role="tab" data-tab="pending" aria-selected="false">Pending Queue</button>
+      <button class="tab" role="tab" data-tab="firebase" aria-selected="false">Firebase &amp; Seeder</button>
+      <button class="tab" role="tab" data-tab="workflows" aria-selected="false">Automation &amp; GitHub</button>
+      <button class="tab" role="tab" data-tab="settings" aria-selected="false">Themes &amp; 3D Settings</button>
+    </div>
+
+    <!-- TAB 1: OVERVIEW -->
+    <section class="panel active" id="tab-overview" role="tabpanel">
+      <div class="kpis" id="kpiGrid"></div>
+      <div class="grid2">
+        <div class="glass card">
+          <h2>3D Readiness &amp; Catalog Coverage</h2>
+          <p class="mu">Tracks how many phones have real mm dimensions, cutout/camera layouts, product images, and GLB models.</p>
+          <div class="bars" id="coverageBars"></div>
+        </div>
+        <div class="glass card">
+          <h2>Top Brands in Catalog</h2>
+          <p class="mu">Live distribution across the loaded catalog.</p>
+          <div class="bars" id="brandBars"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: CATALOG & 3D EDITOR -->
+    <section class="panel" id="tab-catalog" role="tabpanel">
+      <div class="grid2">
+        <div class="glass card">
+          <div class="row" style="justify-content:space-between">
+            <h2>Catalog Explorer</h2>
+            <span class="badge" id="catCount">0 phones</span>
+          </div>
+          <div class="row">
+            <input class="fld" id="catSearch" placeholder="Search phone name, brand, or ID…" style="flex:2 1 180px">
+            <select class="fld" id="catBrand" style="flex:1 1 130px"><option value="all">All Brands</option></select>
+            <select class="fld" id="catFilter" style="flex:1 1 150px">
+              <option value="all">All Records</option>
+              <option value="3d-ready">Has 3D Cutout + Camera</option>
+              <option value="missing-3d">Missing Cutout / Layout</option>
+              <option value="has-glb">Has .glb modelUrl</option>
+            </select>
+          </div>
+          <div class="tbl-wrap">
+            <table>
+              <thead><tr><th>Phone</th><th>Year</th><th>Price</th><th>Dimensions (mm)</th><th>Cutout / Cam</th></tr></thead>
+              <tbody id="catBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="glass card">
+          <div class="row" style="justify-content:space-between">
+            <h2>Live 3D Field Editor</h2>
+            <button class="btn" id="openInStudioBtn">Open in 3D Studio</button>
+          </div>
+          <p class="mu" id="editHint">Select any phone on the left to inspect and edit its 3D parameters in real time.</p>
+          <div class="form-grid" id="editForm">
+            <div class="fg"><label>ID</label><input class="fld" id="edId" readonly></div>
+            <div class="fg"><label>Price (INR)</label><input class="fld" id="edPrice" type="number"></div>
+            <div class="fg"><label>height_mm</label><input class="fld" id="edH" type="number" step="0.01"></div>
+            <div class="fg"><label>width_mm</label><input class="fld" id="edW" type="number" step="0.01"></div>
+            <div class="fg"><label>thickness_mm</label><input class="fld" id="edT" type="number" step="0.01"></div>
+            <div class="fg"><label>frameColor</label><input class="fld" id="edFrame" placeholder="#8e939c or Desert Titanium"></div>
+            <div class="fg"><label>backColor</label><input class="fld" id="edBack" placeholder="#2b2e38"></div>
+            <div class="fg"><label>Lenses</label><select class="fld" id="edLenses"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></div>
+            <div class="fg"><label>displayCutout</label>
+              <select class="fld" id="edCutout">
+                <option value="">(auto)</option><option value="dynamic-island">dynamic-island</option><option value="notch">notch</option>
+                <option value="punch-hole">punch-hole</option><option value="teardrop">teardrop</option><option value="bezel">bezel</option><option value="none">none</option>
+              </select>
+            </div>
+            <div class="fg"><label>cameraLayout</label>
+              <select class="fld" id="edCam">
+                <option value="">(auto)</option><option value="triple-triangle">triple-triangle</option><option value="triple-plateau">triple-plateau</option>
+                <option value="triple-vertical">triple-vertical</option><option value="dual-diagonal">dual-diagonal</option><option value="dual-vertical">dual-vertical</option>
+                <option value="dual-plateau">dual-plateau</option><option value="single">single</option><option value="single-plateau">single-plateau</option>
+                <option value="bar-horizontal">bar-horizontal</option><option value="circular-center">circular-center</option>
+              </select>
+            </div>
+            <div class="fg" style="grid-column:1/-1"><label>frontImage URL</label><input class="fld" id="edFront" placeholder="https://..."></div>
+            <div class="fg" style="grid-column:1/-1"><label>backImage URL (optional)</label><input class="fld" id="edBackImg" placeholder="https://... or leave empty"></div>
+            <div class="fg" style="grid-column:1/-1"><label>modelUrl (.glb optional)</label><input class="fld" id="edGlb" placeholder="https://.../model.glb"></div>
+          </div>
+          <div class="row">
+            <button class="btn primary" id="applyEditBtn">Apply to Live Preview</button>
+            <button class="btn" id="copyJsonBtn">Copy Record JSON</button>
+            <button class="btn" id="downloadJsonBtn">Download devices.json</button>
+          </div>
+          <pre class="code" id="editJsonPreview"></pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: 3D STUDIO -->
+    <section class="panel" id="tab-studio" role="tabpanel">
+      <div class="glass card">
+        <div class="row" style="justify-content:space-between">
+          <div>
+            <h2>3D Phone Workbench &amp; Animation Controller</h2>
+            <p class="mu">Full 360° orbit inspection, turntable spin, floating hover animation, and live cutout/camera testing.</p>
+          </div>
+          <div class="row">
+            <select class="fld" id="studioModel" style="min-width:240px"></select>
+            <label class="tgl"><input type="checkbox" id="studioFloat" checked>3D Float Animation</label>
+            <label class="tgl"><input type="checkbox" id="studioSpin" checked>360° Turntable</label>
+          </div>
+        </div>
+        <div class="stage3d" id="adminStage">
+          <canvas id="adminGl"></canvas>
+          <div class="stage-top">
+            <span class="stage-title" id="studioTitle">iPhone 17 Pro</span>
+            <span class="badge" id="studioDims">150 × 71.9 × 8.75 mm</span>
+          </div>
+          <div class="stage-hud" id="studioHud">
+            <button data-pv="front" aria-pressed="true">Front Display</button>
+            <button data-pv="side" aria-pressed="false">Side Profile</button>
+            <button data-pv="back" aria-pressed="false">Back Camera</button>
+            <button data-pv="top" aria-pressed="false">Top-Down Scale</button>
+            <button data-pv="bottom" aria-pressed="false">Bottom Port</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 4: PENDING QUEUE -->
+    <section class="panel" id="tab-pending" role="tabpanel">
+      <div class="glass card">
+        <div class="row" style="justify-content:space-between">
+          <div>
+            <h2>Pending Device Approval Queue</h2>
+            <p class="mu" id="pendingStatus">Loading pending queue…</p>
+          </div>
+          <div class="row">
+            <button class="btn" id="refreshPendingBtn">Refresh Queue</button>
+            <a class="btn primary" href="https://github.com/tanishq140209/SPEC-DESK/actions/workflows/approve-pending.yml" target="_blank" rel="noopener">Run Approve Workflow</a>
+          </div>
+        </div>
+        <div id="pendingList" style="display:grid;gap:10px"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: FIREBASE & SEEDER -->
+    <section class="panel" id="tab-firebase" role="tabpanel">
+      <div class="glass card">
+        <h2>Firebase Firestore Sync &amp; Chunked Seeder</h2>
+        <p class="mu" id="fbStatus">Checking Firebase configuration…</p>
+        <div class="row">
+          <button class="btn primary" id="fbSeedBtn">Seed All Catalog Phones to Firestore (Chunked 400/batch)</button>
+          <button class="btn" id="fbRefreshBtn">Refresh Firestore Count</button>
+          <a class="btn" href="seed.html">Open Standalone Seeder</a>
+        </div>
+        <pre class="code" id="fbLog">Ready.</pre>
+      </div>
+    </section>
+
+    <!-- TAB 6: AUTOMATION & WORKFLOWS -->
+    <section class="panel" id="tab-workflows" role="tabpanel">
+      <div class="kpis">
+        <div class="glass kpi"><span>Daily Official Sync</span><b>Gemini</b><small><a href="https://github.com/tanishq140209/SPEC-DESK/actions/workflows/update-devices.yml" target="_blank" rel="noopener" style="color:var(--cy)">Open Workflow &rarr;</a></small></div>
+        <div class="glass kpi"><span>Approve Pending</span><b>Queue</b><small><a href="https://github.com/tanishq140209/SPEC-DESK/actions/workflows/approve-pending.yml" target="_blank" rel="noopener" style="color:var(--cy)">Open Workflow &rarr;</a></small></div>
+        <div class="glass kpi"><span>Seed Firestore</span><b>Auto + Manual</b><small><a href="https://github.com/tanishq140209/SPEC-DESK/actions/workflows/seed-firestore.yml" target="_blank" rel="noopener" style="color:var(--cy)">Open Workflow &rarr;</a></small></div>
+        <div class="glass kpi"><span>Deploy Pages</span><b>Live Site</b><small><a href="https://github.com/tanishq140209/SPEC-DESK/actions/workflows/deploy-pages.yml" target="_blank" rel="noopener" style="color:var(--cy)">Open Workflow &rarr;</a></small></div>
+      </div>
+      <div class="glass card">
+        <h3>CLI Maintenance Commands</h3>
+        <pre class="code"># Rebuild mockData.js and sort devices.json
+node scripts/update-catalog.mjs --rebuild-only
+
+# Dry-run Gemini official brand sync (with 3D fields)
+TARGET_BRAND=apple DEVICE_COUNT=5 node scripts/update-catalog.mjs --dry-run
+
+# Seed all devices.json records to Firestore via service account
+node scripts/update-catalog.mjs --seed-devices</pre>
+      </div>
+    </section>
+
+    <!-- TAB 7: THEMES & 3D SETTINGS -->
+    <section class="panel" id="tab-settings" role="tabpanel">
+      <div class="glass card">
+        <h2>Site &amp; 3D Stage Themes</h2>
+        <p class="mu">Shared with Spec Desk via <code>localStorage</code> so your theme applies across both pages.</p>
+        <div class="themes" id="adminThemes"></div>
+      </div>
+      <div class="glass card">
+        <h2>3D &amp; Data Preferences</h2>
+        <label class="tgl"><input type="checkbox" data-adm-cfg="spin">Slowly auto-rotate 3D stage when idle</label>
+        <label class="tgl"><input type="checkbox" data-adm-cfg="diff">Show differences only by default in comparison table</label>
+        <label class="tgl"><input type="checkbox" data-adm-cfg="remember">Remember selected phones across reloads</label>
+      </div>
+    </section>
+  </div>
+
+  <script type="module">
+    import { FIREBASE_CONFIG } from './firebase-config.js';
+    import { MOCK, sortDevices } from './mockData.js';
+
+    const $ = s => document.querySelector(s);
+    const $$ = s => [...document.querySelectorAll(s)];
+    const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const fmtInr = v => { if (v == null || v === '') return 'Price not listed'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : 'Price not listed' };
+    const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
+
+    const THEMES = [
+      { id: 'obsidian', name: 'Obsidian', a: '#6366f1', b: '#22d3ee' },
+      { id: 'cyber', name: 'Cyber Neon', a: '#ec4899', b: '#22d3ee' },
+      { id: 'paper', name: 'Paper', a: '#4f46e5', b: '#0e7490' },
+      { id: 'aurora', name: 'Aurora', a: '#22d3ee', b: '#34d399' },
+      { id: 'ember', name: 'Ember', a: '#f43f5e', b: '#fb923c' },
+      { id: 'gold', name: 'Gold Studio', a: '#d97706', b: '#fbbf24' },
+      { id: 'frost', name: 'Frost Ice', a: '#818cf8', b: '#38bdf8' },
+      { id: 'cosmos', name: 'Cosmos', a: '#a855f7', b: '#38bdf8' }
+    ];
+    let cfg = { theme: 'obsidian', diff: false, remember: true, spin: true, ...store.get('cfg', {}) };
+    const applyTheme = id => {
+      cfg.theme = THEMES.some(t => t.id === id) ? id : 'obsidian';
+      store.set('cfg', cfg);
+      document.documentElement.dataset.theme = cfg.theme;
+      renderThemes();
+      studio?.setTheme(cfg.theme);
+    };
+    function renderThemes() {
+      $('#adminThemes').innerHTML = THEMES.map(t => `<button class="theme" data-theme-pick="${t.id}" aria-pressed="${cfg.theme === t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${esc(t.name)}</button>`).join('');
+    }
+    renderThemes();
+    $$('[data-adm-cfg]').forEach(el => {
+      el.checked = Boolean(cfg[el.dataset.admCfg]);
+      el.addEventListener('change', () => { cfg[el.dataset.admCfg] = el.checked; store.set('cfg', cfg); });
+    });
+    document.addEventListener('click', e => {
+      const th = e.target.closest('[data-theme-pick]');
+      if (th) applyTheme(th.dataset.themePick);
+    });
+
+    /* ============ TABS ============ */
+    let activeTab = 'overview';
+    function switchTab(id) {
+      activeTab = id;
+      $$('#tabBar .tab').forEach(b => b.setAttribute('aria-selected', String(b.dataset.tab === id)));
+      $$('.panel').forEach(p => p.classList.toggle('active', p.id === 'tab-' + id));
+      if (id === 'studio') bootStudio();
+    }
+    $('#tabBar').addEventListener('click', e => {
+      const b = e.target.closest('[data-tab]');
+      if (b) switchTab(b.dataset.tab);
+    });
+
+    /* ============ DATA & FIREBASE ============ */
+    const FB_BASE = 'https://www.gstatic.com/firebasejs/10.12.2/';
+    let DEVICES = [], PENDING = [], dataSource = 'mock';
+    let db = null, FS = null, auth = null, A = null, user = null;
+
+    async function loadData() {
+      try {
+        const r = await fetch('./devices.json', { cache: 'no-store' });
+        if (r.ok) {
+          const j = await r.json();
+          if (Array.isArray(j) && j.length) { DEVICES = sortDevices(j.filter(d => !d.category || d.category === 'phone')); dataSource = 'devices.json'; }
+        }
+      } catch { }
+      if (!DEVICES.length) {
+        DEVICES = sortDevices(MOCK.filter(d => !d.category || d.category === 'phone'));
+        dataSource = 'mockData.js';
+      }
+      $('#srcBadge').textContent = `${DEVICES.length} phones · ${dataSource}`;
+      $('#srcBadge').className = 'badge ok';
+      renderOverview();
+      populateCatalogFilters();
+      renderCatalog();
+      populateStudioSelect();
+      if (DEVICES.length) loadEditor(DEVICES.find(d => d.id === 'iphone-17-pro') || DEVICES[0]);
+    }
+
+    async function initFirebase() {
+      if (!FIREBASE_CONFIG) {
+        $('#authBtn').hidden = true;
+        $('#fbStatus').textContent = 'FIREBASE_CONFIG is null in firebase-config.js.';
+        return;
+      }
+      try {
+        const { initializeApp, getApps, getApp } = await import(FB_BASE + 'firebase-app.js');
+        FS = await import(FB_BASE + 'firebase-firestore.js');
+        A = await import(FB_BASE + 'firebase-auth.js');
+        const app = getApps().length ? getApp() : initializeApp(FIREBASE_CONFIG);
+        db = FS.getFirestore(app);
+        auth = A.getAuth(app);
+        A.onAuthStateChanged(auth, u => {
+          user = u;
+          $('#authBtn').textContent = u ? `Sign out (${(u.displayName || u.email).split(' ')[0]})` : 'Sign in';
+          loadPending();
+          refreshFirestoreCount();
+        });
+        $('#authBtn').onclick = () => {
+          if (user) A.signOut(auth);
+          else A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(err => alert(err.message));
+        };
+      } catch (e) {
+        $('#fbStatus').textContent = 'Firebase init failed: ' + e.message;
+      }
+    }
+
+    async function refreshFirestoreCount() {
+      if (!db || !FS) return;
+      try {
+        const snap = await FS.getDocs(FS.collection(db, 'devices'));
+        $('#fbStatus').textContent = `Connected to Firebase project "${FIREBASE_CONFIG.projectId}". Firestore devices/: ${snap.size} docs | Local catalog: ${DEVICES.length} phones.`;
+      } catch (e) {
+        $('#fbStatus').textContent = `Firestore read check failed: ${e.code || e.message}`;
+      }
+    }
+
+    $('#fbRefreshBtn').onclick = refreshFirestoreCount;
+    $('#fbSeedBtn').onclick = async () => {
+      if (!db || !FS) return;
+      const btn = $('#fbSeedBtn'), log = $('#fbLog');
+      btn.disabled = true;
+      log.textContent = `Seeding ${DEVICES.length} phones in chunks of 400…\n`;
+      try {
+        for (let i = 0; i < DEVICES.length; i += 400) {
+          const chunk = DEVICES.slice(i, i + 400);
+          const batch = FS.writeBatch(db);
+          for (const item of chunk) {
+            const { id, ...payload } = item;
+            batch.set(FS.doc(db, 'devices', id), payload);
+          }
+          await batch.commit();
+          log.textContent += `Committed ${Math.min(i + 400, DEVICES.length)}/${DEVICES.length}\n`;
+        }
+        log.textContent += 'Done!';
+        await refreshFirestoreCount();
+      } catch (e) {
+        log.textContent += `Failed (${e.code || e.message}). Note: firestore.rules restricts client writes; use the "Seed Firestore" GitHub Action for service-account writes.`;
+      } finally {
+        btn.disabled = false;
+      }
+    };
+
+    /* ============ OVERVIEW ============ */
+    function renderOverview() {
+      const total = DEVICES.length;
+      const brands = new Set(DEVICES.map(d => d.brand)).size;
+      const withDims = DEVICES.filter(d => (d.height_mm || d.dimensions?.heightMm) && (d.width_mm || d.dimensions?.widthMm) && (d.thickness_mm || d.dimensions?.thicknessMm)).length;
+      const withImg = DEVICES.filter(d => d.frontImage || d.visuals?.imageUrl).length;
+      const with3dMeta = DEVICES.filter(d => d.displayCutout && d.cameraLayout).length;
+      const withGlb = DEVICES.filter(d => d.modelUrl).length;
+
+      $('#kpiGrid').innerHTML = [
+        ['Total Phones', total, `${brands} brands`],
+        ['Real mm Dimensions', withDims, `${Math.round(withDims / Math.max(1, total) * 100)}% scaled`],
+        ['Product Images', withImg, `${Math.round(withImg / Math.max(1, total) * 100)}% textured`],
+        ['Cutout + Camera Layout', with3dMeta, `${withGlb} .glb models`]
+      ].map(([l, v, s]) => `<div class="glass kpi"><span>${esc(l)}</span><b>${v}</b><small>${esc(s)}</small></div>`).join('');
+
+      $('#coverageBars').innerHTML = [
+        ['Dimensions', withDims], ['Front Image', withImg], ['3D Cutout/Cam', with3dMeta], ['.glb Model', withGlb]
+      ].map(([l, c]) => `<div class="bar-row"><span>${esc(l)}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round(c / Math.max(1, total) * 100)}%"></div></div><b>${c}</b></div>`).join('');
+
+      const counts = {};
+      for (const d of DEVICES) counts[d.brand] = (counts[d.brand] || 0) + 1;
+      const topB = Object.entries(counts).sort((a, b) => b[1] - a[1]).slice(0, 8);
+      const maxB = topB[0]?.[1] || 1;
+      $('#brandBars').innerHTML = topB.map(([b, c]) => `<div class="bar-row"><span>${esc(b)}</span><div class="bar-track"><div class="bar-fill" style="width:${Math.round(c / maxB * 100)}%"></div></div><b>${c}</b></div>`).join('');
+    }
+
+    /* ============ CATALOG & EDITOR ============ */
+    let editingDev = null;
+    function populateCatalogFilters() {
+      const brands = [...new Set(DEVICES.map(d => d.brand))].sort((a, b) => a.localeCompare(b));
+      $('#catBrand').innerHTML = '<option value="all">All Brands</option>' + brands.map(b => `<option value="${esc(b)}">${esc(b)}</option>`).join('');
+    }
+    function renderCatalog() {
+      const q = $('#catSearch').value.trim().toLowerCase();
+      const br = $('#catBrand').value;
+      const fl = $('#catFilter').value;
+      const list = DEVICES.filter(d => {
+        if (br !== 'all' && d.brand !== br) return false;
+        if (fl === '3d-ready' && !(d.displayCutout && d.cameraLayout)) return false;
+        if (fl === 'missing-3d' && (d.displayCutout && d.cameraLayout)) return false;
+        if (fl === 'has-glb' && !d.modelUrl) return false;
+        if (q && !`${d.brand} ${d.name} ${d.id}`.toLowerCase().includes(q)) return false;
+        return true;
+      });
+      $('#catCount').textContent = `${list.length} phones`;
+      const slice = list.slice(0, 120);
+      $('#catBody').innerHTML = slice.map(d => {
+        const img = d.frontImage || d.visuals?.imageUrl;
+        const h = d.height_mm ?? d.dimensions?.heightMm ?? '—';
+        const w = d.width_mm ?? d.dimensions?.widthMm ?? '—';
+        const t = d.thickness_mm ?? d.dimensions?.thicknessMm ?? '—';
+        return `<tr class="dev-row ${editingDev?.id === d.id ? 'sel' : ''}" data-pick-id="${esc(d.id)}">
+          <td>${img ? `<img class="thumb" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<b>${esc(d.brand)} ${esc(d.name)}</b></td>
+          <td>${esc(d.releaseYear || '—')}</td>
+          <td>${fmtInr(d.priceInr)}</td>
+          <td>${h}×${w}×${t}</td>
+          <td>${esc(d.displayCutout || 'auto')} / ${esc(d.cameraLayout || 'auto')}</td>
+        </tr>`;
+      }).join('');
+    }
+    $('#catSearch').addEventListener('input', renderCatalog);
+    $('#catBrand').addEventListener('change', renderCatalog);
+    $('#catFilter').addEventListener('change', renderCatalog);
+    $('#catBody').addEventListener('click', e => {
+      const tr = e.target.closest('[data-pick-id]');
+      if (!tr) return;
+      const d = DEVICES.find(x => x.id === tr.dataset.pickId);
+      if (d) { loadEditor(d); renderCatalog(); }
+    });
+
+    function loadEditor(d) {
+      editingDev = d;
+      $('#edId').value = d.id;
+      $('#edPrice').value = d.priceInr ?? '';
+      $('#edH').value = d.height_mm ?? d.dimensions?.heightMm ?? '';
+      $('#edW').value = d.width_mm ?? d.dimensions?.widthMm ?? '';
+      $('#edT').value = d.thickness_mm ?? d.dimensions?.thicknessMm ?? '';
+      $('#edFrame').value = d.frameColor || d.visuals?.frameColor || '';
+      $('#edBack').value = d.visuals?.backColor || '';
+      $('#edLenses').value = String(d.visuals?.lenses || 2);
+      $('#edCutout').value = d.displayCutout || '';
+      $('#edCam').value = d.cameraLayout || '';
+      $('#edFront').value = d.frontImage || d.visuals?.imageUrl || '';
+      $('#edBackImg').value = d.backImage || '';
+      $('#edGlb').value = d.modelUrl || '';
+      $('#editHint').textContent = `Editing ${d.brand} ${d.name}`;
+      $('#editJsonPreview').textContent = JSON.stringify(d, null, 2);
+    }
+
+    function applyEditorToDevice() {
+      if (!editingDev) return null;
+      const numOrNull = v => { const n = Number(v); return v !== '' && Number.isFinite(n) ? n : null; };
+      editingDev.priceInr = numOrNull($('#edPrice').value);
+      editingDev.height_mm = numOrNull($('#edH').value);
+      editingDev.width_mm = numOrNull($('#edW').value);
+      editingDev.thickness_mm = numOrNull($('#edT').value);
+      editingDev.dimensions = { ...editingDev.dimensions, heightMm: editingDev.height_mm, widthMm: editingDev.width_mm, thicknessMm: editingDev.thickness_mm };
+      editingDev.frameColor = $('#edFrame').value.trim() || '#8e939c';
+      editingDev.displayCutout = $('#edCutout').value || null;
+      editingDev.cameraLayout = $('#edCam').value || null;
+      editingDev.frontImage = $('#edFront').value.trim() || null;
+      editingDev.backImage = $('#edBackImg').value.trim() || null;
+      editingDev.modelUrl = $('#edGlb').value.trim() || null;
+      editingDev.visuals = {
+        ...editingDev.visuals,
+        frameColor: editingDev.frameColor,
+        backColor: $('#edBack').value.trim() || editingDev.visuals?.backColor || '#2b2e38',
+        lenses: Number($('#edLenses').value) || 2,
+        imageUrl: editingDev.frontImage
+      };
+      $('#editJsonPreview').textContent = JSON.stringify(editingDev, null, 2);
+      renderCatalog();
+      if (studio) studio.setDevice(editingDev);
+      return editingDev;
+    }
+
+    $('#applyEditBtn').onclick = () => { applyEditorToDevice(); switchTab('studio'); };
+    $('#openInStudioBtn').onclick = () => { if (editingDev) { applyEditorToDevice(); switchTab('studio'); } };
+    $('#copyJsonBtn').onclick = async () => {
+      if (!editingDev) return;
+      await navigator.clipboard.writeText(JSON.stringify(editingDev, null, 2));
+      $('#copyJsonBtn').textContent = 'Copied!';
+      setTimeout(() => { $('#copyJsonBtn').textContent = 'Copy Record JSON'; }, 1400);
+    };
+    $('#downloadJsonBtn').onclick = () => {
+      const blob = new Blob([JSON.stringify(DEVICES, null, 2) + '\n'], { type: 'application/json' });
+      const a = document.createElement('a');
+      a.href = URL.createObjectURL(blob);
+      a.download = 'devices.json';
+      a.click();
+      URL.revokeObjectURL(a.href);
+    };
+
+    /* ============ PENDING QUEUE ============ */
+    async function loadPending() {
+      let items = [];
+      let src = 'pending.json';
+      if (db && FS && user) {
+        try {
+          const snap = await FS.getDocs(FS.collection(db, 'pending'));
+          items = snap.docs.map(d => ({ id: d.id, ...d.data() }));
+          src = 'Firestore pending/';
+        } catch { }
+      }
+      if (!items.length) {
+        try { const r = await fetch('./pending.json', { cache: 'no-store' }); if (r.ok) items = await r.json(); } catch { }
+      }
+      PENDING = items;
+      $('#pendingStatus').textContent = items.length ? `${items.length} pending item(s) in ${src}` : `Queue is empty (${src})`;
+      $('#pendingList').innerHTML = items.map(d => `<div class="glass card" style="padding:12px">
+        <div class="row" style="justify-content:space-between"><b>${esc(d.brand)} ${esc(d.name)}</b><span>${fmtInr(d.priceInr)}</span></div>
+        <p class="mu">ID: <code>${esc(d.id)}</code> · ${esc(d.releaseYear || '')} · ${esc(d.sourceUrl || '')}</p>
+      </div>`).join('');
+    }
+    $('#refreshPendingBtn').onclick = loadPending;
+
+    /* ============ 3D STUDIO (THREE.JS) ============ */
+    let studio = null, studioBooted = false;
+    function populateStudioSelect() {
+      const top = DEVICES.slice(0, 80);
+      $('#studioModel').innerHTML = top.map(d => `<option value="${esc(d.id)}">${esc(d.brand)} ${esc(d.name)}</option>`).join('');
+      if (DEVICES.some(d => d.id === 'iphone-17-pro')) $('#studioModel').value = 'iphone-17-pro';
+    }
+    $('#studioModel').addEventListener('change', () => {
+      const d = DEVICES.find(x => x.id === $('#studioModel').value);
+      if (d) { loadEditor(d); studio?.setDevice(d); }
+    });
+
+    async function bootStudio() {
+      if (studioBooted) { studio?.resize(); if (editingDev) studio.setDevice(editingDev); return; }
+      studioBooted = true;
+      const [THREE, { OrbitControls }, { RoundedBoxGeometry }, { RoomEnvironment }, { GLTFLoader }] = await Promise.all([
+        import('three'),
+        import('three/addons/controls/OrbitControls.js'),
+        import('three/addons/geometries/RoundedBoxGeometry.js'),
+        import('three/addons/environments/RoomEnvironment.js'),
+        import('three/addons/loaders/GLTFLoader.js')
+      ]);
+      const host = $('#adminStage'), cv = $('#adminGl');
+      const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
+      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+      renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      const scene = new THREE.Scene();
+      const pm = new THREE.PMREMGenerator(renderer);
+      scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      pm.dispose();
+
+      const cam = new THREE.PerspectiveCamera(34, 1, 0.05, 60);
+      cam.position.set(0, 0.9, 2.7);
+      const ctl = new OrbitControls(cam, cv);
+      ctl.enableDamping = true; ctl.minPolarAngle = 0; ctl.maxPolarAngle = Math.PI;
+      ctl.autoRotate = $('#studioSpin').checked; ctl.autoRotateSpeed = 1.6;
+
+      const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 6, 4);
+      const rim = new THREE.DirectionalLight(0x22d3ee, 1.8); rim.position.set(-4, 2, -4);
+      const amb = new THREE.AmbientLight(0x6677aa, 0.45);
+      scene.add(key, rim, amb);
+
+      const grid = new THREE.GridHelper(6, 30, 0x38bdf8, 0x1e293b);
+      grid.position.y = -0.82;
+      scene.add(grid);
+
+      let phoneGroup = new THREE.Group();
+      scene.add(phoneGroup);
+      const S = 0.01;
+      const gltfLoader = new GLTFLoader();
+
+      function roundedPlaneGeo(w, h, r) {
+        const R = Math.min(r, w / 2 - .001, h / 2 - .001), sh = new THREE.Shape(), P = Math.PI;
+        sh.moveTo(-w / 2 + R, -h / 2); sh.lineTo(w / 2 - R, -h / 2); sh.absarc(w / 2 - R, -h / 2 + R, R, -P / 2, 0);
+        sh.lineTo(w / 2, h / 2 - R); sh.absarc(w / 2 - R, h / 2 - R, R, 0, P / 2);
+        sh.lineTo(-w / 2 + R, h / 2); sh.absarc(-w / 2 + R, h / 2 - R, R, P / 2, P);
+        sh.lineTo(-w / 2, -h / 2 + R); sh.absarc(-w / 2 + R, -h / 2 + R, R, P, 1.5 * P);
+        const geo = new THREE.ShapeGeometry(sh, 16), pos = geo.attributes.position, uv = new Float32Array(pos.count * 2);
+        for (let i = 0; i < pos.count; i++) { uv[i * 2] = (pos.getX(i) + w / 2) / w; uv[i * 2 + 1] = (pos.getY(i) + h / 2) / h; }
+        geo.setAttribute('uv', new THREE.BufferAttribute(uv, 2));
+        return geo;
+      }
+
+      function setDevice(d) {
+        if (!d) return;
+        while (phoneGroup.children.length) {
+          const ch = phoneGroup.children[0];
+          ch.traverse?.(o => { o.geometry?.dispose(); if (o.material) { [].concat(o.material).forEach(m => { m.map?.dispose(); m.dispose(); }); } });
+          phoneGroup.remove(ch);
+        }
+        const wMm = d.width_mm || d.dimensions?.widthMm || 72;
+        const hMm = d.height_mm || d.dimensions?.heightMm || 150;
+        const tMm = d.thickness_mm || d.dimensions?.thicknessMm || 8;
+        $('#studioTitle').textContent = `${d.brand} ${d.name}`;
+        $('#studioDims').textContent = `${hMm} × ${wMm} × ${tMm} mm`;
+
+        const w = wMm * S, h = hMm * S, t = tMm * S, cr = Math.min(w, h) * .12;
+        const boxD = Math.max(t * 3, Math.min(w, h) * .28);
+        const bodyGeo = new RoundedBoxGeometry(w, h, boxD, 4, cr);
+        bodyGeo.scale(1, 1, t / boxD);
+        const frameMat = new THREE.MeshPhysicalMaterial({ color: d.frameColor || d.visuals?.frameColor || '#8e939c', metalness: .88, roughness: .26, clearcoat: .2 });
+        const backMat = new THREE.MeshPhysicalMaterial({ color: d.visuals?.backColor || d.frameColor || '#2b2e38', metalness: .1, roughness: .18, clearcoat: .9 });
+        const body = new THREE.Mesh(bodyGeo, frameMat);
+        const screen = new THREE.Mesh(roundedPlaneGeo(w - .02, h - .02, cr - .01), new THREE.MeshPhysicalMaterial({ color: 0x0b1020, roughness: .1, clearcoat: 1 }));
+        screen.position.z = t / 2 + .001;
+        const back = new THREE.Mesh(roundedPlaneGeo(w - .01, h - .01, cr - .005), backMat);
+        back.rotation.y = Math.PI; back.position.z = -t / 2 - .0006;
+
+        const bump = new THREE.Mesh(new RoundedBoxGeometry(w * .42, w * .42, .024, 3, .03), frameMat);
+        bump.position.set(w / 2 - w * .28, h / 2 - w * .28, -t / 2 - .012);
+        phoneGroup.add(body, screen, back, bump);
+
+        if (d.modelUrl) {
+          gltfLoader.loadAsync(d.modelUrl).then(gltf => {
+            const m = gltf.scene, box = new THREE.Box3().setFromObject(m), sz = box.getSize(new THREE.Vector3());
+            if (sz.y > 0) m.scale.multiplyScalar(h / sz.y);
+            phoneGroup.clear(); phoneGroup.add(m);
+          }).catch(() => { });
+        }
+      }
+
+      function resize() {
+        const r = host.getBoundingClientRect();
+        if (!r.width || !r.height) return;
+        renderer.setSize(r.width, r.height, false);
+        cam.aspect = r.width / r.height;
+        cam.updateProjectionMatrix();
+      }
+      new ResizeObserver(resize).observe(host);
+      resize();
+
+      $('#studioHud').addEventListener('click', e => {
+        const b = e.target.closest('[data-pv]'); if (!b) return;
+        $$('#studioHud button').forEach(x => x.setAttribute('aria-pressed', String(x === b)));
+        const v = b.dataset.pv;
+        if (v === 'front') cam.position.set(0, .1, 2.5);
+        if (v === 'side') cam.position.set(2.5, .1, 0);
+        if (v === 'back') cam.position.set(0, .4, -2.0);
+        if (v === 'top') cam.position.set(0, 2.8, .02);
+        if (v === 'bottom') cam.position.set(0, -2.3, .6);
+        ctl.target.set(0, 0, 0);
+      });
+      $('#studioSpin').addEventListener('change', e => { ctl.autoRotate = e.target.checked; });
+
+      let t = 0;
+      renderer.setAnimationLoop(() => {
+        if (activeTab !== 'studio' || document.hidden) return;
+        t += 0.025;
+        phoneGroup.position.y = $('#studioFloat').checked ? Math.sin(t) * 0.05 : 0;
+        ctl.update();
+        renderer.render(scene, cam);
+      });
+
+      studio = {
+        setDevice,
+        resize,
+        setTheme(id) { rim.color.setHex(id === 'cosmos' ? 0xa855f7 : id === 'ember' ? 0xfb923c : id === 'cyber' ? 0xec4899 : 0x22d3ee); }
+      };
+      setDevice(editingDev || DEVICES.find(d => d.id === 'iphone-17-pro') || DEVICES[0]);
+    }
+
+    await loadData();
+    await initFirebase();
+  </script>
+</body>
+
+</html>

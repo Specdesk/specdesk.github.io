@@ -1000,6 +1000,7 @@
     <nav class="top glass" aria-label="Site">
       <a class="brand" href="#">Spec Desk</a>
       <div class="acts">
+        <a class="btn" href="admin.html" style="text-decoration:none">Admin</a>
         <button class="btn" id="loginBtn" data-act="login">Log in</button>
         <button class="btn" data-act="settings">Settings</button>
       </div>
@@ -1348,7 +1349,7 @@
  <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff ? 'checked' : ''}>Show differences only by default</label>
  <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember ? 'checked' : ''}>Remember the devices I picked</label>
  <label class="tgl"><input type="checkbox" data-cfg="spin" ${cfg.spin ? 'checked' : ''}>Slowly rotate the 3D stage</label>
- <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote ? ' — ' + esc(dataNote) : ''}${FIREBASE_CONFIG ? ' <a href="review.html" style="color:var(--cy)">Review pending</a>' : ''}</p>
+ <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote ? ' — ' + esc(dataNote) : ''} · <a href="admin.html" style="color:var(--cy)">Admin Panel</a>${FIREBASE_CONFIG ? ' · <a href="review.html" style="color:var(--cy)">Review pending</a>' : ''}</p>
  <button class="btn" data-act="reset">Reset settings</button>`;
     }
     function renderLogin() {
