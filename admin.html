@@ -14,157 +14,253 @@
 </script>
   <style>
     :root {
-      --bg: #090A0F;
-      --glass: rgba(255, 255, 255, .045);
-      --line: rgba(255, 255, 255, .09);
-      --tx: #e8eaf2;
-      --mu: #8b90a3;
+      --bg: #07080d;
+      --glass: rgba(255, 255, 255, .048);
+      --glass2: rgba(255, 255, 255, .075);
+      --line: rgba(255, 255, 255, .095);
+      --tx: #eef0f7;
+      --mu: #8e94aa;
       --cy: #22d3ee;
       --in: #6366f1;
       --ok: #34d399;
       --bad: #f87171;
       --warn: #fbbf24;
-      --g1: rgba(99, 102, 241, .18);
-      --g2: rgba(34, 211, 238, .12);
+      --g1: rgba(99, 102, 241, .22);
+      --g2: rgba(34, 211, 238, .16);
       --stage: #0b0d14;
-      --field: rgba(0, 0, 0, .34);
-      --card: rgba(255, 255, 255, .03);
+      --field: rgba(5, 7, 14, .6);
+      --card: rgba(255, 255, 255, .035);
       --onacc: #04060b
     }
 
     [data-theme=paper] {
-      --bg: #f3f4f8; --glass: rgba(255, 255, 255, .78); --line: rgba(20, 24, 40, .12); --tx: #12141c; --mu: #586078;
-      --cy: #0e7490; --in: #4f46e5; --ok: #047857; --bad: #dc2626; --g1: rgba(79, 70, 229, .12); --g2: rgba(14, 116, 144, .1);
-      --stage: #e9ebf3; --field: rgba(255, 255, 255, .92); --card: rgba(20, 24, 40, .03); --onacc: #fff; color-scheme: light
+      --bg: #f3f4f8; --glass: rgba(255, 255, 255, .82); --glass2: rgba(255, 255, 255, .94); --line: rgba(20, 24, 40, .12);
+      --tx: #12141c; --mu: #586078; --cy: #0e7490; --in: #4f46e5; --ok: #047857; --bad: #dc2626;
+      --g1: rgba(79, 70, 229, .14); --g2: rgba(14, 116, 144, .12); --stage: #e9ebf3; --field: rgba(255, 255, 255, .94);
+      --card: rgba(20, 24, 40, .035); --onacc: #fff; color-scheme: light
     }
-    [data-theme=aurora] { --bg: #04110f; --line: rgba(167, 243, 208, .12); --tx: #e6f5ef; --mu: #86a89b; --cy: #34d399; --in: #22d3ee; --g1: rgba(34, 211, 238, .16); --g2: rgba(52, 211, 153, .14); --stage: #061a16; --onacc: #04110f }
-    [data-theme=ember] { --bg: #120a08; --line: rgba(255, 200, 170, .12); --tx: #f7ece6; --mu: #a8918a; --cy: #fb923c; --in: #f43f5e; --g1: rgba(244, 63, 94, .16); --g2: rgba(251, 146, 60, .14); --stage: #1a0e0b; --onacc: #1a0e0b }
-    [data-theme=cyber] { --bg: #0a0514; --line: rgba(236, 72, 153, .2); --tx: #f5ecff; --mu: #a792c2; --cy: #22d3ee; --in: #ec4899; --g1: rgba(236, 72, 153, .2); --g2: rgba(34, 211, 238, .18); --stage: #0f0720; --onacc: #0a0514 }
-    [data-theme=gold] { --bg: #0e0b06; --line: rgba(251, 191, 36, .18); --tx: #faf3e0; --mu: #b5a47d; --cy: #fbbf24; --in: #d97706; --g1: rgba(251, 191, 36, .16); --g2: rgba(217, 119, 6, .14); --stage: #161108; --onacc: #0e0b06 }
-    [data-theme=frost] { --bg: #07111e; --line: rgba(186, 230, 253, .16); --tx: #edf7ff; --mu: #8eb4d0; --cy: #38bdf8; --in: #818cf8; --g1: rgba(56, 189, 248, .18); --g2: rgba(129, 140, 248, .15); --stage: #0b1a2e; --onacc: #07111e }
-    [data-theme=cosmos] { --bg: #03040a; --line: rgba(168, 85, 247, .18); --tx: #f1ebff; --mu: #988bb8; --cy: #38bdf8; --in: #a855f7; --g1: rgba(168, 85, 247, .2); --g2: rgba(56, 189, 248, .14); --stage: #050712; --onacc: #03040a }
+    [data-theme=aurora] { --bg: #04110f; --line: rgba(167, 243, 208, .13); --tx: #e6f5ef; --mu: #86a89b; --cy: #34d399; --in: #22d3ee; --g1: rgba(34, 211, 238, .18); --g2: rgba(52, 211, 153, .16); --stage: #061a16; --onacc: #04110f }
+    [data-theme=ember] { --bg: #120a08; --line: rgba(255, 200, 170, .13); --tx: #f7ece6; --mu: #a8918a; --cy: #fb923c; --in: #f43f5e; --g1: rgba(244, 63, 94, .18); --g2: rgba(251, 146, 60, .16); --stage: #1a0e0b; --onacc: #1a0e0b }
+    [data-theme=cyber] { --bg: #0a0514; --line: rgba(236, 72, 153, .22); --tx: #f5ecff; --mu: #a792c2; --cy: #22d3ee; --in: #ec4899; --g1: rgba(236, 72, 153, .22); --g2: rgba(34, 211, 238, .2); --stage: #0f0720; --onacc: #0a0514 }
+    [data-theme=gold] { --bg: #0e0b06; --line: rgba(251, 191, 36, .2); --tx: #faf3e0; --mu: #b5a47d; --cy: #fbbf24; --in: #d97706; --g1: rgba(251, 191, 36, .18); --g2: rgba(217, 119, 6, .15); --stage: #161108; --onacc: #0e0b06 }
+    [data-theme=frost] { --bg: #07111e; --line: rgba(186, 230, 253, .18); --tx: #edf7ff; --mu: #8eb4d0; --cy: #38bdf8; --in: #818cf8; --g1: rgba(56, 189, 248, .2); --g2: rgba(129, 140, 248, .17); --stage: #0b1a2e; --onacc: #07111e }
+    [data-theme=cosmos] { --bg: #03040a; --line: rgba(168, 85, 247, .2); --tx: #f1ebff; --mu: #988bb8; --cy: #38bdf8; --in: #a855f7; --g1: rgba(168, 85, 247, .22); --g2: rgba(56, 189, 248, .16); --stage: #050712; --onacc: #03040a }
 
     * { box-sizing: border-box }
     body {
       margin: 0; min-height: 100vh; background: var(--bg); color: var(--tx);
-      font: 14px/1.5 "IBM Plex Sans", system-ui, sans-serif;
-      background-image: radial-gradient(60% 40% at 15% 0%, var(--g1), transparent), radial-gradient(50% 35% at 90% 5%, var(--g2), transparent);
-      background-repeat: no-repeat;
+      font: 14px/1.55 "IBM Plex Sans", system-ui, sans-serif;
+      background-image:
+        radial-gradient(65% 45% at 12% 0%, var(--g1), transparent 70%),
+        radial-gradient(55% 40% at 88% 4%, var(--g2), transparent 70%),
+        radial-gradient(45% 35% at 50% 100%, color-mix(in srgb, var(--in) 10%, transparent), transparent);
+      background-attachment: fixed;
       perspective: 1400px;
+      overflow-x: hidden;
+    }
+    body::before {
+      content: ""; position: fixed; inset: 0; pointer-events: none; z-index: -1;
+      background-image: linear-gradient(var(--line) 1px, transparent 1px), linear-gradient(90deg, var(--line) 1px, transparent 1px);
+      background-size: 56px 56px;
+      mask-image: radial-gradient(ellipse 80% 55% at 50% 15%, #000 10%, transparent 80%);
+      opacity: .38;
     }
     h1, h2, h3, b, .tab { font-family: Sora, system-ui, sans-serif }
-    .wrap { max-width: 1380px; margin: 0 auto; padding: 14px clamp(12px, 3vw, 24px) 60px; display: grid; gap: 16px }
-    .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 16px; backdrop-filter: blur(12px) }
+
+    .glass {
+      background: linear-gradient(180deg, color-mix(in srgb, var(--glass2) 70%, transparent), var(--glass));
+      border: 1px solid var(--line);
+      border-radius: 18px;
+      backdrop-filter: blur(16px);
+      box-shadow: 0 10px 32px rgba(0, 0, 0, .24), inset 0 1px 0 rgba(255, 255, 255, .07);
+    }
+
+    /* ============ 3D LOGIN GATE ============ */
+    .gate {
+      position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; padding: 20px;
+      background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--in) 22%, transparent), transparent 60%), rgba(4, 6, 12, .82);
+      backdrop-filter: blur(22px);
+      perspective: 1200px;
+      transition: opacity .38s ease, visibility .38s ease;
+    }
+    .gate.out { opacity: 0; visibility: hidden; pointer-events: none }
+    .gate-card {
+      width: min(420px, 100%); padding: 28px 26px; display: grid; gap: 16px; position: relative;
+      transform-style: preserve-3d;
+      animation: gateIn .55s cubic-bezier(.16, 1, .3, 1) both;
+      box-shadow: 0 28px 70px rgba(0, 0, 0, .6), 0 0 0 1px color-mix(in srgb, var(--cy) 22%, var(--line));
+    }
+    @keyframes gateIn {
+      from { opacity: 0; transform: rotateX(12deg) translateY(24px) scale(.94) }
+      to { opacity: 1; transform: rotateX(0deg) translateY(0) scale(1) }
+    }
+    .gate-card.shake { animation: shake .36s ease }
+    @keyframes shake {
+      0%, 100% { transform: translateX(0) }
+      25% { transform: translateX(-8px) }
+      75% { transform: translateX(8px) }
+    }
+    .gate-logo {
+      width: 48px; height: 48px; border-radius: 14px; display: grid; place-items: center;
+      background: linear-gradient(135deg, var(--in), var(--cy)); color: var(--onacc);
+      font: 700 18px Sora, sans-serif;
+      box-shadow: 0 10px 28px color-mix(in srgb, var(--cy) 36%, transparent);
+      transform: translateZ(20px);
+    }
+    .gate-hd { display: flex; align-items: center; gap: 14px }
+    .gate-hd h1 { margin: 0; font-size: 20px; letter-spacing: -.01em }
+    .gate-hd p { margin: 2px 0 0; font-size: 12px; color: var(--mu) }
+    .pw-wrap { position: relative }
+    .pw-eye {
+      position: absolute; right: 8px; top: 50%; transform: translateY(-50%);
+      background: none; border: 0; color: var(--mu); cursor: pointer; font-size: 12px; padding: 4px 6px;
+    }
+    .pw-eye:hover { color: var(--cy) }
+    .gate-err { min-height: 18px; margin: 0; font-size: 12px; color: var(--bad) }
+
+    /* ============ ADMIN SHELL ============ */
+    .wrap {
+      max-width: 1400px; margin: 0 auto; padding: 16px clamp(12px, 3vw, 26px) 64px;
+      display: grid; gap: 16px;
+      transition: filter .35s ease, transform .4s cubic-bezier(.16, 1, .3, 1);
+    }
+    .wrap[hidden] { display: none }
+    .wrap.reveal { animation: shellReveal .48s cubic-bezier(.16, 1, .3, 1) both }
+    @keyframes shellReveal {
+      from { opacity: 0; transform: translateY(14px) scale(.985) }
+      to { opacity: 1; transform: translateY(0) scale(1) }
+    }
+
     .top { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 18px; flex-wrap: wrap }
     .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 16px; text-decoration: none; color: var(--tx) }
-    .brand i { width: 10px; height: 10px; border-radius: 50%; background: linear-gradient(135deg, var(--in), var(--cy)); box-shadow: 0 0 14px var(--cy) }
+    .brand i {
+      width: 11px; height: 11px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--in), var(--cy));
+      box-shadow: 0 0 14px var(--cy);
+      animation: pulse 2.4s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1 } 50% { transform: scale(1.25); opacity: .75 } }
+
     .acts { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
-    .btn { display: inline-flex; align-items: center; gap: 6px; background: none; border: 1px solid var(--line); color: var(--tx); border-radius: 10px; padding: 7px 13px; font: inherit; cursor: pointer; text-decoration: none; transition: transform .2s, border-color .2s, box-shadow .2s }
-    .btn:hover { border-color: var(--cy); transform: translateY(-1px) }
+    .btn {
+      display: inline-flex; align-items: center; gap: 6px; background: color-mix(in srgb, var(--card) 90%, transparent);
+      border: 1px solid var(--line); color: var(--tx); border-radius: 11px; padding: 7px 13px;
+      font: inherit; font-weight: 500; cursor: pointer; text-decoration: none;
+      transition: transform .2s, border-color .2s, box-shadow .2s, background .2s;
+    }
+    .btn:hover { border-color: var(--cy); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(0, 0, 0, .25) }
     .btn:disabled { opacity: .45; cursor: not-allowed; transform: none }
-    .primary { background: linear-gradient(135deg, var(--in), var(--cy)); color: var(--onacc); border: 0; font-weight: 600 }
+    .primary {
+      background: linear-gradient(135deg, var(--in), var(--cy)); color: var(--onacc); border: 0; font-weight: 600;
+      box-shadow: 0 8px 22px color-mix(in srgb, var(--cy) 26%, transparent);
+    }
+    .primary:hover { box-shadow: 0 10px 28px color-mix(in srgb, var(--cy) 40%, transparent) }
     .badge { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 99px; font-size: 12px; border: 1px solid var(--line); color: var(--mu) }
     .badge.ok { color: var(--ok); border-color: color-mix(in srgb, var(--ok) 40%, transparent); background: color-mix(in srgb, var(--ok) 10%, transparent) }
-    .badge.warn { color: var(--warn); border-color: color-mix(in srgb, var(--warn) 40%, transparent); background: color-mix(in srgb, var(--warn) 10%, transparent) }
 
     /* 3D Tab Bar */
-    .tabs {
-      display: flex; gap: 6px; padding: 6px; overflow-x: auto; scrollbar-width: none;
-      transform-style: preserve-3d;
-    }
+    .tabs { display: flex; gap: 6px; padding: 6px; overflow-x: auto; scrollbar-width: none; transform-style: preserve-3d }
     .tabs::-webkit-scrollbar { display: none }
     .tab {
-      background: none; border: 1px solid transparent; color: var(--mu); border-radius: 11px;
-      padding: 9px 14px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
+      background: none; border: 1px solid transparent; color: var(--mu); border-radius: 12px;
+      padding: 9px 15px; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap;
       transition: transform .28s cubic-bezier(.2, .8, .2, 1), background .2s, color .2s, border-color .2s, box-shadow .25s;
     }
-    .tab:hover { color: var(--tx); transform: translateZ(10px) translateY(-2px); border-color: var(--line) }
+    .tab:hover { color: var(--tx); transform: translateZ(10px) translateY(-2px); border-color: var(--line); background: var(--card) }
     .tab[aria-selected=true] {
       color: var(--onacc);
       background: linear-gradient(135deg, var(--in), var(--cy));
       transform: translateZ(18px) scale(1.02);
-      box-shadow: 0 10px 26px color-mix(in srgb, var(--cy) 28%, transparent);
+      box-shadow: 0 10px 26px color-mix(in srgb, var(--cy) 30%, transparent);
     }
 
     /* 3D Panel Entrance Animation */
-    .panel { display: none; transform-origin: 50% 0%; }
-    .panel.active {
-      display: grid; gap: 16px;
-      animation: panel3d .42s cubic-bezier(.16, 1, .3, 1) both;
-    }
+    .panel { display: none; transform-origin: 50% 0% }
+    .panel.active { display: grid; gap: 16px; animation: panel3d .42s cubic-bezier(.16, 1, .3, 1) both }
     @keyframes panel3d {
-      from { opacity: 0; transform: perspective(1200px) rotateX(-6deg) translateY(14px) scale(.985) }
+      from { opacity: 0; transform: perspective(1200px) rotateX(-5deg) translateY(14px) scale(.985) }
       to { opacity: 1; transform: perspective(1200px) rotateX(0deg) translateY(0) scale(1) }
     }
 
     /* 3D Interactive KPI Cards */
-    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(195px, 1fr)); gap: 12px; perspective: 1000px }
+    .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; perspective: 1000px }
     .kpi {
-      padding: 16px; display: grid; gap: 6px; position: relative; overflow: hidden;
-      transform-style: preserve-3d;
+      padding: 18px; display: grid; gap: 6px; position: relative; overflow: hidden; transform-style: preserve-3d;
       transition: transform .28s cubic-bezier(.2, .8, .2, 1), border-color .25s, box-shadow .25s;
+    }
+    .kpi::before {
+      content: ""; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--in), var(--cy)); opacity: .75;
     }
     .kpi:hover {
       transform: rotateX(4deg) rotateY(-4deg) translateY(-4px);
       border-color: color-mix(in srgb, var(--cy) 50%, transparent);
-      box-shadow: 0 16px 36px rgba(0, 0, 0, .35);
+      box-shadow: 0 18px 40px rgba(0, 0, 0, .35);
     }
     .kpi span { font-size: 12px; color: var(--mu); transform: translateZ(10px) }
-    .kpi b { font-size: 26px; line-height: 1.1; transform: translateZ(18px) }
+    .kpi b { font-size: 28px; line-height: 1.1; transform: translateZ(18px); letter-spacing: -.02em }
     .kpi small { font-size: 12px; color: var(--cy); transform: translateZ(12px) }
 
-    .grid2 { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr); gap: 16px; align-items: start }
+    .grid2 { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, .88fr); gap: 16px; align-items: start }
     @media(max-width:960px) { .grid2 { grid-template-columns: 1fr } }
 
-    .card { padding: 18px; display: grid; gap: 12px }
+    .card { padding: 20px; display: grid; gap: 12px }
     .card h2, .card h3 { margin: 0; font-size: 16px }
     .mu { color: var(--mu); font-size: 13px; margin: 0 }
 
     /* Fields & Controls */
     .fld, select.fld {
-      width: 100%; background: var(--field); border: 1px solid var(--line); border-radius: 10px;
-      padding: 8px 11px; color: var(--tx); font: inherit; outline: none;
+      width: 100%; background: var(--field); border: 1px solid var(--line); border-radius: 11px;
+      padding: 9px 12px; color: var(--tx); font: inherit; outline: none; transition: border-color .2s, box-shadow .2s;
     }
-    .fld:focus { border-color: var(--cy) }
+    .fld:focus { border-color: var(--cy); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cy) 16%, transparent) }
     .row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center }
     .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px }
     .fg { display: grid; gap: 4px }
     .fg label { font-size: 11px; color: var(--mu); font-weight: 500 }
 
     /* Catalog table */
-    .tbl-wrap { overflow-x: auto; max-height: 540px; border: 1px solid var(--line); border-radius: 12px }
+    .tbl-wrap { overflow-x: auto; max-height: 540px; border: 1px solid var(--line); border-radius: 13px }
     table { width: 100%; border-collapse: collapse; font-size: 13px }
     th, td { padding: 9px 11px; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap }
     th { position: sticky; top: 0; background: var(--bg); color: var(--mu); font-size: 11px; text-transform: uppercase; letter-spacing: .04em; z-index: 1 }
     tr.dev-row { cursor: pointer; transition: background .15s }
     tr.dev-row:hover { background: color-mix(in srgb, var(--cy) 8%, transparent) }
-    tr.dev-row.sel { background: color-mix(in srgb, var(--cy) 14%, transparent) }
-    .thumb { width: 26px; height: 26px; border-radius: 6px; object-fit: contain; background: rgba(255, 255, 255, .05); vertical-align: middle; margin-right: 8px }
+    tr.dev-row.sel { background: color-mix(in srgb, var(--cy) 15%, transparent) }
+    .thumb { width: 28px; height: 28px; border-radius: 7px; object-fit: contain; background: rgba(255, 255, 255, .06); vertical-align: middle; margin-right: 8px }
 
     /* Live 3D Workbench Canvas */
     .stage3d {
-      position: relative; height: clamp(320px, 52vh, 520px); border-radius: 16px; overflow: hidden;
+      position: relative; height: clamp(340px, 56vh, 560px); border-radius: 16px; overflow: hidden;
       background: radial-gradient(80% 60% at 50% 105%, var(--g1), transparent 70%), var(--stage);
       border: 1px solid var(--line);
     }
     .stage3d canvas { width: 100%; height: 100%; display: block; touch-action: none }
     .stage-hud { position: absolute; left: 12px; right: 12px; bottom: 12px; display: flex; justify-content: center; gap: 6px; flex-wrap: wrap; pointer-events: none }
-    .stage-hud button { pointer-events: auto; background: rgba(9, 10, 15, .74); backdrop-filter: blur(8px); border: 1px solid var(--line); color: var(--tx); border-radius: 99px; padding: 6px 12px; font-size: 12px; cursor: pointer }
-    .stage-hud button[aria-pressed=true] { border-color: var(--cy); color: var(--cy) }
+    .stage-hud button {
+      pointer-events: auto; background: rgba(9, 10, 15, .76); backdrop-filter: blur(10px);
+      border: 1px solid var(--line); color: var(--tx); border-radius: 99px; padding: 6px 13px; font-size: 12px; cursor: pointer;
+      transition: border-color .2s, color .2s, transform .2s;
+    }
+    .stage-hud button:hover { transform: translateY(-1px); border-color: var(--cy) }
+    .stage-hud button[aria-pressed=true] { border-color: var(--cy); color: var(--cy); background: color-mix(in srgb, var(--cy) 14%, rgba(9, 10, 15, .8)) }
     .stage-top { position: absolute; top: 10px; left: 12px; right: 12px; display: flex; justify-content: space-between; align-items: center; gap: 8px; pointer-events: none; flex-wrap: wrap }
-    .stage-title { background: rgba(9, 10, 15, .72); backdrop-filter: blur(8px); border: 1px solid var(--line); padding: 5px 11px; border-radius: 99px; font-size: 12px; font-weight: 600 }
+    .stage-title { background: rgba(9, 10, 15, .76); backdrop-filter: blur(8px); border: 1px solid var(--line); padding: 5px 12px; border-radius: 99px; font-size: 12px; font-weight: 600 }
 
     /* Bars */
-    .bars { display: grid; gap: 8px }
-    .bar-row { display: grid; grid-template-columns: 110px 1fr 48px; gap: 10px; align-items: center; font-size: 12px }
-    .bar-track { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .06); overflow: hidden }
+    .bars { display: grid; gap: 9px }
+    .bar-row { display: grid; grid-template-columns: 112px 1fr 48px; gap: 10px; align-items: center; font-size: 12px }
+    .bar-track { height: 8px; border-radius: 99px; background: rgba(255, 255, 255, .07); overflow: hidden }
     .bar-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--in), var(--cy)); transition: width .5s cubic-bezier(.2, .8, .2, 1) }
 
     pre.code { margin: 0; padding: 12px; border-radius: 12px; background: var(--field); border: 1px solid var(--line); overflow: auto; font-size: 12px; max-height: 260px }
-    .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(125px, 1fr)); gap: 8px }
-    .theme { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-radius: 11px; border: 1px solid var(--line); background: var(--card); color: var(--tx); cursor: pointer; font: inherit; transition: transform .2s, border-color .2s }
+    .themes { display: grid; grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); gap: 8px }
+    .theme {
+      display: flex; align-items: center; gap: 8px; padding: 9px 11px; border-radius: 11px; border: 1px solid var(--line);
+      background: var(--card); color: var(--tx); cursor: pointer; font: inherit; transition: transform .2s, border-color .2s;
+    }
     .theme:hover { transform: translateY(-2px); border-color: var(--cy) }
-    .theme[aria-pressed=true] { border-color: var(--cy); background: color-mix(in srgb, var(--cy) 12%, transparent) }
+    .theme[aria-pressed=true] { border-color: var(--cy); background: color-mix(in srgb, var(--cy) 14%, transparent) }
     .theme i { width: 14px; height: 14px; border-radius: 50%; flex: none }
     .tgl { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 13px }
     .tgl input { accent-color: var(--cy) }
@@ -172,14 +268,47 @@
 </head>
 
 <body>
-  <div class="wrap">
+  <!-- LOGIN GATE -->
+  <div class="gate" id="authGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
+    <form class="glass gate-card" id="gateForm" autocomplete="on">
+      <div class="gate-hd">
+        <div class="gate-logo">SD</div>
+        <div>
+          <h1 id="gateTitle">Spec Desk Admin</h1>
+          <p>Sign in with your admin username and password</p>
+        </div>
+      </div>
+      <div class="fg">
+        <label for="loginUser">Username</label>
+        <input class="fld" id="loginUser" name="username" autocomplete="username" placeholder="Enter username" required>
+      </div>
+      <div class="fg">
+        <label for="loginPass">Password</label>
+        <div class="pw-wrap">
+          <input class="fld" id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required style="padding-right:52px">
+          <button type="button" class="pw-eye" id="pwToggle" aria-label="Show password">Show</button>
+        </div>
+      </div>
+      <label class="tgl"><input type="checkbox" id="rememberGate" checked>Keep me signed in on this device</label>
+      <p class="gate-err" id="gateErr" role="alert"></p>
+      <div class="row" style="justify-content:space-between">
+        <a class="btn" href="index.html">&larr; Back to Site</a>
+        <button class="btn primary" type="submit" id="gateSubmit">Unlock Admin Panel</button>
+      </div>
+    </form>
+  </div>
+
+  <!-- ADMIN SHELL -->
+  <div class="wrap" id="adminShell" hidden>
     <nav class="top glass" aria-label="Admin navigation">
       <a class="brand" href="index.html"><i></i>Spec Desk · 3D Admin Panel</a>
       <div class="acts">
-        <span class="badge" id="srcBadge">Loading catalog…</span>
+        <span class="badge ok" id="srcBadge">Loading catalog…</span>
+        <span class="badge" id="adminWho">admin</span>
         <a class="btn" href="index.html">&larr; Live Site</a>
         <a class="btn" href="review.html">Pending Review</a>
-        <button class="btn primary" id="authBtn">Sign in</button>
+        <button class="btn" id="authBtn">Firebase Sign in</button>
+        <button class="btn" id="lockBtn" title="Lock Admin Panel">Lock</button>
       </div>
     </nav>
 
@@ -190,7 +319,7 @@
       <button class="tab" role="tab" data-tab="pending" aria-selected="false">Pending Queue</button>
       <button class="tab" role="tab" data-tab="firebase" aria-selected="false">Firebase &amp; Seeder</button>
       <button class="tab" role="tab" data-tab="workflows" aria-selected="false">Automation &amp; GitHub</button>
-      <button class="tab" role="tab" data-tab="settings" aria-selected="false">Themes &amp; 3D Settings</button>
+      <button class="tab" role="tab" data-tab="settings" aria-selected="false">Themes &amp; Access</button>
     </div>
 
     <!-- TAB 1: OVERVIEW -->
@@ -199,7 +328,7 @@
       <div class="grid2">
         <div class="glass card">
           <h2>3D Readiness &amp; Catalog Coverage</h2>
-          <p class="mu">Tracks how many phones have real mm dimensions, cutout/camera layouts, product images, and GLB models.</p>
+          <p class="mu">Tracks real mm dimensions, cutout/camera layouts, product textures, and GLB models.</p>
           <div class="bars" id="coverageBars"></div>
         </div>
         <div class="glass card">
@@ -362,18 +491,33 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       </div>
     </section>
 
-    <!-- TAB 7: THEMES & 3D SETTINGS -->
+    <!-- TAB 7: THEMES & ACCESS -->
     <section class="panel" id="tab-settings" role="tabpanel">
+      <div class="grid2">
+        <div class="glass card">
+          <h2>Admin Username &amp; Password</h2>
+          <p class="mu">Update your admin login credentials stored locally for this browser.</p>
+          <div class="fg"><label>New Username</label><input class="fld" id="newAdminUser" placeholder="admin"></div>
+          <div class="fg"><label>New Password (6+ chars)</label><input class="fld" id="newAdminPass" type="password" placeholder="Enter new password"></div>
+          <div class="row">
+            <button class="btn primary" id="saveCredBtn">Update Credentials</button>
+            <button class="btn" id="resetCredBtn">Reset to Default</button>
+          </div>
+          <p class="mu" id="credMsg"></p>
+        </div>
+
+        <div class="glass card">
+          <h2>3D &amp; Data Preferences</h2>
+          <label class="tgl"><input type="checkbox" data-adm-cfg="spin">Slowly auto-rotate 3D stage when idle</label>
+          <label class="tgl"><input type="checkbox" data-adm-cfg="diff">Show differences only by default in comparison table</label>
+          <label class="tgl"><input type="checkbox" data-adm-cfg="remember">Remember selected phones across reloads</label>
+        </div>
+      </div>
+
       <div class="glass card">
         <h2>Site &amp; 3D Stage Themes</h2>
         <p class="mu">Shared with Spec Desk via <code>localStorage</code> so your theme applies across both pages.</p>
         <div class="themes" id="adminThemes"></div>
-      </div>
-      <div class="glass card">
-        <h2>3D &amp; Data Preferences</h2>
-        <label class="tgl"><input type="checkbox" data-adm-cfg="spin">Slowly auto-rotate 3D stage when idle</label>
-        <label class="tgl"><input type="checkbox" data-adm-cfg="diff">Show differences only by default in comparison table</label>
-        <label class="tgl"><input type="checkbox" data-adm-cfg="remember">Remember selected phones across reloads</label>
       </div>
     </section>
   </div>
@@ -388,6 +532,109 @@ node scripts/update-catalog.mjs --seed-devices</pre>
     const fmtInr = v => { if (v == null || v === '') return 'Price not listed'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : 'Price not listed' };
     const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
 
+    /* ============ USERNAME & PASSWORD AUTH GATE ============ */
+    // Default credentials: username "admin", password "specdesk2026" (SHA-256 of "admin:specdesk2026")
+    const DEFAULT_USER = 'admin';
+    const DEFAULT_HASH = 'f7a364f64faad38500caf1f629f713b721089f6d9a2e8f4076cec127ece0ac37';
+
+    async function sha256Hex(str) {
+      if (globalThis.crypto?.subtle) {
+        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
+        return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
+      }
+      // Fallback for non-HTTPS non-localhost contexts
+      let h = 2166136261;
+      for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
+      return 'fb_' + (h >>> 0).toString(16);
+    }
+
+    function getCredRecord() {
+      const saved = store.get('admin_cred', null);
+      if (saved && saved.user && saved.hash) return saved;
+      return { user: DEFAULT_USER, hash: DEFAULT_HASH };
+    }
+
+    function isUnlocked() {
+      const rec = getCredRecord();
+      const tok = sessionStorage.getItem('sd_admin_tok') || localStorage.getItem('sd_admin_tok');
+      return tok === rec.hash;
+    }
+
+    let adminBooted = false;
+    function unlockShell(username) {
+      $('#authGate').classList.add('out');
+      $('#adminShell').hidden = false;
+      $('#adminShell').classList.add('reveal');
+      $('#adminWho').textContent = username || getCredRecord().user;
+      if (!adminBooted) {
+        adminBooted = true;
+        loadData();
+        initFirebase();
+      }
+    }
+
+    function lockShell() {
+      sessionStorage.removeItem('sd_admin_tok');
+      localStorage.removeItem('sd_admin_tok');
+      $('#adminShell').hidden = true;
+      $('#authGate').classList.remove('out');
+      $('#loginPass').value = '';
+      $('#gateErr').textContent = '';
+    }
+
+    $('#pwToggle').onclick = () => {
+      const pw = $('#loginPass');
+      const show = pw.type === 'password';
+      pw.type = show ? 'text' : 'password';
+      $('#pwToggle').textContent = show ? 'Hide' : 'Show';
+    };
+
+    $('#gateForm').addEventListener('submit', async e => {
+      e.preventDefault();
+      const u = $('#loginUser').value.trim();
+      const p = $('#loginPass').value;
+      const rec = getCredRecord();
+      const h = await sha256Hex(`${u}:${p}`);
+      const okDefault = (u === DEFAULT_USER && p === 'specdesk2026' && rec.hash === DEFAULT_HASH);
+      if ((u === rec.user && h === rec.hash) || okDefault) {
+        const tok = rec.hash;
+        sessionStorage.setItem('sd_admin_tok', tok);
+        if ($('#rememberGate').checked) localStorage.setItem('sd_admin_tok', tok);
+        $('#gateErr').textContent = '';
+        unlockShell(u);
+      } else {
+        $('#gateErr').textContent = 'Invalid username or password.';
+        const card = $('#authGate .gate-card');
+        card.classList.remove('shake');
+        void card.offsetWidth;
+        card.classList.add('shake');
+      }
+    });
+
+    $('#lockBtn').onclick = lockShell;
+
+    $('#saveCredBtn').onclick = async () => {
+      const u = $('#newAdminUser').value.trim() || getCredRecord().user;
+      const p = $('#newAdminPass').value;
+      if (p.length < 6) { $('#credMsg').textContent = 'Password must be at least 6 characters.'; return; }
+      const hash = await sha256Hex(`${u}:${p}`);
+      store.set('admin_cred', { user: u, hash });
+      sessionStorage.setItem('sd_admin_tok', hash);
+      if (localStorage.getItem('sd_admin_tok')) localStorage.setItem('sd_admin_tok', hash);
+      $('#adminWho').textContent = u;
+      $('#newAdminPass').value = '';
+      $('#credMsg').textContent = `Updated credentials for "${u}".`;
+    };
+
+    $('#resetCredBtn').onclick = () => {
+      localStorage.removeItem('sd_admin_cred');
+      sessionStorage.setItem('sd_admin_tok', DEFAULT_HASH);
+      if (localStorage.getItem('sd_admin_tok')) localStorage.setItem('sd_admin_tok', DEFAULT_HASH);
+      $('#adminWho').textContent = DEFAULT_USER;
+      $('#credMsg').textContent = 'Reset to default credentials.';
+    };
+
+    /* ============ THEMES & SETTINGS ============ */
     const THEMES = [
       { id: 'obsidian', name: 'Obsidian', a: '#6366f1', b: '#22d3ee' },
       { id: 'cyber', name: 'Cyber Neon', a: '#ec4899', b: '#22d3ee' },
@@ -450,7 +697,6 @@ node scripts/update-catalog.mjs --seed-devices</pre>
         dataSource = 'mockData.js';
       }
       $('#srcBadge').textContent = `${DEVICES.length} phones · ${dataSource}`;
-      $('#srcBadge').className = 'badge ok';
       renderOverview();
       populateCatalogFilters();
       renderCatalog();
@@ -473,7 +719,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
         auth = A.getAuth(app);
         A.onAuthStateChanged(auth, u => {
           user = u;
-          $('#authBtn').textContent = u ? `Sign out (${(u.displayName || u.email).split(' ')[0]})` : 'Sign in';
+          $('#authBtn').textContent = u ? `FB: ${(u.displayName || u.email).split(' ')[0]}` : 'Firebase Sign in';
           loadPending();
           refreshFirestoreCount();
         });
@@ -705,21 +951,23 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true });
       renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
+      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 4, 16);
       const scene = new THREE.Scene();
       const pm = new THREE.PMREMGenerator(renderer);
       scene.environment = pm.fromScene(new RoomEnvironment(), 0.04).texture;
       pm.dispose();
 
       const cam = new THREE.PerspectiveCamera(34, 1, 0.05, 60);
-      cam.position.set(0, 0.9, 2.7);
+      cam.position.set(0, 0.5, 2.5);
       const ctl = new OrbitControls(cam, cv);
       ctl.enableDamping = true; ctl.minPolarAngle = 0; ctl.maxPolarAngle = Math.PI;
       ctl.autoRotate = $('#studioSpin').checked; ctl.autoRotateSpeed = 1.6;
 
       const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 6, 4);
       const rim = new THREE.DirectionalLight(0x22d3ee, 1.8); rim.position.set(-4, 2, -4);
+      const rim2 = new THREE.DirectionalLight(0x6366f1, 1.1); rim2.position.set(4, 1, -4);
       const amb = new THREE.AmbientLight(0x6677aa, 0.45);
-      scene.add(key, rim, amb);
+      scene.add(key, rim, rim2, amb);
 
       const grid = new THREE.GridHelper(6, 30, 0x38bdf8, 0x1e293b);
       grid.position.y = -0.82;
@@ -742,11 +990,25 @@ node scripts/update-catalog.mjs --seed-devices</pre>
         return geo;
       }
 
+      function wallpaperTex(d, wMm, hMm) {
+        const k = 1024 / Math.max(wMm, hMm), c = document.createElement('canvas');
+        c.width = Math.max(256, Math.round(wMm * k)); c.height = Math.max(256, Math.round(hMm * k));
+        const x = c.getContext('2d'), W = c.width, H = c.height, m = Math.min(W, H);
+        const gr = d.visuals?.screenWallpaperGradient || ['#4facfe', '#00f2fe'];
+        const g = x.createLinearGradient(0, 0, W, H); g.addColorStop(0, gr[0]); g.addColorStop(1, gr[1]);
+        x.fillStyle = g; x.fillRect(0, 0, W, H);
+        x.fillStyle = 'rgba(0,0,0,.22)'; x.fillRect(0, 0, W, H);
+        x.fillStyle = 'rgba(255,255,255,.92)'; x.textAlign = 'center';
+        x.font = `600 ${Math.round(m * .08)}px Sora, sans-serif`; x.fillText(d.name, W / 2, H * .48, W * .84);
+        const tex = new THREE.CanvasTexture(c); tex.colorSpace = THREE.SRGBColorSpace; tex.anisotropy = maxAniso;
+        return tex;
+      }
+
       function setDevice(d) {
         if (!d) return;
         while (phoneGroup.children.length) {
           const ch = phoneGroup.children[0];
-          ch.traverse?.(o => { o.geometry?.dispose(); if (o.material) { [].concat(o.material).forEach(m => { m.map?.dispose(); m.dispose(); }); } });
+          ch.traverse?.(o => { o.geometry?.dispose(); if (o.material) { [].concat(o.material).forEach(m => { m.map?.dispose(); m.emissiveMap?.dispose(); m.dispose(); }); } });
           phoneGroup.remove(ch);
         }
         const wMm = d.width_mm || d.dimensions?.widthMm || 72;
@@ -762,14 +1024,38 @@ node scripts/update-catalog.mjs --seed-devices</pre>
         const frameMat = new THREE.MeshPhysicalMaterial({ color: d.frameColor || d.visuals?.frameColor || '#8e939c', metalness: .88, roughness: .26, clearcoat: .2 });
         const backMat = new THREE.MeshPhysicalMaterial({ color: d.visuals?.backColor || d.frameColor || '#2b2e38', metalness: .1, roughness: .18, clearcoat: .9 });
         const body = new THREE.Mesh(bodyGeo, frameMat);
-        const screen = new THREE.Mesh(roundedPlaneGeo(w - .02, h - .02, cr - .01), new THREE.MeshPhysicalMaterial({ color: 0x0b1020, roughness: .1, clearcoat: 1 }));
+        const wpTex = wallpaperTex(d, wMm, hMm);
+        const screen = new THREE.Mesh(
+          roundedPlaneGeo(w - .022, h - .022, Math.max(cr - .011, .01)),
+          new THREE.MeshPhysicalMaterial({ map: wpTex, emissiveMap: wpTex, emissive: 0xffffff, emissiveIntensity: .38, roughness: .08, clearcoat: 1 })
+        );
         screen.position.z = t / 2 + .001;
-        const back = new THREE.Mesh(roundedPlaneGeo(w - .01, h - .01, cr - .005), backMat);
+        const back = new THREE.Mesh(roundedPlaneGeo(w - .01, h - .01, Math.max(cr - .005, .01)), backMat);
         back.rotation.y = Math.PI; back.position.z = -t / 2 - .0006;
 
-        const bump = new THREE.Mesh(new RoundedBoxGeometry(w * .42, w * .42, .024, 3, .03), frameMat);
-        bump.position.set(w / 2 - w * .28, h / 2 - w * .28, -t / 2 - .012);
+        // Cutout & Camera bump preview
+        const cut = (d.displayCutout || 'dynamic-island').toLowerCase();
+        if (cut !== 'none' && cut !== 'bezel') {
+          const cutMesh = new THREE.Mesh(new RoundedBoxGeometry(cut === 'notch' ? w * .34 : w * .26, .036, .002, 2, .015), new THREE.MeshBasicMaterial({ color: 0x030407 }));
+          cutMesh.position.set(0, h / 2 - .058, t / 2 + .0016);
+          phoneGroup.add(cutMesh);
+        }
+
+        const isPlateau = /plateau/i.test(d.cameraLayout || '');
+        const bw = isPlateau ? w * .84 : w * .42, bh = w * .41;
+        const bump = new THREE.Mesh(new RoundedBoxGeometry(bw, bh, .024, 3, .03), frameMat);
+        bump.position.set(isPlateau ? 0 : w / 2 - bw / 2 - w * .07, h / 2 - bh / 2 - h * .045, -t / 2 - .012);
         phoneGroup.add(body, screen, back, bump);
+
+        const lensMat = new THREE.MeshPhysicalMaterial({ color: 0x040712, metalness: .3, roughness: .05, clearcoat: 1 });
+        const count = Number(d.visuals?.lenses) || 2;
+        const spots = count === 1 ? [[0, 0]] : count === 2 ? [[-bw * .2, bh * .2], [bw * .2, -bh * .2]] : [[bw * .24, bh * .2], [bw * .24, -bh * .2], [0, 0]];
+        for (const [lx, ly] of spots) {
+          const lens = new THREE.Mesh(new THREE.CylinderGeometry(w * .088, w * .088, .016, 24), lensMat);
+          lens.rotation.x = Math.PI / 2;
+          lens.position.set(bump.position.x + lx, bump.position.y + ly, -t / 2 - .025);
+          phoneGroup.add(lens);
+        }
 
         if (d.modelUrl) {
           gltfLoader.loadAsync(d.modelUrl).then(gltf => {
@@ -805,7 +1091,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
 
       let t = 0;
       renderer.setAnimationLoop(() => {
-        if (activeTab !== 'studio' || document.hidden) return;
+        if (!isUnlocked() || activeTab !== 'studio' || document.hidden) return;
         t += 0.025;
         phoneGroup.position.y = $('#studioFloat').checked ? Math.sin(t) * 0.05 : 0;
         ctl.update();
@@ -820,8 +1106,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       setDevice(editingDev || DEVICES.find(d => d.id === 'iphone-17-pro') || DEVICES[0]);
     }
 
-    await loadData();
-    await initFirebase();
+    if (isUnlocked()) unlockShell(getCredRecord().user);
   </script>
 </body>
 
