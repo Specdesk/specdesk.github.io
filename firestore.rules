@@ -30,7 +30,7 @@ service cloud.firestore {
         && c.theme is string
         && c.theme.size() >= 1
         && c.theme.size() <= 24
-        && c.theme in ['obsidian', 'cyber', 'paper', 'aurora', 'ember', 'gold', 'frost', 'cosmos']
+        && c.theme in ['dark', 'paper', 'aurora', 'obsidian']
         && c.diff is bool
         && c.remember is bool
         && c.spin is bool;

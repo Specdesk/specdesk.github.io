@@ -32,6 +32,7 @@ export function mountPhoneFinder(container, { devices, getSelected, onToggleComp
     search: `${d.brand} ${d.name} ${d.releaseYear || ''} ${d.specs.performance?.chipset || ''} ${d.specs.connectivityAndExtras?.primaryFeature || ''}`.toLowerCase(),
     chip: String(d.specs.performance?.chipset || '').toLowerCase(),
     price: Number(d.priceInr) > 0 ? Number(d.priceInr) : null,
+    indianRank: (Number(d.priceInr) > 0 && !d.variantTag) ? 2 : (Number(d.priceUsd) > 0 ? 1 : 0),
     year: Number(d.releaseYear) || 0,
     ram: Number(d.specs.performance?.ramGb) || 0,
     sto: Number(d.specs.performance?.storageGb) || 0,
@@ -186,7 +187,7 @@ export function mountPhoneFinder(container, { devices, getSelected, onToggleComp
         case 'refresh': return b.hz - a.hz || b.year - a.year;
         case 'display': return b.disp - a.disp || b.year - a.year;
         case 'ram': return b.ram - a.ram || b.year - a.year;
-        default: return b.year - a.year || (b.price ?? 0) - (a.price ?? 0);
+        default: return b.indianRank - a.indianRank || b.year - a.year || (b.price ?? 0) - (a.price ?? 0);
       }
     });
     return out.map(x => x.d);
@@ -196,7 +197,10 @@ export function mountPhoneFinder(container, { devices, getSelected, onToggleComp
     const box = $('#fSuggest');
     const q = state.q.trim().toLowerCase();
     if (!q || q.length < 2) { box.hidden = true; box.innerHTML = ''; return; }
-    const hits = indexed.filter(r => r.search.includes(q)).slice(0, 6);
+    const hits = indexed
+      .filter(r => r.search.includes(q))
+      .sort((a, b) => b.indianRank - a.indianRank || b.year - a.year)
+      .slice(0, 6);
     if (!hits.length) { box.hidden = true; return; }
     box.innerHTML = hits.map(r =>
       `<button type="button" data-f-pick="${esc(r.d.id)}"><span>${esc(phoneDisplayName(r.d))}</span><small>${esc(r.d.releaseYear || '')} · ${fmtPrice(r.d.priceInr, r.d.priceUsd)}</small></button>`

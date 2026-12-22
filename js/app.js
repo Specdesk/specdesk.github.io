@@ -80,7 +80,7 @@ import { mountSizeVisualizer } from './visualizer.js';
       try { const x = new URL(s); return x.protocol === 'https:' ? x.toString() : ''; } catch { return ''; }
     };
     const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
-    const DEF = { theme: 'obsidian', diff: false, remember: true, spin: false };
+    const DEF = { theme: 'dark', diff: false, remember: true, spin: false };
     const isFlagship = d => {
       if (!d) return false;
       const p = Number(d.priceInr);
@@ -101,21 +101,16 @@ import { mountSizeVisualizer } from './visualizer.js';
     let cfg = { ...DEF, ...store.get('cfg', {}) };
     const saveCfg = () => store.set('cfg', cfg);
     const THEMES = [
-      { id: 'obsidian', name: 'Obsidian', a: '#6366f1', b: '#22d3ee' },
-      { id: 'cyber', name: 'Cyber Neon', a: '#ec4899', b: '#22d3ee' },
+      { id: 'dark', name: 'Dark', a: '#6366f1', b: '#22d3ee' },
       { id: 'paper', name: 'Paper', a: '#4f46e5', b: '#0e7490' },
-      { id: 'aurora', name: 'Aurora', a: '#22d3ee', b: '#34d399' },
-      { id: 'ember', name: 'Ember', a: '#f43f5e', b: '#fb923c' },
-      { id: 'gold', name: 'Gold Studio', a: '#d97706', b: '#fbbf24' },
-      { id: 'frost', name: 'Frost Ice', a: '#818cf8', b: '#38bdf8' },
-      { id: 'cosmos', name: 'Cosmos', a: '#a855f7', b: '#38bdf8' }
+      { id: 'aurora', name: 'Aurora', a: '#22d3ee', b: '#34d399' }
     ];
     function renderStageThemes() {
       const el = $('#stageThemes'); if (!el) return;
       el.innerHTML = THEMES.map(t => `<button data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme === t.id}" title="${esc(t.name)}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${esc(t.name)}</button>`).join('');
     }
     let stage = null;
-    const applyCfg = () => { if (!THEMES.some(t => t.id === cfg.theme)) cfg.theme = 'obsidian'; document.documentElement.dataset.theme = cfg.theme; renderStageThemes(); stage && stage.setTheme && stage.setTheme(cfg.theme) };
+    const applyCfg = () => { if (!THEMES.some(t => t.id === cfg.theme)) cfg.theme = 'dark'; document.documentElement.dataset.theme = cfg.theme; renderStageThemes(); stage && stage.setTheme && stage.setTheme(cfg.theme) };
     applyCfg();
 
     let DEVICES = [], sel = [], brandFilter = 'all', query = '', diffOnly = false; const closed = new Set();
@@ -275,18 +270,20 @@ import { mountSizeVisualizer } from './visualizer.js';
         brand: d.brand || ''
       }));
     }
+    const indianRank = d => (Number(d?.priceInr) > 0 && !d?.variantTag) ? 2 : (Number(d?.priceUsd) > 0 ? 1 : 0);
     function renderResults() {
       const el = $('#results');
       const rawQ = query.trim().toLowerCase();
-      if (!rawQ) { el.innerHTML = ''; resultLimit = 30; return }
-      const tokens = rawQ.split(/\s+/).filter(Boolean);
+      if (!rawQ && brandFilter === 'all') { el.innerHTML = ''; resultLimit = 30; return }
+      const tokens = rawQ ? rawQ.split(/\s+/).filter(Boolean) : [];
       const matched = [];
       for (let i = 0; i < catalogIndex.length; i++) {
         const r = catalogIndex[i];
         if (brandFilter !== 'all' && r.brand !== brandFilter) continue;
-        if (tokens.every(t => r.q.includes(t))) matched.push(r.d);
+        if (!tokens.length || tokens.every(t => r.q.includes(t))) matched.push(r.d);
       }
       if (!matched.length) { el.innerHTML = '<div class="empty">No phones match. Try another name or brand.</div>'; return }
+      matched.sort((a, b) => indianRank(b) - indianRank(a) || (Number(b.releaseYear) || 0) - (Number(a.releaseYear) || 0));
       const capped = matched.slice(0, resultLimit);
       const groups = new Map();
       for (const d of capped) {
@@ -526,14 +523,9 @@ import { mountSizeVisualizer } from './visualizer.js';
 
     /* ============ 3D STAGE (lazy-loaded, true 3D) ============ */
     const STAGE_THEMES = {
-      obsidian: { key: 0xffffff, ki: 2.4, rim: 0x22d3ee, ri: 1.5, rim2: 0x6366f1, r2i: .9, amb: 0x6677aa, ai: .42, ring: 0x22d3ee, ro: .42, grid: 0x38bdf8, go: .14, pts: 0x93c5fd, po: .55, sh: .5 },
-      cyber: { key: 0xfdf2f8, ki: 2.2, rim: 0xec4899, ri: 2.3, rim2: 0x22d3ee, r2i: 2.0, amb: 0x6b21a8, ai: .45, ring: 0xec4899, ro: .75, grid: 0xec4899, go: .32, pts: 0x22d3ee, po: .8, sh: .6 },
+      dark: { key: 0xffffff, ki: 2.4, rim: 0x22d3ee, ri: 1.5, rim2: 0x6366f1, r2i: .9, amb: 0x6677aa, ai: .42, ring: 0x22d3ee, ro: .42, grid: 0x38bdf8, go: .14, pts: 0x93c5fd, po: .55, sh: .5 },
       paper: { key: 0xfffbeb, ki: 2.8, rim: 0x4f46e5, ri: .85, rim2: 0x0e7490, r2i: .6, amb: 0xe2e8f0, ai: .9, ring: 0x94a3b8, ro: .38, grid: 0xcbd5e1, go: .35, pts: 0x64748b, po: .22, sh: .18 },
-      aurora: { key: 0xecfdf5, ki: 2.3, rim: 0x34d399, ri: 1.9, rim2: 0x22d3ee, r2i: 1.4, amb: 0x065f46, ai: .42, ring: 0x34d399, ro: .6, grid: 0x10b981, go: .22, pts: 0x6ee7b7, po: .7, sh: .48 },
-      ember: { key: 0xfff7ed, ki: 2.4, rim: 0xfb923c, ri: 2.0, rim2: 0xf43f5e, r2i: 1.5, amb: 0x7c2d12, ai: .42, ring: 0xfb923c, ro: .6, grid: 0xf43f5e, go: .2, pts: 0xfdba74, po: .7, sh: .52 },
-      gold: { key: 0xfffbeb, ki: 2.6, rim: 0xfbbf24, ri: 2.1, rim2: 0xd97706, r2i: 1.2, amb: 0x78350f, ai: .45, ring: 0xfbbf24, ro: .72, grid: 0xb45309, go: .22, pts: 0xfde68a, po: .75, sh: .52 },
-      frost: { key: 0xf0f9ff, ki: 2.6, rim: 0x38bdf8, ri: 1.8, rim2: 0x818cf8, r2i: 1.4, amb: 0x1e3a8a, ai: .48, ring: 0x7dd3fc, ro: .58, grid: 0x38bdf8, go: .28, pts: 0xe0f2fe, po: .78, sh: .42 },
-      cosmos: { key: 0xf5f3ff, ki: 2.3, rim: 0xa855f7, ri: 2.2, rim2: 0x38bdf8, r2i: 1.5, amb: 0x3b0764, ai: .42, ring: 0xa855f7, ro: .65, grid: 0x6366f1, go: .18, pts: 0xe9d5ff, po: .9, sh: .58 }
+      aurora: { key: 0xecfdf5, ki: 2.3, rim: 0x34d399, ri: 1.9, rim2: 0x22d3ee, r2i: 1.4, amb: 0x065f46, ai: .42, ring: 0x34d399, ro: .6, grid: 0x10b981, go: .22, pts: 0x6ee7b7, po: .7, sh: .48 }
     };
     const COLOR_MAP = {
       'desert titanium': '#bfa48a', 'natural titanium': '#8b8780', 'black titanium': '#2b2c30',
@@ -725,13 +717,10 @@ import { mountSizeVisualizer } from './visualizer.js';
         requestRender();
       });
 
-      const STAGE_BG = {
-        obsidian: 0x0b0d14, cyber: 0x0f0720, paper: 0xe9ebf3, aurora: 0x061a16,
-        ember: 0x1a0e0b, gold: 0x161108, frost: 0x0b1a2e, cosmos: 0x050712
-      };
+      const STAGE_BG = { dark: 0x0b0d14, paper: 0xe9ebf3, aurora: 0x061a16 };
       function setTheme(id) {
-        const t = STAGE_THEMES[id] || STAGE_THEMES.obsidian;
-        renderer.setClearColor(STAGE_BG[id] ?? STAGE_BG.obsidian, 1);
+        const t = STAGE_THEMES[id] || STAGE_THEMES.dark;
+        renderer.setClearColor(STAGE_BG[id] ?? STAGE_BG.dark, 1);
         key.color.setHex(t.key); key.intensity = t.ki;
         rim.color.setHex(t.rim); rim.intensity = t.ri;
         hemi.color.setHex(t.key); hemi.groundColor.setHex(t.amb); hemi.intensity = Math.max(.65, t.ai * 1.6);

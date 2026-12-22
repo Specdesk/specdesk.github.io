@@ -3213,9 +3213,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 1799,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-6a",
@@ -3431,9 +3432,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_5a_5g-11059.php",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 449,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-6",
@@ -3487,9 +3489,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 599,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-6-pro",
@@ -3543,9 +3546,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 899,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-4a",
@@ -3653,9 +3657,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_4a_5g-10385.php",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 499,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-5",
@@ -3709,9 +3714,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_5-10386.php",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 699,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "google-pixel-3a",
@@ -3977,7 +3983,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-2660-flip-senior-edition-price-in-india-137898",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-rise",
@@ -4409,7 +4417,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-barca-3210-price-in-india-130986",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-barca-fusion",
@@ -4463,7 +4473,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-barca-fusion-price-in-india-130985",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-fusion-x1",
@@ -4517,7 +4529,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-fusion-x1-price-in-india-130984",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-key",
@@ -4571,7 +4585,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-key-price-in-india-130310",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-touch-4g",
@@ -4841,7 +4857,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-arc-price-in-india-129593",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-barbie-phone",
@@ -4895,7 +4913,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-barbie-phone-price-in-india-127896",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-crest",
@@ -5165,7 +5185,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-pulse-price-in-india-125608",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "hmd-pulse-pro",
@@ -5219,7 +5241,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-pulse-pro-price-in-india-125605",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "honor-600",
@@ -5273,7 +5297,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-price-in-india-136217",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600-lite",
@@ -5327,7 +5353,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-lite-price-in-india-135852",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600-pro",
@@ -5381,7 +5409,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-pro-price-in-india-136216",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600-pro-china",
@@ -5435,7 +5465,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-pro-china-price-in-india-136577",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600-super-edition",
@@ -5489,7 +5521,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-super-edition-price-in-india-136579",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600-vitality-edition",
@@ -5543,7 +5577,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600-vitality-edition-price-in-india-136578",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-600e",
@@ -5597,7 +5633,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-600e-price-in-india-136585",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-8-pro-air",
@@ -5651,7 +5689,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-8-pro-air-price-in-india-135525",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-8-rsr-porsche-design",
@@ -5705,7 +5745,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-8-rsr-porsche-design-price-in-india-135526",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v6",
@@ -5759,7 +5801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v6-price-in-india-135803",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-70c",
@@ -5813,7 +5857,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-70c-price-in-india-136370",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-80",
@@ -5867,7 +5913,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-80-price-in-india-136055",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-80-plus",
@@ -5921,7 +5969,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-80-plus-price-in-india-136348",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-80-pro",
@@ -5975,7 +6025,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-80-pro-price-in-india-136045",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-power-2",
@@ -6029,7 +6081,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-power-2-price-in-india-135391",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x5d",
@@ -6083,7 +6137,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x5d-price-in-india-136108",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x5d-plus",
@@ -6137,7 +6193,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x5d-plus-price-in-india-136107",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x6d",
@@ -6191,7 +6249,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x6d-price-in-india-135706",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x6e",
@@ -6245,7 +6305,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x6e-price-in-india-137108",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7e",
@@ -6299,7 +6361,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7e-price-in-india-136647",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7e-plus-5g",
@@ -6353,7 +6417,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7e-plus-5g-price-in-india-137040",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x80-pro-max",
@@ -6407,7 +6473,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x80-pro-max-price-in-india-136827",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x80i",
@@ -6461,7 +6529,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x80i-price-in-india-136046",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-400",
@@ -6515,7 +6585,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-400-price-in-india-132497",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-400-lite",
@@ -6569,7 +6641,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-400-lite-price-in-india-131519",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-400-pro",
@@ -6623,7 +6697,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-400-pro-price-in-india-132482",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-500",
@@ -6677,7 +6753,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-500-price-in-india-135034",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-500-pro",
@@ -6731,7 +6809,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-500-pro-price-in-india-135033",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-gt-pro",
@@ -6785,7 +6865,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-gt-pro-price-in-india-131757",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-7-lite",
@@ -6839,7 +6921,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-7-lite-price-in-india-130485",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-8",
@@ -6893,7 +6977,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-8-price-in-india-134682",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-8-lite",
@@ -6947,7 +7033,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-8-lite-price-in-india-135198",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-8-pro",
@@ -7001,7 +7089,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-8-pro-price-in-india-134686",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v-flip-2",
@@ -7055,7 +7145,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v-flip-2-price-in-india-134189",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v5",
@@ -7109,7 +7201,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v5-price-in-india-133356",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-60",
@@ -7163,7 +7257,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-60-price-in-india-131511",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-60m",
@@ -7217,7 +7313,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-60m-price-in-india-131512",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-power",
@@ -7271,7 +7369,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-power-price-in-india-131654",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-win",
@@ -7325,7 +7425,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-win-price-in-india-135347",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-win-rt",
@@ -7379,7 +7481,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-win-rt-price-in-india-135348",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-win-turbo",
@@ -7433,7 +7537,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-win-turbo-price-in-india-136612",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x60-gt",
@@ -7487,7 +7593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x60-gt-price-in-india-131727",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x70",
@@ -7541,7 +7649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x70-price-in-india-133730",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x70i",
@@ -7595,7 +7705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x70i-price-in-india-131779",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7d-5g",
@@ -7649,7 +7761,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7d-5g-price-in-india-134283",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-200",
@@ -7865,7 +7979,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-300-price-in-india-129527",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-300-pro",
@@ -7919,7 +8035,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-300-pro-price-in-india-129526",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-300-ultra",
@@ -7973,7 +8091,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-300-ultra-price-in-india-129528",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-gt",
@@ -8027,7 +8147,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-gt-price-in-india-131645",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-6",
@@ -8081,7 +8203,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-6-price-in-india-123599",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-6-pro",
@@ -8189,7 +8313,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-6-ultimate-price-in-india-124884",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-7",
@@ -8243,7 +8369,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-7-price-in-india-129086",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-7-pro",
@@ -8297,7 +8425,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-7-pro-price-in-india-129087",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-7-rsr-porsche-design",
@@ -8351,7 +8481,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-7-rsr-porsche-price-in-india-129890",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v-flip",
@@ -8405,7 +8537,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v-flip-price-in-india-126662",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v3",
@@ -8459,7 +8593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/magic-v3-price-in-india-127019",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-vs-3",
@@ -8513,7 +8649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-vs-3-price-in-india-127017",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-60-plus",
@@ -8567,7 +8705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-60-plus-price-in-india-126680",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-porsche-design-magic-6-rsr",
@@ -8621,7 +8761,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-porsche-design-magic-6-rsr-price-in-india-124882",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x50-gt",
@@ -8675,7 +8817,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x50-gt-price-in-india-123447",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x60",
@@ -8729,7 +8873,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x60-price-in-india-128911",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x60-pro",
@@ -8783,7 +8929,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x60-pro-price-in-india-128913",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x60i",
@@ -8837,7 +8985,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x60i-price-in-india-127323",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7b-5g",
@@ -8891,7 +9041,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7b-5g-price-in-india-125205",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7c",
@@ -9107,7 +9259,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x9c-smart-price-in-india-129473",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-100",
@@ -9161,7 +9315,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-100-price-in-india-122655",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-100-pro",
@@ -9215,7 +9371,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-100-pro-price-in-india-122656",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-70-lite-5g",
@@ -9269,7 +9427,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-70-lite-5g-price-in-india-116367",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-80-pro-straight-screen-edition",
@@ -9323,7 +9483,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-80-pro-straight-screen-edition-price-in-india-115213",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-90",
@@ -9431,7 +9593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-90-gt-price-in-india-123250",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-90-lite",
@@ -9485,7 +9649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-90-lite-price-in-india-118166",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-90-pro",
@@ -9539,7 +9705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-90-pro-price-in-india-117689",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-5",
@@ -9593,7 +9761,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-5-price-in-india-116045",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-5-lite",
@@ -9647,7 +9817,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-5-lite-price-in-india-115907",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-5-pro",
@@ -9701,7 +9873,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-5-pro-price-in-india-116046",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-6-lite",
@@ -9755,7 +9929,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-6-lite-price-in-india-122987",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v2",
@@ -9809,7 +9985,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v2-price-in-india-119569",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-vs-2",
@@ -9863,7 +10041,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-vs-2-price-in-india-121974",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic5-ultimate",
@@ -9917,7 +10097,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic5-ultimate-price-in-india-116142",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-40c",
@@ -9971,7 +10153,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-40c-price-in-india-119701",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-7t",
@@ -10025,7 +10209,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-7t-price-in-india-116600",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-8t",
@@ -10079,7 +10265,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-8t-price-in-india-122049",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-v-purse",
@@ -10133,7 +10321,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-v-purse-price-in-india-121551",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x50",
@@ -10187,7 +10377,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x50-price-in-india-119261",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x50i-plus",
@@ -10241,7 +10433,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x50i-plus-price-in-india-122448",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7b",
@@ -10295,7 +10489,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7b-price-in-india-122961",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x8b",
@@ -10349,7 +10545,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x8b-price-in-india-123199",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x9a",
@@ -10403,7 +10601,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/x9a-price-in-india-114926",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-4",
@@ -10457,7 +10657,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-4-price-in-india-106356",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-60-se",
@@ -10511,7 +10713,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-60-se-price-in-india-105726",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-70",
@@ -10565,7 +10769,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-70-price-in-india-109429",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-70-5g",
@@ -10619,7 +10825,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-70-5g-price-in-india-112307",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-70-pro-plus",
@@ -10673,7 +10881,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-70-pro-plus-price-in-india-109427",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-80",
@@ -10727,7 +10937,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-80-price-in-india-114407",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-80-gt",
@@ -10781,7 +10993,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-80-gt-price-in-india-114925",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-80-pro",
@@ -10835,7 +11049,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-80-pro-price-in-india-114406",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-80-se",
@@ -10889,7 +11105,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-80-se-price-in-india-114408",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-4-lite",
@@ -10943,7 +11161,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-4-lite-price-in-india-107372",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-4-pro",
@@ -10997,7 +11217,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-4-pro-price-in-india-106355",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-4-ultimate",
@@ -11051,7 +11273,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-4-ultimate-price-in-india-106846",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-v",
@@ -11105,7 +11329,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-v-price-in-india-105170",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-vs",
@@ -11159,7 +11385,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-vs-price-in-india-114403",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-30m",
@@ -11213,7 +11441,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-30m-price-in-india-114138",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-40-plus",
@@ -11267,7 +11497,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-40-plus-price-in-india-113911",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-6t",
@@ -11321,7 +11553,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-6t-price-in-india-107410",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-6t-pro",
@@ -11375,7 +11609,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-6t-pro-price-in-india-107408",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x40",
@@ -11429,7 +11665,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x40-price-in-india-113099",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x40-gt",
@@ -11483,7 +11721,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x40-gt-price-in-india-113784",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x6",
@@ -11537,7 +11777,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x6-price-in-india-113241",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x7",
@@ -11591,7 +11833,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x7-price-in-india-107042",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x8",
@@ -11645,7 +11889,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x8-price-in-india-106663",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x8-5g",
@@ -11699,7 +11945,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x8-5g-price-in-india-111442",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x9-5g",
@@ -11753,7 +12001,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x9-5g-price-in-india-107018",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-50",
@@ -11807,7 +12057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-50-price-in-india-103015",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-50-pro",
@@ -11861,7 +12113,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-50-pro-price-in-india-103014",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-50-se",
@@ -11915,7 +12169,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-50-se-price-in-india-103016",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-60",
@@ -11969,7 +12225,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-60-price-in-india-104615",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-60-pro",
@@ -12023,7 +12281,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-60-pro-price-in-india-104617",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-3",
@@ -12077,7 +12337,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-3-price-in-india-103923",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-magic-3-pro-plus",
@@ -12131,7 +12393,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-magic-3-pro-plus-price-in-india-103925",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-30-plus-5g",
@@ -12185,7 +12449,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-30-plus-5g-price-in-india-104815",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-5t-pro",
@@ -12239,7 +12505,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-5t-pro-price-in-india-103877",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-v40-5g",
@@ -12293,7 +12561,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-v40-5g-price-in-india-99158",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-v40-lite-luxury-edition",
@@ -12347,7 +12617,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-v40-lite-luxury-edition-price-in-india-100705",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x20-5g",
@@ -12401,7 +12673,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x20-5g-price-in-india-103865",
-    "updatedAt": "2026-12-21T12:05:16.935Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x20-se",
@@ -12455,7 +12729,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x20-se-price-in-india-103132",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x30-max",
@@ -12509,7 +12785,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x30-max-price-in-india-104344",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x30i",
@@ -12563,7 +12841,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x30i-price-in-india-104396",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-10x-lite",
@@ -12617,7 +12897,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-10x-lite-price-in-india-98013",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-20e",
@@ -12671,7 +12953,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-20e-price-in-india-92059",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-30",
@@ -12725,7 +13009,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-30-price-in-india-92050",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-30-lite",
@@ -12779,7 +13065,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-30-lite-price-in-india-95450",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-30-pro-plus",
@@ -12833,7 +13121,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-30-pro-plus-price-in-india-92052",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-30i",
@@ -12887,7 +13177,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-30i-price-in-india-97092",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-30s",
@@ -12941,7 +13233,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-30s-price-in-india-91862",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-8a-2020",
@@ -12995,7 +13289,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-8a-2020-price-in-india-92044",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-8a-prime",
@@ -13049,7 +13345,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-8a-prime-price-in-india-91869",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-9a",
@@ -13157,7 +13455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-9c-price-in-india-92108",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-9s",
@@ -13265,7 +13565,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-honor-8s-2020-price-in-india-94107",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-4",
@@ -13319,7 +13621,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-4-price-in-india-94095",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-4-pro",
@@ -13373,7 +13677,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-4-pro-price-in-india-94094",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-4t",
@@ -13427,7 +13733,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-4t-price-in-india-92031",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-4t-pro",
@@ -13481,7 +13789,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-4t-pro-price-in-india-92016",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-play-9a",
@@ -13535,7 +13845,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-play-9a-price-in-india-91863",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-view-30-pro",
@@ -13589,7 +13901,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-view-30-pro-price-in-india-91667",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x10",
@@ -13643,7 +13957,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x10-price-in-india-93988",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "honor-x10-max",
@@ -13697,7 +14013,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/honor-x10-max-price-in-india-95451",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "infinix-gt-50-pro",
@@ -13805,7 +14123,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-70-price-in-india-136587",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-70-pro-5g-plus",
@@ -14021,7 +14341,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-60-ultra-price-in-india-135854",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-edge",
@@ -14507,7 +14829,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-50-price-in-india-131047",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-50-pro-plus",
@@ -14561,7 +14885,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-50-pro-plus-price-in-india-131049",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-50s-5g-plus",
@@ -14939,7 +15265,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-40-price-in-india-124852",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-40-5g",
@@ -15047,7 +15375,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-40-pro-price-in-india-124853",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-40-pro-5g",
@@ -15155,7 +15485,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-40-pro-plus-racing-edition-price-in-india-127839",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-40x-5g",
@@ -15317,7 +15649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-smart-8-pro-price-in-india-123847",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-zero-40-4g",
@@ -15371,7 +15705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-zero-40-4g-price-in-india-127968",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-zero-40-5g",
@@ -15695,7 +16031,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-40-price-in-india-123081",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-40-pro",
@@ -15749,7 +16087,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-40-pro-price-in-india-123082",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-40i",
@@ -15911,7 +16251,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-30-price-in-india-117697",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-30-5g",
@@ -16019,7 +16361,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-30-pro-price-in-india-117695",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-30-vip",
@@ -16073,7 +16417,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-30-vip-price-in-india-118158",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-30-vip-racing-edition",
@@ -16127,7 +16473,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-30-vip-racing-edition-price-in-india-121488",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-30i",
@@ -16181,7 +16529,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-30i-price-in-india-117574",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-smart-7",
@@ -16829,7 +17179,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-12i-price-in-india-107517",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-20-5g",
@@ -16991,7 +17343,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-20s-price-in-india-114513",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-12",
@@ -17099,7 +17453,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-12-2023-price-in-india-113470",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-12-5g",
@@ -17207,7 +17563,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-12-g96-price-in-india-108813",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-12-pro-4g",
@@ -17423,7 +17781,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-12-vip-price-in-india-108809",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-12i-2022",
@@ -17855,7 +18215,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-10i-price-in-india-104056",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-10s",
@@ -17963,7 +18325,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-10s-nfc-price-in-india-101441",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-10t",
@@ -18017,7 +18381,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-10t-price-in-india-102421",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-11",
@@ -18125,7 +18491,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-infinix-hot-11-play-price-in-india-104523",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-11s",
@@ -18395,7 +18763,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-11-pro-price-in-india-104294",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-11i",
@@ -18449,7 +18819,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-11i-price-in-india-104522",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-11s",
@@ -18557,7 +18929,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-smart-5-pro-price-in-india-104537",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-smart-5a",
@@ -18719,7 +19093,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-zero-x-price-in-india-104074",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-zero-x-neo",
@@ -18773,7 +19149,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-zero-x-neo-price-in-india-104075",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-zero-x-pro",
@@ -18827,7 +19205,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-zero-x-pro-price-in-india-104068",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-10",
@@ -18935,7 +19315,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-hot-10-lite-price-in-india-97545",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-hot-9",
@@ -19097,7 +19479,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-8-price-in-india-97753",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-note-8i",
@@ -19151,7 +19535,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-note-8i-price-in-india-97754",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-s5-pro",
@@ -19475,7 +19861,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/infinix-zero-8-price-in-india-96817",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "infinix-zero-8i",
@@ -19583,7 +19971,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-15-ultra-price-in-india-135655",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-15r",
@@ -19691,7 +20081,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-15t-price-in-india-136546",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-16",
@@ -19745,7 +20137,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-16-price-in-india-137361",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-16s",
@@ -19799,7 +20193,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-16s-price-in-india-138305",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-11-ultra",
@@ -19853,7 +20249,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-11-ultra-price-in-india-137273",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-12",
@@ -19907,7 +20305,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-12-price-in-india-137932",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z11",
@@ -20123,7 +20523,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z11-turbo-price-in-india-135508",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z11i",
@@ -20177,7 +20579,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z11i-price-in-india-136910",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z11s",
@@ -20231,7 +20635,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z11s-price-in-india-137270",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z11x-5g",
@@ -20501,7 +20907,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-10-pro-plus-price-in-india-132257",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-10r",
@@ -20609,7 +21017,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-11-price-in-india-134786",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z10",
@@ -20771,7 +21181,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z10-turbo-pro-price-in-india-131828",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z10-turbo-plus",
@@ -20825,7 +21237,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z10-turbo-plus-price-in-india-133908",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z10r-5g",
@@ -21041,7 +21455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-10-price-in-india-129461",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-9-pro",
@@ -21149,7 +21565,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-9s-pro-plus-price-in-india-127018",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z9",
@@ -21365,7 +21783,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z9-turbo-plus-price-in-india-128501",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z9s-5g",
@@ -21581,7 +22001,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-11s-price-in-india-118506",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-12",
@@ -21689,7 +22111,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-12-pro-5g-price-in-india-122270",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-neo-7-5g",
@@ -21851,7 +22275,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-8-price-in-india-117717",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-8-pro",
@@ -21905,7 +22331,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-8-pro-price-in-india-117715",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-9",
@@ -21959,7 +22387,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-9-price-in-india-122952",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-9-se",
@@ -22013,7 +22443,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-9-se-price-in-india-122954",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-z7-5g",
@@ -22175,7 +22607,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z7i-price-in-india-116206",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z7s-5g",
@@ -22283,7 +22717,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z7x-price-in-india-116397",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z8",
@@ -22337,7 +22773,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z8-price-in-india-121164",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z8x",
@@ -22391,7 +22829,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z8x-price-in-india-121163",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-10",
@@ -22445,7 +22885,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-10-price-in-india-111312",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-10-pro",
@@ -22499,7 +22941,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-10-pro-price-in-india-111311",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-11",
@@ -22607,7 +23051,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-11-pro-price-in-india-114651",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-9",
@@ -22931,7 +23377,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-6-se-price-in-india-108248",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-7",
@@ -22985,7 +23433,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-7-price-in-india-113914",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-7-racing-edition",
@@ -23039,7 +23489,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-7-racing-edition-price-in-india-114912",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-7-se",
@@ -23093,7 +23545,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-7-se-price-in-india-114729",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-u5e",
@@ -23147,7 +23601,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u5e-price-in-india-110368",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z6",
@@ -23201,7 +23657,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z6-price-in-india-112506",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z6-4g",
@@ -23471,7 +23929,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z6x-price-in-india-112507",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-7",
@@ -23579,7 +24039,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-7-china-price-in-india-101456",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-7-legend",
@@ -23687,7 +24149,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-iqoo-8-price-in-india-103771",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-8-pro",
@@ -23741,7 +24205,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-8-pro-price-in-india-103907",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-neo-5",
@@ -23795,7 +24261,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-5-price-in-india-100440",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-5-lite",
@@ -23849,7 +24317,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-5-lite-price-in-india-102474",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-5-se",
@@ -23903,7 +24373,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-5-se-price-in-india-104830",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-neo-5s",
@@ -23957,7 +24429,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-5s-price-in-india-104831",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-u3x-5g",
@@ -24011,7 +24485,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u3x-5g-price-in-india-100855",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-u5",
@@ -24065,7 +24541,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u5-price-in-india-104835",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z3",
@@ -24227,7 +24705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z5x-price-in-india-104214",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-3",
@@ -24335,7 +24815,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-3-transformers-limited-edition-price-in-india-94008",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-5",
@@ -24389,7 +24871,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-5-price-in-india-96599",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-5-pro",
@@ -24443,7 +24927,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-5-pro-price-in-india-96598",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-neo-3-5g",
@@ -24497,7 +24983,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-neo-3-5g-price-in-india-92083",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "iqoo-u1",
@@ -24551,7 +25039,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u1-price-in-india-95983",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-u1x",
@@ -24605,7 +25095,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u1x-price-in-india-97765",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-u3-5g",
@@ -24659,7 +25151,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-u3-5g-price-in-india-98792",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z1-5g",
@@ -24713,7 +25207,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z1-5g-price-in-india-93984",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "iqoo-z1x",
@@ -24767,7 +25263,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z1x-price-in-india-95706",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-a300-plus",
@@ -24875,7 +25373,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-a300x-price-in-india-138330",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-ace-3-heera",
@@ -25631,7 +26131,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-super-26-ultra-price-in-india-134423",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-super-guru-4g-max",
@@ -26819,7 +27321,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-a58-price-in-india-105487",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-a58-pro",
@@ -26873,7 +27377,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-a58-pro-price-in-india-105488",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-magic-x",
@@ -26927,7 +27433,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-magic-x-price-in-india-112504",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "itel-magic-x-play",
@@ -26981,7 +27489,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-magic-x-play-price-in-india-112503",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "itel-vision-3",
@@ -27359,7 +27869,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-s17-price-in-india-104217",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-vision-1-pro",
@@ -27575,7 +28087,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/itel-a25-price-in-india-91402",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "itel-vision-1",
@@ -29789,7 +30303,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/lava-yuva-smart-2-price-in-india-134354",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "lava-yuva-star-2",
@@ -31301,7 +31817,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/lava-x3-2022-price-in-india-114745",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "lava-yuva-pro",
@@ -31841,7 +32359,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/lava-pulse-price-in-india-96604",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "lava-z53",
@@ -32111,7 +32631,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2026-price-in-india-136650",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-70-fusion-plus",
@@ -32165,7 +32687,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-70-fusion-plus-price-in-india-135913",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-70-neo",
@@ -32543,7 +33067,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g47-price-in-india-136314",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g67",
@@ -32597,7 +33123,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g67-price-in-india-135612",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g77",
@@ -32651,7 +33179,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g77-price-in-india-135613",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g77-power",
@@ -32759,7 +33289,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g87-price-in-india-136305",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-razr-2026",
@@ -32813,7 +33345,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-razr-2026-price-in-india-136313",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-razr-fold",
@@ -32921,7 +33455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-razr-ultra-2026-price-in-india-136309",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-signature",
@@ -33083,7 +33619,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2025-price-in-india-132733",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-60",
@@ -33245,7 +33783,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-60-neo-price-in-india-134361",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-60-pro",
@@ -33407,7 +33947,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-g86-price-in-india-133834",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-g86-power",
@@ -33515,7 +34057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-2026-price-in-india-134861",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-2025",
@@ -33569,7 +34113,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-2025-price-in-india-130470",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-play-2026",
@@ -33623,7 +34169,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-play-2026-price-in-india-134862",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-power-2025",
@@ -33677,7 +34225,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-power-2025-price-in-india-130471",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g05",
@@ -33785,7 +34335,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g06-price-in-india-134362",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g06-power",
@@ -33893,7 +34445,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g100-2025-price-in-india-134669",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g57",
@@ -33947,7 +34501,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g57-price-in-india-134865",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g57-power",
@@ -34163,7 +34719,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-x70-air-price-in-india-134676",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-razr-60",
@@ -34325,7 +34883,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2024-price-in-india-126290",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-50",
@@ -34703,7 +35263,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/g75-5g-price-in-india-128647",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-5g-2024",
@@ -34757,7 +35319,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-5g-2024-price-in-india-124767",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-play-2024",
@@ -34811,7 +35375,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-play-2024-price-in-india-123676",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-power-5g-2024",
@@ -34865,7 +35431,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-power-5g-price-in-india-124766",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g04",
@@ -35027,7 +35595,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g15-price-in-india-129621",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g15-power",
@@ -35081,7 +35651,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g15-power-price-in-india-129622",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g24",
@@ -35135,7 +35707,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g24-price-in-india-123791",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g34-5g",
@@ -35351,7 +35925,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g55-price-in-india-127978",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g64-5g",
@@ -35513,7 +36089,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-s50-neo-price-in-india-126704",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-razr-50",
@@ -35675,7 +36253,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-defy-2-price-in-india-116036",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-2023",
@@ -35729,7 +36309,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2023-price-in-india-121920",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-40",
@@ -35891,7 +36473,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-40-pro-price-in-india-116718",
-    "updatedAt": "2026-12-21T12:05:16.938Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-g54-5g",
@@ -36053,7 +36637,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-5g-2023-price-in-india-117331",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g13",
@@ -36215,7 +36801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g23-price-in-india-115540",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g73-5g",
@@ -36539,7 +37127,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2022-price-in-india-112295",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-30",
@@ -36701,7 +37291,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-30-neo-price-in-india-112930",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-30-pro",
@@ -36863,7 +37455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-g-power-5g-price-in-india-116777",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e22",
@@ -36917,7 +37511,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-e22-price-in-india-113121",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e22i",
@@ -36971,7 +37567,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-e22i-price-in-india-113122",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e22s",
@@ -37079,7 +37677,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-e32-price-in-india-107753",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e32s",
@@ -37187,7 +37787,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-edge-x30-under-screen-camera-edition-price-in-india-106847",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-5g-2022",
@@ -37241,7 +37843,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-5g-2022-price-in-india-107887",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-play-2023",
@@ -37295,7 +37899,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g-play-2023-price-in-india-114665",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g22",
@@ -37565,7 +38171,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g53-5g-price-in-india-114761",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g62-5g",
@@ -37673,7 +38281,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g71s-5g-price-in-india-108886",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g72",
@@ -37889,7 +38499,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-s30-pro-price-in-india-112126",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-x30-pro",
@@ -37943,7 +38555,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-x30-pro-price-in-india-111651",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-x40",
@@ -37997,7 +38611,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-x40-price-in-india-114746",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-razr-2022",
@@ -38051,7 +38667,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-razr-2022-price-in-india-105165",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-defy",
@@ -38105,7 +38723,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-defy-price-in-india-103055",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-2021",
@@ -38159,7 +38779,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-2021-price-in-india-103952",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-20",
@@ -38321,7 +38943,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-20-lite-price-in-india-103810",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-20-pro",
@@ -38429,7 +39053,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-lite-price-in-india-103882",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-s",
@@ -38483,7 +39109,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-s-price-in-india-99176",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge-s-pro",
@@ -38537,7 +39165,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-s-pro-price-in-india-103854",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e20",
@@ -38591,7 +39221,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-e20-price-in-india-103971",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e30",
@@ -38645,7 +39277,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-e30-price-in-india-104192",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e40",
@@ -38753,7 +39387,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-e6i-price-in-india-99356",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e7-power",
@@ -38861,7 +39497,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-edge-s30-price-in-india-104613",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-edge-x30",
@@ -38915,7 +39553,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-edge-x30-price-in-india-104680",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-play-2021",
@@ -38969,7 +39609,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-play-2021-price-in-india-99044",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-power-2021",
@@ -39023,7 +39665,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-power-2021-price-in-india-99043",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-power-2022",
@@ -39077,7 +39721,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-power-2022-price-in-india-104502",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-pure",
@@ -39131,7 +39777,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-pure-price-in-india-104207",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g10",
@@ -39185,7 +39833,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g10-price-in-india-99375",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g10-power",
@@ -39293,7 +39943,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g100-price-in-india-100619",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g20",
@@ -39347,7 +39999,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g20-price-in-india-100949",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g200",
@@ -39401,7 +40055,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g200-price-in-india-104372",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g30",
@@ -39617,7 +40273,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g41-price-in-india-104538",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g50",
@@ -39671,7 +40329,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g50-price-in-india-100910",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g50-5g",
@@ -39725,7 +40385,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g50-5g-price-in-india-103969",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g51",
@@ -39887,7 +40549,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/moto-g60s-price-in-india-103919",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g71",
@@ -39995,7 +40659,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-one-5g-ace-price-in-india-99045",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-one-5g-uwb-ace",
@@ -40049,7 +40715,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-one-5g-uwb-ace-price-in-india-103238",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-edge",
@@ -40103,7 +40771,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-edge-price-in-india-92080",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e-2020",
@@ -40157,7 +40827,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-e-2020-price-in-india-94110",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-e7-plus",
@@ -40319,7 +40991,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-5g-plus-price-in-india-95673",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-fast",
@@ -40373,7 +41047,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-fast-price-in-india-94109",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g-power",
@@ -40427,7 +41103,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g8-power-price-in-india-91475",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "motorola-moto-g-pro",
@@ -40481,7 +41159,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g-pro-price-in-india-94021",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g8",
@@ -40535,7 +41215,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g8-price-in-india-91474",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g8-power",
@@ -40589,7 +41271,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g8-power-price-in-india-91755",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g8-power-lite",
@@ -40805,7 +41489,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-moto-g9-plus-price-in-india-96925",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-moto-g9-power",
@@ -40913,7 +41599,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-one-5g-price-in-india-96836",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-one-fusion",
@@ -40967,7 +41655,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/motorola-one-fusion-price-in-india-93993",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "motorola-one-vision-plus",
@@ -41129,7 +41819,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-nokia-215-4g-2026-price-in-india-136922",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-235-4g-2026",
@@ -41183,7 +41875,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-nokia-235-4g-2026-price-in-india-136920",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-300-charge",
@@ -41237,7 +41931,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/hmd-nokia-300-charge-price-in-india-137315",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-215-4g-2024",
@@ -41291,7 +41987,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-215-4g-2024-price-in-india-125733",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-220-4g-2024",
@@ -41399,7 +42097,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-225-4g-2024-price-in-india-125734",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-235-4g-2024",
@@ -41507,7 +42207,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-3210-4g-price-in-india-125828",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-105-2023",
@@ -41939,7 +42641,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c02-price-in-india-116019",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c110",
@@ -41993,7 +42697,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c110-price-in-india-117965",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c12",
@@ -42209,7 +42915,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c210-price-in-india-120799",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c22",
@@ -42317,7 +43025,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c300-price-in-india-117964",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c32",
@@ -42425,7 +43135,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-g22-price-in-india-116031",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-g310",
@@ -42479,7 +43191,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-g310-price-in-india-120800",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-g42-5g",
@@ -42587,7 +43301,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-xr21-price-in-india-117358",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-105-2022",
@@ -42695,7 +43411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-105-africa-edition-price-in-india-105834",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-105-plus",
@@ -42857,7 +43575,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-2780-flip-price-in-india-121149",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-8210-4g",
@@ -42965,7 +43685,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c2-2nd-edition-price-in-india-106269",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c21",
@@ -43019,7 +43741,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c21-price-in-india-106270",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c21-plus",
@@ -43235,7 +43959,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-g11-plus-price-in-india-110668",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-g21",
@@ -43451,7 +44177,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-1-4-price-in-india-99321",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-105-4g",
@@ -43505,7 +44233,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-105-4g-price-in-india-102962",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-110-4g",
@@ -43559,7 +44289,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-110-4g-price-in-india-102961",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-6310-2021",
@@ -43613,7 +44345,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-6310-2021-price-in-india-103802",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c01-plus",
@@ -43721,7 +44455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c10-price-in-india-101150",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c20",
@@ -43775,7 +44511,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c20-price-in-india-101151",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c20-plus",
@@ -44045,7 +44783,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-g300-price-in-india-104230",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-g50",
@@ -44099,7 +44839,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-g50-price-in-india-103962",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-x10",
@@ -44153,7 +44895,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-x10-price-in-india-100948",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-x100",
@@ -44207,7 +44951,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-x100-price-in-india-104501",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-x20",
@@ -44261,7 +45007,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-x20-price-in-india-100881",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-xr20",
@@ -44369,7 +45117,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-1-3-price-in-india-91544",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-125",
@@ -44423,7 +45173,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-125-price-in-india-93458",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-150-2020",
@@ -44477,7 +45229,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-150-2020-price-in-india-93454",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-2-v-tella",
@@ -44531,7 +45285,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-2-v-tella-price-in-india-97763",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-2-4",
@@ -44963,7 +45719,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-6300-4g-price-in-india-98388",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-8-v-5g-uw",
@@ -45017,7 +45775,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-8-v-5g-uw-price-in-india-98358",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "nokia-8-3-5g",
@@ -45071,7 +45831,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-8-3-5g-price-in-india-91801",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-8000-4g",
@@ -45125,7 +45887,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-8000-4g-price-in-india-98387",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c1-plus",
@@ -45179,7 +45943,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c1-plus-price-in-india-98793",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c2",
@@ -45233,7 +45999,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c2-price-in-india-91776",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c2-tava",
@@ -45287,7 +46055,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c2-tava-price-in-india-94041",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c2-tennen",
@@ -45341,7 +46111,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c2-tennen-price-in-india-94042",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nokia-c3",
@@ -45449,7 +46221,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nokia-c5-endi-price-in-india-94040",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "nothing-phone-4b",
@@ -46151,7 +46925,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-15t-price-in-india-135991",
-    "updatedAt": "2026-12-22T12:47:48.696Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-16",
@@ -46205,7 +46981,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-16-price-in-india-137368",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-ace-6-ultra",
@@ -46259,7 +47037,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-6-ultra-price-in-india-136282",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-7",
@@ -46313,7 +47093,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-7-price-in-india-137955",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-7-pro",
@@ -46367,7 +47149,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-7-pro-price-in-india-137956",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-n6",
@@ -46745,7 +47529,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6-price-in-india-135469",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-6v",
@@ -46799,7 +47585,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6v-price-in-india-135470",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-6vs",
@@ -46853,7 +47641,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6vs-price-in-india-137973",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-6x",
@@ -46907,7 +47697,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6x-price-in-india-136726",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-6x-pro",
@@ -46961,7 +47753,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6x-pro-price-in-india-136725",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-6xs",
@@ -47015,7 +47809,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-6xs-price-in-india-138181",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-turbo-7",
@@ -47069,7 +47865,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-turbo-7-price-in-india-138382",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-13",
@@ -47285,7 +48083,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-13t-price-in-india-131522",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-15",
@@ -47447,7 +48247,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-5-racing-edition-price-in-india-132728",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-5-ultra",
@@ -47501,7 +48303,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-5-ultra-price-in-india-132727",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-6",
@@ -47555,7 +48359,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-6-price-in-india-134756",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-6t",
@@ -47609,7 +48415,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-6t-price-in-india-135163",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-nord-5",
@@ -47771,7 +48579,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-3-pro-price-in-india-126710",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-3v",
@@ -47825,7 +48635,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-3v-price-in-india-124818",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-5",
@@ -47879,7 +48691,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-5-price-in-india-130252",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-5-pro",
@@ -47933,7 +48747,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-5-pro-price-in-india-130251",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-nord-4",
@@ -48473,7 +49289,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-2-price-in-india-115801",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-2-pro",
@@ -48527,7 +49345,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-2-pro-price-in-india-120599",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-2v",
@@ -48581,7 +49401,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-2v-price-in-india-116150",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-ace-3",
@@ -48635,7 +49457,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-3-price-in-india-123435",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oneplus-nord-3-5g",
@@ -48851,9 +49675,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n30-5g-price-in-india-118001",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 299.99,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "oneplus-open",
@@ -49177,7 +50002,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-price-in-india-107469",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-ace-pro",
@@ -49231,7 +50058,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-pro-price-in-india-111776",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-ace-racing-edition",
@@ -49285,7 +50114,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-ace-racing-edition-price-in-india-108836",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oneplus-nord-2t-5g",
@@ -49555,9 +50386,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n300-5g-price-in-india-113953",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 228,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "oneplus-9",
@@ -49989,9 +50821,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n200-5g-price-in-india-102690",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 239.99,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "oneplus-8",
@@ -50315,9 +51148,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n10-5g-price-in-india-98027",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 299.99,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "oneplus-nord-n100",
@@ -50371,9 +51205,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n100-price-in-india-98026",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 179.99,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "oneplus-7",
@@ -50746,7 +51581,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6_pro_5g_(india)-14399.php",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6-pro-5g",
@@ -50908,7 +51745,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6c_(china)-14591.php",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6k",
@@ -50962,7 +51801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6k-14588.php",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6s-india",
@@ -51016,7 +51857,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6s_5g_(india)-14546.php",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6s-5g",
@@ -51124,7 +51967,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6s_pro-14523.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6s-pro-china",
@@ -51178,7 +52023,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6s_pro_5g_(china)-14597.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6t",
@@ -51232,7 +52079,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6t_5g-14417.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6t-pro-4g",
@@ -51286,7 +52135,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6t_pro-14415.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a7-pro",
@@ -51340,7 +52191,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a7_pro_5g-14928.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a7-pro-max",
@@ -51394,7 +52247,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a7_pro_max_5g-14828.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-f33-5g",
@@ -51664,7 +52519,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_n6_5g-14389.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x10",
@@ -51772,7 +52629,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x10_e-14954.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x10-pro-max",
@@ -51988,7 +52847,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x9s_pro-14592.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-k14-5g",
@@ -52258,7 +53119,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k15_5g-14810.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k15-pro",
@@ -52312,7 +53175,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k15_pro_5g-14573.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k15-pro-plus",
@@ -52366,7 +53231,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k15_pro+_5g-14572.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k15s",
@@ -52420,7 +53287,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k15s_5g-14995.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k15x",
@@ -52474,7 +53343,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k15x_5g-14996.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-reno15-5g",
@@ -52582,7 +53453,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_f_5g-14396.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15-fs",
@@ -52636,7 +53509,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_fs_5g-14373.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15-pro-india",
@@ -52690,7 +53565,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_pro_5g_(india)-14406.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15-pro-5g",
@@ -52798,7 +53675,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_pro_max_5g-14220.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15-pro-mini-5g",
@@ -52906,7 +53785,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15c_5g_(india)-14513.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15c-5g",
@@ -53014,7 +53895,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno16_5g_(china)-14676.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno16-5g",
@@ -53122,7 +54005,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno16_f_5g-14751.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno16-fs",
@@ -53176,7 +54061,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno16_fs_5g-14752.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno16-pro",
@@ -53230,7 +54117,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno16_pro_5g-14746.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno16-pro-china",
@@ -53284,7 +54173,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno16_pro_5g_(china)-14675.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno16c-5g",
@@ -53392,7 +54283,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno17_5g_(china)-15071.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno17-pro-china",
@@ -53446,7 +54339,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno17_pro_5g_(china)-15024.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a5-china",
@@ -53500,7 +54395,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a5_(china)-13736.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a5-5g",
@@ -53608,7 +54505,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a5_energy-13735.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a5-pro-5g",
@@ -53824,7 +54723,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6_gt_5g-14135.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6-max",
@@ -53878,7 +54779,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6_max_5g-14108.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6-pro-china",
@@ -53932,7 +54835,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6_pro_5g_(china)-14129.php",
-    "updatedAt": "2026-12-21T12:05:16.941Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6x",
@@ -54040,7 +54945,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a6x_5g-14321.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a6x-5g",
@@ -54472,7 +55379,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x8_ultra-13753.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x8s",
@@ -54526,7 +55435,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x8s_5g-13769.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x8s-plus",
@@ -54580,7 +55491,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x8s+_5g-13770.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x9",
@@ -55066,7 +55979,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno13_f-13607.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno13-pro-5g",
@@ -55228,7 +56143,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno14_f_5g-13977.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno14-pro-5g",
@@ -55336,7 +56253,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_5g-14288.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno15-pro-china",
@@ -55390,7 +56309,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno15_pro_5g-14286.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a3-china",
@@ -55444,7 +56365,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a3_(china)-13163.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a3-5g",
@@ -55552,7 +56475,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a3_pro_(china)-12932.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a3-pro-5g",
@@ -55714,7 +56639,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a3x_(china)-13233.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a3x-5g",
@@ -55822,7 +56749,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a5_pro_(china)-13491.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a60",
@@ -55876,7 +56805,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a60-12964.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a80",
@@ -55930,7 +56861,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a80-13292.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-f25-pro",
@@ -56146,7 +57079,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x7-12778.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x7-ultra",
@@ -56200,7 +57135,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x7_ultra-12752.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x8",
@@ -56362,7 +57299,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k12-12949.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k12-plus",
@@ -56416,7 +57355,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k12_plus-13409.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k12x-china",
@@ -56470,7 +57411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k12x_(china)-13001.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k12x-5g",
@@ -56632,7 +57575,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno11_f-12797.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno11-pro-5g",
@@ -56740,7 +57685,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno12_(china)-13046.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno12-5g",
@@ -56848,7 +57795,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno12_f_4g-13216.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno12-pro-china",
@@ -56902,7 +57851,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno12_pro_(china)-13045.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno12-pro-5g",
@@ -57010,7 +57961,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a1-12213.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a18",
@@ -57118,7 +58071,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a1x-12208.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a2",
@@ -57172,7 +58127,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a2-12683.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a2-pro",
@@ -57226,7 +58183,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a2_pro-12551.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a2x",
@@ -57280,7 +58239,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a2x-12621.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a38",
@@ -57388,7 +58349,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a56s-12064.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a58-4g",
@@ -57658,7 +58621,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a98-11974.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-f23",
@@ -57820,7 +58785,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_n3-12205.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-n3-flip",
@@ -57928,7 +58895,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x6-12106.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x6-pro",
@@ -57982,7 +58951,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x6_pro-12105.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-k11",
@@ -58036,7 +59007,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k11-12390.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k11x",
@@ -58090,7 +59063,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k11x-12295.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-reno10-china",
@@ -58144,7 +59119,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno10_(china)-12277.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno10-5g",
@@ -58252,7 +59229,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno10_pro_(china)-12276.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno10-pro-5g",
@@ -58414,7 +59393,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno11_(china)-12707.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno11-pro-china",
@@ -58468,7 +59449,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno11_pro_(china)-12706.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-t-5g",
@@ -58576,7 +59559,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a1_pro-11981.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a16e",
@@ -58792,7 +59777,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a36-11314.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a55s",
@@ -58846,7 +59833,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a55s-11482.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a57",
@@ -58900,7 +59889,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.oppo.com/in/smartphones/series-a/a57/specs/",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a57e",
@@ -59008,7 +59999,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a57s-11835.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a58-china",
@@ -59062,7 +60055,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a58_(china)-11967.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a58x",
@@ -59116,7 +60111,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a58x-12027.php",
-    "updatedAt": "2026-12-21T12:05:16.942Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a76",
@@ -59386,7 +60383,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a96_(china)-11316.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a97",
@@ -59440,7 +60439,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a97-11655.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-f21-pro",
@@ -59656,7 +60657,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x5-11378.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x5-lite",
@@ -59710,7 +60713,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x5_lite-11323.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x5-pro",
@@ -59764,7 +60769,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x5_pro-11236.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-k10",
@@ -59926,7 +60933,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k10_5g_(china)-11481.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k10-pro",
@@ -59980,7 +60989,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k10_pro-11467.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k10x",
@@ -60034,7 +61045,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k10x-11877.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-reno6-lite",
@@ -60088,7 +61101,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno6_lite-11196.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno7-5g",
@@ -60196,7 +61211,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno7_lite-11458.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno7-pro-5g",
@@ -60304,7 +61321,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno7_z_5g-11397.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-china",
@@ -60358,7 +61377,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno8_(china)-11541.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-5g",
@@ -60466,7 +61487,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno8_lite-11513.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-pro-china",
@@ -60520,7 +61543,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno8_pro_(china)-11542.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-pro-5g",
@@ -60628,7 +61653,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno8_pro+-11543.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno8-z",
@@ -60682,7 +61709,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno8_z-11735.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno9",
@@ -60736,7 +61765,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno9-11998.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno9-pro",
@@ -60790,7 +61821,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno9_pro-11997.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno9-pro-plus",
@@ -60844,7 +61877,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno9_pro+-11996.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a11s",
@@ -60898,7 +61933,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a11s-11288.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a16",
@@ -61060,7 +62097,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a16s-11295.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a35",
@@ -61114,7 +62153,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a35-10852.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a53s-5g",
@@ -61276,7 +62317,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a54s-11144.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a55",
@@ -61384,7 +62427,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a56_5g-11172.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a74-5g",
@@ -61492,7 +62537,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a93_5g-10683.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a93s-5g",
@@ -61546,7 +62593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a93s_5g-10993.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a94-5g",
@@ -61600,7 +62649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a94_5g-10799.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a95",
@@ -61654,7 +62705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a95-11195.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-f19",
@@ -61924,7 +62977,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_n-11267.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x3",
@@ -61978,7 +63033,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x3-10786.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x3-lite",
@@ -62032,7 +63089,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x3_lite-10719.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x3-neo",
@@ -62086,7 +63145,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x3_neo-10787.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x3-pro",
@@ -62140,7 +63201,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x3_pro-10627.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-k9",
@@ -62194,7 +63257,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k9-10894.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k9-pro",
@@ -62248,7 +63313,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k9_pro-11111.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k9s",
@@ -62302,7 +63369,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k9s-11151.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k9x",
@@ -62356,7 +63425,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k9x-11235.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-reno5-f",
@@ -62410,7 +63481,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_f-10763.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno5-k",
@@ -62464,7 +63537,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_k-10750.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno5-lite",
@@ -62518,7 +63593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_lite-10716.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno5-pro-5g",
@@ -62626,7 +63703,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_z-10760.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno6-5g",
@@ -62788,7 +63867,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno6_pro_5g_(snapdragon)-11093.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno6-pro-plus-5g",
@@ -62842,7 +63923,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno6_pro+_5g-10905.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno6-z",
@@ -62896,7 +63979,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno6_z-10978.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno7-5g-china",
@@ -62950,7 +64035,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno7_5g_(china)-11160.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno7-se-5g",
@@ -63004,7 +64091,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno7_se_5g-11191.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a11k",
@@ -63058,7 +64147,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a11k-10694.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a12",
@@ -63166,7 +64257,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a12e-10173.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a12s",
@@ -63220,7 +64313,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a12s-10288.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-a15",
@@ -63436,7 +64531,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a32-10454.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a33",
@@ -63652,7 +64749,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a72_5g-10332.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a73-5g",
@@ -63706,7 +64805,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a73_5g-10499.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a92",
@@ -63760,7 +64861,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a92-10211.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-a92s",
@@ -63814,7 +64917,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_a92s-10184.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-ace2",
@@ -63868,7 +64973,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_ace2-10164.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-f15",
@@ -64138,7 +65245,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x2_lite-10176.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x2-neo",
@@ -64192,7 +65301,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x2_neo-10195.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-find-x2-pro",
@@ -64246,7 +65357,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_find_x2_pro-9529.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-k7-5g",
@@ -64300,7 +65413,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k7_5g-10354.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-k7x",
@@ -64354,7 +65469,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_k7x-10573.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "oppo-reno3",
@@ -64408,7 +65525,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno3-10125.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno3-pro",
@@ -64516,7 +65635,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno3_youth-10077.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno4",
@@ -64570,7 +65691,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno4-10348.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno4-f",
@@ -64624,7 +65747,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno4_f-10478.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno4-lite",
@@ -64678,7 +65803,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno4_lite-10465.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno4-pro",
@@ -64786,7 +65913,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno4_se-10433.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno4-z-5g",
@@ -64840,7 +65969,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno4_z_5g-10375.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno5-4g",
@@ -64894,7 +66025,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_4g-10654.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "oppo-reno5-pro-plus-5g",
@@ -64948,7 +66081,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/oppo_reno5_pro+_5g-10632.php",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-c81",
@@ -65056,7 +66191,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-c81-pro-price-in-india-136270",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-c81x",
@@ -65218,7 +66355,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f9-pro-price-in-india-137381",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f9-ultra",
@@ -65272,7 +66411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f9-ultra-price-in-india-137380",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m8-5g",
@@ -65434,7 +66575,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-m8-pro-5g-price-in-india-135462",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m8s-5g",
@@ -65488,7 +66631,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-m8s-5g-price-in-india-136188",
-    "updatedAt": "2026-12-21T12:05:16.943Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m8x-5g",
@@ -65812,7 +66957,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-x8s-price-in-india-137880",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-c71",
@@ -66082,7 +67229,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f7-pro-price-in-india-131414",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f7-ultra",
@@ -66136,7 +67285,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f7-ultra-price-in-india-131415",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f8-pro",
@@ -66190,7 +67341,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f8-pro-price-in-india-135064",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f8-ultra",
@@ -66244,7 +67397,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f8-ultra-price-in-india-135065",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m7-5g",
@@ -66568,7 +67723,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-c75-price-in-india-129038",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-c75-5g",
@@ -66730,9 +67887,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f6-pro-price-in-india-125988",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 449,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m6-4g",
@@ -66786,7 +67944,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-m6-4g-price-in-india-126368",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m6-plus-5g",
@@ -66894,7 +68054,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-m6-pro-4g-price-in-india-123601",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m7-pro-5g",
@@ -67434,9 +68596,10 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f5-pro-5g-price-in-india-117405",
-    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "updatedAt": "2026-12-22T17:10:45.849Z",
     "priceUsd": 449,
-    "variantTag": "Global Variant"
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m6-5g",
@@ -67706,7 +68869,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-c40-price-in-india-110159",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f4-gt",
@@ -67760,7 +68925,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f4-gt-price-in-india-107961",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m4-5g",
@@ -67976,7 +69143,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-x4-gt-price-in-india-110343",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-x4-pro-5g",
@@ -68138,7 +69307,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f3-price-in-india-100479",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f3-gt",
@@ -68462,7 +69633,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-x3-gt-price-in-india-102622",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-x3-pro",
@@ -68624,7 +69797,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f2-pro-price-in-india-92092",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-m2",
@@ -68948,7 +70123,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-x3-nfc-price-in-india-96913",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "poco-f1",
@@ -69325,7 +70502,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c100-4g-price-in-india-136117",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c100-5g",
@@ -69379,7 +70558,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c100-5g-price-in-india-136077",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c100i",
@@ -69757,7 +70938,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-note-80-price-in-india-135878",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-p4-lite",
@@ -70189,7 +71372,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-14-5g-price-in-india-131417",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-14-pro-5g",
@@ -70999,7 +72184,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-7-pro-racing-edition-price-in-india-130816",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-7t",
@@ -71107,7 +72294,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-8-price-in-india-134718",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-8-pro",
@@ -71215,7 +72404,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-8-pro-aston-martin-f1-limited-edition-price-in-india-134883",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-narzo-80-lite-5g",
@@ -71539,7 +72730,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-neo-7-price-in-india-129554",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-neo-7-se",
@@ -71593,7 +72786,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-neo-7-se-price-in-india-130947",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-neo-7-turbo",
@@ -71647,7 +72842,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-neo-7-turbo-price-in-india-132749",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-neo-7x",
@@ -71701,7 +72898,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-neo-7x-price-in-india-130945",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-p3-5g",
@@ -72295,7 +73494,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-13-4g-price-in-india-127420",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-13-pro-extreme-edition",
@@ -72349,7 +73550,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-13-pro-extreme-edition-price-in-india-127849",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-13-pro-plus-5g",
@@ -72997,7 +74200,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-realme-gt-neo-6-price-in-india-125834",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-gt-neo-6-se",
@@ -73051,7 +74256,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-6-se-price-in-india-125134",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-narzo-70-5g",
@@ -73483,7 +74690,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-note-50-price-in-india-123803",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-note-60",
@@ -73537,7 +74746,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-note-60-price-in-india-128001",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-note-60x",
@@ -73591,7 +74802,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-note-60x-price-in-india-129483",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-p1-5g",
@@ -73861,7 +75074,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v60-price-in-india-126664",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v60-pro",
@@ -73915,7 +75130,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v60-pro-price-in-india-129462",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v60s",
@@ -73969,7 +75186,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v60s-price-in-india-126665",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-10t-5g",
@@ -74023,7 +75242,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-10t-5g-price-in-india-116435",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-11-5g",
@@ -74455,7 +75676,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c67-4g-price-in-india-123217",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c67-5g",
@@ -74563,7 +75786,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-3-price-in-india-115961",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-5",
@@ -74617,7 +75842,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-5-price-in-india-121039",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-5-240w",
@@ -74671,7 +75898,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-5-240w-price-in-india-121040",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-5-pro",
@@ -74725,7 +75954,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-5-pro-price-in-india-122951",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-neo-5",
@@ -74779,7 +76010,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-5-price-in-india-115281",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-gt-neo-5-se",
@@ -74833,7 +76066,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-5-se-price-in-india-116483",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-narzo-60-5g",
@@ -75157,7 +76392,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v30-price-in-india-115790",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v30t",
@@ -75211,7 +76448,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v30t-price-in-india-115792",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-10-4g",
@@ -75319,7 +76558,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-10-5g-price-in-india-114248",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-10-pro-5g",
@@ -75481,7 +76722,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-10s-price-in-india-114762",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-9-4g",
@@ -75751,7 +76994,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-9-pro-plus-free-fire-edition-price-in-india-107429",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-9i",
@@ -76237,7 +77482,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-2-explorer-master-edition-price-in-india-110841",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-2-pro",
@@ -76831,7 +78078,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q5-price-in-india-107816",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q5-carnival-edition",
@@ -76885,7 +78134,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q5-carnival-edition-price-in-india-111572",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q5-pro",
@@ -76939,7 +78190,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q5-pro-price-in-india-107818",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q5i",
@@ -76993,7 +78246,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/q5i-price-in-india-110302",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q5x",
@@ -77047,7 +78302,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q5x-price-in-india-110295",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v20-5g",
@@ -77101,7 +78358,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v20-5g-price-in-india-110000",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v23i",
@@ -77155,7 +78414,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v23i-price-in-india-114743",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v25",
@@ -77209,7 +78470,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v25-price-in-india-102434",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-8",
@@ -77641,7 +78904,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c20a-price-in-india-102210",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c21",
@@ -78019,7 +79284,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-explorer-master-edition-price-in-india-103763",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-gt-master-edition",
@@ -78127,7 +79394,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-price-in-india-100764",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-gt-neo-2",
@@ -78235,7 +79504,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-2t-price-in-india-104224",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-gt-neo-flash-edition",
@@ -78289,7 +79560,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-gt-neo-flash-edition-price-in-india-102572",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-narzo-30",
@@ -78667,7 +79940,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3-price-in-india-101446",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q3-pro",
@@ -78721,7 +79996,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3-pro-price-in-india-101347",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q3-pro-carnival-edition",
@@ -78775,7 +80052,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3-pro-carnival-edition-price-in-india-102573",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q3i",
@@ -78829,7 +80108,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3i-price-in-india-101447",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q3s",
@@ -78883,7 +80164,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3s-price-in-india-104317",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q3t",
@@ -78937,7 +80220,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q3t-price-in-india-104405",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v11-5g",
@@ -78991,7 +80276,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v11-5g-price-in-india-99327",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v13-5g",
@@ -79045,7 +80332,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v13-5g-price-in-india-100937",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v15-5g",
@@ -79099,7 +80388,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v15-5g-price-in-india-99020",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-x7-max",
@@ -79261,7 +80552,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-x7-pro-ultra-price-in-india-100954",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-5i",
@@ -79531,7 +80824,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-6s-price-in-india-94017",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-7",
@@ -79639,7 +80934,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-7-5g-price-in-india-98485",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-7-pro",
@@ -80017,7 +81314,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c17-price-in-india-97253",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c2s",
@@ -80071,7 +81370,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c2s-price-in-india-91423",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-c3",
@@ -80179,7 +81480,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c3i-price-in-india-95072",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-narzo-10",
@@ -80503,7 +81806,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q2-price-in-india-97680",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q2-pro",
@@ -80557,7 +81862,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q2-pro-price-in-india-97681",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-q2i",
@@ -80611,7 +81918,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-q2i-price-in-india-97682",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v3",
@@ -80665,7 +81974,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v3-price-in-india-96849",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-v5",
@@ -80719,7 +82030,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-v5-price-in-india-96359",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "realme-x3",
@@ -80881,7 +82194,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-x50-5g-price-in-india-91325",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-x50-5g-master-edition",
@@ -80935,7 +82250,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-x50-5g-master-edition-price-in-india-91416",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-x50-pro-5g",
@@ -81043,7 +82360,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-x50-pro-player-edition-price-in-india-94000",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-x50m-5g",
@@ -81097,7 +82416,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-x50m-5g-price-in-india-92081",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "realme-x7-5g",
@@ -81524,7 +82845,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-17-4g-price-in-india-137212",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-17-5g",
@@ -81686,7 +83009,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-17c-price-in-india-136830",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-17c-5g",
@@ -81848,7 +83173,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-a7-pro-price-in-india-136036",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-a7-pro-4g",
@@ -82010,7 +83337,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k100-price-in-india-137924",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-k100-pro",
@@ -82064,7 +83393,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k100-pro-price-in-india-137228",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-k100-pro-max",
@@ -82118,7 +83449,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k100-pro-max-price-in-india-137227",
-    "updatedAt": "2026-12-21T12:05:16.945Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-k90-max",
@@ -82172,7 +83505,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k90-max-price-in-india-136202",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-k90-ultra",
@@ -82226,7 +83561,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k90-ultra-price-in-india-136880",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-m100-pro",
@@ -82280,7 +83617,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-m100-pro-price-in-india-137972",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-15-se-5g",
@@ -82550,7 +83889,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-r70-5g-price-in-india-136139",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-r70m-5g",
@@ -82604,7 +83945,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-r70m-5g-price-in-india-136149",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-r80-5g",
@@ -82658,7 +84001,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-r80-5g-price-in-india-138129",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-r80m-5g",
@@ -82712,7 +84057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-r80m-5g-price-in-india-138130",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-turbo-5",
@@ -82820,7 +84167,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-turbo-5-max-price-in-india-135618",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-15-5g",
@@ -82928,7 +84277,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-15c-4g-price-in-india-134341",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-15c-5g",
@@ -83090,7 +84441,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k80-ultra-price-in-india-133319",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k90",
@@ -83144,7 +84497,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k90-price-in-india-134739",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-k90-pro-max",
@@ -83198,7 +84553,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k90-pro-max-price-in-india-134738",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-note-14-se-5g",
@@ -83306,7 +84663,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-14s-price-in-india-131258",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-note-15-5g",
@@ -83468,7 +84827,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-turbo-4-price-in-india-130306",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-turbo-4-pro",
@@ -83522,7 +84883,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-turbo-4-pro-price-in-india-131782",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-13-4g",
@@ -83576,7 +84939,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-13-4g-price-in-india-126260",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-13-5g",
@@ -83792,7 +85157,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-a3-pro-price-in-india-129063",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-a3x",
@@ -83954,7 +85321,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k70-extreme-edition-price-in-india-127146",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k80",
@@ -84008,7 +85377,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k80-price-in-india-129451",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k80-pro",
@@ -84062,7 +85433,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k80-pro-price-in-india-129459",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-13-5g",
@@ -84278,7 +85651,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-13r-price-in-india-126065",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-14-5g",
@@ -84440,7 +85815,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-redmi-14r-price-in-india-128340",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-turbo-3",
@@ -84494,7 +85871,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-turbo-3-price-in-india-125271",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-12",
@@ -84764,7 +86143,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-13r-5g-price-in-india-123070",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-a2",
@@ -84872,7 +86253,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k60-ultra-price-in-india-120789",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k70",
@@ -84926,7 +86309,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k70-price-in-india-122764",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k70-pro",
@@ -84980,7 +86365,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k70-pro-price-in-india-122763",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k70e",
@@ -85034,7 +86421,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k70e-price-in-india-122767",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12-4g",
@@ -85196,7 +86585,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12-pro-4g-price-in-india-116693",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12-pro-plus-5g",
@@ -85304,7 +86695,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12-turbo-price-in-india-116618",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12r",
@@ -85358,7 +86751,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12r-price-in-india-118890",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12r-pro",
@@ -85412,7 +86807,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12r-pro-price-in-india-117285",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12s",
@@ -85466,7 +86863,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12s-price-in-india-117437",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "redmi-note-12t-pro",
@@ -85520,7 +86919,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12t-pro-price-in-india-117853",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-13r-pro",
@@ -85574,7 +86975,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-13r-pro-price-in-india-122577",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10",
@@ -85682,7 +87085,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-redmi-10-2022-price-in-india-104572",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10-5g",
@@ -85736,7 +87141,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-10-5g-price-in-india-107105",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10-power",
@@ -85952,7 +87359,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-10c-price-in-india-106721",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-11-prime",
@@ -86222,7 +87631,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k40s-price-in-india-106845",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k50",
@@ -86276,7 +87687,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k50-price-in-india-105195",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k50-gaming-edition",
@@ -86330,7 +87743,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k50-gaming-price-in-india-105192",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k50-pro",
@@ -86384,7 +87799,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k50-pro-price-in-india-105193",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k50-ultra",
@@ -86438,7 +87855,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k50-ultra-price-in-india-112127",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k50i-5g",
@@ -86546,7 +87965,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k60-price-in-india-114922",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k60-pro",
@@ -86600,7 +88021,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k60-pro-price-in-india-114923",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k60e",
@@ -86654,7 +88077,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k60e-price-in-india-114960",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11",
@@ -86870,7 +88295,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11-pro-plus-5g-global-price-in-india-107104",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11e",
@@ -86924,7 +88351,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11e-price-in-india-106403",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11e-pro",
@@ -86978,7 +88407,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11e-pro-price-in-india-106374",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11r",
@@ -87032,7 +88463,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-redmi-note-11r-price-in-india-113511",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11s",
@@ -87194,7 +88627,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11t-pro-price-in-india-108927",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12-discovery-edition",
@@ -87248,7 +88683,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12-discovery-edition-price-in-india-114032",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-12-pro-speed-edition",
@@ -87302,7 +88739,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-12-pro-speed-edition-price-in-india-114958",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10-prime",
@@ -87572,7 +89011,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-9t-price-in-india-99041",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k40",
@@ -87626,7 +89067,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k40-price-in-india-100420",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k40-gaming-edition",
@@ -87680,7 +89123,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k40-game-enhanced-edition-price-in-india-101462",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k40-pro-plus",
@@ -87734,7 +89179,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k40-pro-plus-price-in-india-100422",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-10",
@@ -87842,7 +89289,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-10-5g-price-in-india-100919",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-10-je",
@@ -87896,7 +89345,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-10-je-price-in-india-103855",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-10-pro",
@@ -88004,7 +89455,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-10-pro-5g-price-in-india-102439",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-10-pro-max",
@@ -88220,7 +89673,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11-4g-price-in-india-104587",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11-5g-china",
@@ -88274,7 +89729,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11-5g-price-in-india-104335",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11-pro-plus-china",
@@ -88328,7 +89785,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-11-pro-plus-price-in-india-104397",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-11s-5g",
@@ -88490,7 +89949,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-9t-price-in-india-98983",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10x",
@@ -88544,7 +90005,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-redmi-10x-price-in-india-92082",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10x-5g",
@@ -88598,7 +90061,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-10x-5g-price-in-india-94012",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-10x-pro-5g",
@@ -88652,7 +90117,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-10x-pro-5g-price-in-india-94013",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-8a-dual",
@@ -88760,7 +90227,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-8a-pro-price-in-india-91899",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-9",
@@ -88868,7 +90337,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-9-global-price-in-india-94054",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-9-power",
@@ -89084,7 +90555,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-9c-price-in-india-95226",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-9i",
@@ -89192,7 +90665,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30-5g-racing-edition-93076",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k30-pro",
@@ -89246,7 +90721,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30-pro-price-in-india-91775",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k30-pro-zoom-edition",
@@ -89300,7 +90777,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30-pro-zoom-edition-price-in-india-91822",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k30-ultra",
@@ -89354,7 +90833,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30-ultra-price-in-india-96408",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k30i-5g",
@@ -89408,7 +90889,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30i-5g-price-in-india-94001",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k30s",
@@ -89462,7 +90945,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-k30s-price-in-india-98029",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-10-lite",
@@ -89624,7 +91109,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-9-4g-price-in-india-98732",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-9-5g",
@@ -89678,7 +91165,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-redmi-note-9-5g-price-in-india-98483",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-9-pro",
@@ -89786,7 +91275,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-redmi-note-9-pro-5g-price-in-india-98730",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-note-9-pro-max",
@@ -89894,7 +91385,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/redmi-note-9s-price-in-india-91816",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "redmi-k20-pro",
@@ -90214,7 +91707,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a07s-14930.php",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a08-lte",
@@ -90322,7 +91817,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a18-14941.php",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a27-5g",
@@ -90538,7 +92035,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-f/galaxy-f08-dark-blue-64gb-sm-e085fdbdins/",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-f70-5g",
@@ -92536,7 +94035,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_xcover7_pro-13780.php",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-flip7",
@@ -93022,7 +94523,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_c55-12945.php",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "galaxy-f05",
@@ -93832,7 +95335,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_xcover7-12784.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-flip6",
@@ -93940,7 +95445,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_z_fold_special-13452.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "galaxy-z-fold6",
@@ -94264,7 +95771,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a24_4g-12176.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a25",
@@ -94696,7 +96205,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m54-12189.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-s23",
@@ -95290,7 +96801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a13_(sm_a137)-11665.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a23-5g",
@@ -95830,7 +97343,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m23-11403.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-m33",
@@ -95992,7 +97507,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s20_fe_2022-11459.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-s21-fe-5g",
@@ -96262,7 +97779,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_xcover6_pro-11600.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-flip4",
@@ -96424,7 +97943,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a02-10708.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a03",
@@ -96694,7 +98215,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a12_nacho-11041.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a22-5g",
@@ -97234,7 +98757,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_f52_5g-10900.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "galaxy-f62",
@@ -97612,7 +99137,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m22-11011.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-m32-5g",
@@ -97828,7 +99355,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m62-10749.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-quantum-2",
@@ -97882,7 +99411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_quantum_2-10850.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-s21-5g",
@@ -98098,7 +99629,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_xcover_5-10718.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-flip3-5g",
@@ -98260,7 +99793,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a_quantum-10243.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a01-core",
@@ -98314,7 +99849,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a01_core-10314.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a02s",
@@ -98368,7 +99905,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a02s-10603.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a11",
@@ -98422,7 +99961,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a11-10132.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a12",
@@ -98530,7 +100071,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a21-10172.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a21s",
@@ -98692,7 +100235,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a41-10138.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a42-5g",
@@ -98746,7 +100291,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a42_5g-10412.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-a51-5g-uw",
@@ -98800,7 +100347,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a51_5g_uw-10371.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "galaxy-a71-5g-uw",
@@ -98854,7 +100403,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a71_5g_uw-10276.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "galaxy-f41",
@@ -99286,7 +100837,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m21s-10580.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-m31",
@@ -99772,7 +101325,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s20_5g_uw-10254.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "US"
   },
   {
     "id": "galaxy-s20-fe-5g",
@@ -99988,7 +101543,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_xcover_pro-10001.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-flip-5g",
@@ -100042,7 +101599,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_z_flip_5g-10244.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "galaxy-z-fold2-5g",
@@ -100680,7 +102239,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-50-price-in-india-135730",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-50-pro",
@@ -100734,7 +102295,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-50-pro-price-in-india-135729",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-50-ultra-5g",
@@ -100842,7 +102405,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-slim-price-in-india-136822",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-slim-5g",
@@ -100896,7 +102461,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-slim-5g-price-in-india-137425",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pop-x",
@@ -101112,7 +102679,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pova-8-pro-5g-tonino-lamborghini-limited-edition-price-in-india-137412",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pova-curve-2-5g",
@@ -101220,7 +102789,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-50-pro-price-in-india-136778",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-50s-5g",
@@ -101436,7 +103007,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-40-premier-5g-price-in-india-131065",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pova-7-5g",
@@ -101706,7 +103279,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-40-price-in-india-133372",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-40-pro-plus",
@@ -101760,7 +103335,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-40-pro-plus-price-in-india-133374",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-go-2",
@@ -101922,7 +103499,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-30-price-in-india-125211",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-30-5g",
@@ -102084,7 +103663,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-30-pro-5g-price-in-india-124518",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-30s",
@@ -102138,7 +103719,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-30s-price-in-india-128842",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-30s-pro",
@@ -102192,7 +103775,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-30s-pro-price-in-india-127340",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-phantom-v-flip-2-5g",
@@ -102624,7 +104209,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-20-pro-plus-price-in-india-123231",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-30",
@@ -102678,7 +104265,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-30-price-in-india-128453",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-30-pro",
@@ -102732,7 +104321,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-30-pro-price-in-india-128454",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-30c",
@@ -104244,7 +105835,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pop-5s-price-in-india-105687",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pop-5x",
@@ -104298,7 +105891,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pop-5x-price-in-india-105451",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pop-6-pro",
@@ -104514,7 +106109,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pova-neo-2-price-in-india-113361",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pova-neo-5g",
@@ -104730,7 +106327,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-9-pro-price-in-india-109573",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-9t",
@@ -104892,7 +106491,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-17-pro-price-in-india-102423",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-17p",
@@ -104946,7 +106547,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-17p-price-in-india-102422",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-18",
@@ -105054,7 +106657,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-18-premier-price-in-india-104166",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-18i",
@@ -105108,7 +106713,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-18i-price-in-india-104436",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-18p",
@@ -105162,7 +106769,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-18p-price-in-india-104178",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-camon-18t",
@@ -105216,7 +106825,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-18t-price-in-india-104621",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-phantom-x",
@@ -105378,7 +106989,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pop-5c-price-in-india-104513",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pop-5p",
@@ -105432,7 +107045,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-pop-5p-price-in-india-103872",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pova-2",
@@ -105810,7 +107425,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-7p-price-in-india-101377",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-7t",
@@ -106404,7 +108021,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-camon-16-premier-price-in-india-96905",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-pova",
@@ -106512,7 +108131,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-tecno-spark-5-price-in-india-92118",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-5-air",
@@ -106566,7 +108187,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-5-air-price-in-india-92119",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-5-pro",
@@ -106674,7 +108297,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/tecno-spark-6-price-in-india-97481",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "tecno-spark-6-air",
@@ -107214,7 +108839,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s60-price-in-india-136615",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s60-vitality-edition",
@@ -107268,7 +108895,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s60-vitality-edition-price-in-india-136616",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s60t",
@@ -107322,7 +108951,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s60t-price-in-india-137710",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s70",
@@ -107376,7 +109007,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s70-price-in-india-138348",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s70-flagship-edition",
@@ -107430,7 +109063,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s70-flagship-edition-price-in-india-138349",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t5",
@@ -107484,7 +109119,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-t5-price-in-india-136609",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-t5-5g",
@@ -107808,7 +109445,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v60-lite-4g-price-in-india-135723",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v70",
@@ -108024,7 +109663,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v70-lite-5g-price-in-india-136697",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v80",
@@ -108186,7 +109827,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v80-lite-price-in-india-137304",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v80-lite-5g-2026",
@@ -108240,7 +109883,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v80-lite-5g-2026-price-in-india-137394",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-fold-6",
@@ -108402,7 +110047,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x300-e-price-in-india-137094",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x300-fe",
@@ -108564,7 +110211,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x300s-price-in-india-136016",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x500",
@@ -108780,7 +110429,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x500e-price-in-india-138183",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y05",
@@ -109050,7 +110701,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y32-2026-price-in-india-137776",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y500-4g",
@@ -109104,7 +110757,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y500-4g-price-in-india-136921",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y500i",
@@ -109158,7 +110813,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y500i-price-in-india-135473",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y500s",
@@ -109212,7 +110869,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y500s-price-in-india-136267",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y50e-5g",
@@ -109266,7 +110925,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y50e-5g-price-in-india-135426",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y50s-5g",
@@ -109320,7 +110981,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y50s-5g-price-in-india-135419",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y51-pro-5g",
@@ -109428,7 +111091,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y6-5g-price-in-india-136245",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y60",
@@ -109482,7 +111147,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y60-price-in-india-136444",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600",
@@ -109536,7 +111203,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600-price-in-india-137904",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600-pro",
@@ -109590,7 +111259,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600-pro-price-in-india-136260",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600-turbo",
@@ -109644,7 +111315,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600-turbo-price-in-india-136567",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600i",
@@ -109698,7 +111371,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600i-price-in-india-137608",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600k-turbo",
@@ -109752,7 +111427,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600k-turbo-price-in-india-137726",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y600s-pro",
@@ -109806,7 +111483,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y600s-pro-price-in-india-137806",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y6a",
@@ -109860,7 +111539,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y6a-price-in-india-136857",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y6e-5g",
@@ -109914,7 +111595,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y6e-5g-price-in-india-136810",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y6k",
@@ -109968,7 +111651,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y6k-price-in-india-138036",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y6t",
@@ -110022,7 +111707,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y6t-price-in-india-136203",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-s30",
@@ -110076,7 +111763,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s30-price-in-india-132750",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s30-pro-mini",
@@ -110130,7 +111819,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s30-pro-mini-price-in-india-132751",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s50",
@@ -110184,7 +111875,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s50-price-in-india-135257",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s50-pro-mini",
@@ -110238,7 +111931,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s50-pro-mini-price-in-india-135258",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t4-5g",
@@ -110670,7 +112365,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v50-lite-4g-price-in-india-131278",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v50-lite-5g",
@@ -110724,7 +112421,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v50-lite-5g-price-in-india-131346",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v50e",
@@ -111048,7 +112747,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x200-ultra-price-in-india-131720",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x200s",
@@ -111102,7 +112803,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x200s-price-in-india-131719",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x300",
@@ -111264,7 +112967,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y04s-price-in-india-133931",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y19-5g",
@@ -111480,7 +113185,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y19s-pro-price-in-india-132780",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y300-gt",
@@ -111534,7 +113241,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y300-gt-price-in-india-132054",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y300-pro-plus",
@@ -111588,7 +113297,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y300-pro-plus-price-in-india-131426",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y300c",
@@ -111642,7 +113353,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y300c-price-in-india-133007",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y300i",
@@ -111750,7 +113463,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y300t-price-in-india-131427",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y31-5g",
@@ -112074,7 +113789,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y50-5g-price-in-india-133785",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y500-5g",
@@ -112128,7 +113845,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y500-5g-price-in-india-134386",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y500-pro",
@@ -112182,7 +113901,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y500-pro-price-in-india-134895",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y50m-5g",
@@ -112236,7 +113957,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y50m-5g-price-in-india-133784",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-g2",
@@ -112290,7 +114013,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-g2-price-in-india-123748",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-s18",
@@ -112344,7 +114069,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s18-price-in-india-122956",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s18e",
@@ -112398,7 +114125,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s18e-price-in-india-123174",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s19",
@@ -112452,7 +114181,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s19-price-in-india-126232",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s19-pro",
@@ -112506,7 +114237,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s19-pro-price-in-india-126233",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t3-5g",
@@ -112830,7 +114563,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v-y200-gt-price-in-india-126014",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v30",
@@ -112938,7 +114673,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v30-lite-4g-price-in-india-125269",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v30-pro",
@@ -113154,7 +114891,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v40-lite-4g-price-in-india-128547",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v40-lite-5g",
@@ -113208,7 +114947,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v40-lite-5g-price-in-india-128546",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v40-pro",
@@ -113316,7 +115057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v40-se-4g-price-in-india-127253",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v40-se-5g",
@@ -113370,7 +115113,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v40-se-5g-price-in-india-125071",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v40e",
@@ -113478,7 +115223,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x-fold-3-price-in-india-124820",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-fold-3-pro",
@@ -113586,7 +115333,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x100-ultra-price-in-india-125894",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x100s",
@@ -113640,7 +115389,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x100s-price-in-india-125885",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x100s-pro",
@@ -113694,7 +115445,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x100s-pro-price-in-india-125886",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x200",
@@ -113856,7 +115609,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x200-pro-mini-price-in-india-128861",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y03",
@@ -113910,7 +115665,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y03-price-in-india-124734",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y100-5g",
@@ -114018,7 +115775,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y100t-price-in-india-124427",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y18",
@@ -114234,7 +115993,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y19s-price-in-india-128902",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y200-chinese",
@@ -114288,7 +116049,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y200-chinese-price-in-india-126060",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y200-pro-5g",
@@ -114396,7 +116159,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y200-plus-price-in-india-130279",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y200e-5g",
@@ -114504,7 +116269,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y200i-price-in-india-125535",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y200t",
@@ -114558,7 +116325,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y200t-price-in-india-126063",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y28-5g",
@@ -114828,7 +116597,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y300-china-price-in-india-129595",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y300-5g",
@@ -114990,7 +116761,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y38-5g-price-in-india-125750",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y58-5g",
@@ -115098,7 +116871,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s17-price-in-india-117892",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s17-pro",
@@ -115152,7 +116927,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s17-pro-price-in-india-117894",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s17e",
@@ -115206,7 +116983,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s17e-price-in-india-117516",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s17t",
@@ -115260,7 +117039,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s17t-price-in-india-117893",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s18-pro",
@@ -115314,7 +117095,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s18-pro-price-in-india-122955",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t2-5g",
@@ -115638,7 +117421,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v27e-price-in-india-116089",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v29",
@@ -115854,7 +117639,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v30-lite-5g-price-in-india-123338",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-flip",
@@ -115908,7 +117695,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x-flip-price-in-india-116966",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-fold-2",
@@ -115962,7 +117751,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x-fold-2-price-in-india-116965",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x100",
@@ -116124,7 +117915,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x90s-price-in-india-118508",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y02t",
@@ -116340,7 +118133,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y100i-price-in-india-122869",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y100i-power-5g",
@@ -116394,7 +118189,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y100i-power-5g-price-in-india-123276",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y17s",
@@ -116556,7 +118353,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y27-5g-price-in-india-119514",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y27s",
@@ -116610,7 +118409,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y27s-price-in-india-122350",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y36",
@@ -116718,7 +118519,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y36i-price-in-india-123087",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y55s-5g-2023",
@@ -116772,7 +118575,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-vivo-y55s-5g-2023-price-in-india-115431",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y56-5g",
@@ -116880,7 +118685,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y77t-price-in-india-120857",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y78-5g",
@@ -116934,7 +118741,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y78-5g-price-in-india-117451",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y78-plus",
@@ -116988,7 +118797,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y78-plus-price-in-india-117185",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y78-plus-t1-edition",
@@ -117042,7 +118853,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y78-plus-t1-edition-price-in-india-120841",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y78t",
@@ -117096,7 +118909,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y78t-price-in-india-122132",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-s15",
@@ -117150,7 +118965,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s15-price-in-india-108979",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s15-pro",
@@ -117204,7 +119021,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s15-pro-price-in-india-107910",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s15e",
@@ -117258,7 +119077,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s15e-price-in-india-107993",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s16",
@@ -117312,7 +119133,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s16-price-in-india-114890",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s16-pro",
@@ -117366,7 +119189,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s16-pro-price-in-india-114888",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s16e",
@@ -117420,7 +119245,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s16e-price-in-india-114889",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t1-44w",
@@ -117636,7 +119463,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-t2x-price-in-india-109351",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v21s",
@@ -117690,7 +119519,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v21s-price-in-india-121159",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v23-5g",
@@ -117906,7 +119737,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v25e-price-in-india-112603",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-fold-plus",
@@ -117960,7 +119793,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x-fold-plus-price-in-india-113395",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x-note",
@@ -118014,7 +119849,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x-note-price-in-india-106256",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x80",
@@ -118122,7 +119959,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x80-lite-5g-price-in-india-113281",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x80-pro",
@@ -118338,7 +120177,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y02s-price-in-india-112380",
-    "updatedAt": "2026-12-21T12:05:16.949Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y15c",
@@ -118770,7 +120611,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y22s-price-in-india-112316",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y30-5g",
@@ -118824,7 +120667,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y30-5g-price-in-india-111496",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y33e-5g",
@@ -118878,7 +120723,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y33e-5g-price-in-india-109354",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y33s-5g",
@@ -118932,7 +120779,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y33s-5g-price-in-india-106380",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y35-4g",
@@ -119040,7 +120889,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y35-5g-price-in-india-121160",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y52-5g-2022",
@@ -119094,7 +120945,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y52-5g-2022-price-in-india-113540",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y55-4g",
@@ -119148,7 +121001,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y55-4g-price-in-india-108324",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y55-5g",
@@ -119202,7 +121057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y55-5g-price-in-india-105221",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y72t",
@@ -119256,7 +121113,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y72t-price-in-india-109086",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y73t",
@@ -119310,7 +121169,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y73t-price-in-india-113503",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y75-2022",
@@ -119472,7 +121333,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y75s-5g-price-in-india-112851",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y77-5g",
@@ -119526,7 +121389,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y77-5g-price-in-india-110999",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y77e-5g",
@@ -119580,7 +121445,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y77e-5g-price-in-india-112151",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-iqoo-neo-5",
@@ -119634,7 +121501,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-iqoo-neo-5-price-in-india-100671",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s10",
@@ -119688,7 +121557,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s10-price-in-india-103134",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s10-pro",
@@ -119742,7 +121613,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s10-pro-price-in-india-103246",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s10e",
@@ -119796,7 +121669,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s10e-price-in-india-104067",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s12",
@@ -119850,7 +121725,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s12-price-in-india-104809",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s12-pro",
@@ -119904,7 +121781,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s12-price-in-india-104808",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s9-5g",
@@ -119958,7 +121837,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s9-5g-price-in-india-100428",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s9e-5g",
@@ -120012,7 +121893,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s9e-5g-price-in-india-100430",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-t1",
@@ -120174,7 +122057,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v21-price-in-india-101464",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v21-5g",
@@ -120282,7 +122167,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v21e-price-in-india-101465",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v21e-5g",
@@ -120444,7 +122331,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v23e-price-in-india-104435",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v23e-5g",
@@ -120660,7 +122549,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x60t-price-in-india-100960",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x60t-pro-plus",
@@ -120714,7 +122605,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x60t-pro-plus-price-in-india-103119",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x70",
@@ -120768,7 +122661,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x70-price-in-india-103994",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x70-pro",
@@ -120876,7 +122771,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y12a-price-in-india-103033",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y12g",
@@ -121038,7 +122935,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y15a-price-in-india-104515",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y15s-2021",
@@ -121200,7 +123099,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y20s-g-price-in-india-101304",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y20t",
@@ -121308,7 +123209,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y21s-price-in-india-104031",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y30g",
@@ -121362,7 +123265,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y30g-price-in-india-100921",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y31",
@@ -121470,7 +123375,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y31s-price-in-india-98960",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y31s-standard-edition",
@@ -121524,7 +123431,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y31s-standard-edition-price-in-india-100512",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y32",
@@ -121578,7 +123487,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y32-price-in-india-104826",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y33s",
@@ -121794,7 +123705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y50t-price-in-india-104530",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y51a",
@@ -121902,7 +123815,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y52-price-in-india-102473",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y52s-t1-version",
@@ -121956,7 +123871,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y52s-t1-version-price-in-india-102071",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y53s",
@@ -122064,7 +123981,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y53s-price-in-india-102520",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y53s-nfc",
@@ -122118,7 +124037,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y53s-nfc-price-in-india-103772",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y54s",
@@ -122172,7 +124093,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y54s-price-in-india-104539",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y55s-5g",
@@ -122226,7 +124149,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y55s-2021-price-in-india-104649",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y70t",
@@ -122280,7 +124205,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y70t-price-in-india-102677",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y71t",
@@ -122334,7 +124261,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y71t-price-in-india-104340",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y72-5g",
@@ -122496,7 +124425,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y74s-price-in-india-104555",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y76-5g",
@@ -122550,7 +124481,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y76-5g-price-in-india-104556",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y76s",
@@ -122604,7 +124537,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y76s-price-in-india-104497",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-apex-2020",
@@ -122658,7 +124593,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-apex-2020-price-in-india-91729",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-g1-5g",
@@ -122712,7 +124649,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-g1-5g-price-in-india-93144",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-nex-3s-5g",
@@ -122766,7 +124705,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-nex-3s-5g-price-in-india-91740",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-s1-prime",
@@ -122874,7 +124815,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s7-price-in-india-96148",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s7e-5g",
@@ -122928,7 +124871,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s7e-5g-price-in-india-98212",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-s7t",
@@ -122982,7 +124927,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-s7t-price-in-india-99324",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-v19",
@@ -123090,7 +125037,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v19-indonesia-price-in-india-92000",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v19-neo",
@@ -123144,7 +125093,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-v19-neo-price-in-india-94758",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-v20",
@@ -123468,7 +125419,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x50-pro-plus-price-in-india-94087",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x50e-5g",
@@ -123522,7 +125475,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x50e-5g-price-in-india-97558",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x51-5g",
@@ -123576,7 +125531,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x51-5g-price-in-india-97835",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x60-china",
@@ -123630,7 +125587,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x60-china-price-in-india-98965",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-x60-pro-china",
@@ -123684,7 +125643,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-x60-pro-china-price-in-india-98966",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y11s",
@@ -123738,7 +125699,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y11s-price-in-india-98008",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y12s",
@@ -123954,7 +125917,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y20-2021-price-in-india-98964",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y20a",
@@ -124116,7 +126081,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y20s-price-in-india-97868",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y30",
@@ -124224,7 +126191,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y30-china-price-in-india-98019",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y30-standard-edition",
@@ -124278,7 +126247,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y30-standard-edition-price-in-india-98813",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y3s",
@@ -124440,7 +126411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y51-2020-price-in-india-97137",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y51-5-000mah",
@@ -124494,7 +126467,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y51-5-000mah-price-in-india-98737",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y51s",
@@ -124548,7 +126523,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y51s-price-in-india-96275",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y52s",
@@ -124602,7 +126579,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y52s-price-in-india-98756",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y70",
@@ -124656,7 +126635,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y70-price-in-india-98007",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-y73s",
@@ -124710,7 +126691,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y73s-price-in-india-97675",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "vivo-y91c-2020",
@@ -124764,7 +126747,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-y91c-2020-price-in-india-91568",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-z5x-2020",
@@ -124818,7 +126803,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-z5x-2020-price-in-india-94112",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "vivo-z6-5g",
@@ -124872,7 +126859,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/vivo-z6-5g-price-in-india-91629",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-17-max",
@@ -124926,7 +126915,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-17-max-price-in-india-136554",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-17-ultra",
@@ -125088,7 +127079,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-17t-pro-price-in-india-136603",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-18",
@@ -125142,7 +127135,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-18-price-in-india-138317",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-18-fold",
@@ -125196,7 +127191,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-18-fold-price-in-india-137366",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-18-pro",
@@ -125250,7 +127247,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-18-pro-price-in-india-137365",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-18-pro-max",
@@ -125304,7 +127303,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-18-pro-max-price-in-india-137588",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-leica-leitzphone",
@@ -125358,7 +127359,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-leica-leitzphone-price-in-india-135802",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-15-ultra",
@@ -125466,7 +127469,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-15s-pro-price-in-india-132436",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-15t",
@@ -125520,7 +127525,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-15t-price-in-india-134509",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-15t-pro",
@@ -125574,7 +127581,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-15t-pro-price-in-india-134510",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-17",
@@ -125682,7 +127691,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-17-pro-price-in-india-134531",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-17-pro-max",
@@ -125736,7 +127747,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-17-pro-max-price-in-india-134532",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-17-ultra-leica-edition",
@@ -125844,7 +127857,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-5-pro-price-in-india-132454",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mix-flip-2",
@@ -125898,7 +127913,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mix-flip-2-price-in-india-133318",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-14-civi",
@@ -126060,7 +128077,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-14t-price-in-india-128567",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-14t-pro",
@@ -126114,7 +128133,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-14t-pro-price-in-india-128566",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-15",
@@ -126222,7 +128243,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-15-pro-price-in-india-129072",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-civi-4-pro",
@@ -126276,7 +128299,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-4-pro-price-in-india-124861",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mix-flip",
@@ -126330,7 +128355,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mix-flip-price-in-india-127136",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mix-fold-4",
@@ -126384,7 +128411,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mix-fold-4-price-in-india-127149",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-13-ultra",
@@ -126438,7 +128467,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-13-ultra-price-in-india-116864",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-13t",
@@ -126492,7 +128523,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-13t-price-in-india-121278",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-13t-pro",
@@ -126546,7 +128579,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-13t-pro-price-in-india-121279",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-14",
@@ -126654,7 +128689,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-14-pro-price-in-india-122175",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-civi-3",
@@ -126708,7 +128745,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-3-price-in-india-117690",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-civi-3-disney-100th-anniversary-edition",
@@ -126762,7 +128801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-3-disney-100th-anniversary-edition-price-in-india-118093",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mix-fold-3",
@@ -126816,7 +128857,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mix-fold-3-price-in-india-120757",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-11i-5g",
@@ -126978,7 +129021,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-xiaomi-12-lite-5g-price-in-india-107499",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-12-pro-dimensity-edition",
@@ -127032,7 +129077,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12-pro-dimensity-edition-price-in-india-110859",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-12s",
@@ -127086,7 +129133,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12s-price-in-india-110853",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-12s-pro",
@@ -127140,7 +129189,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12s-pro-price-in-india-110855",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-12s-ultra",
@@ -127194,7 +129245,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12s-ultra-price-in-india-110856",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-12t",
@@ -127248,7 +129301,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12t-price-in-india-113597",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-12t-pro",
@@ -127302,7 +129357,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12t-pro-price-in-india-113598",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-13",
@@ -127356,7 +129413,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-13-price-in-india-114464",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-13-pro",
@@ -127464,7 +129523,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-1s-price-in-india-107839",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-civi-2",
@@ -127518,7 +129579,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-2-price-in-india-113417",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mix-fold-2",
@@ -127572,7 +129635,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mix-fold-2-price-in-india-112128",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-11-lite-5g-ne",
@@ -127680,7 +129745,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-11-youth-vitality-edition-price-in-india-104758",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-11t",
@@ -127734,7 +129801,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-11t-price-in-india-103940",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-11t-pro",
@@ -127950,7 +130019,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12-price-in-india-104576",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-12-pro",
@@ -128058,7 +130129,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-12x-price-in-india-104588",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-civi",
@@ -128112,7 +130185,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-civi-price-in-india-104135",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mi-10i",
@@ -128220,7 +130295,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-10s-price-in-india-100524",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-11-lite",
@@ -128328,7 +130405,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-11-lite-5g-price-in-india-100920",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-11-pro",
@@ -128382,7 +130461,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-11-pro-price-in-india-100849",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-11-ultra",
@@ -128490,7 +130571,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-11i-price-in-india-100922",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-mix-4",
@@ -128544,7 +130627,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-mix-4-price-in-india-103769",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-mi-mix-fold",
@@ -128598,7 +130683,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-mix-fold-price-in-india-100933",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "China"
   },
   {
     "id": "xiaomi-10-lite-zoom-edition",
@@ -128652,7 +130739,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/mi-10-lite-zoom-edition-price-in-india-92091",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-10",
@@ -128760,7 +130849,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-10-lite-5g-price-in-india-91840",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-10-pro",
@@ -128868,7 +130959,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-10-ultra-price-in-india-96407",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-10t-5g",
@@ -128976,7 +131069,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-10t-lite-5g-price-in-india-97559",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-10t-pro-5g",
@@ -129084,7 +131179,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-11-price-in-india-98731",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   },
   {
     "id": "xiaomi-mi-note-10-lite",
@@ -129138,6 +131235,8 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/xiaomi-mi-note-10-lite-price-in-india-92111",
-    "updatedAt": "2026-12-21T12:05:16.950Z"
+    "updatedAt": "2026-12-22T17:10:45.849Z",
+    "variantTag": "Global Variant",
+    "regionTag": "Global / Other"
   }
 ];

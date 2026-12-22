@@ -20,13 +20,28 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
 
     function isUnlocked() { return Boolean(adminUser); }
 
+    function getFirstName(full) {
+      const s = String(full || 'Admin').trim();
+      const base = s.includes('@') ? s.split('@')[0].split(/[._-]/)[0] : s.split(/\s+/)[0];
+      return base ? base.charAt(0).toUpperCase() + base.slice(1) : 'Admin';
+    }
+
+    function timeGreeting() {
+      const h = new Date().getHours();
+      if (h >= 5 && h < 12) return 'Good morning';
+      if (h >= 12 && h < 17) return 'Good afternoon';
+      if (h >= 17 && h < 21) return 'Good evening';
+      return 'Good night';
+    }
+
     function unlockShell(u) {
       adminUser = u;
       adminName = u.displayName || u.email || 'Admin';
+      const first = getFirstName(adminName);
       $('#authGate').classList.add('out');
       $('#adminShell').hidden = false;
-      $('#adminWho').textContent = adminName;
-      $('#sideAvatar').textContent = (adminName[0] || 'A').toUpperCase();
+      $('#adminWho').textContent = first;
+      $('#sideAvatar').textContent = (first[0] || 'A').toUpperCase();
       updateHeaderTitle();
       if (!booted) { booted = true; loadData(); }
     }
@@ -48,22 +63,31 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     }
 
     $('#pwToggle').onclick = () => { const pw = $('#loginPass'); const s = pw.type === 'password'; pw.type = s ? 'text' : 'password'; $('#pwToggle').textContent = s ? 'Hide' : 'Show'; };
-    $('#lockBtn').onclick = () => { if (auth && A) A.signOut(auth); else lockShell(); };
+    $('#lockBtn').onclick = e => {
+      e.stopPropagation();
+      const m = $('#lockMenu');
+      const open = m.hidden;
+      m.hidden = !open;
+      $('#lockBtn').setAttribute('aria-expanded', String(open));
+    };
+    $('#lockScreenAct').onclick = () => { $('#lockMenu').hidden = true; lockShell('Screen locked. Sign back in to continue.'); };
+    $('#signOutAct').onclick = () => { $('#lockMenu').hidden = true; if (auth && A) A.signOut(auth); else lockShell(); };
+    document.addEventListener('click', e => {
+      if (!e.target.closest('.lock-wrap')) {
+        const m = $('#lockMenu');
+        if (m && !m.hidden) { m.hidden = true; $('#lockBtn').setAttribute('aria-expanded', 'false'); }
+      }
+    });
     $('#signOutSettingsBtn').onclick = () => { if (auth && A) A.signOut(auth); else lockShell(); };
 
     /* ============ THEMES & SIDEBAR ============ */
     const THEMES = [
-      { id: 'obsidian', name: 'Obsidian', a: '#4f46e5', b: '#22d3ee' },
-      { id: 'cosmos', name: 'Cosmos', a: '#7e22ce', b: '#38bdf8' },
-      { id: 'cyber', name: 'Cyber Neon', a: '#ec4899', b: '#22d3ee' },
-      { id: 'aurora', name: 'Aurora', a: '#0ea5e9', b: '#34d399' },
-      { id: 'ember', name: 'Ember', a: '#e11d48', b: '#fb923c' },
-      { id: 'gold', name: 'Gold Studio', a: '#d97706', b: '#fbbf24' },
-      { id: 'frost', name: 'Frost Ice', a: '#3b82f6', b: '#818cf8' },
-      { id: 'paper', name: 'Paper', a: '#6366f1', b: '#0e7490' }
+      { id: 'dark', name: 'Dark', a: '#4f46e5', b: '#22d3ee' },
+      { id: 'paper', name: 'Paper', a: '#6366f1', b: '#0e7490' },
+      { id: 'aurora', name: 'Aurora', a: '#0ea5e9', b: '#34d399' }
     ];
-    let cfg = { theme: 'obsidian', diff: false, remember: true, spin: true, ...store.get('cfg', {}) };
-    const applyTheme = id => { cfg.theme = THEMES.some(t => t.id === id) ? id : 'obsidian'; store.set('cfg', cfg); document.documentElement.dataset.theme = cfg.theme; renderThemes(); studio?.setTheme(cfg.theme); };
+    let cfg = { theme: 'dark', diff: false, remember: true, spin: true, ...store.get('cfg', {}) };
+    const applyTheme = id => { cfg.theme = THEMES.some(t => t.id === id) ? id : 'dark'; store.set('cfg', cfg); document.documentElement.dataset.theme = cfg.theme; renderThemes(); studio?.setTheme(cfg.theme); };
     function renderThemes() { $('#adminThemes').innerHTML = THEMES.map(t => `<button class="theme" data-theme-pick="${t.id}" aria-pressed="${cfg.theme === t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${esc(t.name)}</button>`).join(''); }
     renderThemes();
     $$('[data-adm-cfg]').forEach(el => { el.checked = Boolean(cfg[el.dataset.admCfg]); el.addEventListener('change', () => { cfg[el.dataset.admCfg] = el.checked; store.set('cfg', cfg); }); });
@@ -71,14 +95,18 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
 
     let activeTab = 'home';
     const TAB_META = {
-      home: () => [`Good ${new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 17 ? 'afternoon' : 'evening'}, ${adminName}`, `${new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' })} · ${DEVICES.length.toLocaleString()} phones indexed`],
+      home: () => [`${timeGreeting()}, ${getFirstName(adminName)}`, `${new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' })} · ${DEVICES.length.toLocaleString()} phones indexed`],
       catalog: () => ['Products', `${DEVICES.length.toLocaleString()} phones · specs, 3D cutout & camera layouts`],
       analytics: () => ['Analytics', 'Brand share and 3D specification completeness'],
-      studio: () => ['3D Studio', 'Interactive 360° Three.js phone workbench'],
-      pending: () => ['Pending Queue', 'Devices awaiting approval from daily official sync'],
+      studio: () => ['3D Studio', 'Interactive 3D phone workbench'],
+      prices: () => ['Price Audit', 'Indian (₹) vs Global Variant coverage by brand'],
+      media: () => ['Media & 3D Assets', 'Images, mm dimensions, cutouts & GLB readiness'],
+      pending: () => ['Pending Devices', 'Devices awaiting approval from daily official sync'],
+      indian: () => ['Indian Variant Manager', 'Manage official Indian launches and INR (₹) pricing'],
+      global: () => ['Global Variant Manager', 'Manage global / non-India variants and USD ($) pricing'],
       firebase: () => ['Firebase Sync', 'Firestore connection health and chunked batch seeder'],
       workflows: () => ['Integrations', 'GitHub Actions automation & Gemini catalog sync'],
-      settings: () => ['Settings', 'Admin credentials, preferences & aurora themes']
+      settings: () => ['Settings', 'Admin access, preferences & aurora themes']
     };
     function updateHeaderTitle() {
       const [t, s] = (TAB_META[activeTab] || TAB_META.home)();
@@ -117,6 +145,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       renderHome();
       renderAnalytics();
       populateCatalogFilters();
+      renderVariantManagers();
+      renderAuditTabs();
       renderShowcase();
       renderCatalog();
       populateStudioSelect();
@@ -225,14 +255,17 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       const yVals = yKeys.map(y => yearCounts[y] || 0);
 
       $('#kpiRow').innerHTML = [
-        ['Total phones', DEVICES.length.toLocaleString(), `${brands} brands`, '100%', '#8b5cf6', yVals],
-        ['Product images', withImg.toLocaleString(), 'Textured faces', `${pctImg}%`, '#22d3ee', [40, 58, 66, 74, 86, 94, 100]],
-        ['Real mm dims', withDims.toLocaleString(), 'True scale ready', `${pctDim}%`, '#f472b6', [35, 48, 52, 65, 70, 78, pctDim]],
-        ['3D cutouts', with3d.toLocaleString(), 'iPhone 13–18', 'Live', '#34d399', [4, 6, 8, 12, 16, 22, 26]]
-      ].map(([l, v, s, p, c, sp], i) => `<div class="glass kpi anim" style="--i:${i}">
+        ['Total phones', DEVICES.length.toLocaleString(), `${brands} brands · Click for split ↗`, '100%', '#8b5cf6', yVals, 'kpiTotalCard'],
+        ['Product images', withImg.toLocaleString(), 'Textured faces', `${pctImg}%`, '#22d3ee', [40, 58, 66, 74, 86, 94, 100], ''],
+        ['Real dimensions', withDims.toLocaleString(), 'True scale ready', `${pctDim}%`, '#f472b6', [35, 48, 52, 65, 70, 78, pctDim], ''],
+        ['3D cutouts', with3d.toLocaleString(), 'iPhone 13–18', 'Live', '#34d399', [4, 6, 8, 12, 16, 22, 26], '']
+      ].map(([l, v, s, p, c, sp, id], i) => `<div class="glass kpi anim"${id ? ` id="${id}" role="button" tabindex="0" style="--i:${i};cursor:pointer"` : ` style="--i:${i}"`}>
         <div class="kpi-top"><span>${esc(l)}</span><span class="pill-stat">${esc(p)}</span></div>
         <div class="kpi-mid"><div><b>${v}</b><br><small>${esc(s)}</small></div>${sparkSvg(sp, c)}</div>
       </div>`).join('');
+
+      $('#kpiTotalCard')?.addEventListener('click', openTotalBreakdown);
+      $('#kpiTotalCard')?.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openTotalBreakdown(); } });
 
       drawWaveChart(chartMode);
 
@@ -280,6 +313,82 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       $('#aiStack').innerHTML = `<i style="flex:${pctImg};background:#8b5cf6"></i><i style="flex:${pctDim};background:#22d3ee"></i><i style="flex:18;background:#ec4899"></i><i style="flex:8;background:#34d399"></i>`;
       $('#aiLegend').innerHTML = `<div><span><i style="background:#8b5cf6"></i>Images</span><b>${pctImg}%</b></div><div><span><i style="background:#22d3ee"></i>Dimensions</span><b>${pctDim}%</b></div><div><span><i style="background:#ec4899"></i>Cutouts</span><b>${with3d}</b></div><div><span><i style="background:#34d399"></i>GLB</span><b>0</b></div>`;
     }
+
+    function openTotalBreakdown() {
+      const indian = DEVICES.filter(d => Number(d.priceInr) > 0 && !d.variantTag);
+      const global = DEVICES.filter(d => d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0);
+      const unpriced = DEVICES.filter(d => (!d.priceInr || d.priceInr <= 0) && (!d.priceUsd || d.priceUsd <= 0));
+      const years = [...new Set(DEVICES.map(d => d.releaseYear).filter(Boolean))].sort((a, b) => b - a);
+
+      $('#hbTitle').textContent = `Total Phones (${DEVICES.length.toLocaleString()})`;
+      $('#hbSub').textContent = 'Separate Indian vs Global launch breakdown';
+      $('#hbBody').innerHTML = `
+        <div class="kpi-row" style="grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:16px">
+          <div class="glass kpi"><div class="kpi-top">Indian Variant (₹)</div><b>${indian.length.toLocaleString()}</b><button class="btn" type="button" data-hb-tab="indian" style="margin-top:6px;padding:4px 9px;font-size:11.5px">Open Manager →</button></div>
+          <div class="glass kpi"><div class="kpi-top">Global Variant ($)</div><b>${global.length.toLocaleString()}</b><button class="btn" type="button" data-hb-tab="global" style="margin-top:6px;padding:4px 9px;font-size:11.5px">Open Manager →</button></div>
+          <div class="glass kpi"><div class="kpi-top">Unpriced</div><b>${unpriced.length.toLocaleString()}</b><span class="mu" style="font-size:11.5px">Awaiting INR/USD</span></div>
+        </div>
+        <div class="tbl-wrap"><table>
+          <thead><tr><th>Release Year</th><th>Total</th><th>Indian (₹)</th><th>Global ($)</th><th>Unpriced</th></tr></thead>
+          <tbody>${years.map(y => {
+            const list = DEVICES.filter(d => d.releaseYear === y);
+            const iCnt = list.filter(d => Number(d.priceInr) > 0 && !d.variantTag).length;
+            const gCnt = list.filter(d => d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0).length;
+            const uCnt = list.length - iCnt - gCnt;
+            return `<tr><td><b>${y}</b></td><td>${list.length}</td><td style="color:var(--ok)">${iCnt}</td><td style="color:var(--cy)">${gCnt}</td><td class="mu">${uCnt}</td></tr>`;
+          }).join('')}</tbody>
+        </table></div>`;
+      $('#homeBreakDlg').showModal();
+    }
+
+    function openBrandBreakdown() {
+      const map = new Map();
+      for (const d of DEVICES) {
+        const b = d.brand || 'Other';
+        if (!map.has(b)) map.set(b, { brand: b, total: 0, indian: 0, global: 0, unpriced: 0 });
+        const row = map.get(b);
+        row.total++;
+        if (Number(d.priceInr) > 0 && !d.variantTag) row.indian++;
+        else if (d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0) row.global++;
+        else row.unpriced++;
+      }
+      const list = [...map.values()].sort((a, b) => b.total - a.total);
+      $('#hbTitle').textContent = `All Brands (${list.length})`;
+      $('#hbSub').textContent = 'Indian vs Global variant counts per brand';
+      $('#hbBody').innerHTML = `<div class="tbl-wrap"><table>
+        <thead><tr><th>Brand</th><th>Total</th><th>Indian (₹)</th><th>Global ($)</th><th>Unpriced</th><th>Open</th></tr></thead>
+        <tbody>${list.map(r => `<tr>
+          <td><b>${esc(r.brand)}</b></td>
+          <td>${r.total}</td>
+          <td style="color:var(--ok)">${r.indian}</td>
+          <td style="color:var(--cy)">${r.global}</td>
+          <td class="mu">${r.unpriced}</td>
+          <td style="white-space:nowrap">
+            <button class="btn" type="button" data-hb-brand="${esc(r.brand)}" data-hb-target="indian" style="padding:3px 8px;font-size:11px">INR</button>
+            <button class="btn" type="button" data-hb-brand="${esc(r.brand)}" data-hb-target="global" style="padding:3px 8px;font-size:11px">Global</button>
+          </td>
+        </tr>`).join('')}</tbody>
+      </table></div>`;
+      $('#homeBreakDlg').showModal();
+    }
+
+    $('#brandCard')?.addEventListener('click', openBrandBreakdown);
+    $('#brandCard')?.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openBrandBreakdown(); } });
+    $('#hbBody')?.addEventListener('click', e => {
+      const tBtn = e.target.closest('[data-hb-tab]');
+      const bBtn = e.target.closest('[data-hb-brand]');
+      if (tBtn) {
+        $('#homeBreakDlg').close();
+        switchTab(tBtn.dataset.hbTab);
+      } else if (bBtn) {
+        const target = bBtn.dataset.hbTarget;
+        const brand = bBtn.dataset.hbBrand;
+        $('#homeBreakDlg').close();
+        switchTab(target);
+        if (target === 'indian' && $('#indBrand')) { $('#indBrand').value = brand; renderIndianTable(); }
+        if (target === 'global' && $('#glbBrand')) { $('#glbBrand').value = brand; $('#glbFilter').value = 'all'; renderGlobalTable(); }
+      }
+    });
 
     function drawWaveChart(mode) {
       const svg = $('#waveChart');
@@ -409,11 +518,236 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     $('#applyEditBtn').onclick = () => { applyEditor(); switchTab('studio'); };
     $('#openInStudioBtn').onclick = () => { applyEditor(); switchTab('studio'); };
     $('#copyJsonBtn').onclick = async () => { if (!editingDev) return; await navigator.clipboard.writeText(JSON.stringify(editingDev, null, 2)); $('#copyJsonBtn').textContent = 'Copied!'; setTimeout(() => { $('#copyJsonBtn').textContent = 'Copy JSON'; }, 1200); };
-    $('#exportTopBtn').onclick = () => {
+    const downloadDevicesJson = () => {
       const a = document.createElement('a');
       a.href = URL.createObjectURL(new Blob([JSON.stringify(DEVICES, null, 2) + '\n'], { type: 'application/json' }));
       a.download = 'devices.json'; a.click(); URL.revokeObjectURL(a.href);
     };
+    $('#exportTopBtn').onclick = downloadDevicesJson;
+
+    /* ============ INDIAN & GLOBAL VARIANT MANAGERS ============ */
+    async function saveVariantDoc(d) {
+      d.updatedAt = new Date().toISOString();
+      if (db && FS && user) {
+        try {
+          await FS.setDoc(FS.doc(db, 'devices', d.id), {
+            priceInr: d.priceInr ?? null,
+            priceUsd: d.priceUsd ?? null,
+            variantTag: d.variantTag ?? null,
+            updatedAt: d.updatedAt
+          }, { merge: true });
+        } catch (e) { console.warn('Firestore save failed', e); }
+      }
+    }
+
+    function renderVariantManagers() {
+      const brands = [...new Set(DEVICES.map(d => d.brand))].sort();
+      const fillBrand = sel => {
+        if (!sel) return;
+        const cur = sel.value || 'all';
+        sel.innerHTML = '<option value="all">All Brands</option>' + brands.map(b => `<option value="${esc(b)}">${esc(b)}</option>`).join('');
+        sel.value = cur;
+      };
+      fillBrand($('#indBrand'));
+      fillBrand($('#glbBrand'));
+
+      const indianList = DEVICES.filter(d => Number(d.priceInr) > 0 && !d.variantTag);
+      const missingBoth = DEVICES.filter(d => (!d.priceInr || d.priceInr <= 0) && (!d.priceUsd || d.priceUsd <= 0));
+      const globalList = DEVICES.filter(d => d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0);
+      $('#indBadge').textContent = String(indianList.length);
+      $('#glbBadge').textContent = String(globalList.length);
+
+      const avgInr = indianList.length ? Math.round(indianList.reduce((a, d) => a + Number(d.priceInr), 0) / indianList.length) : 0;
+      const avgUsd = globalList.length ? Math.round(globalList.reduce((a, d) => a + (Number(d.priceUsd) || 0), 0) / globalList.length) : 0;
+
+      $('#indKpis').innerHTML = [
+        ['Indian Priced', indianList.length.toLocaleString(), 'Verified ₹ launch'],
+        ['Missing Price', missingBoth.length.toLocaleString(), 'Needs INR or USD'],
+        ['Average Launch', avgInr ? fmtInr(avgInr) : '—', 'Across Indian catalog']
+      ].map(([t, v, s], i) => `<div class="glass kpi anim" style="--i:${i}"><div class="kpi-top">${t}</div><b>${v}</b><span class="mu" style="font-size:11.5px">${s}</span></div>`).join('');
+
+      $('#glbKpis').innerHTML = [
+        ['Global Variants', globalList.length.toLocaleString(), 'Tagged USD models'],
+        ['Unpriced Candidates', missingBoth.length.toLocaleString(), 'Awaiting USD / INR'],
+        ['Average Global', avgUsd ? '$' + avgUsd.toLocaleString('en-US') : '—', 'Launch USD']
+      ].map(([t, v, s], i) => `<div class="glass kpi anim" style="--i:${i}"><div class="kpi-top">${t}</div><b>${v}</b><span class="mu" style="font-size:11.5px">${s}</span></div>`).join('');
+
+      renderIndianTable();
+      renderGlobalTable();
+    }
+
+    function renderAuditTabs() {
+      const ind = DEVICES.filter(d => Number(d.priceInr) > 0 && !d.variantTag).length;
+      const glb = DEVICES.filter(d => d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0).length;
+      const unp = DEVICES.length - ind - glb;
+      if ($('#priceAuditKpis')) {
+        $('#priceAuditKpis').innerHTML = [
+          ['Indian Priced (₹)', ind.toLocaleString(), 'India retail launch'],
+          ['Global Variants', glb.toLocaleString(), 'Non-India / USD models'],
+          ['Unpriced', unp.toLocaleString(), 'Needs verification']
+        ].map(([t, v, s], i) => `<div class="glass kpi anim" style="--i:${i}"><div class="kpi-top">${t}</div><b>${v}</b><span class="mu" style="font-size:11.5px">${s}</span></div>`).join('');
+      }
+      const brands = [...new Set(DEVICES.map(d => d.brand))].sort();
+      if ($('#priceAuditBody')) {
+        $('#priceAuditBody').innerHTML = brands.map(b => {
+          const list = DEVICES.filter(d => d.brand === b);
+          const iC = list.filter(d => Number(d.priceInr) > 0 && !d.variantTag).length;
+          const gC = list.filter(d => d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0).length;
+          const uC = list.length - iC - gC;
+          return `<tr><td><b>${esc(b)}</b></td><td>${list.length}</td><td style="color:var(--ok)">${iC}</td><td style="color:var(--cy)">${gC}</td><td class="mu">${uC}</td><td><button class="btn" type="button" data-pa-brand="${esc(b)}" data-pa-t="indian" style="padding:3px 8px;font-size:11px">INR</button> <button class="btn" type="button" data-pa-brand="${esc(b)}" data-pa-t="global" style="padding:3px 8px;font-size:11px">Global</button></td></tr>`;
+        }).join('');
+      }
+      const imgs = DEVICES.filter(d => d.frontImage || d.visuals?.imageUrl).length;
+      const dims = DEVICES.filter(d => (d.height_mm || d.dimensions?.heightMm) && (d.width_mm || d.dimensions?.widthMm)).length;
+      const cuts = DEVICES.filter(d => d.displayCutout && d.cameraLayout).length;
+      const glbs = DEVICES.filter(d => d.modelUrl).length;
+      if ($('#mediaKpis')) {
+        $('#mediaKpis').innerHTML = [
+          ['Product Images', imgs.toLocaleString(), `${Math.round(imgs / Math.max(1, DEVICES.length) * 100)}% coverage`],
+          ['Real mm Dims', dims.toLocaleString(), `${Math.round(dims / Math.max(1, DEVICES.length) * 100)}% scale ready`],
+          ['Cutout + Cam', cuts.toLocaleString(), 'Parametric 3D'],
+          ['GLB Meshes', glbs.toLocaleString(), 'External .glb']
+        ].map(([t, v, s], i) => `<div class="glass kpi anim" style="--i:${i}"><div class="kpi-top">${t}</div><b>${v}</b><span class="mu" style="font-size:11.5px">${s}</span></div>`).join('');
+      }
+      if ($('#mediaBody')) {
+        $('#mediaBody').innerHTML = brands.map(b => {
+          const list = DEVICES.filter(d => d.brand === b);
+          const im = list.filter(d => d.frontImage || d.visuals?.imageUrl).length;
+          const dm = list.filter(d => (d.height_mm || d.dimensions?.heightMm) && (d.width_mm || d.dimensions?.widthMm)).length;
+          const ct = list.filter(d => d.displayCutout && d.cameraLayout).length;
+          const gl = list.filter(d => d.modelUrl).length;
+          return `<tr><td><b>${esc(b)}</b></td><td>${list.length}</td><td>${im}</td><td>${dm}</td><td>${ct}</td><td>${gl}</td></tr>`;
+        }).join('');
+      }
+    }
+    $('#priceAuditBody')?.addEventListener('click', e => {
+      const b = e.target.closest('[data-pa-brand]'); if (!b) return;
+      const t = b.dataset.paT, br = b.dataset.paBrand;
+      switchTab(t);
+      if (t === 'indian' && $('#indBrand')) { $('#indBrand').value = br; renderIndianTable(); }
+      if (t === 'global' && $('#glbBrand')) { $('#glbBrand').value = br; $('#glbFilter').value = 'all'; renderGlobalTable(); }
+    });
+
+    function renderIndianTable() {
+      const q = ($('#indSearch')?.value || '').trim().toLowerCase();
+      const b = $('#indBrand')?.value || 'all';
+      const f = $('#indFilter')?.value || 'priced';
+      const rows = DEVICES.filter(d => {
+        if (b !== 'all' && d.brand !== b) return false;
+        if (f === 'priced' && !(Number(d.priceInr) > 0 && !d.variantTag)) return false;
+        if (f === 'missing' && (Number(d.priceInr) > 0 || Number(d.priceUsd) > 0)) return false;
+        if (f === 'all' && d.variantTag === 'Global Variant') return false;
+        return !q || `${d.brand} ${d.name} ${d.id}`.toLowerCase().includes(q);
+      });
+      $('#indCount').textContent = `Showing ${Math.min(80, rows.length)} of ${rows.length.toLocaleString()} Indian / non-global phones`;
+      $('#indBody').innerHTML = rows.slice(0, 80).map(d => `
+        <tr data-ind-id="${esc(d.id)}">
+          <td><b>${esc(d.brand)} ${esc(d.name)}</b><br><small class="mu">${esc(d.id)}</small></td>
+          <td>${esc(d.releaseYear || '—')}</td>
+          <td><input class="fld v-inp" type="number" min="0" step="1" value="${esc(d.priceInr ?? '')}" placeholder="INR ₹" aria-label="India price for ${esc(d.name)}"></td>
+          <td style="white-space:nowrap">
+            <button class="btn primary" type="button" data-ind-save="${esc(d.id)}" style="padding:5px 10px;font-size:12px">Save</button>
+            <button class="btn" type="button" data-ind-toglobal="${esc(d.id)}" style="padding:5px 9px;font-size:12px">→ Global</button>
+          </td>
+        </tr>`).join('');
+    }
+
+    function renderGlobalTable() {
+      const q = ($('#glbSearch')?.value || '').trim().toLowerCase();
+      const b = $('#glbBrand')?.value || 'all';
+      const f = $('#glbFilter')?.value || 'all';
+      const reg = $('#glbRegion')?.value || 'all';
+      const s = $('#glbSort')?.value || 'newest';
+      const rows = DEVICES.filter(d => {
+        if (b !== 'all' && d.brand !== b) return false;
+        const isGlb = d.variantTag === 'Global Variant' || Number(d.priceUsd) > 0;
+        if (!isGlb) return false;
+        if (f === 'priced' && !(Number(d.priceUsd) > 0)) return false;
+        if (f === 'unpriced' && Number(d.priceUsd) > 0) return false;
+        const rTag = d.regionTag || 'Global / Other';
+        if (reg !== 'all' && rTag !== reg) return false;
+        return !q || `${d.brand} ${d.name} ${d.id} ${rTag}`.toLowerCase().includes(q);
+      });
+      rows.sort((a, b2) => {
+        const pa = Number(a.priceUsd) || 0, pb = Number(b2.priceUsd) || 0;
+        const ya = Number(a.releaseYear) || 0, yb = Number(b2.releaseYear) || 0;
+        const ra = a.regionTag || 'Global / Other', rb = b2.regionTag || 'Global / Other';
+        if (s === 'region') return ra.localeCompare(rb) || yb - ya || a.brand.localeCompare(b2.brand);
+        if (s === 'price-desc') return pb - pa || yb - ya;
+        if (s === 'price-asc') return (pa || 1e9) - (pb || 1e9) || yb - ya;
+        if (s === 'brand') return a.brand.localeCompare(b2.brand) || a.name.localeCompare(b2.name);
+        if (s === 'name') return a.name.localeCompare(b2.name);
+        return yb - ya || pb - pa;
+      });
+      $('#glbCount').textContent = `Showing ${Math.min(80, rows.length)} of ${rows.length.toLocaleString()} global phones`;
+      $('#glbBody').innerHTML = rows.slice(0, 80).map(d => {
+        const rTag = d.regionTag || 'Global / Other';
+        const badgeCls = rTag === 'US' ? 'ok' : rTag === 'China' ? 'pk' : 'cy';
+        return `
+        <tr data-glb-id="${esc(d.id)}">
+          <td><b>${esc(d.brand)} ${esc(d.name)}</b><br><small class="mu">${esc(d.id)}</small></td>
+          <td>${esc(d.releaseYear || '—')}</td>
+          <td><input class="fld v-inp" type="number" min="0" step="0.01" value="${esc(d.priceUsd ?? '')}" placeholder="USD $" aria-label="Global USD price for ${esc(d.name)}"></td>
+          <td><span class="tag ${badgeCls}">${esc(rTag)}</span></td>
+          <td style="white-space:nowrap">
+            <button class="btn primary" type="button" data-glb-save="${esc(d.id)}" style="padding:5px 10px;font-size:12px">Save</button>
+            <button class="btn" type="button" data-glb-toindian="${esc(d.id)}" style="padding:5px 9px;font-size:12px">→ Indian</button>
+          </td>
+        </tr>`;
+      }).join('');
+    }
+
+    $('#indSearch')?.addEventListener('input', renderIndianTable);
+    $('#indBrand')?.addEventListener('change', renderIndianTable);
+    $('#indFilter')?.addEventListener('change', renderIndianTable);
+    $('#glbSearch')?.addEventListener('input', renderGlobalTable);
+    $('#glbBrand')?.addEventListener('change', renderGlobalTable);
+    $('#glbFilter')?.addEventListener('change', renderGlobalTable);
+    $('#glbRegion')?.addEventListener('change', renderGlobalTable);
+    $('#glbSort')?.addEventListener('change', renderGlobalTable);
+    $('#indExportBtn')?.addEventListener('click', downloadDevicesJson);
+    $('#glbExportBtn')?.addEventListener('click', downloadDevicesJson);
+
+    $('#indBody')?.addEventListener('click', async e => {
+      const sv = e.target.closest('[data-ind-save]');
+      const mv = e.target.closest('[data-ind-toglobal]');
+      if (sv) {
+        const d = DEVICES.find(x => x.id === sv.dataset.indSave); if (!d) return;
+        const inp = sv.closest('tr').querySelector('input');
+        const val = Number(inp.value);
+        d.priceInr = inp.value !== '' && Number.isFinite(val) && val > 0 ? val : null;
+        if (d.priceInr) delete d.variantTag;
+        await saveVariantDoc(d);
+        sv.textContent = 'Saved'; setTimeout(() => renderVariantManagers(), 700);
+      } else if (mv) {
+        const d = DEVICES.find(x => x.id === mv.dataset.indToglobal); if (!d) return;
+        d.priceInr = null;
+        d.variantTag = 'Global Variant';
+        await saveVariantDoc(d);
+        renderVariantManagers();
+      }
+    });
+
+    $('#glbBody')?.addEventListener('click', async e => {
+      const sv = e.target.closest('[data-glb-save]');
+      const mv = e.target.closest('[data-glb-toindian]');
+      if (sv) {
+        const d = DEVICES.find(x => x.id === sv.dataset.glbSave); if (!d) return;
+        const inp = sv.closest('tr').querySelector('input');
+        const val = Number(inp.value);
+        d.priceUsd = inp.value !== '' && Number.isFinite(val) && val > 0 ? val : null;
+        d.variantTag = d.priceUsd ? 'Global Variant' : null;
+        if (!d.variantTag) delete d.variantTag;
+        await saveVariantDoc(d);
+        sv.textContent = 'Saved'; setTimeout(() => renderVariantManagers(), 700);
+      } else if (mv) {
+        const d = DEVICES.find(x => x.id === mv.dataset.glbToindian); if (!d) return;
+        delete d.variantTag;
+        d.priceUsd = null;
+        await saveVariantDoc(d);
+        renderVariantManagers();
+      }
+    });
 
     /* ============ PENDING QUEUE ============ */
     async function loadPending() {
@@ -529,5 +863,17 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       studio = { setDevice, resize, setTheme(id) { rim.color.setHex(id === 'cosmos' ? 0xa855f7 : id === 'ember' ? 0xfb923c : id === 'cyber' ? 0xec4899 : 0x22d3ee); } };
       setDevice(editingDev || DEVICES.find(d => d.id === 'iphone-17-pro') || DEVICES[0]);
     }
+
+    // 3D spring micro-animation on every interactive click
+    document.addEventListener('click', e => {
+      const el = e.target.closest('.btn, .nav-it, .kpi[role="button"], #brandCard, .prod-card, .rec-row, .theme');
+      if (!el) return;
+      el.classList.remove('click3d');
+      void el.offsetWidth;
+      el.classList.add('click3d');
+    });
+    document.addEventListener('animationend', e => {
+      if (e.animationName === 'click3dPop') e.target.classList.remove('click3d');
+    });
 
     initFirebase();
