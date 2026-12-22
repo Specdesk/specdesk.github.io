@@ -252,36 +252,54 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
           : `<div class="slot">Slot ${i + 1}: search to add a phone</div>`
       }).join('');
     }
+    let catalogIndex = [], resultLimit = 30;
+    const debounce = (fn, ms = 120) => { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; };
+    function buildCatalogIndex(list) {
+      catalogIndex = list.map(d => ({
+        d,
+        q: `${d.brand} ${d.name} ${d.releaseYear || ''} ${d.specs?.performance?.chipset || ''}`.toLowerCase(),
+        brand: d.brand || ''
+      }));
+    }
     function renderResults() {
       const el = $('#results');
-      const q = query.trim().toLowerCase();
-      if (!q) { el.innerHTML = ''; return }
-      const matched = DEVICES.filter(d => (brandFilter === 'all' || d.brand === brandFilter) && nm(d).toLowerCase().includes(q));
+      const rawQ = query.trim().toLowerCase();
+      if (!rawQ) { el.innerHTML = ''; resultLimit = 30; return }
+      const tokens = rawQ.split(/\s+/).filter(Boolean);
+      const matched = [];
+      for (let i = 0; i < catalogIndex.length; i++) {
+        const r = catalogIndex[i];
+        if (brandFilter !== 'all' && r.brand !== brandFilter) continue;
+        if (tokens.every(t => r.q.includes(t))) matched.push(r.d);
+      }
       if (!matched.length) { el.innerHTML = '<div class="empty">No phones match. Try another name or brand.</div>'; return }
-      const capped = matched.slice(0, 90);
+      const capped = matched.slice(0, resultLimit);
       const groups = new Map();
       for (const d of capped) {
         if (!groups.has(d.brand)) groups.set(d.brand, { brand: d.brand, items: [] });
         groups.get(d.brand).items.push(d);
       }
-      el.innerHTML = (matched.length > capped.length ? `<div class="rgroup"><span>Showing top ${capped.length} of ${matched.length} matches — keep typing to narrow down</span><span></span></div>` : '') +
+      el.innerHTML = (matched.length > capped.length ? `<div class="rgroup"><span>Showing ${capped.length} of ${matched.length} matches</span><span></span></div>` : '') +
         [...groups.values()].map(g =>
           `<div class="rgroup"><span>${esc(g.brand)}</span><span>${g.items.length}</span></div>` +
           g.items.map(d => `<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s => s.id === d.id)}">${thumb(d, 'sw')}<div><b>${esc(d.name)}</b><span>${esc(d.releaseYear || '')} · ${price(d)}</span></div></button>`).join('')
-        ).join('');
+        ).join('') +
+        (matched.length > capped.length ? `<button class="btn" id="moreResultsBtn" style="margin:10px auto;display:block">Show 30 more (${matched.length - capped.length} left)</button>` : '');
     }
     function update() { store.set('sel2', cfg.remember ? sel.map(d => d.id) : null); saveUserCloud(); renderSlots(); renderResults(); renderMatrix(); stage && stage.setDevices(sel); const m = $('#stagemsg'); if (m && stage) m.textContent = sel.length ? '' : 'Add a phone to put it on the stage.' }
     document.addEventListener('click', e => {
+      if (e.target.closest('#moreResultsBtn')) { resultLimit += 30; renderResults(); return; }
       const a = e.target.closest('[data-add]'), r = e.target.closest('[data-rm]'), p = e.target.closest('[data-brand]'), v = e.target.closest('[data-v]');
       if (a) {
         const d = DEVICES.find(x => x.id === a.dataset.add); const i = sel.findIndex(x => x.id === d.id);
         if (i >= 0) sel.splice(i, 1); else { if (sel.length >= 4) sel.pop(); sel.push(d) } update()
       }
       else if (r) { sel = sel.filter(x => x.id !== r.dataset.rm); update() }
-      else if (p) { brandFilter = p.dataset.brand; document.querySelectorAll('.pill').forEach(b => b.setAttribute('aria-pressed', b === p)); renderResults() }
+      else if (p) { brandFilter = p.dataset.brand; resultLimit = 30; document.querySelectorAll('.pill').forEach(b => b.setAttribute('aria-pressed', b === p)); renderResults() }
       else if (v && !v.closest('[data-act="theme"]')) { document.querySelectorAll('#presets button').forEach(b => b.setAttribute('aria-pressed', b === v)); stage && stage.preset(v.dataset.v) }
     });
-    $('#q').addEventListener('input', e => { query = e.target.value; renderResults() });
+    const onSearchDebounced = debounce(val => { query = val; resultLimit = 30; renderResults(); }, 120);
+    $('#q').addEventListener('input', e => onSearchDebounced(e.target.value));
     document.addEventListener('change', e => { if (e.target.id === 'diff') { diffOnly = e.target.checked; renderMatrix() } });
     document.addEventListener('toggle', e => { const s = e.target.dataset?.s; if (s) { e.target.open ? closed.delete(s) : closed.add(s) } }, true);
 
@@ -673,7 +691,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       }
 
       function wallpaperTex(d, wMm, hMm) {
-        const k = 1024 / Math.max(wMm, hMm);
+        const maxDim = isNarrow() ? 512 : 768;
+        const k = maxDim / Math.max(wMm, hMm);
         const c = document.createElement('canvas');
         c.width = Math.max(256, Math.round(wMm * k));
         c.height = Math.max(256, Math.round(hMm * k));
@@ -748,18 +767,21 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       }
 
       async function loadCorsImage(url) {
-        if (!url) return null;
+        const safe = safeUrl(url);
+        if (!safe) return null;
         const tryImg = src => new Promise((res, rej) => {
           const im = new Image();
           im.crossOrigin = 'anonymous';
-          im.onload = () => res(im);
-          im.onerror = rej;
+          im.referrerPolicy = 'no-referrer';
+          const timer = setTimeout(() => { im.src = ''; rej(new Error('timeout')); }, 6000);
+          im.onload = () => { clearTimeout(timer); res(im); };
+          im.onerror = () => { clearTimeout(timer); rej(new Error('cors-or-404')); };
           im.src = src;
         });
         const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
         const candidates = isLocal
-          ? ['/img-proxy?u=' + encodeURIComponent(url), url, 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=1024&h=1024&fit=inside&output=webp']
-          : [url, 'https://wsrv.nl/?url=' + encodeURIComponent(url) + '&w=1024&h=1024&fit=inside&output=webp'];
+          ? ['/img-proxy?u=' + encodeURIComponent(safe), safe, 'https://wsrv.nl/?url=' + encodeURIComponent(safe) + '&w=768&h=768&fit=inside&output=webp']
+          : [safe, 'https://wsrv.nl/?url=' + encodeURIComponent(safe) + '&w=768&h=768&fit=inside&output=webp'];
         for (const src of candidates) {
           try {
             const im = await tryImg(src);
@@ -1251,7 +1273,20 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         }
 
         renderer.render(scene, cam);
-        if (moving) rafId = requestAnimationFrame(tick);
+        if (moving) {
+          const now = performance.now();
+          if (tick.lastT && (now - tick.lastT) > 28 && renderer.getPixelRatio() > 1) {
+            tick.slow = (tick.slow || 0) + 1;
+            if (tick.slow >= 20) renderer.setPixelRatio(1);
+          } else {
+            tick.slow = 0;
+          }
+          tick.lastT = now;
+          rafId = requestAnimationFrame(tick);
+        } else {
+          tick.lastT = 0;
+          tick.slow = 0;
+        }
       }
       updateAutoSpin();
       requestRender();
@@ -1323,6 +1358,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     window.addEventListener('resize', syncViewport);
     window.visualViewport?.addEventListener('resize', syncViewport);
     DEVICES = await loadDevices();
+    buildCatalogIndex(DEVICES);
     renderBrandPills();
     const savedIds = cfg.remember ? store.get('sel2', null) : null;
     const saved = Array.isArray(savedIds) ? savedIds.map(id => DEVICES.find(d => d.id === id)).filter(Boolean).slice(0, 4) : [];
