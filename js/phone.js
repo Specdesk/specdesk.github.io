@@ -238,10 +238,10 @@ async function init() {
           <div class="price-sub">${pricing.lowestPriceInr ? `Lowest verified seller · Launch price: ${fmtPrice(pricing.launchPriceInr, d.priceUsd)}` : (pricing.launchPriceInr ? 'Official India launch price (base variant)' : (d.priceUsd ? 'Official global launch price (USD)' : 'India launch price not listed'))}</div>
         </div>
         <div class="highlights">
-          <div class="hl"><small>Display</small><b>${disp.sizeInches ? `${disp.sizeInches}"` : '—'}${disp.refreshHz ? ` · ${disp.refreshHz} Hz` : ''}</b></div>
+          <div class="hl"><small>Display</small><b>${disp.sizeInches ? `${esc(disp.sizeInches)}"` : '—'}${disp.refreshHz ? ` · ${esc(disp.refreshHz)} Hz` : ''}</b></div>
           <div class="hl"><small>Processor</small><b>${esc(perf.chipset || '—')}</b></div>
-          <div class="hl"><small>Memory</small><b>${perf.ramGb ? `${perf.ramGb} GB` : '—'} / ${perf.storageGb ? `${perf.storageGb} GB` : '—'}</b></div>
-          <div class="hl"><small>Battery</small><b>${esc(bat.capacity || '—')}${bat.wiredWatts ? ` · ${bat.wiredWatts} W` : ''}</b></div>
+          <div class="hl"><small>Memory</small><b>${perf.ramGb ? `${esc(perf.ramGb)} GB` : '—'} / ${perf.storageGb ? `${esc(perf.storageGb)} GB` : '—'}</b></div>
+          <div class="hl"><small>Battery</small><b>${esc(bat.capacity || '—')}${bat.wiredWatts ? ` · ${esc(bat.wiredWatts)} W` : ''}</b></div>
         </div>
         <div class="cta-row">
           <button type="button" class="btn primary" id="addCmpBtn">Add to 3D Comparison</button>

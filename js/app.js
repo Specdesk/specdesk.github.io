@@ -257,7 +257,7 @@ import { mountSizeVisualizer } from './visualizer.js';
       $('#slots').innerHTML = [0, 1, 2, 3].map(i => {
         const d = sel[i];
         const cls = `slot${d ? ' on' : ''}${activeSlot === i ? ' target' : ''}`;
-        return d ? `<div class="${cls}" data-slot="${i}" role="button" tabindex="0" aria-label="Change slot ${i + 1}: ${esc(nm(d))}"><div><b>${esc(nm(d))}</b><small>${d.releaseYear || 'Phone'} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
+        return d ? `<div class="${cls}" data-slot="${i}" role="button" tabindex="0" aria-label="Change slot ${i + 1}: ${esc(nm(d))}"><div><b>${esc(nm(d))}</b><small>${esc(d.releaseYear || 'Phone')} · ${esc(price(d))}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
           : `<div class="${cls}" data-slot="${i}" role="button" tabindex="0" aria-label="Select phone for slot ${i + 1}">Slot ${i + 1}: click to search</div>`
       }).join('');
     }
