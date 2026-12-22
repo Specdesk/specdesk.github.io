@@ -1,0 +1,66 @@
+name: Grant Admin Claim
+
+on:
+  workflow_dispatch:
+    inputs:
+      admin_uid:
+        description: 'Firebase Auth User UID to grant { admin: true }'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  grant:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Set admin custom claim via Firebase Identity Toolkit API
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Grant admin claim
+        env:
+          FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          ADMIN_UID: ${{ inputs.admin_uid }}
+        run: |
+          node --input-type=module << 'EOF'
+          import crypto from 'node:crypto';
+
+          const saRaw = (process.env.FIREBASE_SERVICE_ACCOUNT || '').trim();
+          const uid = (process.env.ADMIN_UID || '').trim();
+          if (!saRaw) throw new Error('FIREBASE_SERVICE_ACCOUNT secret is missing.');
+          if (!uid || !/^[A-Za-z0-9_-]{6,128}$/.test(uid)) throw new Error('Invalid ADMIN_UID.');
+
+          const sa = JSON.parse(saRaw);
+          const now = Math.floor(Date.now() / 1000);
+          const b64u = s => Buffer.from(s).toString('base64url');
+          const header = b64u(JSON.stringify({ alg: 'RS256', typ: 'JWT' }));
+          const claim = b64u(JSON.stringify({
+            iss: sa.client_email,
+            scope: 'https://www.googleapis.com/auth/identitytoolkit',
+            aud: 'https://oauth2.googleapis.com/token',
+            iat: now,
+            exp: now + 3600
+          }));
+          const signer = crypto.createSign('RSA-SHA256');
+          signer.update(`${header}.${claim}`);
+          const jwt = `${header}.${claim}.${signer.sign(sa.private_key, 'base64url')}`;
+
+          const tokRes = await fetch('https://oauth2.googleapis.com/token', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+            body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: jwt })
+          });
+          if (!tokRes.ok) throw new Error(`OAuth failed (${tokRes.status}): ${await tokRes.text()}`);
+          const { access_token } = await tokRes.json();
+
+          const url = `https://identitytoolkit.googleapis.com/v1/projects/${encodeURIComponent(sa.project_id)}/accounts:update`;
+          const res = await fetch(url, {
+            method: 'POST',
+            headers: { Authorization: `Bearer ${access_token}`, 'Content-Type': 'application/json' },
+            body: JSON.stringify({ localId: uid, customAttributes: JSON.stringify({ admin: true }) })
+          });
+          if (!res.ok) throw new Error(`accounts:update failed (${res.status}): ${await res.text()}`);
+          console.log('Successfully set { admin: true } custom claim for UID.');
+          EOF
