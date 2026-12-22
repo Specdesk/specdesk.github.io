@@ -11,6 +11,31 @@ service cloud.firestore {
       return isSignedIn() && request.auth.token.admin == true;
     }
 
+    function isShortId(v) {
+      return v is string && v.size() >= 1 && v.size() <= 80;
+    }
+
+    function isValidSel(s) {
+      return s is list
+        && s.size() <= 4
+        && (s.size() < 1 || isShortId(s[0]))
+        && (s.size() < 2 || isShortId(s[1]))
+        && (s.size() < 3 || isShortId(s[2]))
+        && (s.size() < 4 || isShortId(s[3]));
+    }
+
+    function isValidCfg(c) {
+      return c is map
+        && c.keys().hasOnly(['theme', 'diff', 'remember', 'spin'])
+        && c.theme is string
+        && c.theme.size() >= 1
+        && c.theme.size() <= 24
+        && c.theme in ['obsidian', 'cyber', 'paper', 'aurora', 'ember', 'gold', 'frost', 'cosmos']
+        && c.diff is bool
+        && c.remember is bool
+        && c.spin is bool;
+    }
+
     // Public read on devices catalog; writes ONLY via automation service account (Admin SDK / REST OAuth)
     match /devices/{deviceId} {
       allow read: if true;
@@ -29,15 +54,14 @@ service cloud.firestore {
       allow write: if false;
     }
 
-    // Per-user settings and saved comparison selection (strict owner-only + schema validation)
+    // Per-user settings and saved comparison selection (strict owner-only + exact cfg/sel schema)
     match /users/{userId} {
       allow read: if isSignedIn() && request.auth.uid == userId;
       allow create, update: if isSignedIn()
         && request.auth.uid == userId
         && request.resource.data.keys().hasOnly(['cfg', 'sel', 'updatedAt'])
-        && request.resource.data.sel is list
-        && request.resource.data.sel.size() <= 4
-        && request.resource.data.cfg is map
+        && isValidCfg(request.resource.data.cfg)
+        && isValidSel(request.resource.data.sel)
         && request.resource.data.updatedAt is string
         && request.resource.data.updatedAt.size() <= 40;
       allow delete: if isSignedIn() && request.auth.uid == userId;
