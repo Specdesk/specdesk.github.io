@@ -1,1 +1,197 @@
-[]
+[
+  {
+    "id": "ipad-mini",
+    "category": "tablet",
+    "brand": "Apple",
+    "name": "iPad mini",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "height_mm": null,
+    "width_mm": null,
+    "thickness_mm": null,
+    "frameColor": "#1c2026",
+    "displayCutout": "bezel",
+    "cameraLayout": "single",
+    "frontImage": null,
+    "backImage": null,
+    "modelUrl": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#1c2026",
+      "backColor": "#1c2026",
+      "screenWallpaperGradient": [
+        "#2c3e50",
+        "#4ca1af"
+      ],
+      "lenses": 1,
+      "imageUrl": null
+    },
+    "specs": {
+      "display": {
+        "sizeInches": null,
+        "type": null,
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Ultra-portable design",
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/ipad/",
+    "updatedAt": "2026-12-22T10:36:36.806Z",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:36:36.806Z"
+  },
+  {
+    "id": "macbook-neo",
+    "category": "laptop",
+    "brand": "Apple",
+    "name": "MacBook Neo",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "height_mm": null,
+    "width_mm": null,
+    "thickness_mm": null,
+    "frameColor": "#d9dce0",
+    "displayCutout": null,
+    "cameraLayout": null,
+    "frontImage": null,
+    "backImage": null,
+    "modelUrl": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#d9dce0",
+      "backColor": "#d9dce0",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 0,
+      "imageUrl": null
+    },
+    "specs": {
+      "display": {
+        "sizeInches": null,
+        "type": null,
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": null,
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-22T10:36:36.806Z",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:36:36.806Z"
+  },
+  {
+    "id": "macbook-pro-16-m6",
+    "category": "laptop",
+    "brand": "Apple",
+    "name": "MacBook Pro 16-inch",
+    "releaseYear": 2026,
+    "priceInr": null,
+    "height_mm": null,
+    "width_mm": null,
+    "thickness_mm": null,
+    "frameColor": "#202124",
+    "displayCutout": null,
+    "cameraLayout": null,
+    "frontImage": null,
+    "backImage": null,
+    "modelUrl": null,
+    "dimensions": {
+      "heightMm": null,
+      "widthMm": null,
+      "thicknessMm": null,
+      "weightGrams": null
+    },
+    "visuals": {
+      "frameColor": "#202124",
+      "backColor": "#202124",
+      "screenWallpaperGradient": [
+        "#141e30",
+        "#243b55"
+      ],
+      "lenses": 0,
+      "imageUrl": null
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 16,
+        "type": "PROLED XDR Display",
+        "resolution": null,
+        "refreshHz": null,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": null,
+        "ramGb": null,
+        "storageGb": null,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": null,
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "PROLED XDR Display",
+        "portsOrSensors": null
+      },
+      "build": {
+        "frameMaterial": null,
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/mac/",
+    "updatedAt": "2026-12-22T10:36:36.806Z",
+    "status": "pending",
+    "createdAt": "2026-12-22T10:36:36.806Z"
+  }
+]
