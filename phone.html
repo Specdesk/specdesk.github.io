@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-UK9O+rbB3KhDsGQrE55qyNAJCpV7WHc47zV2U5f4bE4=' https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com https://www.googletagmanager.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://www.gstatic.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.google-analytics.com https://region1.google-analytics.com https://wsrv.nl https://www.apple.com https://fdn2.gsmarena.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self';">
+  <title>Smartphone Specifications – Spec Desk</title>
+  <meta name="description" id="metaDesc" content="Full smartphone specifications, Indian launch price, 3D scale preview, and side-by-side comparison on Spec Desk.">
+  <link rel="canonical" id="canonicalLink" href="https://specdesk.github.io/">
+  <meta name="robots" content="index, follow">
+  <meta property="og:type" content="product">
+  <meta property="og:title" id="ogTitle" content="Smartphone Specifications – Spec Desk">
+  <meta property="og:description" id="ogDesc" content="Full smartphone specs, dimensions, and India launch price in INR.">
+  <meta property="og:url" id="ogUrl" content="https://specdesk.github.io/">
+  <meta property="og:image" id="ogImg" content="">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" id="twTitle" content="Smartphone Specifications – Spec Desk">
+  <meta name="twitter:description" id="twDesc" content="Compare smartphones in true-scale 3D on Spec Desk.">
+  <script src="./js/ga-init.js"></script>
+  <script src="./js/theme-init.js"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
+  <script type="importmap">{"imports":{"three":"https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js","three/addons/":"https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"}}</script>
+  <style>
+    :root {
+      --bg: #090A0F; --glass: rgba(255,255,255,.045); --line: rgba(255,255,255,.09);
+      --tx: #e8eaf2; --mu: #8b90a3; --cy: #22d3ee; --in: #6366f1; --ok: #34d399; --bad: #f87171;
+      --stage: #0b0d14; --card: rgba(255,255,255,.03); --onacc: #04060b;
+    }
+    [data-theme=paper] {
+      --bg: #f3f4f8; --glass: rgba(255,255,255,.8); --line: rgba(20,24,40,.12);
+      --tx: #12141c; --mu: #586078; --cy: #0e7490; --in: #4f46e5; --ok: #047857; --bad: #dc2626;
+      --stage: #e9ebf3; --card: rgba(20,24,40,.03); --onacc: #fff; color-scheme: light;
+    }
+    * { box-sizing: border-box }
+    body { margin: 0; background: var(--bg); color: var(--tx); font: 15px/1.55 "IBM Plex Sans", system-ui, sans-serif }
+    h1, h2, h3, b { font-family: Sora, system-ui, sans-serif }
+    a { color: var(--cy) }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 clamp(14px, 3vw, 24px) 64px }
+    .glass { background: var(--glass); border: 1px solid var(--line); border-radius: 16px }
+    .top { display: flex; justify-content: space-between; align-items: center; margin-top: 16px; padding: 10px 16px; gap: 10px; flex-wrap: wrap }
+    .brand { font: 700 19px Sora, system-ui, sans-serif; color: var(--tx); text-decoration: none }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; background: none; color: var(--tx); border: 1px solid var(--line); border-radius: 10px; padding: 8px 14px; font: inherit; font-size: 13.5px; cursor: pointer; text-decoration: none }
+    .btn:hover { border-color: var(--cy) }
+    .primary { background: linear-gradient(135deg, var(--in), var(--cy)); color: var(--onacc); border: 0; font-weight: 600 }
+    .crumbs { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; margin: 18px 0 12px; font-size: 13px; color: var(--mu) }
+    .crumbs a { color: var(--mu); text-decoration: none }
+    .crumbs a:hover { color: var(--tx) }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); gap: 20px; align-items: start }
+    @media(max-width:860px) { .hero { grid-template-columns: 1fr } }
+    .viewer { position: relative; height: 420px; overflow: hidden; background: var(--stage); border-radius: 16px; border: 1px solid var(--line) }
+    #pgl { width: 100%; height: 100%; display: block; touch-action: none }
+    .viewer-img { position: absolute; inset: 16px; display: grid; place-items: center }
+    .viewer-img img { max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 12px; background: #fff; padding: 8px }
+    .viewer-bar { position: absolute; left: 50%; bottom: 12px; transform: translateX(-50%); display: flex; gap: 4px; padding: 4px; border-radius: 99px; background: color-mix(in srgb, var(--stage) 90%, transparent); border: 1px solid var(--line) }
+    .viewer-bar button { background: none; border: 0; color: var(--mu); border-radius: 99px; padding: 5px 11px; font-size: 12px; cursor: pointer }
+    .viewer-bar button[aria-pressed=true] { background: color-mix(in srgb, var(--cy) 20%, transparent); color: var(--tx) }
+    .info { padding: 20px; display: grid; gap: 14px }
+    .info h1 { margin: 0; font-size: clamp(24px, 3.4vw, 34px); line-height: 1.12 }
+    .brand-tag { font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--cy); font-weight: 600 }
+    .tag-global { display: inline-block; font-size: 11px; font-weight: 600; letter-spacing: .03em; padding: 2px 8px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--cy) 45%, var(--line)); color: var(--cy); background: color-mix(in srgb, var(--cy) 12%, transparent); margin-left: 8px; text-transform: none; vertical-align: middle }
+    .price-big { font: 700 26px Sora, system-ui, sans-serif; color: var(--tx) }
+    .price-sub { font-size: 12.5px; color: var(--mu) }
+    .highlights { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px }
+    .hl { padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); background: var(--card) }
+    .hl small { display: block; font-size: 11px; color: var(--mu); text-transform: uppercase; letter-spacing: .04em }
+    .hl b { font-size: 13.5px }
+    .cta-row { display: flex; gap: 8px; flex-wrap: wrap }
+    section.block { margin-top: 24px; padding: 20px }
+    section.block h2 { margin: 0 0 12px; font-size: 18px }
+    .price-grid { display: grid; gap: 8px }
+    .seller { display: grid; grid-template-columns: 1.3fr 1fr 1.2fr auto; gap: 12px; align-items: center; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--card) }
+    @media(max-width:680px) { .seller { grid-template-columns: 1fr auto } .seller-avail { grid-column: 1 / -1 } }
+    .seller-price { font-weight: 600; color: var(--cy) }
+    .seller-muted { color: var(--mu); font-size: 13px }
+    .spec-cat { border-top: 1px solid var(--line); padding-top: 14px; margin-top: 14px }
+    .spec-cat:first-of-type { border-top: 0; padding-top: 0; margin-top: 0 }
+    .spec-cat h3 { margin: 0 0 8px; font-size: 14px; color: var(--cy) }
+    .spec-row { display: grid; grid-template-columns: minmax(140px, 220px) 1fr; gap: 12px; padding: 7px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); font-size: 14px }
+    .spec-row span:first-child { color: var(--mu) }
+    .pc-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px }
+    @media(max-width:680px) { .pc-grid { grid-template-columns: 1fr } }
+    .pc-box { padding: 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--card) }
+    .pc-box ul { margin: 8px 0 0; padding-left: 18px; font-size: 13.5px }
+    .pc-box.pros h3 { color: var(--ok); margin: 0; font-size: 14px }
+    .pc-box.cons h3 { color: var(--bad); margin: 0; font-size: 14px }
+    .rel-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 10px }
+    .rel-card { padding: 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); display: grid; gap: 4px }
+    .rel-card a.name { color: var(--tx); text-decoration: none; font-weight: 600; font-size: 14px }
+    .rel-card a.name:hover { color: var(--cy) }
+    .rel-card small { color: var(--mu); font-size: 12px }
+    .rel-actions { display: flex; gap: 6px; margin-top: 6px }
+    .rel-actions a { font-size: 12px; padding: 4px 8px }
+    footer { margin-top: 32px; color: var(--mu); font-size: 12.5px }
+    .notfound { padding: 40px 20px; text-align: center }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <nav class="top glass" aria-label="Site">
+      <a class="brand" href="./index.html">Spec Desk</a>
+      <div style="display:flex;gap:8px;flex-wrap:wrap">
+        <a class="btn" href="./index.html#finder">Phone Finder</a>
+        <a class="btn" href="./index.html#matrix">3D Compare</a>
+      </div>
+    </nav>
+    <main id="phoneRoot">
+      <div class="glass notfound">Loading smartphone details…</div>
+    </main>
+    <footer>Specifications come from official manufacturer pages and verified launch listings. Live retailer prices are shown only when a verified feed is connected.</footer>
+  </div>
+  <script type="module" src="./js/phone.js"></script>
+</body>
+
+</html>

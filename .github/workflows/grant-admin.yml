@@ -64,3 +64,4 @@ jobs:
           if (!res.ok) throw new Error(`accounts:update failed (${res.status}): ${await res.text()}`);
           console.log('Successfully set { admin: true } custom claim for UID.');
           EOF
+

@@ -1,7 +1,11 @@
 
 document.addEventListener('error', e => { const t = e.target; if (t && t.tagName === 'IMG' && t.classList.contains('dev-img')) t.remove(); }, true);
 import { FIREBASE_CONFIG } from '../firebase-config.js';
-    import { MOCK, sortDevices } from '../mockData.js';
+import { MOCK, sortDevices } from '../mockData.js';
+import { normalizeDevice, phonePageUrl } from './catalog.js';
+import { mountPhoneFinder } from './finder.js';
+import { getModelMeta, loadCachedGLB, setModelStatus } from './models.js';
+import { mountSizeVisualizer } from './visualizer.js';
 
     /* ============ DATA LAYER ============ */
     const FB_BASE = 'https://www.gstatic.com/firebasejs/10.12.2/';
@@ -22,45 +26,6 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       FS = await import(FB_BASE + 'firebase-firestore.js');
       db = FS.getFirestore(app);
       return db;
-    }
-
-    function normalizeDevice(raw) {
-      const v = raw.visuals || {};
-      const sp = raw.specs || {};
-      const dm = raw.dimensions || {};
-      const heightMm = raw.height_mm ?? dm.heightMm ?? null;
-      const widthMm = raw.width_mm ?? dm.widthMm ?? null;
-      const thicknessMm = raw.thickness_mm ?? dm.thicknessMm ?? null;
-      const frameColor = raw.frameColor || v.frameColor || '#88909c';
-      const frontImage = raw.frontImage || v.imageUrl || raw.imageUrl || null;
-      const backImage = raw.backImage || null;
-      return {
-        ...raw,
-        height_mm: heightMm,
-        width_mm: widthMm,
-        thickness_mm: thicknessMm,
-        frameColor,
-        displayCutout: raw.displayCutout || null,
-        cameraLayout: raw.cameraLayout || null,
-        frontImage,
-        backImage,
-        modelUrl: raw.modelUrl || null,
-        dimensions: { heightMm, widthMm, thicknessMm, weightGrams: dm.weightGrams ?? null },
-        visuals: {
-          frameColor,
-          backColor: v.backColor || '#2b2e38',
-          screenWallpaperGradient: Array.isArray(v.screenWallpaperGradient) && v.screenWallpaperGradient.length >= 2 ? v.screenWallpaperGradient : ['#4facfe', '#00f2fe'],
-          lenses: v.lenses ?? (raw.category === 'laptop' ? 0 : raw.category === 'tablet' ? 1 : 2),
-          imageUrl: frontImage
-        },
-        specs: {
-          display: sp.display || {},
-          performance: sp.performance || {},
-          battery: sp.battery || {},
-          connectivityAndExtras: sp.connectivityAndExtras || {},
-          build: sp.build || {}
-        }
-      };
     }
 
     async function loadDevices() {
@@ -156,62 +121,97 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     let DEVICES = [], sel = [], brandFilter = 'all', query = '', diffOnly = false; const closed = new Set();
     const grad = d => `linear-gradient(135deg,${safeHex(d.visuals.screenWallpaperGradient?.[0], '#4facfe')},${safeHex(d.visuals.screenWallpaperGradient?.[1], '#00f2fe')})`;
     const nm = d => d.name.toLowerCase().startsWith(d.brand.toLowerCase()) ? d.name : `${d.brand} ${d.name}`;
-    const fmtPrice = v => { if (v == null || v === '') return 'Price not listed'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : 'Price not listed' };
-    const price = d => fmtPrice(d?.priceInr);
+    const fmtPrice = (v, usd = null) => {
+      if (v != null && v !== '') { const n = Number(v); if (Number.isFinite(n) && n > 0) return '₹' + n.toLocaleString('en-IN'); }
+      if (usd != null && usd !== '') { const u = Number(usd); if (Number.isFinite(u) && u > 0) return '$' + u.toLocaleString('en-US'); }
+      return 'Price not listed';
+    };
+    const price = d => fmtPrice(d?.priceInr, d?.priceUsd);
+    const vTag = d => d?.variantTag ? `<span class="tag-global">${esc(d.variantTag)}</span>` : '';
     const catLabel = { phone: 'Phone' };
 
     /* ============ SPEC MATRIX ============ */
     const U = (v, u) => v == null || !Number.isFinite(Number(v)) ? '—' : Number(v).toLocaleString() + (u || '');
     const SECTIONS = [
       {
+        t: 'General', rows: [
+          { l: 'Brand', s: d => d.brand },
+          { l: 'Model', s: d => d.name },
+          { l: 'Launch date / year', s: d => d.specs.general?.launchDate || d.releaseYear },
+          { l: 'Operating system', s: d => d.specs.general?.os },
+          { l: 'Update policy', s: d => d.specs.general?.updatePolicy }]
+      },
+      {
         t: 'Display', rows: [
-          { l: 'Size', n: d => d.specs.display.sizeInches, u: ' in', b: 1 },
-          { l: 'Panel', s: d => d.specs.display.type },
+          { l: 'Display size', n: d => d.specs.display.sizeInches, u: ' in', b: 1 },
+          { l: 'Technology', s: d => d.specs.display.type },
           { l: 'Resolution', s: d => d.specs.display.resolution, n: d => d.specs.display.resolution ? String(d.specs.display.resolution).split('x').reduce((a, c) => a * Number(c), 1) : null, b: 1 },
           { l: 'Refresh rate', n: d => d.specs.display.refreshHz, u: ' Hz', b: 1 },
-          { l: 'Peak brightness', n: d => d.specs.display.peakNits, u: ' nits', b: 1 }]
+          { l: 'Peak brightness', n: d => d.specs.display.peakNits, u: ' nits', b: 1 },
+          { l: 'Screen protection', s: d => d.specs.display.protection }]
       },
       {
         t: 'Performance', rows: [
-          { l: 'Chipset', s: d => d.specs.performance.chipset },
+          { l: 'Processor', s: d => d.specs.performance.chipset },
+          { l: 'GPU', s: d => d.specs.performance.gpu },
           { l: 'RAM', n: d => d.specs.performance.ramGb, u: ' GB', b: 1 },
           { l: 'Storage', n: d => d.specs.performance.storageGb, u: ' GB', b: 1 },
-          { l: 'Benchmark score', n: d => d.specs.performance.benchmarkScore, b: 1, c: 1 }]
+          { l: 'Expandable storage', s: d => d.specs.performance.expandableStorage }]
       },
       {
-        t: 'Dimensions & build', rows: [
+        t: 'Camera', rows: [
+          { l: 'Main camera', s: d => d.specs.camera?.main || d.specs.connectivityAndExtras?.primaryFeature },
+          { l: 'Ultrawide camera', s: d => d.specs.camera?.ultrawide },
+          { l: 'Telephoto camera', s: d => d.specs.camera?.telephoto },
+          { l: 'Front camera', s: d => d.specs.camera?.front },
+          { l: 'Video recording', s: d => d.specs.camera?.video },
+          { l: 'OIS', s: d => d.specs.camera?.ois }]
+      },
+      {
+        t: 'Battery & charging', rows: [
+          { l: 'Battery capacity', s: d => d.specs.battery.capacity, n: d => d.specs.battery.capacityMah ?? (d.specs.battery.capacity ? parseFloat(String(d.specs.battery.capacity).replace(/,/g, '')) : null), b: 1, k: d => String(d.specs.battery.capacity).replace(/[\d.,\s]/g, '') },
+          { l: 'Wired charging', n: d => d.specs.battery.wiredWatts, u: ' W', b: 1 },
+          { l: 'Wireless charging', n: d => d.specs.battery.wirelessWatts, u: ' W', b: 1, z: 1 },
+          { l: 'Reverse charging', n: d => d.specs.battery.reverseWatts, u: ' W', b: 1, z: 1 }]
+      },
+      {
+        t: 'Physical', rows: [
           { l: 'Height', n: d => d.dimensions.heightMm, u: ' mm' },
           { l: 'Width', n: d => d.dimensions.widthMm, u: ' mm' },
           { l: 'Thickness', n: d => d.dimensions.thicknessMm, u: ' mm', b: -1 },
           { l: 'Weight', n: d => d.dimensions.weightGrams, u: ' g', b: -1 },
-          { l: 'Frame material', s: d => d.specs.build?.frameMaterial },
-          { l: 'Water & dust rating', s: d => d.specs.build?.ip }]
+          { l: 'Build material', s: d => d.specs.build?.frameMaterial },
+          { l: 'IP rating', s: d => d.specs.build?.ip }]
       },
       {
-        t: 'Battery & charging', rows: [
-          { l: 'Capacity', s: d => d.specs.battery.capacity, n: d => d.specs.battery.capacity ? parseFloat(String(d.specs.battery.capacity).replace(/,/g, '')) : null, b: 1, k: d => String(d.specs.battery.capacity).replace(/[\d.,\s]/g, '') },
-          { l: 'Wired charging', n: d => d.specs.battery.wiredWatts, u: ' W', b: 1 },
-          { l: 'Wireless charging', n: d => d.specs.battery.wirelessWatts, u: ' W', b: 1, z: 1 }]
-      },
-      {
-        t: 'Cameras', rows: [
-          { l: 'Standout feature', s: d => d.specs.connectivityAndExtras.primaryFeature },
-          { l: 'Ports & sensors', s: d => d.specs.connectivityAndExtras.portsOrSensors }]
+        t: 'Connectivity', rows: [
+          { l: '5G', s: d => d.specs.connectivity?.fiveG },
+          { l: 'Wi-Fi', s: d => d.specs.connectivity?.wifi },
+          { l: 'Bluetooth', s: d => d.specs.connectivity?.bluetooth },
+          { l: 'NFC', s: d => d.specs.connectivity?.nfc },
+          { l: 'USB type', s: d => d.specs.connectivity?.usb || d.specs.connectivityAndExtras?.portsOrSensors }]
       }
     ];
+    let finderApi = null, sizeViz = null;
     function cellText(r, d) {
       if (r.s) { const v = r.s(d); return v == null || v === '' ? '—' : String(v) }
       const n = r.n(d); return r.z && !n ? '—' : U(n, r.u);
     }
     function thumb(d, cls = 'sw') { const u = isFlagship(d) ? safeUrl(d.visuals?.imageUrl) : ''; return `<i class="${cls}" style="background:${grad(d)}">${u ? `<img class="dev-img" src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}</i>` }
+    function shareCompareUrl() {
+      const url = new URL(location.href);
+      if (sel.length) url.searchParams.set('compare', sel.map(d => d.id).join(','));
+      else url.searchParams.delete('compare');
+      return url.toString();
+    }
     function renderMatrix() {
       const el = $('#matrix');
       if (!sel.length) { el.innerHTML = '<div class="glass empty">Pick up to four devices above to compare their specs.</div>'; return }
       el.style.setProperty('--n', sel.length);
       el.dataset.scroll = sel.length > 2 ? '1' : '0';
-      el.style.setProperty('--cols', `minmax(clamp(96px,22vw,170px),170px) repeat(${sel.length},minmax(0,1fr))`);
-      let h = `<div class="mhead"><label class="tgl"><input type="checkbox" id="diff" ${diffOnly ? 'checked' : ''}>Show differences only</label>` +
-        sel.map(d => `<div class="mdev">${thumb(d, '')}<b>${esc(nm(d))}</b><span>${price(d)}</span><button data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">Remove</button></div>`).join('') + '</div>';
+      el.style.setProperty('--cols', `minmax(clamp(108px,22vw,178px),178px) repeat(${sel.length},minmax(0,1fr))`);
+      let h = `<div class="mhead"><div class="mhead-ctl"><label class="tgl"><input type="checkbox" id="diff" ${diffOnly ? 'checked' : ''}>Differences only</label><button type="button" class="share-btn" id="shareCmpBtn">Share URL</button><span class="share-msg" id="shareMsg" aria-live="polite"></span></div>` +
+        sel.map(d => `<div class="mdev"><a class="mdev-link" href="${esc(phonePageUrl(d))}">${thumb(d, '')}<b>${esc(nm(d))}</b></a><span>${price(d)}${vTag(d)}</span><div class="mdev-acts"><a href="${esc(phonePageUrl(d))}">Specs</a><button data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">Remove</button></div></div>`).join('') + '</div>';
       for (const S of SECTIONS) {
         const title = typeof S.t === 'function' ? S.t(sel) : S.t;
         let rows = '';
@@ -245,11 +245,25 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       el.innerHTML = `<button class="pill" data-brand="all" aria-pressed="${brandFilter === 'all'}">All (${DEVICES.length})</button>` +
         brands.map(b => `<button class="pill" data-brand="${esc(b)}" aria-pressed="${brandFilter === b}">${esc(b)}</button>`).join('');
     }
+    let activeSlot = null;
+    function openSlotSearch(idx) {
+      activeSlot = Number.isInteger(idx) ? idx : null;
+      renderSlots();
+      const input = $('#q');
+      if (input) {
+        input.placeholder = activeSlot != null ? `Search brand or model for slot ${activeSlot + 1}` : 'Search brand or model';
+        input.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        input.focus({ preventScroll: true });
+        input.select();
+      }
+      if (query.trim()) renderResults();
+    }
     function renderSlots() {
       $('#slots').innerHTML = [0, 1, 2, 3].map(i => {
         const d = sel[i];
-        return d ? `<div class="slot on"><div><b>${esc(nm(d))}</b><small>${d.releaseYear || 'Phone'} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
-          : `<div class="slot">Slot ${i + 1}: search to add a phone</div>`
+        const cls = `slot${d ? ' on' : ''}${activeSlot === i ? ' target' : ''}`;
+        return d ? `<div class="${cls}" data-slot="${i}" role="button" tabindex="0" aria-label="Change slot ${i + 1}: ${esc(nm(d))}"><div><b>${esc(nm(d))}</b><small>${d.releaseYear || 'Phone'} · ${price(d)}</small></div><button class="x" data-rm="${esc(d.id)}" aria-label="Remove ${esc(nm(d))}">×</button></div>`
+          : `<div class="${cls}" data-slot="${i}" role="button" tabindex="0" aria-label="Select phone for slot ${i + 1}">Slot ${i + 1}: click to search</div>`
       }).join('');
     }
     let catalogIndex = [], resultLimit = 30;
@@ -282,21 +296,82 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       el.innerHTML = (matched.length > capped.length ? `<div class="rgroup"><span>Showing ${capped.length} of ${matched.length} matches</span><span></span></div>` : '') +
         [...groups.values()].map(g =>
           `<div class="rgroup"><span>${esc(g.brand)}</span><span>${g.items.length}</span></div>` +
-          g.items.map(d => `<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s => s.id === d.id)}">${thumb(d, 'sw')}<div><b>${esc(d.name)}</b><span>${esc(d.releaseYear || '')} · ${price(d)}</span></div></button>`).join('')
+          g.items.map(d => `<button class="res" data-add="${esc(d.id)}" aria-pressed="${sel.some(s => s.id === d.id)}">${thumb(d, 'sw')}<div><b>${esc(d.name)}</b><span>${esc(d.releaseYear || '')} · ${price(d)}${vTag(d)}</span></div></button>`).join('')
         ).join('') +
         (matched.length > capped.length ? `<button class="btn" id="moreResultsBtn" style="margin:10px auto;display:block">Show 30 more (${matched.length - capped.length} left)</button>` : '');
     }
-    function update() { store.set('sel2', cfg.remember ? sel.map(d => d.id) : null); saveUserCloud(); renderSlots(); renderResults(); renderMatrix(); stage && stage.setDevices(sel); const m = $('#stagemsg'); if (m && stage) m.textContent = sel.length ? '' : 'Add a phone to put it on the stage.' }
-    document.addEventListener('click', e => {
-      if (e.target.closest('#moreResultsBtn')) { resultLimit += 30; renderResults(); return; }
-      const a = e.target.closest('[data-add]'), r = e.target.closest('[data-rm]'), p = e.target.closest('[data-brand]'), v = e.target.closest('[data-v]');
-      if (a) {
-        const d = DEVICES.find(x => x.id === a.dataset.add); const i = sel.findIndex(x => x.id === d.id);
-        if (i >= 0) sel.splice(i, 1); else { if (sel.length >= 4) sel.pop(); sel.push(d) } update()
+    function update() {
+      store.set('sel2', cfg.remember ? sel.map(d => d.id) : null);
+      if (sel.length) {
+        const u = new URL(location.href);
+        u.searchParams.set('compare', sel.map(d => d.id).join(','));
+        history.replaceState(null, '', u.pathname + u.search + u.hash);
       }
-      else if (r) { sel = sel.filter(x => x.id !== r.dataset.rm); update() }
+      saveUserCloud();
+      renderSlots();
+      renderResults();
+      renderMatrix();
+      sizeViz && sizeViz.render(sel);
+      finderApi && finderApi.refresh();
+      stage && stage.setDevices(sel);
+      const badge = $('#stageBadge');
+      if (badge) {
+        if (!sel.length) badge.textContent = '';
+        else {
+          const glbCount = sel.filter(d => getModelMeta(d).sourceType === 'glb').length;
+          badge.textContent = glbCount === sel.length
+            ? '3D source: GLB models'
+            : glbCount > 0
+              ? `3D source: ${glbCount} GLB · ${sel.length - glbCount} parametric (mm)`
+              : '3D source: Parametric (from mm specs)';
+        }
+      }
+      const m = $('#stagemsg');
+      if (m && stage) m.textContent = sel.length ? '' : 'Add a phone to put it on the stage.';
+    }
+    document.addEventListener('click', e => {
+      if (e.target.closest('#shareCmpBtn')) {
+        const url = shareCompareUrl();
+        const msg = $('#shareMsg');
+        if (navigator.clipboard?.writeText) {
+          navigator.clipboard.writeText(url).then(() => { if (msg) msg.textContent = 'Copied!'; }).catch(() => { if (msg) msg.textContent = 'Copy from address bar'; });
+        } else if (msg) {
+          msg.textContent = 'Copy from address bar';
+        }
+        return;
+      }
+      if (e.target.closest('#moreResultsBtn')) { resultLimit += 30; renderResults(); return; }
+      const a = e.target.closest('[data-add]'), r = e.target.closest('[data-rm]'), p = e.target.closest('[data-brand]'), v = e.target.closest('[data-v]'), sl = e.target.closest('[data-slot]');
+      if (a) {
+        const d = DEVICES.find(x => x.id === a.dataset.add);
+        if (!d) return;
+        const i = sel.findIndex(x => x.id === d.id);
+        if (i >= 0) {
+          sel.splice(i, 1);
+        } else if (activeSlot != null) {
+          if (activeSlot < sel.length) sel[activeSlot] = d;
+          else if (sel.length < 4) sel.push(d);
+          else sel[3] = d;
+          activeSlot = null;
+          const qEl = $('#q'); if (qEl) qEl.placeholder = 'Search brand or model';
+        } else {
+          if (sel.length >= 4) sel.pop();
+          sel.push(d);
+        }
+        update()
+      }
+      else if (r) { activeSlot = null; sel = sel.filter(x => x.id !== r.dataset.rm); update() }
+      else if (sl) { openSlotSearch(Number(sl.dataset.slot)) }
       else if (p) { brandFilter = p.dataset.brand; resultLimit = 30; document.querySelectorAll('.pill').forEach(b => b.setAttribute('aria-pressed', b === p)); renderResults() }
       else if (v && !v.closest('[data-act="theme"]')) { document.querySelectorAll('#presets button').forEach(b => b.setAttribute('aria-pressed', b === v)); stage && stage.preset(v.dataset.v) }
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const sl = e.target.closest?.('[data-slot]');
+      if (sl && !e.target.closest('[data-rm]')) {
+        e.preventDefault();
+        openSlotSearch(Number(sl.dataset.slot));
+      }
     });
     const onSearchDebounced = debounce(val => { query = val; resultLimit = 30; renderResults(); }, 120);
     $('#q').addEventListener('input', e => onSearchDebounced(e.target.value));
@@ -336,12 +411,19 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       } catch (e) {/* users collection rules optional */ }
     }
     function renderSettings() {
-      const srcLabel = { json: 'devices.json (synced)', firestore: 'Firestore (live)', mock: 'Built-in mock list' }[dataSource] || 'Built-in mock list';
+      const curQ = store.get('quality', 'auto');
       $('#setBody').innerHTML = `<p class="lbl">Theme</p><div class="themes">${THEMES.map(t => `<button class="theme" data-act="theme" data-v="${t.id}" aria-pressed="${cfg.theme === t.id}"><i style="background:linear-gradient(135deg,${t.a},${t.b})"></i>${t.name}</button>`).join('')}</div>
+ <p class="lbl">3D Quality</p>
+ <select class="fld" id="qualitySel" aria-label="3D rendering quality">
+   <option value="auto"${curQ === 'auto' ? ' selected' : ''}>Auto (recommended)</option>
+   <option value="high"${curQ === 'high' ? ' selected' : ''}>High (full PBR reflections)</option>
+   <option value="medium"${curQ === 'medium' ? ' selected' : ''}>Medium (balanced)</option>
+   <option value="low"${curQ === 'low' ? ' selected' : ''}>Low (fastest / integrated GPU)</option>
+   <option value="mobile"${curQ === 'mobile' ? ' selected' : ''}>Mobile (battery saver)</option>
+ </select>
  <label class="tgl"><input type="checkbox" data-cfg="diff" ${cfg.diff ? 'checked' : ''}>Show differences only by default</label>
  <label class="tgl"><input type="checkbox" data-cfg="remember" ${cfg.remember ? 'checked' : ''}>Remember the devices I picked</label>
  <label class="tgl"><input type="checkbox" data-cfg="spin" ${cfg.spin ? 'checked' : ''}>Slowly rotate the 3D stage</label>
- <p class="note"><b>Data:</b> ${esc(srcLabel)}${dataNote ? ' — ' + esc(dataNote) : ''}${FIREBASE_CONFIG ? ' <a href="review.html" style="color:var(--cy)">Review pending</a>' : ''}</p>
  <button class="btn" data-act="reset">Reset settings</button>`;
     }
     function renderLogin() {
@@ -430,10 +512,15 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       else authAction(a);
     });
     document.addEventListener('change', e => {
+      if (e.target.id === 'qualitySel') {
+        store.set('quality', e.target.value);
+        stage && stage.setQuality && stage.setQuality(e.target.value);
+        return;
+      }
       const k = e.target.dataset && e.target.dataset.cfg; if (!k) return;
       cfg[k] = e.target.checked; saveCfg(); saveUserCloud();
       if (k === 'diff') { diffOnly = cfg.diff; renderMatrix() }
-      if (k === 'spin') stage && stage.auto(cfg.spin);
+      if (k === 'spin') { syncSpinBtn(); stage && stage.auto(cfg.spin); }
       if (k === 'remember') update();
     });
 
@@ -484,13 +571,14 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     function makeStage(THREE, { OrbitControls, RoundedBoxGeometry, RoomEnvironment, GLTFLoader, DRACOLoader, KTX2Loader }) {
       const S = 0.01, host = $('.stage'), cv = $('#gl'), skel = $('#stageSkel');
       const isNarrow = () => (host.clientWidth || window.innerWidth) < 720;
-      const capDpr = () => Math.min(window.devicePixelRatio || 1, isNarrow() ? 1.25 : 1.75);
-      const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: !isNarrow(), alpha: true, powerPreference: 'high-performance' });
+      const capDpr = () => Math.min(window.devicePixelRatio || 1, isNarrow() ? 1.0 : 1.25);
+      const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: !isNarrow() && (window.devicePixelRatio || 1) < 1.5, alpha: false, powerPreference: 'high-performance', preserveDrawingBuffer: false });
       renderer.setPixelRatio(capDpr());
+      renderer.setClearColor(0x0b0d14, 1);
       renderer.shadowMap.enabled = false;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
-      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 4, isNarrow() ? 4 : 8);
+      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 2, isNarrow() ? 2 : 4);
       const refreshShadow = () => {};
 
       const scene = new THREE.Scene();
@@ -548,7 +636,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       const topGrid = new THREE.LineSegments(topGeo, topGridMat);
       scene.add(topGrid);
 
-      const pCount = isNarrow() ? 70 : 130, pArr = new Float32Array(pCount * 3);
+      const pCount = isNarrow() ? 36 : 64, pArr = new Float32Array(pCount * 3);
       for (let i = 0; i < pCount; i++) { pArr[i * 3] = (Math.random() - .5) * 14; pArr[i * 3 + 1] = Math.random() * 5.2 + .2; pArr[i * 3 + 2] = (Math.random() - .5) * 10 }
       const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pArr, 3));
       const pMat = new THREE.PointsMaterial({ color: 0x93c5fd, size: .042, transparent: true, opacity: .5, depthWrite: false });
@@ -557,14 +645,15 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       // Shared reusable geometries & materials across phones (never disposed per swap)
       const shared = {
         unitBox: new THREE.BoxGeometry(1, 1, 1),
-        unitCyl: new THREE.CylinderGeometry(1, 1, 1, 16),
+        unitCyl: new THREE.CylinderGeometry(1, 1, 1, 12),
         bezelMat: new THREE.MeshStandardMaterial({ color: 0x06070a, metalness: .15, roughness: .22 }),
         cutoutMat: new THREE.MeshBasicMaterial({ color: 0x030407 }),
         lensRingMat: new THREE.MeshStandardMaterial({ color: 0x1e222b, metalness: .92, roughness: .22 }),
         lensGlassMat: new THREE.MeshStandardMaterial({ color: 0x040712, metalness: .35, roughness: .06 }),
         lensInnerMat: new THREE.MeshBasicMaterial({ color: 0x19386b }),
         flashMat: new THREE.MeshStandardMaterial({ color: 0xf6eed6, emissive: 0xfff5d6, emissiveIntensity: .15, roughness: .25 }),
-        portMat: new THREE.MeshStandardMaterial({ color: 0x111318, metalness: .6, roughness: .5 })
+        portMat: new THREE.MeshStandardMaterial({ color: 0x111318, metalness: .6, roughness: .5 }),
+        outlineMat: new THREE.MeshBasicMaterial({ color: 0x38bdf8, wireframe: true, transparent: true, opacity: 0.42 })
       };
       shared.unitBox.userData.shared = true;
       shared.unitCyl.userData.shared = true;
@@ -589,9 +678,9 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         return gltfLoader;
       }
 
-      // Render-on-demand scheduler + IntersectionObserver + visibility pause + 3s idle auto-rotate
+      // Render-on-demand scheduler + IntersectionObserver + visibility pause (auto-rotate OFF by default, manual toggle)
       let items = [], mode = 'front', goal = null, group = null;
-      let vis = true, dirty = true, rafId = 0, spinEnabled = cfg.spin !== false, userInteracting = false, idleTimer = 0, pendingLoads = 0;
+      let vis = true, dirty = true, rafId = 0, spinEnabled = Boolean(cfg.spin), userInteracting = false, idleTimer = 0, pendingLoads = 0;
 
       function setLoading(delta) {
         pendingLoads = Math.max(0, pendingLoads + delta);
@@ -601,7 +690,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         if (mode === 'live') {
           ctl.autoRotate = true;
           ctl.autoRotateSpeed = 1.65;
-        } else if (spinEnabled && !userInteracting && mode !== 'top') {
+        } else if (spinEnabled && !userInteracting && mode !== 'top' && mode !== 'bottom') {
           ctl.autoRotate = true;
           ctl.autoRotateSpeed = 0.85;
         } else {
@@ -636,8 +725,13 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         requestRender();
       });
 
+      const STAGE_BG = {
+        obsidian: 0x0b0d14, cyber: 0x0f0720, paper: 0xe9ebf3, aurora: 0x061a16,
+        ember: 0x1a0e0b, gold: 0x161108, frost: 0x0b1a2e, cosmos: 0x050712
+      };
       function setTheme(id) {
         const t = STAGE_THEMES[id] || STAGE_THEMES.obsidian;
+        renderer.setClearColor(STAGE_BG[id] ?? STAGE_BG.obsidian, 1);
         key.color.setHex(t.key); key.intensity = t.ki;
         rim.color.setHex(t.rim); rim.intensity = t.ri;
         hemi.color.setHex(t.key); hemi.groundColor.setHex(t.amb); hemi.intensity = Math.max(.65, t.ai * 1.6);
@@ -670,7 +764,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         sh.lineTo(w / 2, h / 2 - R); sh.absarc(w / 2 - R, h / 2 - R, R, 0, P / 2);
         sh.lineTo(-w / 2 + R, h / 2); sh.absarc(-w / 2 + R, h / 2 - R, R, P / 2, P);
         sh.lineTo(-w / 2, -h / 2 + R); sh.absarc(-w / 2 + R, -h / 2 + R, R, P, 1.5 * P);
-        const geo = new THREE.ShapeGeometry(sh, 8);
+        const geo = new THREE.ShapeGeometry(sh, 4);
         const pos = geo.attributes.position, uv = new Float32Array(pos.count * 2);
         for (let i = 0; i < pos.count; i++) {
           uv[i * 2] = (pos.getX(i) + w / 2) / w;
@@ -691,24 +785,43 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       }
 
       function wallpaperTex(d, wMm, hMm) {
-        const maxDim = isNarrow() ? 512 : 768;
+        const maxDim = isNarrow() ? 512 : 640;
         const k = maxDim / Math.max(wMm, hMm);
         const c = document.createElement('canvas');
         c.width = Math.max(256, Math.round(wMm * k));
         c.height = Math.max(256, Math.round(hMm * k));
-        const x = c.getContext('2d'), W = c.width, H = c.height, m = Math.min(W, H), r = m * .09, b = m * .025;
-        x.fillStyle = '#05060a'; x.fillRect(0, 0, W, H);
+        const x = c.getContext('2d'), W = c.width, H = c.height, m = Math.min(W, H), r = m * .09, b = m * .022;
+        x.fillStyle = '#06070a'; x.fillRect(0, 0, W, H);
+        const c1 = d.visuals.screenWallpaperGradient[0];
+        const c2 = d.visuals.screenWallpaperGradient[1];
         const g = x.createLinearGradient(0, 0, W, H);
-        g.addColorStop(0, d.visuals.screenWallpaperGradient[0]);
-        g.addColorStop(1, d.visuals.screenWallpaperGradient[1]);
-        x.fillStyle = g;
-        x.beginPath(); x.roundRect(b, b, W - 2 * b, H - 2 * b, Math.max(r - b, 8)); x.fill();
-        x.fillStyle = 'rgba(0,0,0,.22)'; x.fill();
-        x.fillStyle = 'rgba(255,255,255,.92)'; x.textAlign = 'center';
-        x.font = `600 ${Math.round(m * .08)}px Sora, sans-serif`;
-        x.fillText(d.name, W / 2, H * .48, W * .84);
-        x.fillStyle = 'rgba(255,255,255,.72)'; x.font = `400 ${Math.round(m * .044)}px "IBM Plex Sans", sans-serif`;
-        x.fillText(d.brand, W / 2, H * .56, W * .84);
+        g.addColorStop(0, c1);
+        g.addColorStop(1, c2);
+        x.save();
+        x.beginPath(); x.roundRect(b, b, W - 2 * b, H - 2 * b, Math.max(r - b, 8)); x.clip();
+        x.fillStyle = g; x.fillRect(0, 0, W, H);
+        // Studio silk-wave / glass orb highlight
+        const orb1 = x.createRadialGradient(W * 0.25, H * 0.28, m * 0.04, W * 0.25, H * 0.28, m * 0.72);
+        orb1.addColorStop(0, 'rgba(255,255,255,0.42)'); orb1.addColorStop(1, 'rgba(255,255,255,0)');
+        x.fillStyle = orb1; x.fillRect(0, 0, W, H);
+        const orb2 = x.createRadialGradient(W * 0.82, H * 0.76, m * 0.04, W * 0.82, H * 0.76, m * 0.8);
+        orb2.addColorStop(0, 'rgba(0,0,0,0.48)'); orb2.addColorStop(1, 'rgba(0,0,0,0)');
+        x.fillStyle = orb2; x.fillRect(0, 0, W, H);
+        x.fillStyle = 'rgba(0,0,0,0.18)'; x.fillRect(0, 0, W, H);
+        // Lockscreen-inspired crisp typography
+        x.fillStyle = 'rgba(255,255,255,0.95)'; x.textAlign = 'center';
+        x.font = `600 ${Math.round(m * .24)}px "IBM Plex Sans", sans-serif`;
+        x.fillText('9:41', W / 2, H * .30);
+        x.fillStyle = 'rgba(255,255,255,0.94)';
+        x.font = `600 ${Math.round(m * .085)}px Sora, sans-serif`;
+        x.fillText(d.name, W / 2, H * .56, W * .82);
+        x.fillStyle = 'rgba(255,255,255,0.75)';
+        x.font = `500 ${Math.round(m * .048)}px "IBM Plex Sans", sans-serif`;
+        x.fillText(d.brand.toUpperCase(), W / 2, H * .63, W * .82);
+        // Home gesture pill
+        x.fillStyle = 'rgba(255,255,255,0.68)';
+        x.beginPath(); x.roundRect(W * .34, H * .94, W * .32, Math.max(4, H * .009), 99); x.fill();
+        x.restore();
         return configureTex(new THREE.CanvasTexture(c));
       }
 
@@ -732,8 +845,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
           return mn > 234 && (mx - mn) < 22;
         };
         let minX = cw0, minY = ch0, maxX = 0, maxY = 0;
-        for (let y = 0; y < ch0; y++) {
-          for (let x = 0; x < cw0; x++) {
+        for (let y = 0; y < ch0; y += 2) {
+          for (let x = 0; x < cw0; x += 2) {
             if (!isWhite((y * cw0 + x) * 4)) {
               if (x < minX) minX = x; if (x > maxX) maxX = x;
               if (y < minY) minY = y; if (y > maxY) maxY = y;
@@ -814,7 +927,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         }
         if (cut === 'dynamic-island') {
           const iw = Math.min(w * .28, .21), ih = .034;
-          const pill = new THREE.Mesh(new RoundedBoxGeometry(iw, ih, .002, 2, ih * .48), shared.cutoutMat);
+          const pill = new THREE.Mesh(shared.unitBox, shared.cutoutMat);
+          pill.scale.set(iw, ih, .002);
           pill.position.set(0, h / 2 - .062, z);
           root.add(pill);
           const camDot = new THREE.Mesh(shared.unitCyl, shared.lensGlassMat);
@@ -826,13 +940,15 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         }
         if (cut === 'notch') {
           const nw = Math.min(w * .36, .27), nh = .044;
-          const n = new THREE.Mesh(new RoundedBoxGeometry(nw, nh, .002, 2, .012), shared.cutoutMat);
+          const n = new THREE.Mesh(shared.unitBox, shared.cutoutMat);
+          n.scale.set(nw, nh, .002);
           n.position.set(0, h / 2 - bezelT - nh * .42, z);
           root.add(n);
           return;
         }
         if (cut === 'teardrop') {
-          const n = new THREE.Mesh(new RoundedBoxGeometry(.038, .042, .002, 2, .016), shared.cutoutMat);
+          const n = new THREE.Mesh(shared.unitBox, shared.cutoutMat);
+          n.scale.set(.038, .042, .002);
           n.position.set(0, h / 2 - bezelT - .018, z);
           root.add(n);
           return;
@@ -930,7 +1046,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         }
 
         const isl = new THREE.Mesh(
-          new RoundedBoxGeometry(bw, bh, bumpDepth, 2, Math.min(bw, bh, cr) * .35),
+          new RoundedBoxGeometry(bw, bh, bumpDepth, 1, Math.min(bw, bh, cr) * .35),
           frameMat
         );
         isl.position.set(bx, by, bz);
@@ -994,7 +1110,7 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
 
         // Body geometry using RoundedBoxGeometry (segments=2 cuts bevel triangles while staying smooth)
         const boxDepth = Math.max(t * 3, Math.min(w, h) * .28);
-        const bodyGeo = new RoundedBoxGeometry(w, h, boxDepth, 2, cr);
+        const bodyGeo = new RoundedBoxGeometry(w, h, boxDepth, 1, cr);
         bodyGeo.scale(1, 1, t / boxDepth);
         const body = new THREE.Mesh(bodyGeo, frameMat);
 
@@ -1034,41 +1150,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         item.frontGroup = frontGroup;
         item.backGroup = backGroup;
 
-        // Real product images ONLY for flagship models (~265 phones) — non-flagships stay instant with procedural wallpapers
-        const allowRealImg = isFlagship(d);
-        const fUrl = allowRealImg ? (d.frontImage || d.visuals?.imageUrl) : null;
-        const bUrl = allowRealImg && d.backImage && d.backImage !== fUrl ? d.backImage : null;
-        if (fUrl) {
-          setLoading(1);
-          loadCorsImage(fUrl).then(img => {
-            if (!items.includes(item)) return;
-            const cut = img && extractFaceCanvas(img, 'front', wMm, hMm, `f:${fUrl}:${wMm}x${hMm}`);
-            if (cut) {
-              const tex = configureTex(new THREE.CanvasTexture(cut));
-              const old = screenMat.map;
-              screenMat.map = tex;
-              screenMat.emissiveMap = tex;
-              screenMat.emissiveIntensity = .28;
-              screenMat.needsUpdate = true;
-              if (old && old !== tex) old.dispose();
-              requestRender();
-            }
-          }).finally(() => { setLoading(-1); requestRender(); });
-        }
-        if (bUrl) {
-          setLoading(1);
-          loadCorsImage(bUrl).then(img => {
-            if (!items.includes(item)) return;
-            const cut = img && extractFaceCanvas(img, 'back', wMm, hMm, `b:${bUrl}:${wMm}x${hMm}`);
-            if (cut) {
-              const tex = configureTex(new THREE.CanvasTexture(cut));
-              backMat.map = tex;
-              backMat.color.setHex(0xffffff);
-              backMat.needsUpdate = true;
-              requestRender();
-            }
-          }).finally(() => { setLoading(-1); requestRender(); });
-        }
+        // Procedural studio display & metallic back inside the 3D stage (instant, zero CORS/image lag).
+        // Real product images remain untouched everywhere else (search, Phone Finder, table, product pages).
         return root;
       }
 
@@ -1084,12 +1167,11 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         const para = buildParametricPhone(d, item);
         container.add(para);
 
-        // Priority 1: Load GLB if modelUrl is present
+      // Priority 1: Load cached GLB if modelUrl is present
         if (d.modelUrl) {
           setLoading(1);
-          getGltfLoader().loadAsync(d.modelUrl).then(gltf => {
+          loadCachedGLB(getGltfLoader(), d.id, d.modelUrl).then(m => {
             if (!items.includes(item)) return;
-            const m = gltf.scene;
             const box = new THREE.Box3().setFromObject(m);
             const size = box.getSize(new THREE.Vector3());
             const center = box.getCenter(new THREE.Vector3());
@@ -1098,14 +1180,16 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
               m.scale.multiplyScalar(sc);
               m.position.set(-center.x * sc, -center.y * sc, -center.z * sc);
             }
-            m.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true } });
+            m.traverse(o => { if (o.isMesh) { o.castShadow = false; o.receiveShadow = false } });
             container.remove(para);
             disposeGroup(para);
             container.add(m);
             requestRender();
           }).catch(() => {
-            // Silently keep parametric 3D phone if GLB fails
+            setModelStatus(d.id, 'parametric');
           }).finally(() => { setLoading(-1); requestRender(); });
+        } else {
+          setModelStatus(d.id, 'parametric');
         }
 
         return item;
@@ -1130,28 +1214,46 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         requestRender();
       }
 
+      let outlineMode = false;
+      function applyOutline(on) {
+        outlineMode = Boolean(on);
+        items.forEach(it => {
+          it.root.traverse(o => {
+            if (!o.isMesh) return;
+            if (outlineMode) {
+              if (!o.userData.origMat) o.userData.origMat = o.material;
+              o.material = shared.outlineMat;
+            } else if (o.userData.origMat) {
+              o.material = o.userData.origMat;
+            }
+          });
+        });
+      }
+
       function layout(snap) {
         if (!items.length) return;
         const vw = host.clientWidth || window.innerWidth;
-        const gap = vw < 540 ? 0.24 : vw < 900 ? 0.34 : 0.44;
+        const gap = outlineMode ? 0 : (vw < 540 ? 0.24 : vw < 900 ? 0.34 : 0.44);
         const pad = cam.aspect < 1 ? 1.36 : 1.24;
         const ext = items.map(i => mode === 'side' ? i.dep : i.w);
-        const tot = ext.reduce((a, b) => a + b, 0) + gap * (items.length - 1);
+        const tot = outlineMode ? Math.max(...ext) : ext.reduce((a, b) => a + b, 0) + gap * (items.length - 1);
         let x = -tot / 2;
         items.forEach((it, i) => {
-          it.goal.x = x + ext[i] / 2;
+          it.goal.x = outlineMode ? 0 : x + ext[i] / 2;
           x += ext[i] + gap;
           it.goal.ry = mode === 'side' ? -Math.PI / 2 : mode === 'back' ? Math.PI : 0;
-          it.goal.f = mode === 'top' ? 1 : 0;
+          it.goal.f = mode === 'top' ? 1 : mode === 'bottom' ? -1 : 0;
           if (snap) Object.assign(it.cur, it.goal);
         });
         const maxH = Math.max(...items.map(i => i.vh));
-        const vExt = mode === 'top' ? Math.max(...items.map(i => i.h)) : maxH;
+        const vExt = (mode === 'top' || mode === 'bottom') ? Math.max(...items.map(i => i.h)) : maxH;
         const vf = cam.fov * Math.PI / 180;
         const dist = Math.max(tot / cam.aspect, vExt) / (2 * Math.tan(vf / 2)) * pad + .45;
 
         if (mode === 'top') {
           goal = { pos: new THREE.Vector3(0, Math.max(1.5, dist * .95), 0.015), tg: new THREE.Vector3(0, 0, 0) };
+        } else if (mode === 'bottom') {
+          goal = { pos: new THREE.Vector3(0, Math.max(0.18, maxH * .08), Math.max(1.1, dist * .72)), tg: new THREE.Vector3(0, Math.max(0.25, maxH * .25), 0) };
         } else if (mode === 'back') {
           const horizDist = tot / (2 * cam.aspect * Math.tan(vf / 2)) * 1.18 + .25;
           goal = {
@@ -1175,7 +1277,8 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       function resize() {
         const r = host.getBoundingClientRect();
         if (!r.width || !r.height) return;
-        renderer.setPixelRatio(capDpr());
+        const maxDpr = (typeof QUALITY_PROFILES !== 'undefined' && QUALITY_PROFILES[activeQuality]?.dpr) || capDpr();
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, maxDpr));
         renderer.setSize(r.width, r.height, false);
         cam.aspect = r.width / r.height;
         cam.fov = r.width < 540 ? 40 : r.width < 900 ? 36 : 33;
@@ -1188,11 +1291,55 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
         const mq = window.matchMedia(`(resolution: ${window.devicePixelRatio}dppx)`);
         mq.addEventListener('change', () => { resize(); watchDpr() }, { once: true });
       }
-      new ResizeObserver(resize).observe(host);
-      window.addEventListener('resize', resize);
-      window.addEventListener('orientationchange', resize);
-      window.visualViewport?.addEventListener('resize', resize);
-      document.addEventListener('visibilitychange', () => { if (!document.hidden) requestRender(); });
+      const isPerfMode = new URLSearchParams(location.search).get('perf') === '1';
+      let perfEl = null, gpuName = '';
+      if (isPerfMode) {
+        try {
+          const gl = renderer.getContext();
+          const ext = gl.getExtension('WEBGL_debug_renderer_info');
+          gpuName = ext ? String(gl.getParameter(ext.UNMASKED_RENDERER_WEBGL)).slice(0, 32) : 'WebGL';
+        } catch { gpuName = 'WebGL'; }
+        perfEl = document.createElement('div');
+        perfEl.style.cssText = 'position:absolute;left:14px;top:36px;z-index:4;font:11px/1.35 ui-monospace,monospace;background:rgba(0,0,0,.78);color:#e2e8f0;border:1px solid rgba(255,255,255,.15);border-radius:8px;padding:6px 9px;pointer-events:none;white-space:pre';
+        host.appendChild(perfEl);
+      }
+
+      const QUALITY_PROFILES = {
+        high: { dpr: 1.75, env: true, particles: true, tone: THREE.ACESFilmicToneMapping },
+        medium: { dpr: 1.25, env: true, particles: true, tone: THREE.ACESFilmicToneMapping },
+        low: { dpr: 1.0, env: false, particles: false, tone: THREE.NoToneMapping },
+        mobile: { dpr: 0.95, env: false, particles: false, tone: THREE.NoToneMapping }
+      };
+      let userQuality = store.get('quality', 'auto');
+      let activeQuality = 'medium';
+      function resolveAutoQuality() {
+        const cores = navigator.hardwareConcurrency || 4;
+        if (isNarrow() || cores <= 4) return 'mobile';
+        if (cores <= 8) return 'medium';
+        return 'high';
+      }
+      function applyQuality(q) {
+        userQuality = q || 'auto';
+        activeQuality = userQuality === 'auto' ? resolveAutoQuality() : (QUALITY_PROFILES[userQuality] ? userQuality : 'medium');
+        const p = QUALITY_PROFILES[activeQuality];
+        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, p.dpr));
+        renderer.toneMapping = p.tone;
+        scene.environment = p.env ? envTex : null;
+        pts.visible = p.particles;
+        resize();
+        requestRender();
+      }
+      applyQuality(userQuality);
+
+      const onResize = () => resize();
+      const onOrient = () => resize();
+      const onVis = () => { if (!document.hidden) requestRender(); };
+      const ro = new ResizeObserver(onResize);
+      ro.observe(host);
+      window.addEventListener('resize', onResize);
+      window.addEventListener('orientationchange', onOrient);
+      window.visualViewport?.addEventListener('resize', onResize);
+      document.addEventListener('visibilitychange', onVis);
       watchDpr();
       resize();
 
@@ -1272,12 +1419,29 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
           moving = true;
         }
 
+        const t0 = isPerfMode ? performance.now() : 0;
         renderer.render(scene, cam);
+        if (isPerfMode && perfEl) {
+          const dt = Math.max(0.1, performance.now() - t0);
+          const now = performance.now();
+          const frameMs = tick.lastT ? (now - tick.lastT) : dt;
+          const fps = Math.round(1000 / Math.max(1, frameMs));
+          const info = renderer.info.render;
+          perfEl.textContent = `FPS: ${fps} (${frameMs.toFixed(1)} ms)\nCalls: ${info.calls} · Tris: ${info.triangles}\nModels: ${items.length} · Q: ${activeQuality} (${userQuality})\nDPR: ${renderer.getPixelRatio().toFixed(2)} · ${gpuName}`;
+        }
         if (moving) {
           const now = performance.now();
-          if (tick.lastT && (now - tick.lastT) > 28 && renderer.getPixelRatio() > 1) {
+          if (tick.lastT && (now - tick.lastT) > 28 && activeQuality !== 'low' && activeQuality !== 'mobile') {
             tick.slow = (tick.slow || 0) + 1;
-            if (tick.slow >= 20) renderer.setPixelRatio(1);
+            if (tick.slow >= 20 && userQuality === 'auto') {
+              activeQuality = activeQuality === 'high' ? 'medium' : 'low';
+              const p = QUALITY_PROFILES[activeQuality];
+              renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, p.dpr));
+              renderer.toneMapping = p.tone;
+              scene.environment = p.env ? envTex : null;
+              pts.visible = p.particles;
+              tick.slow = 0;
+            }
           } else {
             tick.slow = 0;
           }
@@ -1291,10 +1455,50 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
       updateAutoSpin();
       requestRender();
 
+      cv.addEventListener('webglcontextlost', e => {
+        e.preventDefault();
+        if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+        showStageFallback(sel, 'WebGL context lost — showing 2D scale preview.');
+      });
+      cv.addEventListener('webglcontextrestored', () => {
+        const fb = host.querySelector('.stage-fb');
+        if (fb) fb.remove();
+        requestRender();
+      });
+
       return {
         setDevices,
         setTheme,
+        setQuality: applyQuality,
+        dispose() {
+          if (rafId) { cancelAnimationFrame(rafId); rafId = 0; }
+          clearTimeout(idleTimer);
+          ro.disconnect();
+          window.removeEventListener('resize', onResize);
+          window.removeEventListener('orientationchange', onOrient);
+          window.visualViewport?.removeEventListener('resize', onResize);
+          document.removeEventListener('visibilitychange', onVis);
+          if (group) disposeGroup(group);
+          envTex.dispose();
+          shadowTex.dispose();
+          renderer.dispose();
+        },
         preset(v) {
+          if (v === 'outline') {
+            applyOutline(!outlineMode);
+            layout(false);
+            requestRender();
+            return;
+          }
+          if (v === 'reset') {
+            outlineMode = false;
+            applyOutline(false);
+            mode = 'front';
+            userInteracting = false;
+            layout(true);
+            requestRender();
+            return;
+          }
           mode = v;
           if (v !== 'live') { userInteracting = true; scheduleIdleResume(); }
           layout(false);
@@ -1360,11 +1564,46 @@ import { FIREBASE_CONFIG } from '../firebase-config.js';
     DEVICES = await loadDevices();
     buildCatalogIndex(DEVICES);
     renderBrandPills();
+    const cmpParam = new URLSearchParams(location.search).get('compare');
+    const urlIds = cmpParam ? cmpParam.split(',').map(s => s.trim()).filter(Boolean) : [];
+    const fromUrl = urlIds.map(id => DEVICES.find(d => d.id === id || d.slug === id)).filter(Boolean).slice(0, 4);
     const savedIds = cfg.remember ? store.get('sel2', null) : null;
     const saved = Array.isArray(savedIds) ? savedIds.map(id => DEVICES.find(d => d.id === id)).filter(Boolean).slice(0, 4) : [];
-    sel = saved.length ? saved : ['iphone-16-pro', 'galaxy-s25-ultra', 'google-pixel-9-pro', 'oneplus-13'].map(id => DEVICES.find(d => d.id === id)).filter(Boolean);
+    sel = fromUrl.length ? fromUrl : (saved.length ? saved : ['iphone-16-pro', 'galaxy-s25-ultra', 'google-pixel-9-pro', 'oneplus-13'].map(id => DEVICES.find(d => d.id === id)).filter(Boolean));
     if (!sel.length && DEVICES.length) sel = [DEVICES[0]];
     diffOnly = cfg.diff;
+    sizeViz = mountSizeVisualizer($('#sizeViz'));
+    finderApi = mountPhoneFinder($('#finder'), {
+      devices: DEVICES,
+      getSelected: () => sel,
+      onToggleCompare: d => {
+        const idx = sel.findIndex(x => x.id === d.id);
+        if (idx >= 0) sel.splice(idx, 1);
+        else { if (sel.length >= 4) sel.pop(); sel.push(d); }
+        update();
+        $('#matrix')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+    function syncSpinBtn() {
+      const btn = $('#autoSpinBtn');
+      if (!btn) return;
+      const on = Boolean(cfg.spin);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      const sp = btn.querySelector('span');
+      if (sp) sp.textContent = on ? 'Auto-rotate: On' : 'Auto-rotate: Off';
+    }
+    const autoSpinBtn = $('#autoSpinBtn');
+    if (autoSpinBtn) {
+      autoSpinBtn.addEventListener('click', () => {
+        cfg.spin = !cfg.spin;
+        saveCfg();
+        saveUserCloud();
+        syncSpinBtn();
+        stage && stage.auto(cfg.spin);
+      });
+    }
+    syncSpinBtn();
+
     update();
     initAuth();
     observeStageBoot();

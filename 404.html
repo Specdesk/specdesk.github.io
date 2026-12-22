@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <title>Redirecting – Spec Desk</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <script>
+    (function () {
+      var p = window.location.pathname || '';
+      var m = p.match(/\/phones\/([^/?#]+)/i);
+      if (m && m[1]) {
+        var slug = encodeURIComponent(decodeURIComponent(m[1]));
+        window.location.replace('/phone.html?slug=' + slug);
+        return;
+      }
+      window.location.replace('/');
+    })();
+  </script>
+</head>
+
+<body>
+  <p>Redirecting to <a href="/">Spec Desk</a>…</p>
+</body>
+
+</html>

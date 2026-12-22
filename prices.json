@@ -1,0 +1,6 @@
+{
+  "updatedAt": null,
+  "source": null,
+  "note": "Populate via a verified affiliate feed or GitHub Action (e.g. Amazon PA-API, Flipkart Affiliate API). Never commit fabricated live prices.",
+  "listings": {}
+}

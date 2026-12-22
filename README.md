@@ -3,10 +3,40 @@
 Compare phones, tablets, and laptops side by side in 3D at true physical scale, with Indian Rupee (`₹`) pricing, spec difference highlighting, phone category rankings, and an automated daily AI catalog sync.
 
 ## Features
-- **4-device comparison:** Compare up to 4 phones, tablets, or laptops simultaneously across the slot bar, sticky spec table, and Three.js 3D true-scale stage (Front, Side, Back, Top-down).
-- **Phone rankings:** Ranks phones across **Gaming**, **Camera**, **Battery life**, **Long-term use**, **Multitasking**, and **Value for money** — click any phone to add it to the compare slots.
-- **Text-only diff highlighting:** Better values appear in green and worse values in red with thin proportional bars.
-- **Offline/mock fallback:** Always loads the built-in catalog (`mockData.js`) cleanly if Firebase is unconfigured or unreachable.
+- **4-device comparison:** Compare up to 4 smartphones simultaneously across 7 categories (**General**, **Display**, **Performance**, **Camera**, **Battery & charging**, **Physical**, **Connectivity**) with objective winner/loser highlighting, proportional bars, `Differences only` toggle, clickable slots, mobile horizontal scrolling, and shareable `?compare=id1,id2,...` URLs.
+- **3D true-scale stage:** Interactive Three.js viewer (`Front`, `Side`, `Back`, `Top-down scale`, `Live photo`) synchronized with the comparison table.
+- **Phone Finder (`#finder`):** Instant client-side filtering across 2,350+ phones by brand, price (₹), processor, RAM, storage, display size, refresh rate, battery, camera MP, 5G, and OS, with sorting, search suggestions, pagination, and one-click Compare/Details actions.
+- **Dedicated phone pages (`phone.html?slug=<slug>` & `/phones/<slug>`):** Full specs, integrated 3D viewer, verified pros/cons, similar phone comparisons, dynamic SEO/Open Graph/JSON-LD `Product` metadata, and GitHub Pages `404.html` redirect support.
+- **Indian price comparison (`prices.json`):** Ready for verified affiliate/seller feeds (Amazon India, Flipkart, official brand stores). Displays official launch prices clearly and never fabricates live retailer prices.
+
+## Live Pricing Feed Setup (`prices.json`)
+Spec Desk does **not** scrape retailers or fabricate live prices. To display real-time seller prices, populate [`prices.json`](prices.json) via an authorized API or GitHub Action (e.g., **Amazon PA-API v5**, **Flipkart Affiliate API**, or a licensed affiliate feed):
+
+```json
+{
+  "updatedAt": "2026-12-22T12:00:00Z",
+  "source": "Amazon PA-API / Flipkart Affiliate",
+  "listings": {
+    "iphone-16-pro": [
+      {
+        "retailer": "Amazon India",
+        "priceInr": 119900,
+        "offers": "Bank cashback available",
+        "availability": "In stock",
+        "url": "https://www.amazon.in/...",
+        "updatedAt": "2026-12-22T12:00:00Z"
+      }
+    ]
+  }
+}
+```
+
+## Architecture
+- [`index.html`](index.html) / [`js/app.js`](js/app.js) — 4-slot picker, 7-category comparison table, shareable URLs, Three.js 3D stage, settings & Firebase Auth.
+- [`js/catalog.js`](js/catalog.js) — Shared loader, normalization, camera/connectivity parsers, pricing feed adapter, pros/cons & similarity helpers.
+- [`js/finder.js`](js/finder.js) — Multi-filter Phone Finder with live search suggestions and pagination.
+- [`phone.html`](phone.html) / [`js/phone.js`](js/phone.js) — Individual smartphone product pages with 3D preview, price comparison, and dynamic SEO.
+- [`404.html`](404.html) — GitHub Pages redirect handler so `/phones/<slug>` works on direct loads and refreshes.
 
 ## Free Stack Setup
 1. **GitHub Pages (Hosting)**

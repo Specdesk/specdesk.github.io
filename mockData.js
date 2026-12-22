@@ -1923,6 +1923,165 @@ export const MOCK = [
     "updatedAt": "2026-12-21T12:05:16.934Z"
   },
   {
+    "id": "iphone-xr",
+    "category": "phone",
+    "brand": "Apple",
+    "name": "iPhone XR",
+    "releaseYear": 2018,
+    "priceInr": 76900,
+    "dimensions": {
+      "heightMm": 150.9,
+      "widthMm": 75.7,
+      "thicknessMm": 8.3,
+      "weightGrams": 194
+    },
+    "visuals": {
+      "frameColor": "#5d7ce6",
+      "backColor": "#5d7ce6",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.1,
+        "type": "Liquid Retina IPS LCD",
+        "resolution": "1792x828",
+        "refreshHz": 60,
+        "peakNits": 625
+      },
+      "performance": {
+        "chipset": "Apple A12 Bionic",
+        "ramGb": 3,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "2942 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP wide OIS, Face ID",
+        "portsOrSensors": "Lightning, NFC"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP67"
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/iphone/",
+    "updatedAt": "2026-12-22T12:47:48.696Z"
+  },
+  {
+    "id": "iphone-xs",
+    "category": "phone",
+    "brand": "Apple",
+    "name": "iPhone XS",
+    "releaseYear": 2018,
+    "priceInr": 99900,
+    "dimensions": {
+      "heightMm": 143.6,
+      "widthMm": 70.9,
+      "thicknessMm": 7.7,
+      "weightGrams": 177
+    },
+    "visuals": {
+      "frameColor": "#d4b483",
+      "backColor": "#d4b483",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.8,
+        "type": "Super Retina OLED",
+        "resolution": "2436x1125",
+        "refreshHz": 60,
+        "peakNits": 625
+      },
+      "performance": {
+        "chipset": "Apple A12 Bionic",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "2658 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Dual 12MP wide + telephoto OIS, Face ID",
+        "portsOrSensors": "Lightning, NFC, Gigabit LTE"
+      },
+      "build": {
+        "frameMaterial": "Stainless steel",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/iphone/",
+    "updatedAt": "2026-12-22T12:47:48.696Z"
+  },
+  {
+    "id": "iphone-xs-max",
+    "category": "phone",
+    "brand": "Apple",
+    "name": "iPhone XS Max",
+    "releaseYear": 2018,
+    "priceInr": 109900,
+    "dimensions": {
+      "heightMm": 157.5,
+      "widthMm": 77.4,
+      "thicknessMm": 7.7,
+      "weightGrams": 208
+    },
+    "visuals": {
+      "frameColor": "#242529",
+      "backColor": "#242529",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.5,
+        "type": "Super Retina OLED",
+        "resolution": "2688x1242",
+        "refreshHz": 60,
+        "peakNits": 625
+      },
+      "performance": {
+        "chipset": "Apple A12 Bionic",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3174 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Dual 12MP wide + telephoto OIS, Face ID",
+        "portsOrSensors": "Lightning, NFC, Dual SIM"
+      },
+      "build": {
+        "frameMaterial": "Stainless steel",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.apple.com/in/iphone/",
+    "updatedAt": "2026-12-22T12:47:48.696Z"
+  },
+  {
     "id": "cmf-phone-2-pro",
     "category": "phone",
     "brand": "CMF",
@@ -2092,10 +2251,10 @@ export const MOCK = [
     "releaseYear": 2026,
     "priceInr": 89999,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
-      "weightGrams": null
+      "heightMm": 152.8,
+      "widthMm": 72,
+      "thicknessMm": 8.6,
+      "weightGrams": 197
     },
     "visuals": {
       "frameColor": "#b8c3d1",
@@ -2112,7 +2271,7 @@ export const MOCK = [
         "sizeInches": 6.3,
         "type": "Actua display",
         "resolution": null,
-        "refreshHz": null,
+        "refreshHz": 120,
         "peakNits": 3000
       },
       "performance": {
@@ -2123,20 +2282,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": null,
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 30,
+        "wirelessWatts": 25
       },
       "connectivityAndExtras": {
         "primaryFeature": null,
         "portsOrSensors": null
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": null
       }
     },
     "sourceUrl": "https://store.google.com/in/category/phones",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T12:47:48.696Z"
   },
   {
     "id": "google-pixel-11-pro",
@@ -2146,10 +2305,10 @@ export const MOCK = [
     "releaseYear": 2026,
     "priceInr": 119999,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
-      "weightGrams": null
+      "heightMm": 152.7,
+      "widthMm": 71.9,
+      "thicknessMm": 8.4,
+      "weightGrams": 204
     },
     "visuals": {
       "frameColor": "#b8c3d1",
@@ -2166,7 +2325,7 @@ export const MOCK = [
         "sizeInches": 6.3,
         "type": "Super Actua display",
         "resolution": null,
-        "refreshHz": null,
+        "refreshHz": 120,
         "peakNits": 3600
       },
       "performance": {
@@ -2177,20 +2336,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": null,
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 30,
+        "wirelessWatts": 25
       },
       "connectivityAndExtras": {
         "primaryFeature": "HiLight, up to 120x zoom",
         "portsOrSensors": null
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": null
       }
     },
     "sourceUrl": "https://store.google.com/in/category/phones",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T12:47:48.696Z"
   },
   {
     "id": "google-pixel-11-pro-fold",
@@ -2200,10 +2359,10 @@ export const MOCK = [
     "releaseYear": 2026,
     "priceInr": 186999,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
-      "weightGrams": null
+      "heightMm": 155.2,
+      "widthMm": 76,
+      "thicknessMm": 10.1,
+      "weightGrams": 239
     },
     "visuals": {
       "frameColor": "#b8c3d1",
@@ -2220,7 +2379,7 @@ export const MOCK = [
         "sizeInches": 8,
         "type": "Super Actua and Super Actua Flex display",
         "resolution": null,
-        "refreshHz": null,
+        "refreshHz": 120,
         "peakNits": 3600
       },
       "performance": {
@@ -2231,20 +2390,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": null,
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 30,
+        "wirelessWatts": 25
       },
       "connectivityAndExtras": {
         "primaryFeature": "HiLight",
         "portsOrSensors": null
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": null
       }
     },
     "sourceUrl": "https://store.google.com/in/category/phones",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T12:47:48.696Z"
   },
   {
     "id": "google-pixel-11-pro-xl",
@@ -2254,10 +2413,10 @@ export const MOCK = [
     "releaseYear": 2026,
     "priceInr": 134999,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
-      "weightGrams": null
+      "heightMm": 162.7,
+      "widthMm": 76.5,
+      "thicknessMm": 8.5,
+      "weightGrams": 226
     },
     "visuals": {
       "frameColor": "#b8c3d1",
@@ -2274,7 +2433,7 @@ export const MOCK = [
         "sizeInches": 6.8,
         "type": "Super Actua display",
         "resolution": null,
-        "refreshHz": null,
+        "refreshHz": 120,
         "peakNits": 3600
       },
       "performance": {
@@ -2285,20 +2444,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": null,
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 45,
+        "wirelessWatts": 25
       },
       "connectivityAndExtras": {
         "primaryFeature": "HiLight, up to 120x zoom",
         "portsOrSensors": null
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": null
       }
     },
     "sourceUrl": "https://store.google.com/in/category/phones",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T12:47:48.696Z"
   },
   {
     "id": "google-pixel-10",
@@ -3054,7 +3213,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 1799,
+    "variantTag": "Global Variant"
   },
   {
     "id": "google-pixel-6a",
@@ -3270,7 +3431,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_5a_5g-11059.php",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 449,
+    "variantTag": "Global Variant"
   },
   {
     "id": "google-pixel-6",
@@ -3324,7 +3487,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 599,
+    "variantTag": "Global Variant"
   },
   {
     "id": "google-pixel-6-pro",
@@ -3378,7 +3543,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://support.google.com/pixelphone/answer/7158570?hl=en-IN",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 899,
+    "variantTag": "Global Variant"
   },
   {
     "id": "google-pixel-4a",
@@ -3486,7 +3653,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_4a_5g-10385.php",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 499,
+    "variantTag": "Global Variant"
   },
   {
     "id": "google-pixel-5",
@@ -3540,7 +3709,221 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/google_pixel_5-10386.php",
-    "updatedAt": "2026-12-21T12:05:16.934Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 699,
+    "variantTag": "Global Variant"
+  },
+  {
+    "id": "google-pixel-3a",
+    "category": "phone",
+    "brand": "Google",
+    "name": "Pixel 3a",
+    "releaseYear": 2019,
+    "priceInr": 39999,
+    "dimensions": {
+      "heightMm": 151.3,
+      "widthMm": 70.1,
+      "thicknessMm": 8.2,
+      "weightGrams": 147
+    },
+    "visuals": {
+      "frameColor": "#c6b8e3",
+      "backColor": "#c6b8e3",
+      "screenWallpaperGradient": [
+        "#8ec5fc",
+        "#e0c3fc"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.6,
+        "type": "OLED",
+        "resolution": "2220x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 670",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3000 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12.2MP OIS, Night Sight, 3.5mm jack",
+        "portsOrSensors": "USB-C, NFC, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "google-pixel-3a-xl",
+    "category": "phone",
+    "brand": "Google",
+    "name": "Pixel 3a XL",
+    "releaseYear": 2019,
+    "priceInr": 44999,
+    "dimensions": {
+      "heightMm": 160.1,
+      "widthMm": 76.1,
+      "thicknessMm": 8.2,
+      "weightGrams": 167
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6,
+        "type": "OLED",
+        "resolution": "2160x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 670",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3700 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12.2MP OIS, Night Sight, 3.5mm jack",
+        "portsOrSensors": "USB-C, NFC, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "google-pixel-3",
+    "category": "phone",
+    "brand": "Google",
+    "name": "Pixel 3",
+    "releaseYear": 2018,
+    "priceInr": 71000,
+    "dimensions": {
+      "heightMm": 145.6,
+      "widthMm": 68.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 148
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.5,
+        "type": "P-OLED",
+        "resolution": "2160x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 845",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "2915 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12.2MP Dual-Pixel OIS, Night Sight",
+        "portsOrSensors": "USB-C, NFC, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "google-pixel-3-xl",
+    "category": "phone",
+    "brand": "Google",
+    "name": "Pixel 3 XL",
+    "releaseYear": 2018,
+    "priceInr": 83000,
+    "dimensions": {
+      "heightMm": 158,
+      "widthMm": 76.7,
+      "thicknessMm": 7.9,
+      "weightGrams": 184
+    },
+    "visuals": {
+      "frameColor": "#eef0f4",
+      "backColor": "#eef0f4",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "P-OLED",
+        "resolution": "2960x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 845",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3430 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12.2MP Dual-Pixel OIS, Dual 8MP front",
+        "portsOrSensors": "USB-C, NFC, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://store.google.com/in/category/phones",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
   },
   {
     "id": "hmd-2660-flip-senior-edition",
@@ -19586,7 +19969,7 @@ export const MOCK = [
     "brand": "iQOO",
     "name": "Z11 5G",
     "releaseYear": 2026,
-    "priceInr": null,
+    "priceInr": 34999,
     "dimensions": {
       "heightMm": 163.72,
       "widthMm": 76.17,
@@ -19632,7 +20015,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.iqoo.com/in/products/z11",
-    "updatedAt": "2026-12-21T12:05:16.936Z"
+    "updatedAt": "2026-12-22T15:54:44.878Z"
   },
   {
     "id": "iqoo-z11-lite",
@@ -20774,7 +21157,7 @@ export const MOCK = [
     "brand": "iQOO",
     "name": "Z9",
     "releaseYear": 2024,
-    "priceInr": null,
+    "priceInr": 19999,
     "dimensions": {
       "heightMm": 163.72,
       "widthMm": 75.88,
@@ -20820,7 +21203,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-z9-price-in-india-125615",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T15:54:44.878Z"
   },
   {
     "id": "iqoo-z9-5g",
@@ -45763,12 +46146,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": "IP69K"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-15t-price-in-india-135991",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T12:47:48.696Z"
   },
   {
     "id": "oneplus-16",
@@ -48468,7 +48851,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n30-5g-price-in-india-118001",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 299.99,
+    "variantTag": "Global Variant"
   },
   {
     "id": "oneplus-open",
@@ -49170,7 +49555,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n300-5g-price-in-india-113953",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 228,
+    "variantTag": "Global Variant"
   },
   {
     "id": "oneplus-9",
@@ -49602,7 +49989,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n200-5g-price-in-india-102690",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 239.99,
+    "variantTag": "Global Variant"
   },
   {
     "id": "oneplus-8",
@@ -49926,7 +50315,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n10-5g-price-in-india-98027",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 299.99,
+    "variantTag": "Global Variant"
   },
   {
     "id": "oneplus-nord-n100",
@@ -49980,7 +50371,274 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-n100-price-in-india-98026",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 179.99,
+    "variantTag": "Global Variant"
+  },
+  {
+    "id": "oneplus-7",
+    "category": "phone",
+    "brand": "OnePlus",
+    "name": "OnePlus 7",
+    "releaseYear": 2019,
+    "priceInr": 32999,
+    "dimensions": {
+      "heightMm": 157.7,
+      "widthMm": 74.8,
+      "thicknessMm": 8.2,
+      "weightGrams": 182
+    },
+    "visuals": {
+      "frameColor": "#4b4e54",
+      "backColor": "#4b4e54",
+      "screenWallpaperGradient": [
+        "#ff0844",
+        "#ffb199"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.41,
+        "type": "Optic AMOLED",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 855",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3700 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Sony IMX586 OIS + 5MP, 16MP front",
+        "portsOrSensors": "USB-C, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oneplus.in/phone",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "oneplus-7-pro",
+    "category": "phone",
+    "brand": "OnePlus",
+    "name": "OnePlus 7 Pro",
+    "releaseYear": 2019,
+    "priceInr": 48999,
+    "dimensions": {
+      "heightMm": 162.6,
+      "widthMm": 75.9,
+      "thicknessMm": 8.8,
+      "weightGrams": 206
+    },
+    "visuals": {
+      "frameColor": "#3c495b",
+      "backColor": "#3c495b",
+      "screenWallpaperGradient": [
+        "#00c6fb",
+        "#005bea"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.67,
+        "type": "Fluid AMOLED",
+        "resolution": "3120x1440",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 855",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 30,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP OIS + 16MP ultrawide + 8MP 3x telephoto, 16MP pop-up front",
+        "portsOrSensors": "USB-C, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oneplus.in/phone",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "oneplus-7t",
+    "category": "phone",
+    "brand": "OnePlus",
+    "name": "OnePlus 7T",
+    "releaseYear": 2019,
+    "priceInr": 37999,
+    "dimensions": {
+      "heightMm": 160.94,
+      "widthMm": 74.44,
+      "thicknessMm": 8.13,
+      "weightGrams": 190
+    },
+    "visuals": {
+      "frameColor": "#7894b0",
+      "backColor": "#7894b0",
+      "screenWallpaperGradient": [
+        "#6a11cb",
+        "#2575fc"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.55,
+        "type": "Fluid AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 855 Plus",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3800 mAh",
+        "wiredWatts": 30,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP OIS + 16MP ultrawide + 12MP 2x telephoto, 16MP front",
+        "portsOrSensors": "USB-C, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oneplus.in/phone",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "oneplus-6",
+    "category": "phone",
+    "brand": "OnePlus",
+    "name": "OnePlus 6",
+    "releaseYear": 2018,
+    "priceInr": 34999,
+    "dimensions": {
+      "heightMm": 155.7,
+      "widthMm": 75.4,
+      "thicknessMm": 7.75,
+      "weightGrams": 177
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#f83600",
+        "#f9d423"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.28,
+        "type": "Optic AMOLED",
+        "resolution": "2280x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 845",
+        "ramGb": 6,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3300 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "16MP OIS + 20MP dual camera, 16MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oneplus.in/phone",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
+  },
+  {
+    "id": "oneplus-6t",
+    "category": "phone",
+    "brand": "OnePlus",
+    "name": "OnePlus 6T",
+    "releaseYear": 2018,
+    "priceInr": 37999,
+    "dimensions": {
+      "heightMm": 157.5,
+      "widthMm": 74.8,
+      "thicknessMm": 8.2,
+      "weightGrams": 185
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.41,
+        "type": "Optic AMOLED",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 845",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3700 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "16MP OIS + 20MP dual camera, In-display fingerprint",
+        "portsOrSensors": "USB-C, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.oneplus.in/phone",
+    "updatedAt": "2026-12-22T12:27:34.034Z"
   },
   {
     "id": "oppo-a6-5g",
@@ -65216,7 +65874,7 @@ export const MOCK = [
     "brand": "POCO",
     "name": "C85",
     "releaseYear": 2025,
-    "priceInr": null,
+    "priceInr": 16499,
     "dimensions": {
       "heightMm": 171.56,
       "widthMm": 79.47,
@@ -65262,7 +65920,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-c85-price-in-india-134285",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T15:54:29.254Z"
   },
   {
     "id": "poco-c85-5g",
@@ -66072,7 +66730,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f6-pro-price-in-india-125988",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 449,
+    "variantTag": "Global Variant"
   },
   {
     "id": "poco-m6-4g",
@@ -66774,7 +67434,9 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/poco-f5-pro-5g-price-in-india-117405",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T16:00:57.179Z",
+    "priceUsd": 449,
+    "variantTag": "Global Variant"
   },
   {
     "id": "poco-m6-5g",
@@ -68289,6 +68951,59 @@ export const MOCK = [
     "updatedAt": "2026-12-21T12:05:16.944Z"
   },
   {
+    "id": "poco-f1",
+    "category": "phone",
+    "brand": "POCO",
+    "name": "POCO F1",
+    "releaseYear": 2018,
+    "priceInr": 20999,
+    "dimensions": {
+      "heightMm": 155.5,
+      "widthMm": 75.3,
+      "thicknessMm": 8.8,
+      "weightGrams": 180
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#f6d365",
+        "#fda085"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.18,
+        "type": "IPS LCD",
+        "resolution": "2246x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 845",
+        "ramGb": 6,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP Dual-Pixel + 5MP, 20MP IR Face Unlock",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.mi.com/in/phone/",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
     "id": "realme-16-5g",
     "category": "phone",
     "brand": "Realme",
@@ -69374,7 +70089,7 @@ export const MOCK = [
     "brand": "Realme",
     "name": "P4x",
     "releaseYear": 2026,
-    "priceInr": null,
+    "priceInr": 15999,
     "dimensions": {
       "heightMm": 166.48,
       "widthMm": 78.23,
@@ -69420,7 +70135,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-p4x-price-in-india-136832",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T15:54:29.254Z"
   },
   {
     "id": "realme-14-5g",
@@ -69914,7 +70629,7 @@ export const MOCK = [
     "brand": "Realme",
     "name": "C71",
     "releaseYear": 2025,
-    "priceInr": null,
+    "priceInr": 7699,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -69960,7 +70675,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gadgets360.com/realme-c71-price-in-india-132771",
-    "updatedAt": "2026-12-21T12:05:16.944Z"
+    "updatedAt": "2026-12-22T15:54:29.254Z"
   },
   {
     "id": "realme-c71-4g",
@@ -80439,6 +81154,271 @@ export const MOCK = [
     "updatedAt": "2026-12-21T12:05:16.945Z"
   },
   {
+    "id": "realme-3-pro",
+    "category": "phone",
+    "brand": "Realme",
+    "name": "3 Pro",
+    "releaseYear": 2019,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 156.8,
+      "widthMm": 74.2,
+      "thicknessMm": 8.3,
+      "weightGrams": 172
+    },
+    "visuals": {
+      "frameColor": "#594b63",
+      "backColor": "#594b63",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "IPS LCD",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 710",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4045 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "16MP Sony IMX519 + 5MP, 25MP front",
+        "portsOrSensors": "microUSB, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.realme.com/in/realme-phones",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "realme-5-pro",
+    "category": "phone",
+    "brand": "Realme",
+    "name": "5 Pro",
+    "releaseYear": 2019,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 157,
+      "widthMm": 74.2,
+      "thicknessMm": 8.9,
+      "weightGrams": 184
+    },
+    "visuals": {
+      "frameColor": "#6a96a3",
+      "backColor": "#6a96a3",
+      "screenWallpaperGradient": [
+        "#5ee7df",
+        "#b490ca"
+      ],
+      "lenses": 4
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "IPS LCD",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 712",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4035 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Sony IMX586 quad camera, 16MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.realme.com/in/realme-phones",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "realme-x",
+    "category": "phone",
+    "brand": "Realme",
+    "name": "Realme X",
+    "releaseYear": 2019,
+    "priceInr": 16999,
+    "dimensions": {
+      "heightMm": 161.2,
+      "widthMm": 76,
+      "thicknessMm": 9.4,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#eef0f4",
+      "backColor": "#eef0f4",
+      "screenWallpaperGradient": [
+        "#00c6fb",
+        "#005bea"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.53,
+        "type": "AMOLED",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 710",
+        "ramGb": 4,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3765 mAh",
+        "wiredWatts": 20,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Sony IMX586 + 5MP, 16MP pop-up front",
+        "portsOrSensors": "USB-C, 3.5mm jack, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.realme.com/in/realme-phones",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "realme-x2-pro",
+    "category": "phone",
+    "brand": "Realme",
+    "name": "X2 Pro",
+    "releaseYear": 2019,
+    "priceInr": 29999,
+    "dimensions": {
+      "heightMm": 161,
+      "widthMm": 75.7,
+      "thicknessMm": 8.7,
+      "weightGrams": 199
+    },
+    "visuals": {
+      "frameColor": "#3c495b",
+      "backColor": "#3c495b",
+      "screenWallpaperGradient": [
+        "#6a11cb",
+        "#2575fc"
+      ],
+      "lenses": 4
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.5,
+        "type": "Super AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 90,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 855 Plus",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 50,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP quad camera + 13MP telephoto, 50W SuperVOOC",
+        "portsOrSensors": "USB-C, 3.5mm jack, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.realme.com/in/realme-phones",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "realme-2-pro",
+    "category": "phone",
+    "brand": "Realme",
+    "name": "2 Pro",
+    "releaseYear": 2018,
+    "priceInr": 13990,
+    "dimensions": {
+      "heightMm": 156.7,
+      "widthMm": 74,
+      "thicknessMm": 8.5,
+      "weightGrams": 174
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "IPS LCD",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 660",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3500 mAh",
+        "wiredWatts": 10,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "16MP + 2MP dual camera, 16MP front",
+        "portsOrSensors": "microUSB, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.realme.com/in/realme-phones",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
     "id": "redmi-15a-5g",
     "category": "phone",
     "brand": "Redmi",
@@ -88917,6 +89897,218 @@ export const MOCK = [
     "updatedAt": "2026-12-21T12:05:16.946Z"
   },
   {
+    "id": "redmi-k20-pro",
+    "category": "phone",
+    "brand": "Redmi",
+    "name": "K20 Pro",
+    "releaseYear": 2019,
+    "priceInr": 27999,
+    "dimensions": {
+      "heightMm": 156.7,
+      "widthMm": 74.3,
+      "thicknessMm": 8.8,
+      "weightGrams": 191
+    },
+    "visuals": {
+      "frameColor": "#b91c1c",
+      "backColor": "#b91c1c",
+      "screenWallpaperGradient": [
+        "#f83600",
+        "#f9d423"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.39,
+        "type": "Super AMOLED",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 855",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 27,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Sony IMX586 + 13MP ultrawide + 8MP telephoto, 20MP pop-up front",
+        "portsOrSensors": "USB-C, 3.5mm jack, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.mi.com/in/phone/",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "redmi-note-7-pro",
+    "category": "phone",
+    "brand": "Redmi",
+    "name": "Note 7 Pro",
+    "releaseYear": 2019,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 159.21,
+      "widthMm": 75.21,
+      "thicknessMm": 8.1,
+      "weightGrams": 186
+    },
+    "visuals": {
+      "frameColor": "#3c495b",
+      "backColor": "#3c495b",
+      "screenWallpaperGradient": [
+        "#ff0844",
+        "#ffb199"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "IPS LCD",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 675",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "48MP Sony IMX586 + 5MP, 13MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint, IR blaster"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.mi.com/in/phone/",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "redmi-note-8-pro",
+    "category": "phone",
+    "brand": "Redmi",
+    "name": "Note 8 Pro",
+    "releaseYear": 2019,
+    "priceInr": 14999,
+    "dimensions": {
+      "heightMm": 161.37,
+      "widthMm": 76.4,
+      "thicknessMm": 8.79,
+      "weightGrams": 199.8
+    },
+    "visuals": {
+      "frameColor": "#4a5f4d",
+      "backColor": "#4a5f4d",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 4
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.53,
+        "type": "IPS LCD",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "MediaTek Helio G90T",
+        "ramGb": 6,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 18,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "64MP quad camera, 20MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint, IR blaster"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.mi.com/in/phone/",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
+    "id": "redmi-note-5-pro",
+    "category": "phone",
+    "brand": "Redmi",
+    "name": "Note 5 Pro",
+    "releaseYear": 2018,
+    "priceInr": 13999,
+    "dimensions": {
+      "heightMm": 158.6,
+      "widthMm": 75.4,
+      "thicknessMm": 8.05,
+      "weightGrams": 181
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.99,
+        "type": "IPS LCD",
+        "resolution": "2160x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 636",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 10,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP + 5MP dual camera, 20MP front",
+        "portsOrSensors": "microUSB, 3.5mm jack, Rear fingerprint, IR blaster"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.mi.com/in/phone/",
+    "updatedAt": "2026-12-22T12:48:44.781Z"
+  },
+  {
     "id": "galaxy-a07-5g",
     "category": "phone",
     "brand": "Samsung",
@@ -94484,7 +95676,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy M13 (India)",
     "releaseYear": 2022,
-    "priceInr": null,
+    "priceInr": 11999,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -94530,7 +95722,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m13_(india)-11654.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-m13-5g",
@@ -95402,7 +96594,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy A12 (India)",
     "releaseYear": 2021,
-    "priceInr": null,
+    "priceInr": 12999,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -95448,7 +96640,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_a12_(india)-11087.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-a12-nacho",
@@ -96266,7 +97458,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy M12 (India)",
     "releaseYear": 2021,
-    "priceInr": null,
+    "priceInr": 10999,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -96312,7 +97504,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m12_(india)-10578.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-m21-2021",
@@ -96320,7 +97512,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy M21 2021",
     "releaseYear": 2021,
-    "priceInr": null,
+    "priceInr": 12499,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -96366,7 +97558,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m21_2021-11015.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-m22",
@@ -98156,7 +99348,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy M31 Prime",
     "releaseYear": 2020,
-    "priceInr": null,
+    "priceInr": 16499,
     "dimensions": {
       "heightMm": null,
       "widthMm": null,
@@ -98202,7 +99394,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_m31_prime-10496.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-m31s",
@@ -98642,7 +99834,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy S20 Ultra 5G",
     "releaseYear": 2020,
-    "priceInr": null,
+    "priceInr": 92999,
     "dimensions": {
       "heightMm": 166.9,
       "widthMm": 76,
@@ -98688,7 +99880,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s20_ultra_5g-10040.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-s20-plus-5g",
@@ -98696,7 +99888,7 @@ export const MOCK = [
     "brand": "Samsung",
     "name": "Galaxy S20+ 5G",
     "releaseYear": 2020,
-    "priceInr": null,
+    "priceInr": 73999,
     "dimensions": {
       "heightMm": 161.9,
       "widthMm": 73.7,
@@ -98742,7 +99934,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_s20+_5g-10041.php",
-    "updatedAt": "2026-12-21T12:05:16.948Z"
+    "updatedAt": "2026-12-22T15:52:29.629Z"
   },
   {
     "id": "galaxy-xcover-pro",
@@ -98905,6 +100097,536 @@ export const MOCK = [
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_z_fold2_5g-10342.php",
     "updatedAt": "2026-12-21T12:05:16.948Z"
+  },
+  {
+    "id": "galaxy-a50",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A50",
+    "releaseYear": 2019,
+    "priceInr": 19990,
+    "dimensions": {
+      "heightMm": 158.5,
+      "widthMm": 74.7,
+      "thicknessMm": 7.7,
+      "weightGrams": 166
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#00c6fb",
+        "#005bea"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Super AMOLED",
+        "resolution": "2340x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9610",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "25MP + 8MP ultrawide + 5MP, 25MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-a70",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy A70",
+    "releaseYear": 2019,
+    "priceInr": 28990,
+    "dimensions": {
+      "heightMm": 164.2,
+      "widthMm": 76.7,
+      "thicknessMm": 7.9,
+      "weightGrams": 183
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#6a11cb",
+        "#2575fc"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.7,
+        "type": "Super AMOLED",
+        "resolution": "2400x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Qualcomm Snapdragon 675",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4500 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": 0
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "32MP + 8MP ultrawide + 5MP, 32MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, In-display fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Polycarbonate",
+        "ip": null
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-note-10",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Note 10",
+    "releaseYear": 2019,
+    "priceInr": 69999,
+    "dimensions": {
+      "heightMm": 151,
+      "widthMm": 71.8,
+      "thicknessMm": 7.9,
+      "weightGrams": 168
+    },
+    "visuals": {
+      "frameColor": "#d0d5dd",
+      "backColor": "#d0d5dd",
+      "screenWallpaperGradient": [
+        "#f093fb",
+        "#f5576c"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.3,
+        "type": "Dynamic AMOLED",
+        "resolution": "2280x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9825",
+        "ramGb": 8,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3500 mAh",
+        "wiredWatts": 25,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "S Pen, 12MP OIS + 16MP ultrawide + 12MP telephoto",
+        "portsOrSensors": "USB-C, Ultrasonic fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-note-10-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Note 10+",
+    "releaseYear": 2019,
+    "priceInr": 79999,
+    "dimensions": {
+      "heightMm": 162.3,
+      "widthMm": 77.2,
+      "thicknessMm": 7.9,
+      "weightGrams": 196
+    },
+    "visuals": {
+      "frameColor": "#d0d5dd",
+      "backColor": "#d0d5dd",
+      "screenWallpaperGradient": [
+        "#5ee7df",
+        "#b490ca"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.8,
+        "type": "Dynamic AMOLED",
+        "resolution": "3040x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9825",
+        "ramGb": 12,
+        "storageGb": 256,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4300 mAh",
+        "wiredWatts": 45,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "S Pen, 12MP OIS + 16MP ultrawide + 12MP telephoto + DepthVision",
+        "portsOrSensors": "USB-C, Ultrasonic fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-s10",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S10",
+    "releaseYear": 2019,
+    "priceInr": 66900,
+    "dimensions": {
+      "heightMm": 149.9,
+      "widthMm": 70.4,
+      "thicknessMm": 7.8,
+      "weightGrams": 157
+    },
+    "visuals": {
+      "frameColor": "#eef0f4",
+      "backColor": "#eef0f4",
+      "screenWallpaperGradient": [
+        "#a18cd1",
+        "#fbc2eb"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.1,
+        "type": "Dynamic AMOLED",
+        "resolution": "3040x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9820",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3400 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP OIS + 16MP ultrawide + 12MP telephoto",
+        "portsOrSensors": "USB-C, 3.5mm jack, Ultrasonic fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-s10-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S10+",
+    "releaseYear": 2019,
+    "priceInr": 73900,
+    "dimensions": {
+      "heightMm": 157.6,
+      "widthMm": 74.1,
+      "thicknessMm": 7.8,
+      "weightGrams": 175
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#4facfe",
+        "#00f2fe"
+      ],
+      "lenses": 3
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Dynamic AMOLED",
+        "resolution": "3040x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9820",
+        "ramGb": 8,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4100 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP OIS + 16MP ultrawide + 12MP telephoto, Dual front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Ultrasonic fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-s10e",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S10e",
+    "releaseYear": 2019,
+    "priceInr": 55900,
+    "dimensions": {
+      "heightMm": 142.2,
+      "widthMm": 69.9,
+      "thicknessMm": 7.9,
+      "weightGrams": 150
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#43e97b",
+        "#38f9d7"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.8,
+        "type": "Dynamic AMOLED",
+        "resolution": "2280x1080",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9820",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3100 mAh",
+        "wiredWatts": 15,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP OIS + 16MP ultrawide, Side fingerprint",
+        "portsOrSensors": "USB-C, 3.5mm jack, Side fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-note-9",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy Note 9",
+    "releaseYear": 2018,
+    "priceInr": 67900,
+    "dimensions": {
+      "heightMm": 161.9,
+      "widthMm": 76.4,
+      "thicknessMm": 8.8,
+      "weightGrams": 201
+    },
+    "visuals": {
+      "frameColor": "#3c495b",
+      "backColor": "#3c495b",
+      "screenWallpaperGradient": [
+        "#f83600",
+        "#f9d423"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.4,
+        "type": "Super AMOLED",
+        "resolution": "2960x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9810",
+        "ramGb": 6,
+        "storageGb": 128,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "4000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Bluetooth S Pen, Dual 12MP OIS, 8MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-s9",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S9",
+    "releaseYear": 2018,
+    "priceInr": 57900,
+    "dimensions": {
+      "heightMm": 147.7,
+      "widthMm": 68.7,
+      "thicknessMm": 8.5,
+      "weightGrams": 163
+    },
+    "visuals": {
+      "frameColor": "#1f2329",
+      "backColor": "#1f2329",
+      "screenWallpaperGradient": [
+        "#667eea",
+        "#764ba2"
+      ],
+      "lenses": 1
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 5.8,
+        "type": "Super AMOLED",
+        "resolution": "2960x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9810",
+        "ramGb": 4,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3000 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "12MP dual-aperture OIS, 8MP front, 3.5mm jack",
+        "portsOrSensors": "USB-C, Rear fingerprint, Iris scanner"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
+  },
+  {
+    "id": "galaxy-s9-plus",
+    "category": "phone",
+    "brand": "Samsung",
+    "name": "Galaxy S9+",
+    "releaseYear": 2018,
+    "priceInr": 64900,
+    "dimensions": {
+      "heightMm": 158.1,
+      "widthMm": 73.8,
+      "thicknessMm": 8.5,
+      "weightGrams": 189
+    },
+    "visuals": {
+      "frameColor": "#3c495b",
+      "backColor": "#3c495b",
+      "screenWallpaperGradient": [
+        "#00c6fb",
+        "#005bea"
+      ],
+      "lenses": 2
+    },
+    "specs": {
+      "display": {
+        "sizeInches": 6.2,
+        "type": "Super AMOLED",
+        "resolution": "2960x1440",
+        "refreshHz": 60,
+        "peakNits": null
+      },
+      "performance": {
+        "chipset": "Exynos 9810",
+        "ramGb": 6,
+        "storageGb": 64,
+        "benchmarkScore": null
+      },
+      "battery": {
+        "capacity": "3500 mAh",
+        "wiredWatts": null,
+        "wirelessWatts": null
+      },
+      "connectivityAndExtras": {
+        "primaryFeature": "Dual 12MP wide + telephoto OIS, 8MP front",
+        "portsOrSensors": "USB-C, 3.5mm jack, Rear fingerprint"
+      },
+      "build": {
+        "frameMaterial": "Aluminium",
+        "ip": "IP68"
+      }
+    },
+    "sourceUrl": "https://www.samsung.com/in/smartphones/",
+    "updatedAt": "2026-12-22T12:33:59.105Z"
   },
   {
     "id": "tecno-camon-50",

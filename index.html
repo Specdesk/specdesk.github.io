@@ -133,7 +133,15 @@
       gap: 8px;
       padding: 8px 12px;
       color: var(--mu);
-      font-size: 14px
+      font-size: 14px;
+      cursor: pointer;
+      transition: border-color .15s, background-color .15s
+    }
+
+    .slot:hover,
+    .slot.target {
+      border-color: var(--cy);
+      background: color-mix(in srgb, var(--cy) 8%, transparent)
     }
 
     .slot.on {
@@ -297,6 +305,8 @@
       min-height: 260px;
       margin-top: 28px;
       overflow: hidden;
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none;
       background: radial-gradient(80% 60% at 50% 105%, rgba(99, 102, 241, .32), transparent 70%), radial-gradient(40% 30% at 50% 0%, rgba(34, 211, 238, .1), transparent), #0b0d14
     }
 
@@ -329,7 +339,10 @@
       border-radius: 99px;
       max-width: calc(100% - 16px);
       overflow: auto;
-      scrollbar-width: none
+      scrollbar-width: none;
+      background: color-mix(in srgb, var(--stage) 88%, transparent);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none
     }
 
     .presets::-webkit-scrollbar {
@@ -718,12 +731,11 @@
       gap: 8px;
       padding: 8px 14px;
       border-radius: 99px;
-      background: color-mix(in srgb, var(--stage) 82%, transparent);
+      background: color-mix(in srgb, var(--stage) 92%, transparent);
       border: 1px solid var(--line);
       font-size: 12px;
       color: var(--mu);
-      pointer-events: none;
-      backdrop-filter: blur(8px)
+      pointer-events: none
     }
 
     .stage-skel[hidden] {
@@ -785,7 +797,10 @@
       border-radius: 99px;
       max-width: calc(100% - 24px);
       overflow: auto;
-      scrollbar-width: none
+      scrollbar-width: none;
+      background: color-mix(in srgb, var(--stage) 88%, transparent);
+      backdrop-filter: none;
+      -webkit-backdrop-filter: none
     }
 
     .stage-themes::-webkit-scrollbar {
@@ -1005,6 +1020,83 @@
       min-height: 1em;
       margin: 0
     }
+
+    /* ===== Compare share & product links ===== */
+    .mhead-ctl { display: grid; gap: 6px; align-content: start }
+    .share-btn { background: none; border: 1px solid var(--line); border-radius: 8px; padding: 4px 10px; font-size: 12px; color: var(--tx); justify-self: start }
+    .share-btn:hover { border-color: var(--cy) }
+    .share-msg { font-size: 11px; color: var(--ok); min-height: 1em }
+    .mdev-link { color: inherit; text-decoration: none; display: grid; gap: 2px; justify-items: start }
+    .mdev-link:hover b { color: var(--cy) }
+    .mdev-acts { display: flex; gap: 6px; align-items: center; margin-top: 4px; flex-wrap: wrap }
+    .mdev-acts a { font-size: 12px; color: var(--cy); text-decoration: none; border: 1px solid var(--line); border-radius: 8px; padding: 3px 9px }
+    .mdev-acts a:hover { border-color: var(--cy) }
+    .mdev-acts button { margin-top: 0 }
+
+    /* ===== Phone Finder ===== */
+    .finder { margin-top: 28px; padding: clamp(14px, 2.2vw, 22px); display: grid; gap: 14px }
+    .finder-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-end }
+    .finder-head h2 { margin: 0 0 2px; font-size: clamp(18px, 2.4vw, 22px) }
+    .finder-sub { margin: 0; color: var(--mu); font-size: 13px }
+    .finder-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap }
+    .finder-count { font-size: 13px; color: var(--mu); white-space: nowrap }
+    .finder-sel { width: auto; min-width: 170px; padding: 8px 10px }
+    .finder-search-wrap { position: relative }
+    .finder-suggest { position: absolute; left: 0; right: 0; top: calc(100% + 4px); z-index: 10; background: var(--bg); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; box-shadow: 0 12px 28px rgba(0, 0, 0, .38) }
+    .finder-suggest[hidden] { display: none }
+    .finder-suggest button { width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 10px; background: none; border: 0; border-bottom: 1px solid var(--line); padding: 9px 12px; text-align: left; font-size: 13px }
+    .finder-suggest button:last-child { border-bottom: 0 }
+    .finder-suggest button:hover { background: var(--card) }
+    .finder-suggest small { color: var(--mu); white-space: nowrap }
+    .finder-filters { border: 1px solid var(--line); border-radius: 12px; background: var(--card) }
+    .finder-filters summary { padding: 10px 14px; font-size: 14px }
+    .finder-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; padding: 0 14px 14px }
+    .finder-grid label { display: grid; gap: 4px; font-size: 12px; color: var(--mu) }
+    .finder-grid .fld { padding: 7px 10px; font-size: 13px; color: var(--tx) }
+    .finder-results { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr)); gap: 12px }
+    .fcard { border: 1px solid var(--line); border-radius: 12px; background: var(--card); overflow: hidden; display: grid; grid-template-rows: 130px 1fr }
+    .fcard-link { display: block; text-decoration: none }
+    .fcard-thumb { height: 100%; display: grid; place-items: center; padding: 10px; color: #fff; font-weight: 600; font-size: 14px }
+    .fcard-thumb .dev-img { max-height: 110px; width: auto; border-radius: 6px; padding: 4px }
+    .fcard-body { padding: 12px; display: grid; gap: 5px; align-content: start }
+    .fcard-title { color: var(--tx); text-decoration: none; font-size: 14px; line-height: 1.3 }
+    .fcard-title:hover { color: var(--cy) }
+    .fcard-meta, .fcard-specs { font-size: 12px; color: var(--mu) }
+    .fcard-price { font-size: 14px; font-weight: 600; color: var(--cy); margin-top: 2px }
+    .fcard-btns { display: flex; gap: 6px; margin-top: 6px }
+    .fcard-btns .btn { padding: 6px 10px; font-size: 12px; text-decoration: none; flex: 1; text-align: center }
+    .fcard-added { border-color: var(--cy); color: var(--cy) }
+    .finder-more-wrap { display: flex; justify-content: center }
+    .tag-global { display: inline-block; font-size: 10.5px; font-weight: 600; letter-spacing: .03em; padding: 2px 7px; border-radius: 99px; border: 1px solid color-mix(in srgb, var(--cy) 45%, var(--line)); color: var(--cy); background: color-mix(in srgb, var(--cy) 10%, transparent); vertical-align: middle; margin-left: 4px }
+    .top-nav-links { display: flex; gap: 6px; align-items: center; margin-right: auto; margin-left: 16px }
+    .top-nav-links a { color: var(--mu); text-decoration: none; font-size: 13px; padding: 4px 8px; border-radius: 8px }
+    .top-nav-links a:hover { color: var(--tx); background: var(--card) }
+    @media(max-width:600px) { .top-nav-links { display: none } }
+
+    /* ===== Size Visualizer & 3D Source Badge ===== */
+    .stage-badge { position: absolute; bottom: 54px; left: 14px; font-size: 11px; color: var(--mu); background: color-mix(in srgb, var(--stage) 88%, transparent); border: 1px solid var(--line); border-radius: 99px; padding: 3px 10px; z-index: 2; pointer-events: none }
+    .stage-badge:empty { display: none }
+    .stage-spin { position: absolute; right: 14px; bottom: 54px; z-index: 3; display: inline-flex; align-items: center; gap: 6px; padding: 5px 11px; border-radius: 99px; border: 1px solid var(--line); background: color-mix(in srgb, var(--stage) 90%, transparent); color: var(--mu); font-size: 11.5px; cursor: pointer }
+    .stage-spin:hover { color: var(--tx); border-color: color-mix(in srgb, var(--cy) 50%, var(--line)) }
+    .stage-spin[aria-pressed=true] { color: var(--tx); border-color: var(--cy); background: color-mix(in srgb, var(--cy) 18%, var(--stage)) }
+    .stage-spin i { width: 8px; height: 8px; border-radius: 50%; background: var(--mu) }
+    .stage-spin[aria-pressed=true] i { background: var(--cy) }
+    .viz { margin-top: 22px; padding: clamp(14px, 2vw, 20px); display: grid; gap: 14px }
+    .viz-head { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; align-items: flex-end }
+    .viz-head h2 { margin: 0 0 2px; font-size: clamp(17px, 2.2vw, 20px) }
+    .viz-controls { display: flex; gap: 8px; flex-wrap: wrap }
+    .viz-seg { display: inline-flex; border: 1px solid var(--line); border-radius: 99px; padding: 3px; gap: 2px; background: var(--card) }
+    .viz-seg button { background: none; border: 0; border-radius: 99px; padding: 5px 11px; font-size: 12px; color: var(--mu) }
+    .viz-seg button[aria-pressed=true] { background: color-mix(in srgb, var(--cy) 18%, transparent); color: var(--tx) }
+    .viz-canvas { display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 12px; overflow-x: auto }
+    .viz-svg { max-width: 100%; height: auto; max-height: 360px; color: var(--tx) }
+    .viz-legend { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 10px }
+    .viz-item { display: flex; gap: 9px; align-items: flex-start; padding: 9px 11px; border: 1px solid var(--line); border-radius: 10px; background: var(--card) }
+    .viz-dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 5px; flex: none }
+    .viz-item b { display: block; font-size: 13px }
+    .viz-item small { display: block; color: var(--mu); font-size: 12px }
+    .viz-deltas { display: flex; gap: 14px; flex-wrap: wrap; font-size: 12.5px; color: var(--mu); border-top: 1px solid var(--line); padding-top: 10px }
+    .viz-deltas b { color: var(--tx) }
   </style>
 </head>
 
@@ -1012,6 +1104,11 @@
   <div class="wrap">
     <nav class="top glass" aria-label="Site">
       <a class="brand" href="#">Spec Desk</a>
+      <div class="top-nav-links">
+        <a href="#matrix">Compare</a>
+        <a href="#stageSection">3D Stage</a>
+        <a href="#finder">Phone Finder</a>
+      </div>
       <div class="acts">
         <button class="btn" id="loginBtn" data-act="login">Log in</button>
         <button class="btn" data-act="settings">Settings</button>
@@ -1033,20 +1130,27 @@
 
 
     <section id="matrix" aria-label="Spec comparison"></section>
-    <section class="glass stage" aria-label="3D comparison stage">
+    <section class="glass stage" id="stageSection" aria-label="3D comparison stage">
       <canvas id="gl"></canvas>
       <div class="stage-skel" id="stageSkel" hidden><i></i><span>Loading 3D models…</span></div>
       <div id="stagemsg">Scroll into view to load 3D stage…</div>
       <div class="hint">Drag 360° to rotate · scroll or pinch to zoom</div>
+      <div class="stage-badge" id="stageBadge"></div>
+      <button type="button" class="stage-spin" id="autoSpinBtn" aria-pressed="false" title="Toggle auto-rotation"><i></i><span>Auto-rotate: Off</span></button>
       <div class="stage-themes glass" id="stageThemes" aria-label="3D stage themes"></div>
       <div class="presets glass" id="presets">
-        <button data-v="front" aria-pressed="true">Front display</button>
-        <button data-v="side" aria-pressed="false">Side profile</button>
-        <button data-v="back" aria-pressed="false">Back camera</button>
-        <button data-v="top" aria-pressed="false">Top-down scale</button>
-        <button data-v="live" aria-pressed="false">Live photo</button>
+        <button data-v="front" aria-pressed="true">Front</button>
+        <button data-v="side" aria-pressed="false">Side</button>
+        <button data-v="back" aria-pressed="false">Back</button>
+        <button data-v="bottom" aria-pressed="false">Bottom</button>
+        <button data-v="top" aria-pressed="false">Top scale</button>
+        <button data-v="live" aria-pressed="false">Spin</button>
+        <button data-v="outline" aria-pressed="false">Outline</button>
+        <button data-v="reset" aria-pressed="false">Reset</button>
       </div>
     </section>
+    <section class="glass viz" id="sizeViz" aria-label="Size Visualizer"></section>
+    <section class="glass finder" id="finder" aria-label="Phone Finder"></section>
     <footer>Specs come from manufacturer spec pages and Indian launch listings, with prices in ₹ for the base storage.
       Third-party teardown figures are used where battery mAh is unpublished. Synced with Firebase Firestore when
       connected.</footer>
