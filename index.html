@@ -1499,12 +1499,17 @@
 
     function makeStage(THREE, { OrbitControls, RoundedBoxGeometry, RoomEnvironment, GLTFLoader, DRACOLoader, KTX2Loader }) {
       const S = 0.01, host = $('.stage'), cv = $('#gl'), skel = $('#stageSkel');
+      const isNarrow = () => (host.clientWidth || window.innerWidth) < 720;
+      const capDpr = () => Math.min(window.devicePixelRatio || 1, isNarrow() ? 1.5 : 2);
       const renderer = new THREE.WebGLRenderer({ canvas: cv, antialias: true, alpha: true, powerPreference: 'high-performance' });
-      renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
-      renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.setPixelRatio(capDpr());
+      renderer.shadowMap.enabled = true;
+      renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+      renderer.shadowMap.autoUpdate = false;
       renderer.toneMapping = THREE.ACESFilmicToneMapping;
       renderer.toneMappingExposure = 1.05;
-      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 4, 16);
+      const maxAniso = Math.min(renderer.capabilities.getMaxAnisotropy() || 4, isNarrow() ? 8 : 16);
+      const refreshShadow = () => { renderer.shadowMap.needsUpdate = true; };
 
       const scene = new THREE.Scene();
       const pm = new THREE.PMREMGenerator(renderer);
@@ -1525,19 +1530,19 @@
       ctl.touches = { ONE: THREE.TOUCH.ROTATE, TWO: THREE.TOUCH.DOLLY_PAN };
 
       const key = new THREE.DirectionalLight(0xffffff, 2.4); key.position.set(3, 7, 5); key.castShadow = true;
-      key.shadow.mapSize.set(1024, 1024); Object.assign(key.shadow.camera, { left: -6, right: 6, top: 6, bottom: -6, near: 0.5, far: 20 }); key.shadow.radius = 5;
+      key.shadow.mapSize.set(512, 512); Object.assign(key.shadow.camera, { left: -3.5, right: 3.5, top: 2.6, bottom: -2.6, near: 0.5, far: 16 }); key.shadow.radius = 3;
       const rim = new THREE.DirectionalLight(0x22d3ee, 1.4); rim.position.set(-5, 3, -4);
       const rim2 = new THREE.DirectionalLight(0x6366f1, 0.9); rim2.position.set(5, 2, -5);
       const amb = new THREE.AmbientLight(0x6677aa, 0.42);
       scene.add(key, rim, rim2, amb);
 
       const shadowMat = new THREE.ShadowMaterial({ opacity: .5 });
-      const floor = new THREE.Mesh(new THREE.CircleGeometry(30, 64), shadowMat);
+      const floor = new THREE.Mesh(new THREE.CircleGeometry(7, 32), shadowMat);
       floor.rotation.x = -Math.PI / 2; floor.receiveShadow = true; scene.add(floor);
       const ringMat = new THREE.MeshBasicMaterial({ color: 0x22d3ee, transparent: true, opacity: .42, side: THREE.FrontSide });
-      const ring1 = new THREE.Mesh(new THREE.RingGeometry(2.8, 2.85, 96), ringMat);
+      const ring1 = new THREE.Mesh(new THREE.RingGeometry(2.8, 2.85, 48), ringMat);
       ring1.rotation.x = -Math.PI / 2; ring1.position.y = 0.002; scene.add(ring1);
-      const ring2 = new THREE.Mesh(new THREE.RingGeometry(3.9, 3.93, 96), ringMat);
+      const ring2 = new THREE.Mesh(new THREE.RingGeometry(3.9, 3.93, 48), ringMat);
       ring2.rotation.x = -Math.PI / 2; ring2.position.y = 0.002; scene.add(ring2);
 
       const gridMat = new THREE.LineBasicMaterial({ color: 0x38bdf8, transparent: true, opacity: .14 });
@@ -1553,7 +1558,7 @@
       const topGrid = new THREE.LineSegments(topGeo, topGridMat);
       scene.add(topGrid);
 
-      const pCount = 150, pArr = new Float32Array(pCount * 3);
+      const pCount = isNarrow() ? 70 : 130, pArr = new Float32Array(pCount * 3);
       for (let i = 0; i < pCount; i++) { pArr[i * 3] = (Math.random() - .5) * 14; pArr[i * 3 + 1] = Math.random() * 5.2 + .2; pArr[i * 3 + 2] = (Math.random() - .5) * 10 }
       const pGeo = new THREE.BufferGeometry(); pGeo.setAttribute('position', new THREE.Float32BufferAttribute(pArr, 3));
       const pMat = new THREE.PointsMaterial({ color: 0x93c5fd, size: .042, transparent: true, opacity: .5, depthWrite: false });
@@ -1562,11 +1567,11 @@
       // Shared reusable geometries & materials across phones (never disposed per swap)
       const shared = {
         unitBox: new THREE.BoxGeometry(1, 1, 1),
-        unitCyl: new THREE.CylinderGeometry(1, 1, 1, 28),
-        bezelMat: new THREE.MeshPhysicalMaterial({ color: 0x06070a, metalness: .15, roughness: .18, clearcoat: .9 }),
+        unitCyl: new THREE.CylinderGeometry(1, 1, 1, 16),
+        bezelMat: new THREE.MeshStandardMaterial({ color: 0x06070a, metalness: .15, roughness: .22 }),
         cutoutMat: new THREE.MeshBasicMaterial({ color: 0x030407 }),
         lensRingMat: new THREE.MeshStandardMaterial({ color: 0x1e222b, metalness: .92, roughness: .22 }),
-        lensGlassMat: new THREE.MeshPhysicalMaterial({ color: 0x040712, metalness: .2, roughness: .05, clearcoat: 1, clearcoatRoughness: .04 }),
+        lensGlassMat: new THREE.MeshStandardMaterial({ color: 0x040712, metalness: .35, roughness: .06 }),
         lensInnerMat: new THREE.MeshBasicMaterial({ color: 0x19386b }),
         flashMat: new THREE.MeshStandardMaterial({ color: 0xf6eed6, emissive: 0xfff5d6, emissiveIntensity: .15, roughness: .25 }),
         portMat: new THREE.MeshStandardMaterial({ color: 0x111318, metalness: .6, roughness: .5 })
@@ -1676,7 +1681,7 @@
         sh.lineTo(w / 2, h / 2 - R); sh.absarc(w / 2 - R, h / 2 - R, R, 0, P / 2);
         sh.lineTo(-w / 2 + R, h / 2); sh.absarc(-w / 2 + R, h / 2 - R, R, P / 2, P);
         sh.lineTo(-w / 2, -h / 2 + R); sh.absarc(-w / 2 + R, -h / 2 + R, R, P, 1.5 * P);
-        const geo = new THREE.ShapeGeometry(sh, 16);
+        const geo = new THREE.ShapeGeometry(sh, 8);
         const pos = geo.attributes.position, uv = new Float32Array(pos.count * 2);
         for (let i = 0; i < pos.count; i++) {
           uv[i * 2] = (pos.getX(i) + w / 2) / w;
@@ -1717,7 +1722,9 @@
         return configureTex(new THREE.CanvasTexture(c));
       }
 
-      function extractFaceCanvas(img, side, wMm, hMm) {
+      const faceCache = new Map();
+      function extractFaceCanvas(img, side, wMm, hMm, cacheKey = '') {
+        if (cacheKey && faceCache.has(cacheKey)) return faceCache.get(cacheKey);
         const nw = img.naturalWidth, nh = img.naturalHeight;
         if (!nw || !nh) return null;
         const scale = Math.min(1, 1024 / Math.max(nw, nh));
@@ -1761,6 +1768,10 @@
         octx.fillStyle = '#06070a';
         octx.fillRect(0, 0, out.width, out.height);
         octx.drawImage(c, sx, sy, sw, sh, 0, 0, out.width, out.height);
+        if (cacheKey) {
+          if (faceCache.size >= 12) faceCache.delete(faceCache.keys().next().value);
+          faceCache.set(cacheKey, out);
+        }
         return out;
       }
 
@@ -1925,7 +1936,7 @@
         }
 
         const isl = new THREE.Mesh(
-          new RoundedBoxGeometry(bw, bh, bumpDepth, 3, Math.min(bw, bh, cr) * .35),
+          new RoundedBoxGeometry(bw, bh, bumpDepth, 2, Math.min(bw, bh, cr) * .35),
           frameMat
         );
         isl.position.set(bx, by, bz);
@@ -1976,35 +1987,45 @@
         const frameHex = resolveColor(d.frameColor || d.visuals?.frameColor, '#8e939c');
         const backHex = resolveColor(d.visuals?.backColor, frameHex);
 
-        const frameMat = new THREE.MeshPhysicalMaterial({
+        const frameMat = new THREE.MeshStandardMaterial({
           color: frameHex,
-          metalness: isSS ? .96 : isTi ? .88 : .84,
-          roughness: isSS ? .14 : isTi ? .34 : .28,
-          clearcoat: .2
+          metalness: isSS ? .94 : isTi ? .86 : .82,
+          roughness: isSS ? .16 : isTi ? .34 : .28
         });
-        const backMat = new THREE.MeshPhysicalMaterial({
-          color: backHex,
-          metalness: .08,
-          roughness: .18,
-          clearcoat: .92,
-          clearcoatRoughness: .1
-        });
+        const backMat = isNarrow()
+          ? new THREE.MeshStandardMaterial({ color: backHex, metalness: .1, roughness: .18 })
+          : new THREE.MeshPhysicalMaterial({
+            color: backHex,
+            metalness: .08,
+            roughness: .18,
+            clearcoat: .92,
+            clearcoatRoughness: .1
+          });
 
-        // Body geometry using RoundedBoxGeometry with scaled Z depth so XY corner radius looks flagship-smooth
+        // Body geometry using RoundedBoxGeometry (segments=2 cuts bevel triangles while staying smooth)
         const boxDepth = Math.max(t * 3, Math.min(w, h) * .28);
-        const bodyGeo = new RoundedBoxGeometry(w, h, boxDepth, 4, cr);
+        const bodyGeo = new RoundedBoxGeometry(w, h, boxDepth, 2, cr);
         bodyGeo.scale(1, 1, t / boxDepth);
         const body = new THREE.Mesh(bodyGeo, frameMat);
+        body.castShadow = true; // Only body casts shadow (avoids ~20x shadow-pass draw calls per phone)
+
+        const frontGroup = new THREE.Group();
+        const backGroup = new THREE.Group();
 
         const bezelMesh = new THREE.Mesh(roundedPlaneGeo(w - .008, h - .008, Math.max(cr - .004, .012)), shared.bezelMat);
         bezelMesh.position.z = t / 2 + .0004;
 
         const screenGeo = roundedPlaneGeo(w - .022, h - .022, Math.max(cr - .011, .01));
         const wpTex = wallpaperTex(d, wMm, hMm);
-        const screenMat = new THREE.MeshPhysicalMaterial({
-          map: wpTex, emissiveMap: wpTex, emissive: 0xffffff, emissiveIntensity: .38,
-          roughness: .08, clearcoat: 1, clearcoatRoughness: .06, color: 0xffffff
-        });
+        const screenMat = isNarrow()
+          ? new THREE.MeshStandardMaterial({
+            map: wpTex, emissiveMap: wpTex, emissive: 0xffffff, emissiveIntensity: .38,
+            roughness: .1, color: 0xffffff
+          })
+          : new THREE.MeshPhysicalMaterial({
+            map: wpTex, emissiveMap: wpTex, emissive: 0xffffff, emissiveIntensity: .38,
+            roughness: .08, clearcoat: 1, clearcoatRoughness: .06, color: 0xffffff
+          });
         const screenMesh = new THREE.Mesh(screenGeo, screenMat);
         screenMesh.position.z = t / 2 + .0009;
 
@@ -2012,11 +2033,16 @@
         backMesh.rotation.y = Math.PI;
         backMesh.position.z = -t / 2 - .0004;
 
+        frontGroup.add(bezelMesh, screenMesh);
+        addCutout(frontGroup, d, w, h, t);
+        backGroup.add(backMesh);
+        addCameraModule(backGroup, d, w, h, t, frameMat, cr);
+
         const root = new THREE.Group();
-        root.add(body, bezelMesh, screenMesh, backMesh);
-        addCutout(root, d, w, h, t);
-        addCameraModule(root, d, w, h, t, frameMat, cr);
+        root.add(body, frontGroup, backGroup);
         addSideButtons(root, d, w, h, t, frameMat);
+        item.frontGroup = frontGroup;
+        item.backGroup = backGroup;
 
         // Async lazy load official front/back face textures (<=1024px)
         const fUrl = d.frontImage || d.visuals?.imageUrl;
@@ -2025,7 +2051,7 @@
           setLoading(1);
           loadCorsImage(fUrl).then(img => {
             if (!items.includes(item)) return;
-            const cut = img && extractFaceCanvas(img, 'front', wMm, hMm);
+            const cut = img && extractFaceCanvas(img, 'front', wMm, hMm, `f:${fUrl}:${wMm}x${hMm}`);
             if (cut) {
               const tex = configureTex(new THREE.CanvasTexture(cut));
               const old = screenMat.map;
@@ -2042,7 +2068,7 @@
           setLoading(1);
           loadCorsImage(bUrl).then(img => {
             if (!items.includes(item)) return;
-            const cut = img && extractFaceCanvas(img, 'back', wMm, hMm);
+            const cut = img && extractFaceCanvas(img, 'back', wMm, hMm, `b:${bUrl}:${wMm}x${hMm}`);
             if (cut) {
               const tex = configureTex(new THREE.CanvasTexture(cut));
               backMat.map = tex;
@@ -2065,7 +2091,6 @@
         const item = { root: container, w, dep: t, h, vh: h, t, cur: { x: 0, ry: 0, f: 0 }, goal: { x: 0, ry: 0, f: 0 } };
 
         const para = buildParametricPhone(d, item);
-        para.traverse(o => { if (o.isMesh) { o.castShadow = true; o.receiveShadow = true } });
         container.add(para);
 
         // Priority 1: Load GLB if modelUrl is present
@@ -2109,6 +2134,7 @@
         }
         scene.add(group);
         layout(true);
+        refreshShadow();
         requestRender();
       }
 
@@ -2157,7 +2183,7 @@
       function resize() {
         const r = host.getBoundingClientRect();
         if (!r.width || !r.height) return;
-        renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+        renderer.setPixelRatio(capDpr());
         renderer.setSize(r.width, r.height, false);
         cam.aspect = r.width / r.height;
         cam.fov = r.width < 540 ? 40 : r.width < 900 ? 36 : 33;
@@ -2184,6 +2210,8 @@
       }, { threshold: 0.01 }).observe(host);
 
       const prevPos = new THREE.Vector3(), prevTg = new THREE.Vector3();
+      const fwdVec = new THREE.Vector3(), toCamVec = new THREE.Vector3();
+      let shadowDirty = false;
       function tick() {
         rafId = 0;
         if (!vis || document.hidden) return;
@@ -2197,7 +2225,8 @@
           moving = true;
         }
 
-        // Smooth model transitions
+        // Smooth model transitions + front/back group culling
+        let movedModel = false;
         for (const it of items) {
           const c = it.cur, g = it.goal;
           if (Math.abs(c.x - g.x) > .0004 || Math.abs(c.ry - g.ry) > .0004 || Math.abs(c.f - g.f) > .0004) {
@@ -2205,13 +2234,23 @@
             c.ry = lerp(c.ry, g.ry, .12);
             c.f = lerp(c.f, g.f, .12);
             moving = true;
+            movedModel = true;
           } else {
             Object.assign(c, g);
           }
           const py = lerp(it.h / 2 + .02, it.t / 2 + .01, c.f);
           it.root.position.set(c.x, py, 0);
           it.root.rotation.set(-Math.PI / 2 * c.f, c.ry, 0);
+          if (it.frontGroup && it.backGroup) {
+            fwdVec.set(0, 0, 1).applyEuler(it.root.rotation);
+            toCamVec.subVectors(cam.position, it.root.position).normalize();
+            const dot = fwdVec.dot(toCamVec);
+            it.backGroup.visible = dot <= 0.35;
+            it.frontGroup.visible = dot >= -0.35;
+          }
         }
+        if (movedModel) { shadowDirty = true; }
+        else if (shadowDirty) { shadowDirty = false; refreshShadow(); }
 
         if (goal) {
           cam.position.lerp(goal.pos, .12);
