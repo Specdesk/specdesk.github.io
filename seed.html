@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self';">
 <title>Spec Desk – Firestore Setup &amp; Seeder</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -141,18 +143,20 @@ if(!FIREBASE_CONFIG){
   const btn=$('seedBtn'),msg=$('seedMsg');
   btn.disabled=true;msg.className='';msg.textContent='Writing devices to Firestore…';
   try{
-   const batch=writeBatch(db);
-   for(const item of MOCK){
-    const {id,...payload}=item;
-    batch.set(doc(db,'devices',id),payload);
+   for(let i=0;i<MOCK.length;i+=400){
+    const batch=writeBatch(db);
+    for(const item of MOCK.slice(i,i+400)){
+     const {id,...payload}=item;
+     batch.set(doc(db,'devices',id),payload);
+    }
+    await batch.commit();
    }
-   await batch.commit();
    msg.className='ok';
    msg.textContent=`Seeded ${MOCK.length} devices into Firestore!`;
    await refreshCount();
   }catch(e){
    msg.className='err';
-   msg.textContent=`Failed (${e.code||e.message}). Make sure Firestore is created and your rules allow writes (see firestore.rules).`;
+   msg.textContent=`Blocked (${e.code||'permission-denied'}). Firestore rules deny client writes — run the "Seed Firestore Catalog" GitHub Action instead.`;
   }finally{
    btn.disabled=false;
   }

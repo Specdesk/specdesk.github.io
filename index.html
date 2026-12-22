@@ -4,6 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://www.gstatic.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://wsrv.nl https://www.apple.com https://fdn2.gsmarena.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>Spec Desk – compare smartphones in 3D</title>
   <script>try { var t = JSON.parse(localStorage.getItem('sd_cfg')).theme; if (t) document.documentElement.dataset.theme = t } catch (e) { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1156,6 +1158,13 @@
     /* ============ UI STATE ============ */
     const $ = s => document.querySelector(s);
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeHex = (c, fb = '#4facfe') => typeof c === 'string' && /^#[0-9a-fA-F]{6}$/.test(c.trim()) ? c.trim() : fb;
+    const safeUrl = u => {
+      if (typeof u !== 'string') return '';
+      const s = u.trim();
+      if (/^\.\//.test(s)) return s;
+      try { const x = new URL(s); return x.protocol === 'https:' ? x.toString() : ''; } catch { return ''; }
+    };
     const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
     const DEF = { theme: 'obsidian', diff: false, remember: true, spin: true };
     let cfg = { ...DEF, ...store.get('cfg', {}) };
@@ -1179,7 +1188,7 @@
     applyCfg();
 
     let DEVICES = [], sel = [], brandFilter = 'all', query = '', diffOnly = false; const closed = new Set();
-    const grad = d => `linear-gradient(135deg,${d.visuals.screenWallpaperGradient.join(',')})`;
+    const grad = d => `linear-gradient(135deg,${safeHex(d.visuals.screenWallpaperGradient?.[0], '#4facfe')},${safeHex(d.visuals.screenWallpaperGradient?.[1], '#00f2fe')})`;
     const nm = d => d.name.toLowerCase().startsWith(d.brand.toLowerCase()) ? d.name : `${d.brand} ${d.name}`;
     const fmtPrice = v => { if (v == null || v === '') return 'Price not listed'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : 'Price not listed' };
     const price = d => fmtPrice(d?.priceInr);
@@ -1228,7 +1237,7 @@
       if (r.s) { const v = r.s(d); return v == null || v === '' ? '—' : String(v) }
       const n = r.n(d); return r.z && !n ? '—' : U(n, r.u);
     }
-    function thumb(d, cls = 'sw') { return `<i class="${cls}" style="background:${grad(d)}">${d.visuals?.imageUrl ? `<img class="dev-img" src="${esc(d.visuals.imageUrl)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</i>` }
+    function thumb(d, cls = 'sw') { const u = safeUrl(d.visuals?.imageUrl); return `<i class="${cls}" style="background:${grad(d)}">${u ? `<img class="dev-img" src="${esc(u)}" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">` : ''}</i>` }
     function renderMatrix() {
       const el = $('#matrix');
       if (!sel.length) { el.innerHTML = '<div class="glass empty">Pick up to four devices above to compare their specs.</div>'; return }
@@ -1355,9 +1364,9 @@
       const b = $('#loginBody');
       if (user) { b.innerHTML = `<p>Signed in as <b>${esc(user.name)}</b>${user.demo ? '<span class="note"> (local profile)</span>' : ''}</p><button class="btn" data-act="logout">Log out</button>`; return }
       if (auth) {
-        b.innerHTML = `<button class="btn primary" data-act="google">Continue with Google</button><p class="note">or use email</p>
-  <input class="fld" id="em" type="email" placeholder="Email" autocomplete="email" aria-label="Email"><input class="fld" id="pw" type="password" placeholder="Password (6+ characters)" autocomplete="current-password" aria-label="Password">
-  <div class="acts"><button class="btn primary" data-act="email-login">Log in</button><button class="btn" data-act="email-signup">Create account</button></div><p id="authMsg" role="alert"></p>`; return
+        b.innerHTML = `<button class="btn primary" data-act="google">Continue with Google</button><p class="note">or sign in with an existing account</p>
+  <input class="fld" id="em" type="email" placeholder="Email" autocomplete="email" aria-label="Email"><input class="fld" id="pw" type="password" placeholder="Password" autocomplete="current-password" aria-label="Password">
+  <div class="acts"><button class="btn primary" data-act="email-login">Log in</button></div><p id="authMsg" role="alert"></p>`; return
       }
       b.innerHTML = `<p class="note">Firebase isn't connected yet, so this makes a profile that is saved only in this browser. There is no password. Add your config in <code>firebase-config.js</code> to turn on real accounts.</p>
   <input class="fld" id="demoName" placeholder="Your name" aria-label="Your name"><button class="btn primary" data-act="demo">Continue</button><p id="authMsg" role="alert"></p>`;
@@ -1385,18 +1394,27 @@
         'auth/network-request-failed': 'Network error while contacting Firebase.'
       }[c] || (c ? `Login failed (${c})` : 'Login failed'));
     };
+    let authFails = 0, authCooldown = 0;
     async function authAction(a) {
       const say = t => { const m = $('#authMsg'); if (m) m.textContent = t };
+      if (Date.now() < authCooldown) return say('Too many attempts. Please wait a few seconds and try again.');
       try {
-        if (a === 'demo') { const n = $('#demoName').value.trim(); if (!n) return say('Enter a name to continue.'); user = { name: n, demo: true }; store.set('user', user) }
+        if (a === 'demo') { const n = $('#demoName').value.trim().slice(0, 40); if (!n) return say('Enter a name to continue.'); user = { name: n, demo: true }; store.set('user', user) }
         else if (a === 'logout') { if (auth) await A.signOut(auth); user = null; store.set('user', null) }
-        else {
-          const em = $('#em').value.trim(), pw = $('#pw').value; if (!em || pw.length < 6) return say('Enter your email and a password of at least 6 characters.');
-          const cred = await (a === 'email-login' ? A.signInWithEmailAndPassword(auth, em, pw) : A.createUserWithEmailAndPassword(auth, em, pw));
+        else if (a === 'email-login') {
+          const em = $('#em').value.trim(), pw = $('#pw').value; if (!em || pw.length < 6) return say('Enter your email and password.');
+          const cred = await A.signInWithEmailAndPassword(auth, em, pw);
+          authFails = 0;
           if (cred?.user) user = { uid: cred.user.uid, name: cred.user.displayName || cred.user.email }
+        } else {
+          return say('Public sign-up is disabled.');
         }
         renderAuth(); $('#loginDlg').close();
-      } catch (err) { say(authErr(err)) }
+      } catch (err) {
+        authFails++;
+        if (authFails >= 3) { authCooldown = Date.now() + 8000; authFails = 0; }
+        say(authErr(err));
+      }
     }
     async function initAuth() {
       renderAuth(); if (!FIREBASE_CONFIG) return;
@@ -1473,7 +1491,7 @@
       const maxH = Math.max(150, ...devs.map(d => d.height_mm || d.dimensions?.heightMm || 150));
       fb.innerHTML = devs.map(d => {
         const hPx = Math.round(180 * ((d.height_mm || d.dimensions?.heightMm || 150) / maxH));
-        const img = d.frontImage || d.visuals?.imageUrl;
+        const img = safeUrl(d.frontImage || d.visuals?.imageUrl);
         return `<div class="stage-fb-card">${img ? `<img src="${esc(img)}" alt="${esc(nm(d))}" style="height:${hPx}px" referrerpolicy="no-referrer">` : `<div style="height:${hPx}px;width:${Math.round(hPx * .48)}px;background:${grad(d)};border-radius:12px"></div>`}<b>${esc(nm(d))}</b></div>`;
       }).join('');
       if (msg && errMsg) msg.textContent = devs.length ? '' : errMsg;

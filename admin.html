@@ -4,6 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.jsdelivr.net https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://cdn.jsdelivr.net https://www.gstatic.com https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://wsrv.nl https://www.apple.com https://fdn2.gsmarena.com; worker-src 'self' blob:; object-src 'none'; base-uri 'self'; form-action 'self';">
   <title>Spec Desk – Admin Dashboard</title>
   <script>try { var t = JSON.parse(localStorage.getItem('sd_cfg')).theme; if (t) document.documentElement.dataset.theme = t } catch (e) { }</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -318,30 +320,31 @@
     <div class="orb orb3"></div>
   </div>
 
-  <!-- LOGIN GATE -->
+  <!-- FIREBASE ADMIN LOGIN GATE (server-enforced admin custom claim) -->
   <div class="gate" id="authGate" role="dialog" aria-modal="true" aria-labelledby="gateTitle">
     <form class="glass gate-card" id="gateForm" autocomplete="on">
       <div class="gate-hd">
         <div class="logo-mark">SD</div>
         <div>
           <h1 id="gateTitle">Spec Desk Admin</h1>
-          <p>Sign in to open the 2027 dashboard</p>
+          <p>Sign in with your authorized Firebase Admin account</p>
         </div>
       </div>
-      <div class="fg"><label for="loginUser">Username</label><input class="fld" id="loginUser" name="username" autocomplete="username" placeholder="admin" required></div>
+      <button class="btn primary" type="button" id="gateGoogleBtn" style="justify-content:center;width:100%">Continue with Google</button>
+      <div class="fg"><label for="loginEmail">Email</label><input class="fld" id="loginEmail" name="email" type="email" autocomplete="email" placeholder="admin@example.com"></div>
       <div class="fg">
         <label for="loginPass">Password</label>
         <div class="pw-wrap">
-          <input class="fld" id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="Enter password" required style="padding-right:52px">
+          <input class="fld" id="loginPass" name="password" type="password" autocomplete="current-password" placeholder="Enter password" style="padding-right:52px">
           <button type="button" class="pw-eye" id="pwToggle">Show</button>
         </div>
       </div>
-      <label class="tgl"><input type="checkbox" id="rememberGate" checked>Keep me signed in on this device</label>
       <p class="gate-err" id="gateErr" role="alert"></p>
       <div class="row" style="justify-content:space-between">
         <a class="btn" href="index.html">&larr; Back to Site</a>
-        <button class="btn primary" type="submit" id="gateSubmit">Unlock Dashboard</button>
+        <button class="btn primary" type="submit" id="gateSubmit">Sign In</button>
       </div>
+      <p class="mu" style="font-size:11.5px;text-align:center">Requires Firebase Auth custom claim <code>admin: true</code> enforced by Firestore rules. Public sign-up is disabled.</p>
     </form>
   </div>
 
@@ -644,15 +647,12 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       <section class="panel" id="tab-settings" role="tabpanel">
         <div class="split2">
           <div class="glass card anim" style="--i:0">
-            <h2>Admin Credentials</h2>
-            <p class="mu">Change your username and password stored locally on this browser.</p>
-            <div class="fg"><label>New Username</label><input class="fld" id="newAdminUser" placeholder="admin"></div>
-            <div class="fg"><label>New Password (6+ chars)</label><input class="fld" id="newAdminPass" type="password" placeholder="Enter new password"></div>
+            <h2>Admin Access Control</h2>
+            <p class="mu">Authentication is handled strictly by Firebase Auth. Passwords are never stored in code or <code>localStorage</code>.</p>
+            <p class="mu">Grant admin access by setting the custom claim <code>{ admin: true }</code> on your account using the Firebase Admin SDK.</p>
             <div class="row">
-              <button class="btn primary" id="saveCredBtn">Update Credentials</button>
-              <button class="btn" id="resetCredBtn">Reset Default</button>
+              <button class="btn" id="signOutSettingsBtn">Sign out</button>
             </div>
-            <p class="mu" id="credMsg"></p>
           </div>
 
           <div class="glass card anim" style="--i:1">
@@ -677,72 +677,52 @@ node scripts/update-catalog.mjs --seed-devices</pre>
     const $ = s => document.querySelector(s);
     const $$ = s => [...document.querySelectorAll(s)];
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+    const safeHex = (c, fb = '#6366f1') => typeof c === 'string' && /^#[0-9a-fA-F]{6}$/.test(c.trim()) ? c.trim() : fb;
+    const safeUrl = u => {
+      if (typeof u !== 'string') return '';
+      const s = u.trim();
+      if (/^\.\//.test(s)) return s;
+      try { const x = new URL(s); return x.protocol === 'https:' ? x.toString() : ''; } catch { return ''; }
+    };
     const fmtInr = v => { if (v == null || v === '') return '—'; const n = Number(v); return Number.isFinite(n) && n > 0 ? '₹' + n.toLocaleString('en-IN') : '—' };
     const store = { get(k, d) { try { const v = localStorage.getItem('sd_' + k); return v == null ? d : JSON.parse(v) } catch { return d } }, set(k, v) { try { localStorage.setItem('sd_' + k, JSON.stringify(v)) } catch { } } };
 
-    /* ============ USERNAME & PASSWORD GATE ============ */
-    const DEFAULT_USER = 'admin';
-    const DEFAULT_HASH = 'f7a364f64faad38500caf1f629f713b721089f6d9a2e8f4076cec127ece0ac37'; // sha256("admin:specdesk2026")
-    async function sha256Hex(str) {
-      if (globalThis.crypto?.subtle) {
-        const buf = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(str));
-        return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, '0')).join('');
-      }
-      let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); }
-      return 'fb_' + (h >>> 0).toString(16);
-    }
-    const getCred = () => { const s = store.get('admin_cred', null); return (s?.user && s?.hash) ? s : { user: DEFAULT_USER, hash: DEFAULT_HASH }; };
-    const isUnlocked = () => (sessionStorage.getItem('sd_admin_tok') || localStorage.getItem('sd_admin_tok')) === getCred().hash;
+    /* ============ FIREBASE ADMIN AUTH GATE (NO LOCAL PASSWORDS) ============ */
+    let adminUser = null, adminName = 'Admin', booted = false;
+    let authFails = 0, authCooldown = 0;
 
-    let booted = false;
+    function isUnlocked() { return Boolean(adminUser); }
+
     function unlockShell(u) {
-      const name = u || getCred().user;
+      adminUser = u;
+      adminName = u.displayName || u.email || 'Admin';
       $('#authGate').classList.add('out');
       $('#adminShell').hidden = false;
-      $('#adminWho').textContent = name;
-      $('#sideAvatar').textContent = (name[0] || 'A').toUpperCase();
+      $('#adminWho').textContent = adminName;
+      $('#sideAvatar').textContent = (adminName[0] || 'A').toUpperCase();
       updateHeaderTitle();
-      if (!booted) { booted = true; loadData(); initFirebase(); }
+      if (!booted) { booted = true; loadData(); }
     }
-    function lockShell() {
-      sessionStorage.removeItem('sd_admin_tok');
-      localStorage.removeItem('sd_admin_tok');
+
+    function lockShell(msg = '') {
+      adminUser = null;
       $('#adminShell').hidden = true;
       $('#authGate').classList.remove('out');
       $('#loginPass').value = '';
-      $('#gateErr').textContent = '';
+      $('#gateErr').textContent = msg;
     }
+
+    function gateFail(msg) {
+      authFails++;
+      if (authFails >= 3) { authCooldown = Date.now() + 8000; authFails = 0; }
+      $('#gateErr').textContent = msg;
+      const card = $('#authGate .gate-card');
+      card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake');
+    }
+
     $('#pwToggle').onclick = () => { const pw = $('#loginPass'); const s = pw.type === 'password'; pw.type = s ? 'text' : 'password'; $('#pwToggle').textContent = s ? 'Hide' : 'Show'; };
-    $('#gateForm').addEventListener('submit', async e => {
-      e.preventDefault();
-      const u = $('#loginUser').value.trim(), p = $('#loginPass').value, rec = getCred(), h = await sha256Hex(`${u}:${p}`);
-      if (u === rec.user && h === rec.hash) {
-        sessionStorage.setItem('sd_admin_tok', rec.hash);
-        if ($('#rememberGate').checked) localStorage.setItem('sd_admin_tok', rec.hash);
-        unlockShell(u);
-      } else {
-        $('#gateErr').textContent = 'Invalid username or password.';
-        const card = $('#authGate .gate-card'); card.classList.remove('shake'); void card.offsetWidth; card.classList.add('shake');
-      }
-    });
-    $('#lockBtn').onclick = lockShell;
-    $('#saveCredBtn').onclick = async () => {
-      const u = $('#newAdminUser').value.trim() || getCred().user, p = $('#newAdminPass').value;
-      if (p.length < 6) { $('#credMsg').textContent = 'Password must be at least 6 characters.'; return; }
-      const hash = await sha256Hex(`${u}:${p}`);
-      store.set('admin_cred', { user: u, hash });
-      sessionStorage.setItem('sd_admin_tok', hash);
-      if (localStorage.getItem('sd_admin_tok')) localStorage.setItem('sd_admin_tok', hash);
-      $('#adminWho').textContent = u; $('#sideAvatar').textContent = (u[0] || 'A').toUpperCase();
-      $('#newAdminPass').value = ''; $('#credMsg').textContent = `Updated credentials for "${u}".`;
-    };
-    $('#resetCredBtn').onclick = () => {
-      localStorage.removeItem('sd_admin_cred');
-      sessionStorage.setItem('sd_admin_tok', DEFAULT_HASH);
-      if (localStorage.getItem('sd_admin_tok')) localStorage.setItem('sd_admin_tok', DEFAULT_HASH);
-      $('#adminWho').textContent = DEFAULT_USER; $('#sideAvatar').textContent = 'A';
-      $('#credMsg').textContent = 'Reset to default credentials.';
-    };
+    $('#lockBtn').onclick = () => { if (auth && A) A.signOut(auth); else lockShell(); };
+    $('#signOutSettingsBtn').onclick = () => { if (auth && A) A.signOut(auth); else lockShell(); };
 
     /* ============ THEMES & SIDEBAR ============ */
     const THEMES = [
@@ -764,7 +744,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
 
     let activeTab = 'home';
     const TAB_META = {
-      home: () => [`Good ${new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 17 ? 'afternoon' : 'evening'}, ${getCred().user}`, `${new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' })} · ${DEVICES.length.toLocaleString()} phones indexed`],
+      home: () => [`Good ${new Date().getHours() < 12 ? 'morning' : new Date().getHours() < 17 ? 'afternoon' : 'evening'}, ${adminName}`, `${new Date().toLocaleDateString('en-IN', { weekday: 'long', day: 'numeric', month: 'long' })} · ${DEVICES.length.toLocaleString()} phones indexed`],
       catalog: () => ['Products', `${DEVICES.length.toLocaleString()} phones · specs, 3D cutout & camera layouts`],
       analytics: () => ['Analytics', 'Brand share and 3D specification completeness'],
       studio: () => ['3D Studio', 'Interactive 360° Three.js phone workbench'],
@@ -817,20 +797,60 @@ node scripts/update-catalog.mjs --seed-devices</pre>
     }
 
     async function initFirebase() {
-      if (!FIREBASE_CONFIG) { $('#authBtn').hidden = true; $('#fbStatus').textContent = 'FIREBASE_CONFIG is null.'; return; }
+      if (!FIREBASE_CONFIG) { $('#authBtn').hidden = true; $('#gateErr').textContent = 'Firebase is not configured in firebase-config.js.'; return; }
       try {
         const { initializeApp, getApps, getApp } = await import(FB_BASE + 'firebase-app.js');
         FS = await import(FB_BASE + 'firebase-firestore.js');
         A = await import(FB_BASE + 'firebase-auth.js');
         const app = getApps().length ? getApp() : initializeApp(FIREBASE_CONFIG);
         db = FS.getFirestore(app); auth = A.getAuth(app);
-        A.onAuthStateChanged(auth, u => {
-          user = u;
-          $('#authBtn').textContent = u ? `FB: ${(u.displayName || u.email).split(' ')[0]}` : 'Firebase';
-          loadPending(); refreshFirestoreCount();
+
+        $('#gateGoogleBtn').onclick = () => {
+          if (Date.now() < authCooldown) return gateFail('Too many attempts. Wait a few seconds.');
+          $('#gateErr').textContent = '';
+          A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(e => {
+            if (e?.code !== 'auth/popup-closed-by-user') gateFail(e?.code || 'Sign-in failed.');
+          });
+        };
+        $('#gateForm').addEventListener('submit', async e => {
+          e.preventDefault();
+          if (Date.now() < authCooldown) return gateFail('Too many attempts. Wait a few seconds.');
+          const em = $('#loginEmail').value.trim(), pw = $('#loginPass').value;
+          if (!em || pw.length < 6) return gateFail('Enter a valid email and password.');
+          try {
+            await A.signInWithEmailAndPassword(auth, em, pw);
+            authFails = 0;
+          } catch (err) {
+            gateFail(err?.code === 'auth/invalid-credential' ? 'Invalid email or password.' : (err?.code || 'Sign-in failed.'));
+          }
         });
-        $('#authBtn').onclick = () => user ? A.signOut(auth) : A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(e => alert(e.message));
-      } catch (e) { $('#fbStatus').textContent = 'Firebase init failed: ' + e.message; }
+
+        A.onAuthStateChanged(auth, async u => {
+          user = u;
+          if (!u) {
+            $('#authBtn').textContent = 'Firebase';
+            lockShell();
+            return;
+          }
+          try {
+            const tok = await u.getIdTokenResult(true);
+            if (tok.claims?.admin === true) {
+              $('#authBtn').textContent = `FB: ${(u.displayName || u.email || 'Admin').split(' ')[0]}`;
+              unlockShell(u);
+              loadPending();
+              refreshFirestoreCount();
+            } else {
+              await A.signOut(auth);
+              gateFail('Access denied: this account does not have the server-side admin claim.');
+            }
+          } catch {
+            lockShell('Could not verify admin token.');
+          }
+        });
+        $('#authBtn').onclick = () => user ? A.signOut(auth) : A.signInWithPopup(auth, new A.GoogleAuthProvider()).catch(() => {});
+      } catch {
+        $('#gateErr').textContent = 'Firebase Auth unavailable.';
+      }
     }
     async function refreshFirestoreCount() {
       if (!db || !FS) return;
@@ -907,11 +927,11 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       const featIds = ['iphone-17-pro', 'iphone-16-pro', 'galaxy-s25-ultra', 'google-pixel-9-pro', 'oneplus-13'];
       const feat = featIds.map(id => DEVICES.find(d => d.id === id)).filter(Boolean);
       $('#featuredList').innerHTML = feat.map(d => {
-        const img = d.frontImage || d.visuals?.imageUrl;
+        const img = safeUrl(d.frontImage || d.visuals?.imageUrl);
         return `<div class="rec-row" data-jump-3d="${esc(d.id)}">
           ${img ? `<img class="rec-img" src="${esc(img)}" alt="" referrerpolicy="no-referrer">` : `<div class="rec-img"></div>`}
-          <div style="min-width:0"><b>${esc(d.brand)} ${esc(d.name)}</b><small>${d.releaseYear || ''} · ${d.height_mm || d.dimensions?.heightMm || '—'} mm</small></div>
-          <b>${fmtInr(d.priceInr)}</b>
+          <div style="min-width:0"><b>${esc(d.brand)} ${esc(d.name)}</b><small>${esc(d.releaseYear || '')} · ${esc(d.height_mm || d.dimensions?.heightMm || '—')} mm</small></div>
+          <b>${esc(fmtInr(d.priceInr))}</b>
           <span class="tag ${d.displayCutout ? 'ok' : 'cy'}">${d.displayCutout ? '3D Ready' : 'Textured'}</span>
         </div>`;
       }).join('');
@@ -1001,11 +1021,11 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       const ids = ['iphone-17-pro', 'iphone-16-pro', 'iphone-14-pro', 'iphone-13-mini'];
       const picks = ids.map(id => DEVICES.find(d => d.id === id)).filter(Boolean);
       $('#showcaseGrid').innerHTML = picks.map((d, i) => {
-        const img = d.frontImage || d.visuals?.imageUrl;
+        const img = safeUrl(d.frontImage || d.visuals?.imageUrl);
         return `<div class="glass prod-card anim" style="--i:${i}" data-jump-3d="${esc(d.id)}">
-          <div class="prod-media"><span class="prod-badge">${d.displayCutout || '3D'}</span>${img ? `<img src="${esc(img)}" alt="${esc(d.name)}" referrerpolicy="no-referrer">` : ''}</div>
-          <div class="prod-row"><b>${esc(d.name)}</b><span>${fmtInr(d.priceInr)}</span></div>
-          <small class="mu">${d.height_mm || '—'}×${d.width_mm || '—'}×${d.thickness_mm || '—'} mm · ${d.cameraLayout || 'auto'}</small>
+          <div class="prod-media"><span class="prod-badge">${esc(d.displayCutout || '3D')}</span>${img ? `<img src="${esc(img)}" alt="${esc(d.name)}" referrerpolicy="no-referrer">` : ''}</div>
+          <div class="prod-row"><b>${esc(d.name)}</b><span>${esc(fmtInr(d.priceInr))}</span></div>
+          <small class="mu">${esc(d.height_mm || '—')}×${esc(d.width_mm || '—')}×${esc(d.thickness_mm || '—')} mm · ${esc(d.cameraLayout || 'auto')}</small>
         </div>`;
       }).join('');
     }
@@ -1025,11 +1045,11 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       });
       $('#catCount').textContent = `${list.length} phones`;
       $('#catBody').innerHTML = list.slice(0, 120).map(d => {
-        const img = d.frontImage || d.visuals?.imageUrl;
+        const img = safeUrl(d.frontImage || d.visuals?.imageUrl);
         return `<tr class="dev-row ${editingDev?.id === d.id ? 'sel' : ''}" data-pick-id="${esc(d.id)}">
           <td>${img ? `<img class="thumb" src="${esc(img)}" alt="" loading="lazy" referrerpolicy="no-referrer">` : ''}<b>${esc(d.brand)} ${esc(d.name)}</b></td>
-          <td>${d.releaseYear || '—'}</td><td>${fmtInr(d.priceInr)}</td>
-          <td>${d.height_mm ?? d.dimensions?.heightMm ?? '—'}×${d.width_mm ?? d.dimensions?.widthMm ?? '—'}×${d.thickness_mm ?? d.dimensions?.thicknessMm ?? '—'}</td>
+          <td>${esc(d.releaseYear || '—')}</td><td>${esc(fmtInr(d.priceInr))}</td>
+          <td>${esc(d.height_mm ?? d.dimensions?.heightMm ?? '—')}×${esc(d.width_mm ?? d.dimensions?.widthMm ?? '—')}×${esc(d.thickness_mm ?? d.dimensions?.thicknessMm ?? '—')}</td>
           <td>${esc(d.displayCutout || 'auto')} / ${esc(d.cameraLayout || 'auto')}</td>
         </tr>`;
       }).join('');
@@ -1076,7 +1096,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       PENDING = items;
       $('#pendBadge').textContent = String(items.length);
       $('#pendingStatus').textContent = items.length ? `${items.length} device(s) awaiting approval (${src})` : `Queue is empty (${src})`;
-      $('#pendingList').innerHTML = items.map(d => `<div class="rec-row" style="grid-template-columns:1fr auto auto"><div><b>${esc(d.brand)} ${esc(d.name)}</b><small>${esc(d.id)} · ${esc(d.sourceUrl || '')}</small></div><b>${fmtInr(d.priceInr)}</b><span class="tag pk">Pending</span></div>`).join('');
+      $('#pendingList').innerHTML = items.map(d => `<div class="rec-row" style="grid-template-columns:1fr auto auto"><div><b>${esc(d.brand)} ${esc(d.name)}</b><small>${esc(d.id)} · ${esc(safeUrl(d.sourceUrl) || '')}</small></div><b>${esc(fmtInr(d.priceInr))}</b><span class="tag pk">Pending</span></div>`).join('');
     }
     $('#refreshPendingBtn').onclick = loadPending;
 
@@ -1183,7 +1203,7 @@ node scripts/update-catalog.mjs --seed-devices</pre>
       setDevice(editingDev || DEVICES.find(d => d.id === 'iphone-17-pro') || DEVICES[0]);
     }
 
-    if (isUnlocked()) unlockShell(getCred().user);
+    initFirebase();
   </script>
 </body>
 

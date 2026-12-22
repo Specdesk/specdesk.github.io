@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.gstatic.com https://apis.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https: data: blob:; connect-src 'self' https://firestore.googleapis.com https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.gstatic.com; object-src 'none'; base-uri 'self'; form-action 'self';">
 <title>Spec Desk – Pending Device Review</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -56,6 +58,8 @@ import { FIREBASE_CONFIG } from './firebase-config.js';
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeHex=(c,fb='#4facfe')=>typeof c==='string'&&/^#[0-9a-fA-F]{6}$/.test(c.trim())?c.trim():fb;
+const safeUrl=u=>{try{const x=new URL(String(u||'').trim());return x.protocol==='https:'?x.toString():''}catch{return ''}};
 const fmtInr=v=>{if(v==null||v==='')return 'Price not listed';const n=Number(v);return Number.isFinite(n)&&n>0?'₹'+n.toLocaleString('en-IN'):'Price not listed'};
 
 let db=null,FS=null,auth=null,A=null,user=null;
@@ -104,17 +108,19 @@ async function loadPending(){
   :`No pending devices in ${source}${db&&!user?' (sign in to inspect Firestore pending/)':''}.`;
 
  $('list').innerHTML=items.map(d=>{
-  const grad=(d.visuals?.screenWallpaperGradient||['#4facfe','#00f2fe']).join(',');
+  const c1=safeHex(d.visuals?.screenWallpaperGradient?.[0],'#4facfe');
+  const c2=safeHex(d.visuals?.screenWallpaperGradient?.[1],'#00f2fe');
   const dm=d.dimensions||{};
   const sp=d.specs||{};
+  const src=safeUrl(d.sourceUrl);
   return `<article class="item">
    <div class="item-hd">
-    <div><span class="sw" style="background:linear-gradient(135deg,${esc(grad)})"></span><b>${esc(d.brand)} ${esc(d.name)}</b> <span class="meta">(${esc(d.category)} · ${esc(d.releaseYear||'')})</span></div>
-    <b>${fmtInr(d.priceInr)}</b>
+    <div><span class="sw" style="background:linear-gradient(135deg,${c1},${c2})"></span><b>${esc(d.brand)} ${esc(d.name)}</b> <span class="meta">(${esc(d.category)} · ${esc(d.releaseYear||'')})</span></div>
+    <b>${esc(fmtInr(d.priceInr))}</b>
    </div>
-   <div class="meta">ID: <code>${esc(d.id)}</code> · Size: ${dm.heightMm??'—'}×${dm.widthMm??'—'}×${dm.thicknessMm??'—'} mm · ${dm.weightGrams??'—'} g</div>
+   <div class="meta">ID: <code>${esc(d.id)}</code> · Size: ${esc(dm.heightMm??'—')}×${esc(dm.widthMm??'—')}×${esc(dm.thicknessMm??'—')} mm · ${esc(dm.weightGrams??'—')} g</div>
    <div class="meta">${esc(sp.display?.sizeInches??'—')}" ${esc(sp.display?.type||'')} (${esc(sp.display?.refreshHz??'—')}Hz) · ${esc(sp.performance?.chipset||'—')} · ${esc(sp.battery?.capacity||'—')}</div>
-   <div class="meta">Source: ${d.sourceUrl?`<a href="${esc(d.sourceUrl)}" target="_blank" rel="noopener" style="color:var(--cy)">${esc(d.sourceUrl)}</a>`:'—'}</div>
+   <div class="meta">Source: ${src?`<a href="${esc(src)}" target="_blank" rel="noopener noreferrer" style="color:var(--cy)">${esc(src)}</a>`:'—'}</div>
   </article>`;
  }).join('');
 }

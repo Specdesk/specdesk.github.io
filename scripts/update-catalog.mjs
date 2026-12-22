@@ -286,16 +286,33 @@ export function validateAndNormalize(raw, allowedDomains = [], onReject = null) 
 
   const imgRaw = vis.imageUrl ?? raw.imageUrl;
   const imageUrl = typeof imgRaw === 'string' && /^https?:\/\//i.test(imgRaw.trim()) ? imgRaw.trim() : null;
-  const safeUrl = v => typeof v === 'string' && /^https?:\/\/|^\/|^\.\//i.test(v.trim()) ? v.trim() : null;
+  const safeUrl = v => {
+    if (typeof v !== 'string') return null;
+    const s = v.trim();
+    if (!s) return null;
+    if (/^\.\//.test(s)) return s;
+    try {
+      const u = new URL(s);
+      if (u.protocol !== 'https:') return null;
+      if (/^(localhost|127\.|10\.|192\.168\.|169\.254\.)/i.test(u.hostname)) return null;
+      return u.toString();
+    } catch {
+      return null;
+    }
+  };
+  const VALID_CUTOUTS = new Set(['dynamic-island', 'notch', 'punch-hole', 'teardrop', 'bezel', 'none']);
+  const VALID_LAYOUTS = new Set(['triple-triangle', 'triple-plateau', 'triple-vertical', 'dual-vertical', 'dual-diagonal', 'dual-plateau', 'single', 'single-plateau', 'bar-horizontal', 'circular-center', 'none']);
   const frameColorHex = isHex(raw.frameColor) ? raw.frameColor : (isHex(vis.frameColor) ? vis.frameColor : '#8e939c');
   const height_mm = numInRange(raw.height_mm ?? dm.heightMm, 60, 450) ?? heightMm;
   const width_mm = numInRange(raw.width_mm ?? dm.widthMm, 35, 450) ?? widthMm;
   const thickness_mm = numInRange(raw.thickness_mm ?? dm.thicknessMm, 2.5, 45) ?? thicknessMm;
-  const frontImage = safeUrl(raw.frontImage) ?? imageUrl;
+  const frontImage = safeUrl(raw.frontImage) ?? safeUrl(imageUrl);
   const backImage = safeUrl(raw.backImage);
   const modelUrl = safeUrl(raw.modelUrl);
-  const displayCutout = typeof raw.displayCutout === 'string' && raw.displayCutout.trim() ? raw.displayCutout.trim().toLowerCase() : null;
-  const cameraLayout = typeof raw.cameraLayout === 'string' && raw.cameraLayout.trim() ? raw.cameraLayout.trim().toLowerCase() : null;
+  const rawCut = typeof raw.displayCutout === 'string' ? raw.displayCutout.trim().toLowerCase() : '';
+  const rawCam = typeof raw.cameraLayout === 'string' ? raw.cameraLayout.trim().toLowerCase() : '';
+  const displayCutout = VALID_CUTOUTS.has(rawCut) ? rawCut : null;
+  const cameraLayout = VALID_LAYOUTS.has(rawCam) ? rawCam : null;
 
   return {
     id,
@@ -474,7 +491,7 @@ export function extractJsonArray(text) {
   }
   if (best) return best;
 
-  console.warn('Model response had no JSON array; treating as 0 items. Preview:', raw.slice(0, 300));
+  console.warn('Model response had no JSON array; treating as 0 items.');
   return [];
 }
 
