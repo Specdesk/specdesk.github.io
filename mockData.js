@@ -21378,7 +21378,7 @@ export const MOCK = [
         "type": null,
         "resolution": "1440x3168",
         "refreshHz": 144,
-        "peakNits": null
+        "peakNits": 4500
       },
       "performance": {
         "chipset": "Snapdragon 8 Elite",
@@ -21396,12 +21396,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": "IP69"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-13-price-in-india-128829",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "iqoo-neo-10",
@@ -22034,7 +22034,7 @@ export const MOCK = [
         "type": "QHD",
         "resolution": "1260x2800",
         "refreshHz": 144,
-        "peakNits": null
+        "peakNits": 3000
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 3",
@@ -22044,7 +22044,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 120,
         "wirelessWatts": 0
       },
       "connectivityAndExtras": {
@@ -22052,12 +22052,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Aluminium",
+        "ip": "IP64"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-12-5g-price-in-india-122245",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "iqoo-12-pro",
@@ -22974,7 +22974,7 @@ export const MOCK = [
         "type": null,
         "resolution": "1440x3200",
         "refreshHz": 144,
-        "peakNits": null
+        "peakNits": 1800
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon",
@@ -22984,7 +22984,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 120,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -22992,12 +22992,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": null
       }
     },
     "sourceUrl": "https://www.gadgets360.com/iqoo-11-price-in-india-114650",
-    "updatedAt": "2026-12-21T12:05:16.937Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "iqoo-11-pro",
@@ -46416,7 +46416,7 @@ export const MOCK = [
         "type": "1.5K",
         "resolution": "1260x2800",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 4500
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 8s Gen 4",
@@ -46426,7 +46426,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5500 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 65,
         "wirelessWatts": 15
       },
       "connectivityAndExtras": {
@@ -46434,12 +46434,12 @@ export const MOCK = [
         "portsOrSensors": "NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": "IP68"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-3-price-in-india-125117",
-    "updatedAt": "2026-12-21T12:05:16.939Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "nothing-phone-3a",
@@ -46467,10 +46467,10 @@ export const MOCK = [
     "specs": {
       "display": {
         "sizeInches": 6.77,
-        "type": null,
+        "type": "AMOLED",
         "resolution": "1080x2392",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 3000
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 7s Gen 3",
@@ -46488,12 +46488,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Polycarbonate",
         "ip": "IP64"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-3a-price-in-india-131014",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "nothing-phone-3a-lite",
@@ -46575,10 +46575,10 @@ export const MOCK = [
     "specs": {
       "display": {
         "sizeInches": 6.7,
-        "type": null,
+        "type": "AMOLED",
         "resolution": "1080x2392",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 3000
       },
       "performance": {
         "chipset": "Qualcomm Snapdragon 7s Gen 3",
@@ -46588,20 +46588,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 50,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel, IP64",
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Polycarbonate",
         "ip": "IP64"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-3a-pro-price-in-india-131015",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "nothing-phone-2a",
@@ -46642,20 +46642,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 45,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel + 50-megapixel",
         "portsOrSensors": "USB-C, Fingerprint"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Polycarbonate",
+        "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-2a-price-in-india-124428",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "nothing-phone-2a-plus",
@@ -46805,19 +46805,19 @@ export const MOCK = [
       "battery": {
         "capacity": "4700 mAh",
         "wiredWatts": 45,
-        "wirelessWatts": null
+        "wirelessWatts": 15
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel, 45W fast charging",
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Aluminium",
+        "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-2-price-in-india-115756",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "nothing-phone-1",
@@ -46827,9 +46827,9 @@ export const MOCK = [
     "releaseYear": 2022,
     "priceInr": 19999,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
+      "heightMm": 159.2,
+      "widthMm": 75.8,
+      "thicknessMm": 8.3,
       "weightGrams": null
     },
     "visuals": {
@@ -46858,20 +46858,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4500 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 33,
+        "wirelessWatts": 15
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel + 50-megapixel",
         "portsOrSensors": "USB-C"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Aluminium",
+        "ip": "IP53"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/nothing-phone-1-price-in-india-109963",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "oneplus-15t",
@@ -48899,19 +48899,19 @@ export const MOCK = [
       "battery": {
         "capacity": "5500 mAh",
         "wiredWatts": 80,
-        "wirelessWatts": null
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel + 2-megapixel, 80W fast charging",
         "portsOrSensors": "USB-C"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Polycarbonate",
+        "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-ce-4-lite-5g-price-in-india-126560",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "oneplus-nord-n30-se",
@@ -49006,7 +49006,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 100,
         "wirelessWatts": 0
       },
       "connectivityAndExtras": {
@@ -49014,12 +49014,12 @@ export const MOCK = [
         "portsOrSensors": "NFC"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Aluminium",
+        "ip": "IP64"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-11-5g-price-in-india-114905",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "oneplus-11r",
@@ -49029,9 +49029,9 @@ export const MOCK = [
     "releaseYear": 2023,
     "priceInr": 29994,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
+      "heightMm": 163.4,
+      "widthMm": 74.3,
+      "thicknessMm": 8.7,
       "weightGrams": null
     },
     "visuals": {
@@ -49060,20 +49060,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 100,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel + 8-megapixel + 2-megapixel",
         "portsOrSensors": "USB-C"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Polycarbonate",
+        "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-11r-price-in-india-115579",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "oneplus-12",
@@ -49114,20 +49114,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5400 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 100,
+        "wirelessWatts": 50
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel, IP65",
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Aluminium",
         "ip": "IP65"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-12-price-in-india-122503",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "oneplus-12r",
@@ -49155,7 +49155,7 @@ export const MOCK = [
     "specs": {
       "display": {
         "sizeInches": 6.78,
-        "type": null,
+        "type": "LTPO4 AMOLED",
         "resolution": "2780x1264",
         "refreshHz": 120,
         "peakNits": null
@@ -49168,7 +49168,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5500 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 100,
         "wirelessWatts": 0
       },
       "connectivityAndExtras": {
@@ -49177,11 +49177,11 @@ export const MOCK = [
       },
       "build": {
         "frameMaterial": "Metal",
-        "ip": null
+        "ip": "IP64"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-12r-price-in-india-123476",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:26:49.059Z"
   },
   {
     "id": "oneplus-12r-genshin-impact-edition",
@@ -49487,7 +49487,7 @@ export const MOCK = [
     "specs": {
       "display": {
         "sizeInches": 6.74,
-        "type": null,
+        "type": "Fluid AMOLED",
         "resolution": "1240x2772",
         "refreshHz": 120,
         "peakNits": null
@@ -49500,20 +49500,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 80,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "50-megapixel, IP54",
         "portsOrSensors": "USB-C"
       },
       "build": {
-        "frameMaterial": null,
+        "frameMaterial": "Polycarbonate",
         "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-3-5g-price-in-india-110690",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "oneplus-nord-ce-3-5g",
@@ -49554,7 +49554,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 80,
         "wirelessWatts": 0
       },
       "connectivityAndExtras": {
@@ -49562,12 +49562,12 @@ export const MOCK = [
         "portsOrSensors": "USB-C, NFC"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Polycarbonate",
+        "ip": "IP54"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-ce-3-5g-price-in-india-119020",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "oneplus-nord-ce-3-lite-5g",
@@ -49577,9 +49577,9 @@ export const MOCK = [
     "releaseYear": 2023,
     "priceInr": 18499,
     "dimensions": {
-      "heightMm": null,
-      "widthMm": null,
-      "thicknessMm": null,
+      "heightMm": 165.5,
+      "widthMm": 76,
+      "thicknessMm": 8.3,
       "weightGrams": null
     },
     "visuals": {
@@ -49608,20 +49608,20 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
-        "wirelessWatts": null
+        "wiredWatts": 67,
+        "wirelessWatts": 0
       },
       "connectivityAndExtras": {
         "primaryFeature": "108-megapixel + 2-megapixel + 2-megapixel",
         "portsOrSensors": "USB-C"
       },
       "build": {
-        "frameMaterial": null,
-        "ip": null
+        "frameMaterial": "Polycarbonate",
+        "ip": "IP55"
       }
     },
     "sourceUrl": "https://www.gadgets360.com/oneplus-nord-ce-3-lite-5g-price-in-india-116580",
-    "updatedAt": "2026-12-21T12:05:16.940Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "oneplus-nord-n30-5g",
@@ -93752,7 +93752,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 25,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -93765,7 +93765,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "galaxy-s25-edge",
@@ -93968,7 +93968,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4900 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 45,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -93981,7 +93981,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s25/specs/",
-    "updatedAt": "2026-12-21T12:05:16.946Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "galaxy-xcover7-pro",
@@ -95106,7 +95106,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 25,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -95119,7 +95119,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "galaxy-s24-fe",
@@ -95214,7 +95214,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "5000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 45,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -95227,7 +95227,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24-ultra/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "galaxy-s24-plus",
@@ -95268,7 +95268,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4900 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 45,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -95281,7 +95281,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s24/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:35:31.403Z"
   },
   {
     "id": "galaxy-xcover7",
@@ -95368,7 +95368,7 @@ export const MOCK = [
         "type": "Dynamic AMOLED 2X",
         "resolution": "2640x1080",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 2600
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 3 for Galaxy",
@@ -95378,7 +95378,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4000 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 25,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -95391,7 +95391,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-flip6/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-z-fold-special",
@@ -95488,7 +95488,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "4400 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 25,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -95501,7 +95501,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-z-fold6/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-a05",
@@ -96238,7 +96238,7 @@ export const MOCK = [
         "type": "Dynamic AMOLED 2X",
         "resolution": "2340x1080",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 1750
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 2 for Galaxy",
@@ -96248,7 +96248,7 @@ export const MOCK = [
       },
       "battery": {
         "capacity": "3900 mAh",
-        "wiredWatts": null,
+        "wiredWatts": 25,
         "wirelessWatts": null
       },
       "connectivityAndExtras": {
@@ -96261,7 +96261,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-s23-fe",
@@ -96346,7 +96346,7 @@ export const MOCK = [
         "type": "Dynamic AMOLED 2X",
         "resolution": "3088x1440",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 1750
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 2 for Galaxy",
@@ -96369,7 +96369,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23-ultra/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-s23-plus",
@@ -96400,7 +96400,7 @@ export const MOCK = [
         "type": "Dynamic AMOLED 2X",
         "resolution": "2340x1080",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 1750
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 2 for Galaxy",
@@ -96423,7 +96423,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.samsung.com/in/smartphones/galaxy-s23/buy/",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-z-flip5",
@@ -96454,7 +96454,7 @@ export const MOCK = [
         "type": "Foldable Dynamic AMOLED 2X",
         "resolution": "720x748",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 1750
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 2",
@@ -96477,7 +96477,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_z_flip5-12252.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-z-fold5",
@@ -96508,7 +96508,7 @@ export const MOCK = [
         "type": "Foldable Dynamic AMOLED 2X",
         "resolution": "2176x1812",
         "refreshHz": 120,
-        "peakNits": null
+        "peakNits": 1750
       },
       "performance": {
         "chipset": "Snapdragon 8 Gen 2",
@@ -96531,7 +96531,7 @@ export const MOCK = [
       }
     },
     "sourceUrl": "https://www.gsmarena.com/samsung_galaxy_z_fold5-12418.php",
-    "updatedAt": "2026-12-21T12:05:16.947Z"
+    "updatedAt": "2026-12-22T17:38:18.090Z"
   },
   {
     "id": "galaxy-a04",
